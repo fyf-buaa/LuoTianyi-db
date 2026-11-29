@@ -1,6 +1,8 @@
 # music:elongdeguoduyongyeminus-ai
 ## 恶龙的国度【永夜Minus AI】
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -29,6 +31,10 @@
 
 ### 歌曲背景
 《恶龙的国度【永夜Minus AI】》是花绮凛奈Rinna使用永夜Minus AI声库翻唱的Synthesizer V COVER作品，原曲为JUSF周存创作的《恶龙的国度》。该翻唱版本于2023年12月18日在bilibili发布，用永夜Minus富有特色的中低声线重新诠释了这首经典曲目。
+
+### 来源核查记录（2026-11-29）
+
+- 所引 [BV1vC4y1g7Gw](https://www.bilibili.com/video/BV1vC4y1g7Gw/) 的实际视频标题为“【永夜Minus】恶龙的国度【SYNTHESIZER V COVER】【noaiy】”，投稿者“花绮凛奈Rinna”，投稿日期 2023-12-18。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
 ### 来源
 - [bilibili](https://www.bilibili.com/video/BV1vC4y1g7Gw/)

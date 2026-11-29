@@ -1,6 +1,8 @@
 # music:luotianyivmeng-ningcongjinwanghou-henceforthvocaloid-coverfanzi
 ## 【洛天依V4萌 · 凝】从今往后-henceforth【VOCALOID COVER】（翻自 IA）
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -30,6 +32,10 @@
 
 ### 歌曲背景
 《【洛天依V4萌 · 凝】从今往后-henceforth【VOCALOID COVER】（翻自 IA）》是由AtonyP调教、洛天依演唱的VOCALOID翻唱作品，使用洛天依V4萌·凝声库翻调。原曲为Orangestar创作的《Henceforth》，由IA演唱，AtonyP采用了归羌的中文填词版本进行了翻调，PV由本人制作。
+
+### 来源核查记录（2026-11-29）
+
+- 所引 [BV15Z4y1u7Nk](https://www.bilibili.com/video/BV15Z4y1u7Nk/) 的实际视频标题为“【洛天依V4萌 · 凝】从今往后/Henceforth【中文填词】【AtonyP】”，投稿者“AtonyP”，投稿日期 2020-07-12。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
 ### 来源
 

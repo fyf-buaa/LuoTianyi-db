@@ -1,6 +1,8 @@
 # music:shianxiayuyaofeizhengjiesuohun
 ## 【诗岸·夏语遥】非正解_缩混
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -16,10 +18,6 @@
 ### 歌曲背景
 
 《【诗岸·夏语遥】非正解_缩混》是由taoli创作由洛天依演唱的vocaloid风格音乐作品。
-
-### 来源
-
-- [other](https://www.bilibili.com/)
 
 ### 演唱者
 
@@ -43,5 +41,7 @@
 该曲在bilibili由UP主こいずみ桃黎投稿，使用诗岸与夏语遥声库演绎。
 
 ### 来源
+
+- [other](https://www.bilibili.com/)
 
 - [bilibili搜索页](https://search.bilibili.com/all?keyword=诗岸·夏语遥+非正解+こいずみ桃黎)

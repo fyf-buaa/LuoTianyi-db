@@ -1,6 +1,8 @@
 # music:luotianyi-zhengyumokedalisirizhivocaloid-fanchangtongmingtuiguan
 ## 【洛天依 徵羽摩柯】大理寺日志【VOCALOID 翻唱】【同名推广曲】（翻自 Mr.岑）
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|

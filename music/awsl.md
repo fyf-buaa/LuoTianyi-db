@@ -1,5 +1,7 @@
-﻿# music:awsl
+# music:awsl
 ## AWSL
+
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
 
 ### 基本信息
 | 字段 | 值 |
@@ -18,8 +20,6 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
-| 字段 | 值 |
-|------|----|
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): Chinese vocaloid virtual singer developed by Shanghai Wangcheng, using vocaloid 4 engine, known for her cute high-pitched voice and is one of the most popular Chinese virtual singers.

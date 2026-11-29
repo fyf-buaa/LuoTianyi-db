@@ -1,6 +1,8 @@
 # music:xingcheninfinity-qingsuqizhonggubingsynthesizer-v-cover
 ## 【星尘infinity-青溯】七重痼病【SYNTHESIZER V COVER】
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -14,8 +16,6 @@
 | 标签 | 合唱, Synthesizer V, COVER |
 
 ### 基本信息补充（bilibili来源）
-| 字段 | 值 |
-|------|----|
 | 作词 | 雨狸（原曲） |
 | 作曲 | DELA（原曲） |
 | 编曲 | DELA（原曲） |

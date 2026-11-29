@@ -33,7 +33,9 @@
       "claim_singer": "core:luo-tian-yi",
       "claim_videoid": "",
       "status": "PARTIALLY_VERIFIED",
-      "sources": ["https://zh.moegirl.org.cn/%E4%BC%B4%E5%AE%85%E6%97%A5%E8%AE%B0"],
+      "sources": [
+        "https://zh.moegirl.org.cn/%E4%BC%B4%E5%AE%85%E6%97%A5%E8%AE%B0"
+      ],
       "finding": "Confirmed on Moegirl: H6音乐(织梦令音乐/hyinyuezhimenglingyinyue), 2018-10-19, 洛天依. No BV number available in source. Bilibili URL not directly extractable.",
       "verified_data": {
         "bv_number": null,
@@ -51,7 +53,9 @@
       "claim_singer": "core:luo-tian-yi, member:yan-he",
       "claim_videoid": "",
       "status": "PARTIALLY_VERIFIED",
-      "sources": ["https://zh.moegirl.org.cn/zh-hans/%E5%8D%8A%E7%9B%8F"],
+      "sources": [
+        "https://zh.moegirl.org.cn/zh-hans/%E5%8D%8A%E7%9B%8F"
+      ],
       "finding": "Confirmed on Moegirl: PoKeR(puke/扑克), 2018-06-17, 言和/洛天依. Singers confirmed as both 洛天依 and 言和. PO主 PoKeR matches slug puke. No BV available.",
       "verified_data": {
         "bv_number": null,
@@ -69,7 +73,9 @@
       "claim_singer": "core:luo-tian-yi",
       "claim_videoid": "",
       "status": "PARTIALLY_VERIFIED",
-      "sources": ["https://zh.moegirl.org.cn/%E6%9D%BF%E7%A0%96%E6%97%B6%E9%97%B4"],
+      "sources": [
+        "https://zh.moegirl.org.cn/%E6%9D%BF%E7%A0%96%E6%97%B6%E9%97%B4"
+      ],
       "finding": "Confirmed on Moegirl: 小旭PRO(xiaoxupro), 2017-03-09, 洛天依. Song title on Moegirl is '板砖时间' not '板砖时间（洛天依版）' but details match. No BV available.",
       "verified_data": {
         "bv_number": null,
@@ -105,7 +111,9 @@
       "claim_singer": "core:luo-tian-yi",
       "claim_videoid": "",
       "status": "PARTIALLY_VERIFIED",
-      "sources": ["https://zh.moegirl.org.cn/%E4%BF%9D%E6%8C%81%E8%B7%9D%E7%A6%BB"],
+      "sources": [
+        "https://zh.moegirl.org.cn/%E4%BF%9D%E6%8C%81%E8%B7%9D%E7%A6%BB"
+      ],
       "finding": "Confirmed on Moegirl: PYH208, 2025-01-28, 洛天依. Note: Listed as X Studio song, not VOCALOID. No BV available.",
       "verified_data": {
         "bv_number": null,
@@ -357,7 +365,10 @@
       "claim_singer": "core:luo-tian-yi",
       "claim_videoid": "",
       "status": "FULLY_VERIFIED",
-      "sources": ["https://zh.moegirl.org.cn/%E8%A2%AB%E4%B8%96%E7%95%8C%E6%8A%9B%E5%BC%83%E7%9A%84%E5%AD%A9%E5%AD%90", "https://vcpedia.cn/%E8%A2%AB%E4%B8%96%E7%95%8C%E6%8A%9B%E5%BC%83%E7%9A%84%E5%AD%A9%E5%AD%90"],
+      "sources": [
+        "https://zh.moegirl.org.cn/%E8%A2%AB%E4%B8%96%E7%95%8C%E6%8A%9B%E5%BC%83%E7%9A%84%E5%AD%A9%E5%AD%90",
+        "https://vcpedia.cn/%E8%A2%AB%E4%B8%96%E7%95%8C%E6%8A%9B%E5%BC%83%E7%9A%84%E5%AD%A9%E5%AD%90"
+      ],
       "finding": "Confirmed on Moegirl and VCPedia: QGRay/奇怪雷子(qiguaileizi), 2023-12-20, 初音未来&洛天依. Note: File lists singer as only 洛天依(luo-tian-yi), but actual song features 初音未来 as co-singer. This is a partial inaccuracy in the claim.",
       "verified_data": {
         "bv_number": null,
@@ -368,5 +379,10 @@
         "confirmed_date": "2023-12-20"
       }
     }
-  ]
+  ],
+  "_audit_2026_11_29": {
+    "status": "historical_verification_output_not_independent_current_evidence",
+    "warning": "Prior confirmed/verified fields must not be treated as current factual proof. Use the per-file music-ledger and cached original-source evidence; creator existence or a same-title search alone does not verify a song.",
+    "cross_reference": "qa/audit-2026-11-29/music-ledger.json"
+  }
 }
