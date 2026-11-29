@@ -9,15 +9,14 @@
 | 性别 | female |
 | 年龄 | 15 |
 | 生日 | 07-22 |
-| 声库版本 | Synthesizer V, Synthesizer V AI |
+| 声库版本 | Synthesizer V 初代（2019-08-22）；Synthesizer V Studio 标准声库（2020-06-27）；Synthesizer V AI（2024-12-20 开启预售） |
 | 与洛天依关系 | other |
+| 声源 | 花筝Anly |
 
 ### 描述
 
-海伊是平行四界（北京福托科技开发有限责任公司）出品，以Dreamtonics Synthesizer V引擎为基础开发的虚拟女性歌手，隶属五维介质（MEDIUM⁵）企划。她是一位15岁的少女，拥有清澈声线和天蓝色形象，代表元素为水。海伊的声库于2019年8月22日正式发布，经历了Synthesizer V R1、R2及AI三代版本，声源来自中国网络歌手花筝Anly。海伊与洛天依分属不同公司体系，无官方关系设定。
+海伊是平行四界五维介质企划的虚拟女性歌手，角色为15岁、身高155cm，声源为花筝Anly。初代Synthesizer V声库于2019年8月22日发布，第二代标准声库于2020年6月27日发布；2024年12月20日公开AI声库预售及试听曲《假花没有枯萎的权利》。预售不等于正式交付。海伊与洛天依分属不同公司，无已核实的官方关系设定。
 
 ### 来源
 
 - [moegirl](https://zh.moegirl.org.cn/海伊)
-- [other](https://synthv.fandom.com/wiki/Haiyi)
-- [other](https://vocaloidnews.net/quadimensions-haiyi-demo-song-and-synthesizer-v-pre-sales-available/)

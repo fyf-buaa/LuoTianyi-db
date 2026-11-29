@@ -9,8 +9,10 @@
 
 ### 描述
 
-洛天依V3声库首发限定版（约980元）附赠的官方设定集，包含三界世界观核心设定、ideolo设计稿、角色数据等。同捆1:8人物模型、CD专辑《Sing Sing Sing》及8GB闪存盘。设定集证实天依对应中国五音阶「羽」音，梵文符号प。2016年后官方不再推行该世界观。
+《Art Collections》是2012年VOCALOID3洛天依首发限定版附带的官方设定集，收录世界观、角色资料及ideolo设计稿。同捆内容还包括1:8人物模型、CD《Sing Sing Sing》和8GB闪存盘。早期设定集可用于解释VCP动画背景，但不应推断为后续所有作品必须遵守的统一正史。
 
 ### 来源
 
-- [minimax_search](https://zh.wikipedia.org/wiki/洛天依)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)

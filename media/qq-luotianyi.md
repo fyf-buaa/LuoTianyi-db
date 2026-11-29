@@ -1,4 +1,5 @@
 # media:qq-luotianyi
+## QQ音乐洛天依入口（待核实）
 
 ### 基本信息
 | 字段 | 值 |
@@ -6,10 +7,16 @@
 | account_id |  |
 | account_url | https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p |
 | platform | qq_music |
-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+| last_verified_at | 2026-11-29 |
 | handle | 洛天依 |
 | display_name | 洛天依 |
+| description | 旧记录保存的QQ音乐入口为 https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p。本次访问仅返回通用「QQ音乐」壳页，无法确认对应艺人身份；原粉丝数和「已认证」标签没有可复核依据，暂不作为已验证官方账号使用。 |
+| verification_status | unverified_identity |
+
+### 描述
+
+旧记录保存的QQ音乐入口为 https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p。本次访问仅返回通用「QQ音乐」壳页，无法确认对应艺人身份；原粉丝数和「已认证」标签没有可复核依据，暂不作为已验证官方账号使用。
 
 ### 来源
 
-- [minimax_search](https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p)
+- [unverified_account_entry](https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p)

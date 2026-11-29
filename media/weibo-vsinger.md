@@ -1,20 +1,24 @@
 # media:weibo-vsinger
+## Vsinger微博账号
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
-| account_id | 6193535701 |
-| description | weibo · Vsinger官方微博 — 粉丝约500000人。认证状态：已认证。 |
-| account_url | https://weibo.com/6193535701 |
+| account_id | vsingeroffical |
+| description | Vsinger微博账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
+| account_url | https://weibo.com/vsingeroffical |
 | platform | weibo |
-| last_verified_at | 2026-06-05T00:00:00+08:00 |
-| handle | Vsinger官方微博 |
-| display_name | Vsinger官方微博 |
+| last_verified_at | 2026-11-29 |
+| handle | vsingeroffical |
+| display_name | Vsinger微博账号 |
+| verification_status | outbound_link_only |
 
 ### 描述
 
-weibo · Vsinger官方微博 — 粉丝约500000人。认证状态：已认证。
+Vsinger微博账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
 
 ### 来源
 
-- [minimax_search](https://weibo.com/6193535701)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)
+- [account_entry](https://weibo.com/vsingeroffical)

@@ -9,8 +9,10 @@
 
 ### 描述
 
-洛天依和言和在原始设定中来自的异世界。在2012年的Vocaloid China Project动画中，天依作为'Vocaloid'外星人少女从瓦纳海姆坠落到人类世界米德嘉特，与乐正绫相遇并建立了命运联结。
+瓦纳海姆（Vanaheim）是2012年VCP动画及《Art Collections》中的异世界。洛天依居住在其中保有中国传统风貌的「神州领」，后来前往人类世界与乐正绫等相遇。早期五人动画没有言和，不据此声称言和的故乡同为瓦纳海姆。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)

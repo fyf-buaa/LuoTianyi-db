@@ -9,8 +9,10 @@
 
 ### 描述
 
-15岁少女，身高156cm。来自异世界瓦纳海姆的Vocaloid外星人，拥有共鸣能力。性格天真活泼、贪吃可爱，被粉丝称为'世界第一的吃货殿下'。代表色天依蓝#66CCFF，标志性物品为包子和中国结。
+洛天依官方档案为15岁、身高156cm、生日7月12日、代表色#66CCFF，性格感性、温柔、细致而坚强，音之精灵为天钿。早期VCP故事中的故乡与共鸣能力属于2012年作品背景；贪吃、包子等知名形象由歌曲及粉丝文化发展而来，不应与所有原始官方设定混写。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)

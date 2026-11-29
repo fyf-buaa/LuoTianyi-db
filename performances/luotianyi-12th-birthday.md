@@ -6,15 +6,14 @@
 |------|----|
 | 名称 | 共鸣之夜：洛天依十二周年生日会 |
 | 日期 | 2024-07-12 |
-| 场地 | 上海国家会展中心 2.1馆2A02 - 上海 |
-| 类型 | mixed |
+| 场地 | bilibili线上生日音乐会；BW线下欢聚会为另项活动 |
+| 类型 | online |
 
 ### 描述
 
-2024年7月12日，洛天依十二周年生日会「共鸣之夜」在上海国家会展中心Bilibili World 2024现场举办，采用全息投影技术演出，通过B站线上直播，并在全国百余家影院开设线下观影场。生日会以十二周年纪念专辑《再生》为主题，演唱15首歌曲，涵盖五个篇章。
+2024年7月12日举办十二周年「共鸣之夜」线上生日音乐会；官方账号保存了相关节目合集。同日BW的「以无限爱意奔向你」线下欢聚会是另一活动，不应将展台位置直接写成音乐会演出场地。旧有15首/五篇章、百家影院等细节仍待对应公告复核。
 
 ### 来源
 
-- [official_announcement](https://www.vsinger.com/news/luotianyi-12th-birthday)
-- [bilibili_video](https://www.bilibili.com/blackboard/topic_list.html)
-- [moegirl](https://zh.moegirl.org.cn/%E6%B4%9B%E5%A4%A9%E4%BE%9D)
+- [official_program_collection](https://space.bilibili.com/36081646/channel/collectiondetail?sid=3406369)
+- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)

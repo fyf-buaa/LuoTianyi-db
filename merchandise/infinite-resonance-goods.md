@@ -1,19 +1,29 @@
 # merchandise:infinite-resonance-goods
-## 无限共鸣 2024 演唱会周边
+## 无限共鸣 2024 演唱会周边（待核实线索）
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | concert_goods |
-| release_date | 2024-10-05 |
-| description | 限定礼盒、应援棒、T恤、镭射票根、纪念册等。日场夜场两场售罄。 |
+| release_date | 待核实 |
+| description | 本条登记「无限共鸣 2024 演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
 | name | 无限共鸣 2024 演唱会周边 |
-| manufacturer | 上海禾念 |
+| manufacturer | 待核实 |
+| release_status | unverified_product |
+| 核验状态 | unverified_product |
 
 ### 描述
 
-限定礼盒、应援棒、T恤、镭射票根、纪念册等。日场夜场两场售罄。
+本条登记「无限共鸣 2024 演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+
+### 原导入线索（未核实）
+
+> 原 name：无限共鸣 2024 演唱会周边
+> 原 release_date：2024-10-05
+> 原 manufacturer：上海禾念
+>
+> 限定礼盒、应援棒、T恤、镭射票根、纪念册等。日场夜场两场售罄。

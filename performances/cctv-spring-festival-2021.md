@@ -6,15 +6,15 @@
 |------|----|
 | 名称 | 2021年央视春晚《听我说》 |
 | 日期 | 2021-02-11 |
-| 场地 | CCTV一号演播大厅 - 北京 |
+| 场地 | 总台春晚舞台（具体录制演播厅待原始节目资料核实） |
 | 类型 | ar_live |
 
 ### 描述
 
-2021年2月11日除夕夜，洛天依首次登上央视春晚舞台，与月亮姐姐、王源表演《听我说》。因春晚舞台灯光过亮无法使用全息投影，采用定制的4K精度AR技术呈现，洛天依成为首位登上央视春晚的虚拟歌手，直播受众达12.72亿人。
+2021年2月11日除夕，洛天依与月亮姐姐、王源在总台春晚表演少儿歌舞《听我说》。这是洛天依首次登上该春晚。旧文把晚会整体受众数等同于本节目观看人数，并加入未有来源的灯光/技术因果，已移除。
 
 ### 来源
 
-- [official_site](https://www.cctv.com/spring/gala/2021/)
-- [news_article](https://www.cctv.com)
-- [moegirl](https://zh.moegirl.org.cn/%E6%B4%9B%E5%A4%A9%E4%BE%9D)
+- [official_report](https://vsinger.com/news/28)
+- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)

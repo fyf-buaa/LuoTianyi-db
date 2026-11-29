@@ -11,8 +11,9 @@
 
 ### 描述
 
-携手国际钢琴大师郎朗，虚拟偶像跨界古典音乐的重要里程碑。
+2019年2月23日，洛天依与郎朗在上海梅赛德斯-奔驰文化中心合作举办全息演唱会。官方《雨滴》视频简介确认日期、场地与合作。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_video](https://www.bilibili.com/video/BV13b411b7qw)
+- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)

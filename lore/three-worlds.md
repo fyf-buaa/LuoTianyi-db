@@ -9,8 +9,10 @@
 
 ### 描述
 
-原始Vocaloid China Project在2012年建立的三界世界观设定。存在三个平行世界：瓦纳海姆（Vanaheim，洛天依与言和所在的异世界）、米德嘉特（Midgard，人类世界，乐正绫等人类角色所在的世界）、精灵乡（第三世界，音之精灵的居所）。
+早期Vocaloid China Project动画及《Art Collections》使用三界背景：瓦纳海姆（Vanaheim，洛天依的故乡）、米德嘉特（Midgard，人类世界）和音之精灵所居的精灵乡。此为2012年原始作品设定，不能将2013年加入的言和自动纳入同乡设定，也不代表当前所有Vsinger创作必须采用此世界观。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)

@@ -9,15 +9,14 @@
 | 性别 | female |
 | 年龄 | 16 |
 | 生日 | 08-12 |
-| 声库版本 | VOCALOID 4, Synthesizer V AI |
+| 声库版本 | VOCALOID 4（2016-04-13）；Synthesizer V AI「星尘Infinity」（2022-02-20） |
 | 与洛天依关系 | other |
+| 声源 | 茶理理 |
 
 ### 描述
 
-星尘是中国VOCALOID4及Synthesizer V女性虚拟歌手，由平行四界（北京福托科技）委托上海禾念开发，于2016年4月13日发行，是首个VOCALOID 4中文声库。角色设定为16岁的宇宙少女，灰白发金瞳，身躯由以太构成。星尘不属于Vsinger六人组，而是五维介质（MEDIUM⁵）企划的核心成员，声源为唱见茶理理。
+星尘是平行四界（北京福托科技开发有限责任公司）五维介质企划的虚拟歌手。VOCALOID 4中文声库由平行四界委托上海禾念开发，于2016年4月13日发售，是首款VOCALOID 4中文声库；Synthesizer V AI「星尘Infinity」于2022年2月20日发售。角色声源为茶理理。星尘不属于Vsinger六人组，不能将声库开发合作写成人物的同公司或固定关系。
 
 ### 来源
 
-- [moegirl](https://zh.moegirl.org.cn/星尘)
-- [other](https://vocaloid.fandom.com/wiki/Xingchen_(VOCALOID4))
-- [wikipedia_zh](https://zh.wikipedia.org/zh-hans/上海禾念)
+- [moegirl](https://zh.moegirl.org.cn/星尘(平行四界))

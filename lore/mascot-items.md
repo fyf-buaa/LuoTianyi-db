@@ -9,8 +9,10 @@
 
 ### 描述
 
-洛天依的两个标志性物品：包子（因其贪吃设定演变为核心二次设定，象征天依的吃货属性）和中国结（腰间配饰，源自初稿雅音宫羽的中国风设计，体现角色的国风基调）。
+洛天依的知名符号包括天钿化身的麦克风、初始服饰中的中国结，以及由歌曲和粉丝文化发展起来的包子形象。《千年食谱颂》等作品推动了「吃货」二次设定。角色装饰、官方音之精灵和同人代表物应分别描述。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)

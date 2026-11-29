@@ -7,12 +7,13 @@
 | 活动名 | 洛天依九周年生日会「宝藏少女」 |
 | 日期 | 2021-07-12 |
 | 类型 | birthday_event |
-| 地点 | 上海 |
+| 地点 | 上海梅赛德斯-奔驰文化中心音乐俱乐部 |
 
 ### 描述
 
-疫情以来首次专属全息线下演出。仅200席吸引五六千人报名。线上500万观看。粉丝自发影院包场。NVIDIA定制RTX 3080 Ti贺礼。（规模：200席/5000+报名/500万在线）
+2021年7月12日举办洛天依九周年线下生日会，官方回放确认场地为上海梅赛德斯-奔驰文化中心音乐俱乐部。旧条目的报名数、观看人数与定制显卡细节没有逐项来源支持。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_video](https://www.bilibili.com/video/BV1Tf4y1j7np)
+- [official_report](https://vsinger.com/news/10)

@@ -11,10 +11,10 @@
 
 ### 描述
 
-2024年10月5日，洛天依在上海静安体育中心举办「歌行宇宙·无限共鸣」全息演唱会，设日场与夜场两场。采用10米超宽定制硬膜全息屏幕及L-Acoustics旗舰音响系统，特邀龚琳娜与阿萨AzA作为嘉宾，全场座无虚席。
+2024年10月5日，洛天依「歌行宇宙·无限共鸣」全息演唱会在上海静安体育中心举办。官方完整回放简介确认日期、场地与演出成功举办；不据此推出屏幕尺寸、音响型号、嘉宾或售罄情况。
 
 ### 来源
 
-- [official_site](https://www.vsinger.com/wuxiangongming2024)
-- [moegirl](https://zh.moegirl.org.cn/%E6%B4%9B%E5%A4%A9%E4%BE%9D)
-- [bilibili_video](https://www.bilibili.com/video/BV1Wxx4xxxxx)
+- [official_video](https://www.bilibili.com/video/BV1Yq2LYdExC)
+- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
