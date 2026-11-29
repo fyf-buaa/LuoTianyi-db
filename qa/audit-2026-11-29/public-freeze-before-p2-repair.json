@@ -1,0 +1,201 @@
+{
+  "as_of": "2026-11-29",
+  "status": "public_author_complete_pending_independent_acceptance",
+  "meaning": "Stable public author tools/docs and current navigation snapshot. Music third context repair will require a documented localized index/hash/status refresh; no factual completion claim.",
+  "active_public_files": 32,
+  "modified_existing_public_files": 24,
+  "new_active_public_files": 5,
+  "unchanged_active_public_files": 5,
+  "tests": "33 pytest passed;6 smoke checks passed",
+  "business_content_paths": 12883,
+  "scope_snapshot_nonruntime_paths": 15335,
+  "pending": [
+    "Public independent review, including final-audit-report",
+    "Music third source-context repair/freeze and final independent acceptance",
+    "Entities final independent acceptance"
+  ],
+  "excluded_self_outputs": [
+    "public-freeze-manifest.json",
+    "public-repository-coverage.json",
+    "public-files-ledger.json",
+    "public-check-results.json"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "9aa281061287030f77190d5cae20c8b8d223059ce3a9147e2b14e656ab7ae218"
+    },
+    {
+      "path": ".pipeline/README.md",
+      "sha256": "6a206e1176854e28b92745a3b66e56e756f5946ee274edade4ca9ea777eb9345"
+    },
+    {
+      "path": ".pipeline/verification_reports/Batch_047_verification.json",
+      "sha256": "f9cd0afc7e48014384252d9342a2bbff996994d82215bb45d1cbfeb63fe480a4"
+    },
+    {
+      "path": "CLOSURE_CHECKPOINT.md",
+      "sha256": "72cd8a8a2309a0549870192aed7ccf5a2dbf7ccb7860437f8dae43a91069f68e"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "efd7336236909411f2a2cec3e3081cfd7f5b267abadf872512dab8ff9d25d62c"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b8f7ceec236f8289b30bf0c8ef63001ec4c22e52be6942e2e4876684e82988bf"
+    },
+    {
+      "path": "batch_assignments.json",
+      "sha256": "c22e6908dfaac0e0efa6ff6c9542b131b80c35145289685a14e4ac28e5bf7323"
+    },
+    {
+      "path": "bin/clean.py",
+      "sha256": "3fed0f1b251dc3dbc0b6413823c325d8a777d6e8e88e386c864c1513931e6192"
+    },
+    {
+      "path": "bin/correct-refs.py",
+      "sha256": "655acf0e980286e62870c99ccdc35a2c76cba968fb8f4d617be2f8058f0139f2"
+    },
+    {
+      "path": "bin/inventory.py",
+      "sha256": "788676013c14e91a2ba155d03f4c3a83a42ef6cceb29f3cef780349dfb0e9b41"
+    },
+    {
+      "path": "bin/sync-public-indexes.py",
+      "sha256": "594f2709fda14d7053867341564d0a3b718a6c4efaf7e75751530abed89d7578"
+    },
+    {
+      "path": "bin/verify-online.py",
+      "sha256": "3ed1aced360dc616683dca2fb4dd4ccd9d86aed2571828fda95928956b2b03eb"
+    },
+    {
+      "path": "check_bare_urls.py",
+      "sha256": "63a825e98fe7563a239cf0811ea2a4d92a280f727b5e4a1ae87670651e018f3e"
+    },
+    {
+      "path": "count_sources.ps1",
+      "sha256": "1da06e5366e6190f7150d1df7878ebb9f38b3efc2164e87eb01ab23e712ec2ad"
+    },
+    {
+      "path": "creator-id-migration.json",
+      "sha256": "4b7f346fa50d014f1b3995a14a63842d021bcaaa2a50cfd0d1bdaf2476b32e8d"
+    },
+    {
+      "path": "creator-name-map.json",
+      "sha256": "3137f1bf1a60dd401f7c4425a4a7e6c4cbdffcb6ca974c8b0907da0da3db3e7e"
+    },
+    {
+      "path": "creator-slug-map.json",
+      "sha256": "8caf0fdd5bb64a3368f8df86d270ce7a2afd4a359e79d88bbbad247574da28cd"
+    },
+    {
+      "path": "member-name-map.json",
+      "sha256": "ea20dfe78caffc43ae1c9a7261e352293843833cd2c8912e4d686dc98a8a07e9"
+    },
+    {
+      "path": "music-id-migration.json",
+      "sha256": "fee35eb5f0444a8874acc0e9fc70419ec69ded3375ef185250e3c095e1fc9290"
+    },
+    {
+      "path": "music_file_index.json",
+      "sha256": "76121139646c159062a8e32901d0d3f3bdd1db368ebfaea3d9eb0adcb2094bfa"
+    },
+    {
+      "path": "qa/README.md",
+      "sha256": "5583c8080a508c2fc08cb377b6fa58e5ab82b2a7c866e216d94bc3298b9a32cb"
+    },
+    {
+      "path": "qa/audit-2026-11-29/final-audit-report.md",
+      "sha256": "ba9a0e602479a46987843043780b9d25d13c0546ee0cd06a845a6a43d280a69d"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-build-open-issues.py",
+      "sha256": "c0082af865961c0ba65b1c296fbf7acdf2cab15c04a2964b747a5e2c0286d699"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-change-summary.json",
+      "sha256": "9fc85206692a5c82b008f8c6144c2c1b9c6eccffe83bea0ef487bf21529d475b"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-files-report.md",
+      "sha256": "6b2337f26fd80468a3465b555e2078c665cd5d4562f0d8f132bd26f08b27ce54"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-history-syntax-fixes.json",
+      "sha256": "da7d3c918ba1e6f9b863db80301fb800a9e3c55f75d09c45fe3ddc3787b8c013"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-open-issues.json",
+      "sha256": "283b6dc9b168fcfc619d4dc1e62ef8f7e6b71d122bddea737849f468c312d63e"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-review-handoffs.json",
+      "sha256": "37bfad0dad875538995ef083bde36a931e0309c61d3c891aed54c1e1e66c19b7"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-review.py",
+      "sha256": "e707725067cd7bbba69824d24e77a5e5caae7b37934410758b3276d3474e71e8"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-tool-check-results.json",
+      "sha256": "adad85c780ac3ee8b0b9cafccf42a9faaef55d6ae1583916d0f5965481546a7c"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-tool-check.py",
+      "sha256": "a46654696fae910167659dcb9400ffc1c4407284e5d8c94fd4702ef8d4773290"
+    },
+    {
+      "path": "qa/current-all-music-index.json",
+      "sha256": "40ce964c0275f7bee847b8773914c8a781a55c26cfbdbea0ca36a1ea89371e70"
+    },
+    {
+      "path": "qa/current-index-metadata.json",
+      "sha256": "e319e92eb5de9cc6efb2dcae300e38991276371ad0764a3b80f1b3ea2b892ecd"
+    },
+    {
+      "path": "qa/inventory.json",
+      "sha256": "7ac62e8d68990111cc11f61834900edc93d0f24dcc723232b5a7f395c1524796"
+    },
+    {
+      "path": "qa/summary.json",
+      "sha256": "755217eafb822e7a6961bc73a365c34bb33c1fa4fb17c75985815dda5b5279e0"
+    },
+    {
+      "path": "qa/tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qa/tests/conftest.py",
+      "sha256": "1807320050e6b1847e631610da86e24589031d1215534b29092047575d33de48"
+    },
+    {
+      "path": "qa/tests/test_clean.py",
+      "sha256": "cb4e2fa2a61b303209a98d0ed41c4dfca9b77f9c20459c18a6d97e86b5361447"
+    },
+    {
+      "path": "qa/tests/test_clean_integration.py",
+      "sha256": "20efeb92c8797ca67a7255fb7443ea54314b741c71bec17024e673326f4e3885"
+    },
+    {
+      "path": "qa/tests/test_inventory.py",
+      "sha256": "7a9d3f2d219506f0fdb95f5e417e19f352faa789e699e1cd99e05c93f6ee0f66"
+    },
+    {
+      "path": "qa/tests/test_refs_integration.py",
+      "sha256": "4db4b8b999bd57aca14703cce66b1c5d29f74cf587a8d483d94273877b4640da"
+    },
+    {
+      "path": "qa/tests/test_schema.py",
+      "sha256": "438312b9d84116333238e7c727d9af19caf308f0843888cac29706a0be2e7184"
+    },
+    {
+      "path": "todo.md",
+      "sha256": "50acca1fa3ffde02e584151a0e4916a1f61f0061a5296e4ad89acf35c5e82f41"
+    },
+    {
+      "path": "verification_report_50files.json",
+      "sha256": "008cc2386d28b47863c1cbb5cd64e7fc0f8912b69e6d4c2314b5750fc15e4175"
+    }
+  ]
+}

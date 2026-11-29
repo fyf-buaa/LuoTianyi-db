@@ -1,6 +1,8 @@
 # music:jiarenxiao-2
 ## 佳人笑
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -14,7 +16,7 @@
 | 标签 | 独唱, VOCALOID |
 
 ### 演唱者
-- **yan-he** (中文名: 言和): 2013年推出的中文VOCALOID虚拟歌手，性别为男性声线女性形象设定，名字取自"言出必行，和而不同"，声线偏向中性的青年音。
+- **yan-he**（言和）：Vsinger旗下女性虚拟歌手，官方角色介绍称其具有略带中性的声线。
 
 ### 创作团队
 - **P主/作者**: zhuanyubanchep - 中文VOCALOID创作者。
@@ -25,3 +27,6 @@
 ### 来源
 
 - [other](https://www.bilibili.com/)
+- [言和官方角色/账号资料](https://vsinger.com/vsinger)
+- [言和官方角色/账号资料](https://vsinger.com/api/vsinger)
+- [言和官方角色/账号资料](https://api.bilibili.com/x/web-interface/card?mid=406948276)

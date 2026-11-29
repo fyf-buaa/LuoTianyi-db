@@ -1,0 +1,5532 @@
+diff --git a/core/luo-tian-yi.md b/core/luo-tian-yi.md
+index 0011140..1d838d8 100644
+--- a/core/luo-tian-yi.md
++++ b/core/luo-tian-yi.md
+@@ -11,16 +11,20 @@
+ | 生日 | 07-12 |
+ | 身高 | 156 cm |
+ | 代表色 | #66CCFF |
+-| 声库版本 | VOCALOID 3 Chinese (2012-07-12), VOCALOID 4 Chinese: 萌(Meng)/凝(Ning) (2017-12-30), VOCALOID 4 Japanese: Normal/Sweet (2018-05-21), VOCALOID 5 Chinese: 萌/凝/婉(Wan) (2022-10-14), ACE AI Voicebank (2022-08-27 Beta / 2023-10-16 GA), XS AI Voicebank / X Studio (2024-01-16 Beta) |
++| 声库版本 | VOCALOID 3 中文（2012-07-12）；VOCALOID 4 中文 萌/凝（2017-12-30）；VOCALOID 4 日语 Normal/Sweet（2018-05-21）；VOCALOID 5 中文 萌/凝/婉（正式发售日期存在来源冲突，见描述）；ACE AI（2022-08-27 公测，2023-10-16 正式版）；X Studio AI（2024-01-16 公测）；另有舞台 Talk 合成语音 |
+ | 出道日期 | 2012-07-12 |
+ | 运营公司 | 上海禾念信息科技有限公司 |
++| 声源 | 山新（中文及日语 Normal）；鹿乃（V4 日语 Sweet） |
+ 
+ ### 描述
+ 
+-洛天依是全球首位中文VOCALOID虚拟歌手，2012年7月12日于CCG EXPO正式出道，由上海禾念信息科技有限公司（现B站旗下Vsinger品牌）运营。角色设定为来自异世界瓦纳海姆的15岁少女，拥有通过歌声传递情感的共鸣能力。代表色为天依蓝(#66CCFF)。声库历经VOCALOID 3/4/5三代及ACE AI、XS AI等多平台迭代，声源由山新提供（2012-2023），2023年后Talk语音切换为B站鸣实验室AI合成声。她是中文VOCALOID生态的核心人物，拥有超过8000首原创曲目，举办过多场万人全息演唱会，并于2021年成为首位登上央视春晚的虚拟歌手。
++洛天依是上海禾念信息科技有限公司旗下 Vsinger 虚拟歌手，首款中文 VOCALOID 声库于2012年7月12日发行。官方角色资料为15岁、身高156cm、生日7月12日、代表色 #66CCFF，性格感性、温柔而坚强，音之精灵为天钿。原始 VCP 动画及设定集的异世界故事属于早期作品背景，应与当前艺人档案区分。歌声库的主要声源为山新，V4日语 Sweet 由鹿乃提供声音；舞台互动还使用合成语音。2021年2月11日参演总台春晚《听我说》。
++
++V5正式发售日存在来源冲突：萌娘百科记为2022年10月14日，中文维基百科记为2023年2月11日；在找到原始发售公告前不将两者混作同一确定日期。声库测试、开放兑换和正式发售亦分别记录。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://zh.wikipedia.org/zh-hans/洛天依)
+-- [minimax_search](https://www.vsinger.com/)
+-- [minimax_search](https://en.wikipedia.org/wiki/Luo_Tianyi)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [official_spring_gala](https://vsinger.com/news/28)
+diff --git a/events/10th-anniversary-exhibition.md b/events/10th-anniversary-exhibition.md
+index 2d0e38e..029aaa3 100644
+--- a/events/10th-anniversary-exhibition.md
++++ b/events/10th-anniversary-exhibition.md
+@@ -5,14 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 洛天依十周年主题展「星空之约」 |
+-| 日期 | 2022-07-01 |
++| 日期 | 2022-07-01—2022-08-21 |
+ | 类型 | exhibition |
+-| 地点 | 上海 |
++| 地点 | 上海静安大悦城 |
+ 
+ ### 描述
+ 
+-洛天依首次大型线下主题展，超800㎡综合展区，6大互动设施7大主题展区，100+限定商品30+打卡点。摩天轮生日当天点亮天依蓝。（规模：800㎡, 52天）
++洛天依十周年主题展「星空之约」于2022年7月1日至8月21日在上海静安大悦城举办。官方公告描述了互动体验、主题展区及周边活动。活动起止日和场地应与同期线上生日会、杜莎蜡像揭幕分别记录。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_announcement](https://vsinger.com/news/51)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/events/12th-cinema-screening.md b/events/12th-cinema-screening.md
+index ce881d2..2f4dee9 100644
+--- a/events/12th-cinema-screening.md
++++ b/events/12th-cinema-screening.md
+@@ -1,18 +1,27 @@
+ # event:12th-cinema-screening
+-## 十二周年全国百家影院同步观影 (12th Anniversary Nationwide Cinema Screening)
++## 十二周年生日会影院观影线索（具体院线待核实）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 活动名 | 十二周年全国百家影院同步观影 |
+-| 日期 | 2024-07-12 |
++| 活动名 | 十二周年生日会影院观影线索（待核实） |
++| 日期 | 待核实（生日音乐会日期为2024-07-12） |
+ | 类型 | birthday_event |
+-| 地点 | 全国 |
++| 地点 | 待核实 |
+ 
+ ### 描述
+ 
+-首次引入线下百家影院同步直播生日会。粉丝挥应援棒合唱集邮，蓝色海洋氛围。同日BW展台和BML舞台演出同步进行。（规模：100+影院）
++官方节目合集可确认2024年7月12日十二周年生日音乐会存在，但不能证明本条影院观影活动的影院数、覆盖地区及实际举行情况。未取得院线名单或主办公告前，不使用「百家影院」作为已确认标题。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_program_collection](https://space.bilibili.com/36081646/channel/collectiondetail?sid=3406369)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++
++### 原导入线索（未核实）
++
++> 原 活动名：十二周年全国百家影院同步观影
++> 原 日期：2024-07-12
++> 原 地点：全国
++>
++> 本条记录洛天依2024年十二周年生日音乐会相关的线下影院观影线索。官方节目合集可确认生日音乐会存在，但目前未取得「百家影院」完整名单及主办公告，影院数量与覆盖地区尚未核实；同日BW欢聚会是另一项活动。
+diff --git a/events/13th-dinosaur-park.md b/events/13th-dinosaur-park.md
+index 3df7292..c47b804 100644
+--- a/events/13th-dinosaur-park.md
++++ b/events/13th-dinosaur-park.md
+@@ -1,18 +1,27 @@
+ # event:13th-dinosaur-park
+-## 十三周年「共鸣之夜·UnL∞ck」× 中华恐龙园 (13th Anniversary Resonance Night at Dinosaur Park)
++## 十三周年生日会中华恐龙园关联活动线索（待核实）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 活动名 | 十三周年「共鸣之夜·UnL∞ck」× 中华恐龙园 |
+-| 日期 | 2025-07-12 |
++| 活动名 | 中华恐龙园关联活动线索（待核实） |
++| 日期 | 待核实（线上生日会日期为2025-07-12） |
+ | 类型 | festival |
+-| 地点 | 常州 |
++| 地点 | 待核实 |
+ 
+ ### 描述
+ 
+-首次登陆主题乐园庆生。千架无人机星空秀、痛车集结、花车巡游。全国6院线23省同步直播+南宁水上舞台。两天近4万粉丝游客。#中华恐龙园洛天依#上热搜。（规模：近40000人, 23省）
++官方回放确认2025年7月12日洛天依十三周年「共鸣之夜·UnL∞ck」生日会，但不能证明该线上节目与中华恐龙园关联活动的实际场地、日期、无人机、游客及院线数量。本条公园活动身份与规模仍待原始公告。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1dRuGziEgV)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++
++### 原导入线索（未核实）
++
++> 原 活动名：十三周年「共鸣之夜·UnL∞ck」× 中华恐龙园
++> 原 日期：2025-07-12
++> 原 地点：常州
++>
++> 2025年7月12日，洛天依举办十三周年「共鸣之夜·UnL∞ck」生日会，官方发布精彩回放。本条所述常州中华恐龙园关联活动、无人机数量、院线覆盖与游客统计尚未取得精确原始公告，不能将这些线索等同于已验证的生日会场地与规模。
+diff --git a/events/9th-birthday-concert.md b/events/9th-birthday-concert.md
+index dfb5468..ac1e61a 100644
+--- a/events/9th-birthday-concert.md
++++ b/events/9th-birthday-concert.md
+@@ -7,12 +7,13 @@
+ | 活动名 | 洛天依九周年生日会「宝藏少女」 |
+ | 日期 | 2021-07-12 |
+ | 类型 | birthday_event |
+-| 地点 | 上海 |
++| 地点 | 上海梅赛德斯-奔驰文化中心音乐俱乐部 |
+ 
+ ### 描述
+ 
+-疫情以来首次专属全息线下演出。仅200席吸引五六千人报名。线上500万观看。粉丝自发影院包场。NVIDIA定制RTX 3080 Ti贺礼。（规模：200席/5000+报名/500万在线）
++2021年7月12日举办洛天依九周年线下生日会，官方回放确认场地为上海梅赛德斯-奔驰文化中心音乐俱乐部。旧条目的报名数、观看人数与定制显卡细节没有逐项来源支持。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1Tf4y1j7np)
++- [official_report](https://vsinger.com/news/10)
+diff --git a/events/bocom-credit-card.md b/events/bocom-credit-card.md
+index 9abeaf5..684cfe4 100644
+--- a/events/bocom-credit-card.md
++++ b/events/bocom-credit-card.md
+@@ -1,18 +1,27 @@
+ # event:bocom-credit-card
+-## 交通银行×洛天依十周年联名信用卡推广 (Bocom × Tianyi 10th Anniversary Credit Card)
++## 交通银行×洛天依十周年联名信用卡推广 (Bocom × Tianyi 10th Anniversary Credit Card)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 交通银行×洛天依十周年联名信用卡推广 |
+-| 日期 | 2022-07-12 |
++| 日期 | 待核实 |
+ | 类型 | collaboration |
+-| 地点 | 上海 |
++| 地点 | 待核实 |
++| 核验状态 | unverified_event |
+ 
+ ### 描述
+ 
+-三款联名信用卡新卡面，陆家嘴LED大屏投放。大悦城展打造全息小屋约会空间站，定制主题曲MV。（规模：陆家嘴核心屏+大悦城展）
++本条保留「交通银行×洛天依十周年联名信用卡推广」的原始活动线索。目前没有取得能证明该活动举办日期、地点及规模的精确公告，正式字段暂记待核实。原导入内容列在下方，不能作为已发生事件或统计结果使用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 活动名：交通银行×洛天依十周年联名信用卡推广
++> 原 日期：2022-07-12
++> 原 地点：上海
++>
++> 三款联名信用卡新卡面，陆家嘴LED大屏投放。大悦城展打造全息小屋约会空间站，定制主题曲MV。（规模：陆家嘴核心屏+大悦城展）
+diff --git a/events/bw-2024.md b/events/bw-2024.md
+index 0c7af95..68382e1 100644
+--- a/events/bw-2024.md
++++ b/events/bw-2024.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | Bilibili World 2024 洛天依展台 |
+-| 日期 | 2024-07-12 |
++| 日期 | 2024-07-12—2024-07-14（二手资料记载，待原始公告复核） |
+ | 类型 | comic_con |
+-| 地点 | 上海 |
++| 地点 | 上海（二手资料记载，待原始公告复核） |
+ 
+ ### 描述
+ 
+-洛天依首次在BW拥有大型独立展区与舞台。三维全息互动、小洛包巡游、宅舞PK。蔚领时代提供实时互动技术。（规模：10万人次+）
++据所列二手资料，洛天依参加2024年7月12日至14日在上海举办的BilibiliWorld。7月12日10:00—16:30安排十二周年「以无限爱意奔向你」BW线下欢聚会。BW活动与晚间线上生日音乐会应分别记录；旧条目10万人次不能证明为洛天依展台访客数。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/events/bw-2025.md b/events/bw-2025.md
+index f75b504..fa8d96c 100644
+--- a/events/bw-2025.md
++++ b/events/bw-2025.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | Bilibili World 2025 天依主题乐园 |
+-| 日期 | 2025-07-11 |
++| 日期 | 2025-07-11—2025-07-13（二手资料记载，待原始公告复核） |
+ | 类型 | comic_con |
+-| 地点 | 上海 |
++| 地点 | 上海（二手资料记载，待原始公告复核） |
+ 
+ ### 描述
+ 
+-144㎡天依主题乐园展区，全息互动拍照、VR体验、限定周边。与淄博琉璃非遗合作展出琉璃艺术品。（规模：144㎡展区）
++据所列二手资料，洛天依参加2025年7月11日至13日在上海举办的BilibiliWorld2025。旧条目的展区面积、VR配置及非遗展品尚未取得可复核原始公告，暂不作为确定活动细节。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/events/chinajoy-2025-nubia.md b/events/chinajoy-2025-nubia.md
+index 042fbf2..b02f868 100644
+--- a/events/chinajoy-2025-nubia.md
++++ b/events/chinajoy-2025-nubia.md
+@@ -1,18 +1,27 @@
+ # event:chinajoy-2025-nubia
+-## 努比亚×洛天依 ChinaJoy 2025「次元穿梭站」 (Nubia × Tianyi CJ2025 Dimension Shuttle)
++## 努比亚×洛天依 ChinaJoy 2025「次元穿梭站」 (Nubia × Tianyi CJ2025 Dimension Shuttle)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 努比亚×洛天依 ChinaJoy 2025「次元穿梭站」 |
+-| 日期 | 2025-08-01 |
++| 日期 | 待核实 |
+ | 类型 | comic_con |
+-| 地点 | 上海 |
++| 地点 | 待核实 |
++| 核验状态 | unverified_event |
+ 
+ ### 描述
+ 
+-科技品牌与天依IP在CJ深度联名。Coser走秀、AR合影打卡、限定周边。科技+二次元跨界融合。（规模：CJ展会核心展位）
++本条保留「努比亚×洛天依 ChinaJoy 2025「次元穿梭站」」的原始活动线索。目前没有取得能证明该活动举办日期、地点及规模的精确公告，正式字段暂记待核实。原导入内容列在下方，不能作为已发生事件或统计结果使用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 活动名：努比亚×洛天依 ChinaJoy 2025「次元穿梭站」
++> 原 日期：2025-08-01
++> 原 地点：上海
++>
++> 科技品牌与天依IP在CJ深度联名。Coser走秀、AR合影打卡、限定周边。科技+二次元跨界融合。（规模：CJ展会核心展位）
+diff --git a/events/first-birthday-2016.md b/events/first-birthday-2016.md
+index d8a5b6f..50e9e5d 100644
+--- a/events/first-birthday-2016.md
++++ b/events/first-birthday-2016.md
+@@ -1,18 +1,27 @@
+ # event:first-birthday-2016
+-## 洛天依×言和首次线下生日会 (First Offline Birthday Event)
++## 洛天依×言和首次线下生日会 (First Offline Birthday Event)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 洛天依×言和首次线下生日会 |
+-| 日期 | 2016-07-14 |
++| 日期 | 待核实 |
+ | 类型 | birthday_event |
+-| 地点 | 上海 |
++| 地点 | 待核实 |
++| 核验状态 | unverified_event |
+ 
+ ### 描述
+ 
+-洛天依第一次线下生日会与言和共同举办。300张免费门票，实时动捕互动2小时，献唱10曲与粉丝游戏。（规模：300席）
++本条保留「洛天依×言和首次线下生日会」的原始活动线索。目前没有取得能证明该活动举办日期、地点及规模的精确公告，正式字段暂记待核实。原导入内容列在下方，不能作为已发生事件或统计结果使用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 活动名：洛天依×言和首次线下生日会
++> 原 日期：2016-07-14
++> 原 地点：上海
++>
++> 洛天依第一次线下生日会与言和共同举办。300张免费门票，实时动捕互动2小时，献唱10曲与粉丝游戏。（规模：300席）
+diff --git a/events/gexing-yuzhou-exhibition.md b/events/gexing-yuzhou-exhibition.md
+index cab2e6a..eb0300f 100644
+--- a/events/gexing-yuzhou-exhibition.md
++++ b/events/gexing-yuzhou-exhibition.md
+@@ -5,14 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 「歌行宇宙」无限遨游·沉浸式体验展 |
+-| 日期 | 2024-09-15 |
++| 日期 | 2024-09-15—2024-10-31（二手资料记载，待原始公告复核） |
+ | 类型 | exhibition |
+-| 地点 | 上海 |
++| 地点 | 上海月星环球港（二手资料记载，待原始公告复核） |
+ 
+ ### 描述
+ 
+-超千平方米沉浸体验展，6大主题音乐空间。裸眼3D、VR全感互动、Mapping光影秀、全息投影技术。（规模：1000㎡+, 47天）
++据所列二手资料，洛天依「歌行宇宙」无限遨游·沉浸式展览于2024年9月15日至10月31日在上海月星环球港举行。展览的技术设备、面积与互动空间数需按主办方展览公告分别核实。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [moegirl](https://zh.moegirl.org.cn/洛天依「歌行宇宙」无限遨游·沉浸式展览)
+diff --git a/events/guangxi-march-3.md b/events/guangxi-march-3.md
+index 4f6f048..618bbd0 100644
+--- a/events/guangxi-march-3.md
++++ b/events/guangxi-march-3.md
+@@ -1,18 +1,27 @@
+ # event:guangxi-march-3
+-## 广西三月三·八桂嘉年华 × 洛天依游学记快闪店 (Guangxi Festival × Tianyi Pop-up Store)
++## 广西三月三·八桂嘉年华 × 洛天依游学记快闪店 (Guangxi Festival × Tianyi Pop-up Store)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 广西三月三·八桂嘉年华 × 洛天依游学记快闪店 |
+-| 日期 | 2026-04-17 |
++| 日期 | 待核实 |
+ | 类型 | exhibition |
+-| 地点 | 南宁 |
++| 地点 | 待核实 |
++| 核验状态 | unverified_event |
+ 
+ ### 描述
+ 
+-虚拟歌手首次与广西三月三深度联动。绣球铜鼓壮锦融入天依形象，原创曲《唱山》72小时百万播放。限定周边首2日破万单。（规模：首2日万单, 38天）
++本条保留「广西三月三·八桂嘉年华 × 洛天依游学记快闪店」的原始活动线索。目前没有取得能证明该活动举办日期、地点及规模的精确公告，正式字段暂记待核实。原导入内容列在下方，不能作为已发生事件或统计结果使用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 活动名：广西三月三·八桂嘉年华 × 洛天依游学记快闪店
++> 原 日期：2026-04-17
++> 原 地点：南宁
++>
++> 虚拟歌手首次与广西三月三深度联动。绣球铜鼓壮锦融入天依形象，原创曲《唱山》72小时百万播放。限定周边首2日破万单。（规模：首2日万单, 38天）
+diff --git a/events/lawson-11th-store.md b/events/lawson-11th-store.md
+index 738f890..1d22dd1 100644
+--- a/events/lawson-11th-store.md
++++ b/events/lawson-11th-store.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 洛天依×中百罗森十一周年主题店 |
+-| 日期 | 2023-07-14 |
++| 日期 | 2023-07-03起（联动公告）（二手资料记载，待原始公告复核） |
+ | 类型 | collaboration |
+-| 地点 | 长沙 |
++| 地点 | 全国多地主题门店，具体店址另核 |
+ 
+ ### 描述
+ 
+-洛天依与罗森联名主题店，全店主题设计，巨幅涂鸦墙，限定礼盒周边全部售罄。（规模：全国多店, 周边售罄）
++据所列二手资料，2023年7月3日洛天依与罗森便利店联动，在多地开设主题门店。本条旧记录将7月14日、长沙及「周边全部售罄」混在一起，尚无对应单店公告支持；角色周年生日也不等于每家门店开业日期。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/events/nestea-collaboration.md b/events/nestea-collaboration.md
+index e32bade..e1ba067 100644
+--- a/events/nestea-collaboration.md
++++ b/events/nestea-collaboration.md
+@@ -1,18 +1,27 @@
+ # event:nestea-collaboration
+-## 洛天依×雀巢咖啡丝滑拿铁主题店 (Nestle × Luo Tianyi Themed Stores)
++## 洛天依×雀巢咖啡丝滑拿铁主题店 (Nestle × Luo Tianyi Themed Stores)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 洛天依×雀巢咖啡丝滑拿铁主题店 |
+-| 日期 | 2025-03-18 |
++| 日期 | 待核实 |
+ | 类型 | collaboration |
+-| 地点 | 上海/北京 |
++| 地点 | 待核实 |
++| 核验状态 | unverified_event |
+ 
+ ### 描述
+ 
+-上海2家罗森+北京711主题店，全墙纸装饰。全国高校巡回路演含AR合影、跳舞机等跨次元体验。（规模：上海/北京+全国高校）
++本条保留「洛天依×雀巢咖啡丝滑拿铁主题店」的原始活动线索。目前没有取得能证明该活动举办日期、地点及规模的精确公告，正式字段暂记待核实。原导入内容列在下方，不能作为已发生事件或统计结果使用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 活动名：洛天依×雀巢咖啡丝滑拿铁主题店
++> 原 日期：2025-03-18
++> 原 地点：上海/北京
++>
++> 上海2家罗森+北京711主题店，全墙纸装饰。全国高校巡回路演含AR合影、跳舞机等跨次元体验。（规模：上海/北京+全国高校）
+diff --git a/events/shenzhen-world-window.md b/events/shenzhen-world-window.md
+index 0c441ac..f6ea3f2 100644
+--- a/events/shenzhen-world-window.md
++++ b/events/shenzhen-world-window.md
+@@ -1,18 +1,27 @@
+ # event:shenzhen-world-window
+-## 中旅×洛天依「春日银河」乐园音乐派对 (Spring Galaxy Park Music Party)
++## 中旅×洛天依「春日银河」乐园音乐派对 (Spring Galaxy Park Music Party)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 中旅×洛天依「春日银河」乐园音乐派对 |
+-| 日期 | 2026-03-14 |
++| 日期 | 待核实 |
+ | 类型 | festival |
+-| 地点 | 深圳 |
++| 地点 | 待核实 |
++| 核验状态 | unverified_event |
+ 
+ ### 描述
+ 
+-中旅旅行与B站联合打造，深圳世界之窗景区内举办。演艺+市集+文创+商业复合场景。首日到场2100+人。（规模：首日2100+人）
++本条保留「中旅×洛天依「春日银河」乐园音乐派对」的原始活动线索。目前没有取得能证明该活动举办日期、地点及规模的精确公告，正式字段暂记待核实。原导入内容列在下方，不能作为已发生事件或统计结果使用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 活动名：中旅×洛天依「春日银河」乐园音乐派对
++> 原 日期：2026-03-14
++> 原 地点：深圳
++>
++> 中旅旅行与B站联合打造，深圳世界之窗景区内举办。演艺+市集+文创+商业复合场景。首日到场2100+人。（规模：首日2100+人）
+diff --git a/events/zigong-lantern.md b/events/zigong-lantern.md
+index dadc3a7..a6a2ae3 100644
+--- a/events/zigong-lantern.md
++++ b/events/zigong-lantern.md
+@@ -1,18 +1,27 @@
+ # event:zigong-lantern
+-## 天依游学记·国乐季 自贡灯会四城联动 (National Music Season Zigong Lantern Festival)
++## 天依游学记·国乐季 自贡灯会四城联动 (National Music Season Zigong Lantern Festival)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 活动名 | 天依游学记·国乐季 自贡灯会四城联动 |
+-| 日期 | 2026-01-28 |
++| 日期 | 待核实 |
+ | 类型 | festival |
+-| 地点 | 自贡/西安/泉州/成都 |
++| 地点 | 待核实 |
++| 核验状态 | unverified_event |
+ 
+ ### 描述
+ 
+-S级企划首次落地文旅。自贡3000㎡造价300万天依主题灯组，6大国乐形象灯组。西安/泉州/成都分会场联动。（规模：3000㎡灯组, 春节客流高峰期）
++本条保留「天依游学记·国乐季 自贡灯会四城联动」的原始活动线索。目前没有取得能证明该活动举办日期、地点及规模的精确公告，正式字段暂记待核实。原导入内容列在下方，不能作为已发生事件或统计结果使用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 活动名：天依游学记·国乐季 自贡灯会四城联动
++> 原 日期：2026-01-28
++> 原 地点：自贡/西安/泉州/成都
++>
++> S级企划首次落地文旅。自贡3000㎡造价300万天依主题灯组，6大国乐形象灯组。西安/泉州/成都分会场联动。（规模：3000㎡灯组, 春节客流高峰期）
+diff --git a/fandom/tianyi-fans.md b/fandom/tianyi-fans.md
+index 9c3d2cd..8acfa94 100644
+--- a/fandom/tianyi-fans.md
++++ b/fandom/tianyi-fans.md
+@@ -6,12 +6,13 @@
+ |------|----|
+ | fandom_name | 洛天依粉丝 |
+ | slogan | 华风夏韵，洛水天依 |
+-| description | 洛天依粉丝群体自2012年天依出道以来逐步形成，以'天依蓝'(#66CCFF)为代表色，'华风夏韵洛水天依'为标志性口号。粉丝群体高度活跃于Bilibili、微博、贴吧等平台，每年7月12日生日期间组织大规模应援活动，包括LED大屏投放、影院包场观影、同人创作接力等。2024年十二周年百家影院观影、2025年十三周年常州恐龙园万人庆生活动创下历史规模纪录。 |
++| description | 洛天依粉丝群体自2012年声库发布后围绕歌曲、插画、视频、演出和生日应援形成。「天依蓝」#66CCFF及「华风夏韵，洛水天依」是常见文化符号。粉丝活动包括二次创作、应援灯光和线下观影等，但不同活动的主办方、场次及参与规模应分别核实。原条目把2024影院数和2025恐龙园游客数说成「历史纪录」，没有对应统计来源，不能保留为确定纪录。 |
+ 
+ ### 描述
+ 
+-洛天依粉丝群体自2012年天依出道以来逐步形成，以'天依蓝'(#66CCFF)为代表色，'华风夏韵洛水天依'为标志性口号。粉丝群体高度活跃于Bilibili、微博、贴吧等平台，每年7月12日生日期间组织大规模应援活动，包括LED大屏投放、影院包场观影、同人创作接力等。2024年十二周年百家影院观影、2025年十三周年常州恐龙园万人庆生活动创下历史规模纪录。
++洛天依粉丝群体自2012年声库发布后围绕歌曲、插画、视频、演出和生日应援形成。「天依蓝」#66CCFF及「华风夏韵，洛水天依」是常见文化符号。粉丝活动包括二次创作、应援灯光和线下观影等，但不同活动的主办方、场次及参与规模应分别核实。原条目把2024影院数和2025恐龙园游客数说成「历史纪录」，没有对应统计来源，不能保留为确定纪录。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/fanworks/cangqiong-zhihen-bonus.md b/fanworks/cangqiong-zhihen-bonus.md
+index 2dbeae1..4ecdb2a 100644
+--- a/fanworks/cangqiong-zhihen-bonus.md
++++ b/fanworks/cangqiong-zhihen-bonus.md
+@@ -1,23 +1,33 @@
+ # fanwork:cangqiong-zhihen-bonus
+-## 苍穹之痕：混沌时代特典
++## 苍穹之痕：混沌时代特典（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | doujin_bonus |
+-| description | 《苍穹之痕：混沌时代》专辑特典。含歌词本&画册内页HD电子版(86MB PDF)。踏云社出品。 |
++| publish_date | 待核实 |
++| description | 本条保存「苍穹之痕：混沌时代特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
+ | source_path | E:\07.其他资源\苍穹之痕：混沌时代特典 |
+ | title | 苍穹之痕：混沌时代特典 |
+ | content_format | pdf |
+ | work_type | illustration |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-《苍穹之痕：混沌时代》专辑特典。含歌词本&画册内页HD电子版(86MB PDF)。踏云社出品。
++本条保存「苍穹之痕：混沌时代特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：苍穹之痕：混沌时代特典
++> 原 author_id：creator:unknown
++> 原 source_path：E:\07.其他资源\苍穹之痕：混沌时代特典
++>
++> 《苍穹之痕：混沌时代》专辑特典。含歌词本&画册内页HD电子版(86MB PDF)。踏云社出品。
+diff --git a/fanworks/cotton-candy-bonus.md b/fanworks/cotton-candy-bonus.md
+index b7b36b5..8acf2b1 100644
+--- a/fanworks/cotton-candy-bonus.md
++++ b/fanworks/cotton-candy-bonus.md
+@@ -1,23 +1,33 @@
+ # fanwork:cotton-candy-bonus
+-## Cotton Candy特典
++## Cotton Candy特典（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | doujin_bonus |
+-| description | 《Cotton Candy》专辑特典。含7首歌词及封面。收录cotton candy、galaxy pop!、nightension等。 |
++| publish_date | 待核实 |
++| description | 本条保存「Cotton Candy特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
+ | source_path | E:\07.其他资源\Cotton Candy特典 |
+ | title | Cotton Candy特典 |
+ | content_format | txt+jpg |
+ | work_type | illustration |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-《Cotton Candy》专辑特典。含7首歌词及封面。收录cotton candy、galaxy pop!、nightension等。
++本条保存「Cotton Candy特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：Cotton Candy特典
++> 原 author_id：creator:unknown
++> 原 source_path：E:\07.其他资源\Cotton Candy特典
++>
++> 《Cotton Candy》专辑特典。含7首歌词及封面。收录cotton candy、galaxy pop!、nightension等。
+diff --git a/fanworks/di-jiu-xin-liu-bonus.md b/fanworks/di-jiu-xin-liu-bonus.md
+index 2c97efa..64829c4 100644
+--- a/fanworks/di-jiu-xin-liu-bonus.md
++++ b/fanworks/di-jiu-xin-liu-bonus.md
+@@ -1,23 +1,33 @@
+ # fanwork:di-jiu-xin-liu-bonus
+-## 第九心流站特典
++## 第九心流站特典（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | doujin_bonus |
+-| description | 《第九心流站》专辑特典。含6首歌词（半透明纪行、华年二三事、守墨人、度翌日、诗流向她所听见的等）及曲目表。 |
++| publish_date | 待核实 |
++| description | 本条保存「第九心流站特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
+ | source_path | E:\07.其他资源\第九心流站特典 |
+ | title | 第九心流站特典 |
+ | content_format | txt+xlsx |
+ | work_type | illustration |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-《第九心流站》专辑特典。含6首歌词（半透明纪行、华年二三事、守墨人、度翌日、诗流向她所听见的等）及曲目表。
++本条保存「第九心流站特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：第九心流站特典
++> 原 author_id：creator:unknown
++> 原 source_path：E:\07.其他资源\第九心流站特典
++>
++> 《第九心流站》专辑特典。含6首歌词（半透明纪行、华年二三事、守墨人、度翌日、诗流向她所听见的等）及曲目表。
+diff --git a/fanworks/dian-tang-1.md b/fanworks/dian-tang-1.md
+index 0d1f3a7..a4ec349 100644
+--- a/fanworks/dian-tang-1.md
++++ b/fanworks/dian-tang-1.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 殿堂 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://vocadb.net/Al/7965 |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《殿堂》（2013年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2013-01-01 |
++| summary | 同人音乐专辑《殿堂I》。VocaDB登记的发行时间精度为2014-02-05；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括洛天依、言和，不能一律套写为洛天依演唱。 |
++| publish_date | 2014-02-05 |
++| 核验状态 | community_database_only |
+ 
+ ### 描述
+ 
+-同人音乐专辑《殿堂》（2013年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++同人音乐专辑《殿堂I》。VocaDB登记的发行时间精度为2014-02-05；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括洛天依、言和，不能一律套写为洛天依演唱。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [vocadb](https://vocadb.net/Al/7965)
+diff --git a/fanworks/e-zhi-hua.md b/fanworks/e-zhi-hua.md
+index 534125e..3862d74 100644
+--- a/fanworks/e-zhi-hua.md
++++ b/fanworks/e-zhi-hua.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | Les Fleurs Du Mal 恶之花 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://vocadb.net/Al/26423 |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《Les Fleurs Du Mal 恶之花》（2019年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2019-01-01 |
++| summary | 同人音乐专辑《恶之花》。VocaDB登记的发行时间精度为2019-06-08；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括墨清弦、乐正龙牙 (Unknown)、星尘、心華、言和、洛天依、乐正绫、徵羽摩柯，不能一律套写为洛天依演唱。 |
++| publish_date | 2019-06-08 |
++| 核验状态 | community_database_only |
+ 
+ ### 描述
+ 
+-同人音乐专辑《Les Fleurs Du Mal 恶之花》（2019年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++同人音乐专辑《恶之花》。VocaDB登记的发行时间精度为2019-06-08；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括墨清弦、乐正龙牙 (Unknown)、星尘、心華、言和、洛天依、乐正绫、徵羽摩柯，不能一律套写为洛天依演唱。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [vocadb](https://vocadb.net/Al/26423)
+diff --git a/fanworks/elohim-bonus.md b/fanworks/elohim-bonus.md
+index bee870f..bacde93 100644
+--- a/fanworks/elohim-bonus.md
++++ b/fanworks/elohim-bonus.md
+@@ -1,23 +1,33 @@
+ # fanwork:elohim-bonus
+-## ELOHIM特典
++## ELOHIM特典（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | doujin_bonus |
+-| description | 《ELOHIM》专辑特典。含封面及完整歌词。 |
++| publish_date | 待核实 |
++| description | 本条保存「ELOHIM特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
+ | source_path | E:\07.其他资源\ELOHIM特典 |
+ | title | ELOHIM特典 |
+ | content_format | txt+jpg |
+ | work_type | illustration |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-《ELOHIM》专辑特典。含封面及完整歌词。
++本条保存「ELOHIM特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：ELOHIM特典
++> 原 author_id：creator:unknown
++> 原 source_path：E:\07.其他资源\ELOHIM特典
++>
++> 《ELOHIM》专辑特典。含封面及完整歌词。
+diff --git a/fanworks/fm404.md b/fanworks/fm404.md
+index a26114a..96f1b00 100644
+--- a/fanworks/fm404.md
++++ b/fanworks/fm404.md
+@@ -1,25 +1,34 @@
+ # fanwork:fm404
+-## FM404
++## FM404（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | FM404 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
+-| rating | G |
+-| status | completed |
++| url |  |
++| rating | 待核实 |
++| status | 待核实 |
+ | author_id | creator:unknown |
+-| is_canon_compliant | loose |
++| is_canon_compliant | 待核实 |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《FM404》（2020年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2020-01-01 |
++| summary | 本条保存「FM404」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
++| publish_date | 待核实 |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-同人音乐专辑《FM404》（2020年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++本条保存「FM404」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：FM404
++> 原 publish_date：2020（原记录年份，未核实）
++> 原 author_id：creator:unknown
++>
++> 同人音乐专辑《FM404》（2020年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
+diff --git a/fanworks/game-theory.md b/fanworks/game-theory.md
+index 712d26d..175a0fa 100644
+--- a/fanworks/game-theory.md
++++ b/fanworks/game-theory.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | Game Theory -心理博弈 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://vocadb.net/Al/35816 |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《Game Theory -心理博弈》（2021年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2021-01-01 |
++| summary | 同人音乐专辑《心理博弈》。VocaDB登记的发行时间精度为2021-04；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括洛天依、Minus、牧心、乐正龙牙 (Unknown)、乐正绫、初音ミク V4 (中文版)、赤羽，不能一律套写为洛天依演唱。 |
++| publish_date | 2021-04 |
++| 核验状态 | community_database_only |
+ 
+ ### 描述
+ 
+-同人音乐专辑《Game Theory -心理博弈》（2021年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++同人音乐专辑《心理博弈》。VocaDB登记的发行时间精度为2021-04；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括洛天依、Minus、牧心、乐正龙牙 (Unknown)、乐正绫、初音ミク V4 (中文版)、赤羽，不能一律套写为洛天依演唱。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [vocadb](https://vocadb.net/Al/35816)
+diff --git a/fanworks/hong-yan-zhi.md b/fanworks/hong-yan-zhi.md
+index cc616b2..c295d37 100644
+--- a/fanworks/hong-yan-zhi.md
++++ b/fanworks/hong-yan-zhi.md
+@@ -1,25 +1,34 @@
+ # fanwork:hong-yan-zhi
+-## 红颜志
++## 红颜志（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 红颜志 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
+-| rating | G |
+-| status | completed |
++| url |  |
++| rating | 待核实 |
++| status | 待核实 |
+ | author_id | creator:unknown |
+-| is_canon_compliant | loose |
++| is_canon_compliant | 待核实 |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《红颜志》（2016年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2016-01-01 |
++| summary | 本条保存「红颜志」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
++| publish_date | 待核实 |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-同人音乐专辑《红颜志》（2016年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++本条保存「红颜志」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：红颜志
++> 原 publish_date：2016（原记录年份，未核实）
++> 原 author_id：creator:unknown
++>
++> 同人音乐专辑《红颜志》（2016年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
+diff --git a/fanworks/hua-zai-you-xia.md b/fanworks/hua-zai-you-xia.md
+index 86dbe3e..36cb860 100644
+--- a/fanworks/hua-zai-you-xia.md
++++ b/fanworks/hua-zai-you-xia.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 华哉有夏 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://vocadb.net/Al/24671 |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《华哉有夏》（2018年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2018-01-01 |
++| summary | 同人音乐专辑《华哉有夏》。VocaDB登记的发行时间精度为2018-04-21；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括言和、洛天依、乐正绫、乐正龙牙 (雅)，不能一律套写为洛天依演唱。 |
++| publish_date | 2018-04-21 |
++| 核验状态 | community_database_only |
+ 
+ ### 描述
+ 
+-同人音乐专辑《华哉有夏》（2018年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++同人音乐专辑《华哉有夏》。VocaDB登记的发行时间精度为2018-04-21；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括言和、洛天依、乐正绫、乐正龙牙 (雅)，不能一律套写为洛天依演唱。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [vocadb](https://vocadb.net/Al/24671)
+diff --git a/fanworks/ling-ting.md b/fanworks/ling-ting.md
+index e5ebd12..86878fa 100644
+--- a/fanworks/ling-ting.md
++++ b/fanworks/ling-ting.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | LING聽 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://vocadb.net/Al/22963 |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《LING聽》（2017年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2017-01-01 |
++| summary | 同人音乐专辑《Ling聽》。VocaDB登记的发行时间精度为2017-07-07；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括乐正绫，不能一律套写为洛天依演唱。 |
++| publish_date | 2017-07-07 |
++| 核验状态 | community_database_only |
+ 
+ ### 描述
+ 
+-同人音乐专辑《LING聽》（2017年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++同人音乐专辑《Ling聽》。VocaDB登记的发行时间精度为2017-07-07；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括乐正绫，不能一律套写为洛天依演唱。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [vocadb](https://vocadb.net/Al/22963)
+diff --git a/fanworks/mibao-lvren-bonus.md b/fanworks/mibao-lvren-bonus.md
+index b5e71c0..93da347 100644
+--- a/fanworks/mibao-lvren-bonus.md
++++ b/fanworks/mibao-lvren-bonus.md
+@@ -1,23 +1,33 @@
+ # fanwork:mibao-lvren-bonus
+-## 秘宝旅人 I特典
++## 秘宝旅人 I特典（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | doujin_bonus |
+-| description | 《秘宝旅人 I》专辑特典。含封面及歌词本PDF。 |
++| publish_date | 待核实 |
++| description | 本条保存「秘宝旅人 I特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
+ | source_path | E:\07.其他资源\秘宝旅人 I特典 |
+ | title | 秘宝旅人 I特典 |
+ | content_format | pdf+png |
+ | work_type | illustration |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-《秘宝旅人 I》专辑特典。含封面及歌词本PDF。
++本条保存「秘宝旅人 I特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：秘宝旅人 I特典
++> 原 author_id：creator:unknown
++> 原 source_path：E:\07.其他资源\秘宝旅人 I特典
++>
++> 《秘宝旅人 I》专辑特典。含封面及歌词本PDF。
+diff --git a/fanworks/nan-bei-xie-xiang-shi.md b/fanworks/nan-bei-xie-xiang-shi.md
+index 2028015..1bd2de7 100644
+--- a/fanworks/nan-bei-xie-xiang-shi.md
++++ b/fanworks/nan-bei-xie-xiang-shi.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 南北谐响诗 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://www.dizzylab.net/albums/d/0199-1/ |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《南北谐响诗》（2025年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2025-01-01 |
++| summary | 数字商店列《南北谐响诗》页面日期为2025年11月24日，收录7条曲目，曲目署名涉及闹·柒、苍梧_abilrue、函数、鬼面P等。应按具体曲目核对演唱与制作职责，不将整张专辑概括为未知作者制作的MAD。 |
++| publish_date | 2025-11-24 |
++| 核验状态 | primary_store_checked |
+ 
+ ### 描述
+ 
+-同人音乐专辑《南北谐响诗》（2025年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++数字商店列《南北谐响诗》页面日期为2025年11月24日，收录7条曲目，曲目署名涉及闹·柒、苍梧_abilrue、函数、鬼面P等。应按具体曲目核对演唱与制作职责，不将整张专辑概括为未知作者制作的MAD。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [creator_digital_store](https://www.dizzylab.net/albums/d/0199-1/)
+diff --git a/fanworks/nan-bei-xun-guang.md b/fanworks/nan-bei-xun-guang.md
+index f02f48c..93a96fa 100644
+--- a/fanworks/nan-bei-xun-guang.md
++++ b/fanworks/nan-bei-xun-guang.md
+@@ -1,25 +1,34 @@
+ # fanwork:nan-bei-xun-guang
+-## 南北寻光
++## 南北寻光（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 南北寻光 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
+-| rating | G |
+-| status | completed |
++| url |  |
++| rating | 待核实 |
++| status | 待核实 |
+ | author_id | creator:unknown |
+-| is_canon_compliant | loose |
++| is_canon_compliant | 待核实 |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《南北寻光》（2015年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2015-01-01 |
++| summary | 本条保存「南北寻光」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
++| publish_date | 待核实 |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-同人音乐专辑《南北寻光》（2015年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++本条保存「南北寻光」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：南北寻光
++> 原 publish_date：2015（原记录年份，未核实）
++> 原 author_id：creator:unknown
++>
++> 原记录保存《南北寻光》专辑线索。社区数据库区分原版与《南北寻光（最终版）》（后者登记2017年3月20日），现有条目不足以确认具体版本，不将两版日期、曲目及作者互相移植。
+diff --git a/fanworks/nuo-2.md b/fanworks/nuo-2.md
+index 5f88c08..760e548 100644
+--- a/fanworks/nuo-2.md
++++ b/fanworks/nuo-2.md
+@@ -4,22 +4,24 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 諾II：誓 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://vocadb.net/Al/30324 |
+ | rating | G |
+ | status | completed |
+-| author_id | creator:chordfenjiehexianp |
++| author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《諾II：誓》（2021年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2021-01-01 |
++| summary | 同人音乐专辑《諾II：誓》。VocaDB登记的发行时间精度为2021-08；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括言和、V3 GUMI (English)，不能一律套写为洛天依演唱。萌娘百科记载2021年7月10日公布宣传PV并开放预售、8首单曲由言和演唱；宣传预售日与数据库8月发行月不是同一节点。原author_id不能由错误的作者猜测沿用。 |
++| publish_date | 2021-08 |
++| 核验状态 | community_database_only |
+ 
+ ### 描述
+ 
+-同人音乐专辑《諾II：誓》（2021年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++同人音乐专辑《諾II：誓》。VocaDB登记的发行时间精度为2021-08；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括言和、V3 GUMI (English)，不能一律套写为洛天依演唱。萌娘百科记载2021年7月10日公布宣传PV并开放预售、8首单曲由言和演唱；宣传预售日与数据库8月发行月不是同一节点。原author_id不能由错误的作者猜测沿用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [vocadb](https://vocadb.net/Al/30324)
++- [moegirl](https://zh.moegirl.org.cn/诺II：誓)
+diff --git a/fanworks/paranoia-novel.md b/fanworks/paranoia-novel.md
+index a4c52bc..b9219b9 100644
+--- a/fanworks/paranoia-novel.md
++++ b/fanworks/paranoia-novel.md
+@@ -1,24 +1,35 @@
+ # fanwork:paranoia-novel
+-## 妄想症Paranoia小说
++## 妄想症Paranoia小说（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | title | 妄想症Paranoia小说 |
+-| creator | fanwork:雨狸 |
++| creator | 待核实 |
+ | type | novel |
+-| description | 《妄想症Paranoia》系列小说，由雨狸创作，与同名VOCALOID专辑系列联动。包含完整章节57篇，从『既存症』到『终极典藏版』。故事围绕多重人格、心理悬疑主题展开，登场的虚拟歌手角色包括洛天依、言和、乐正绫、星尘等。 |
++| publish_date | 待核实 |
++| description | 本条保存「妄想症Paranoia小说」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
+ | content_format | txt |
+ | source_path | E:\07.其他资源\妄想症Paranoia小说 |
+ | work_type | novel |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-《妄想症Paranoia》系列小说，由雨狸创作，与同名VOCALOID专辑系列联动。包含完整章节57篇，从『既存症』到『终极典藏版』。故事围绕多重人格、心理悬疑主题展开，登场的虚拟歌手角色包括洛天依、言和、乐正绫、星尘等。
++本条保存「妄想症Paranoia小说」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：妄想症Paranoia小说
++> 原 author_id：creator:unknown
++> 原 creator：雨狸
++> 原 source_path：E:\07.其他资源\妄想症Paranoia小说
++>
++> 《妄想症Paranoia》系列小说，由雨狸创作，与同名VOCALOID专辑系列联动。包含完整章节57篇，从『既存症』到『终极典藏版』。故事围绕多重人格、心理悬疑主题展开，登场的虚拟歌手角色包括洛天依、言和、乐正绫、星尘等。
+diff --git a/fanworks/qing.md b/fanworks/qing.md
+index 2c9befe..00b2bf4 100644
+--- a/fanworks/qing.md
++++ b/fanworks/qing.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 青 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://vocadb.net/Al/36573 |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《青》（2023年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2023-01-01 |
++| summary | 同人音乐专辑《青》。VocaDB登记的发行时间精度为2023-05；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括乐正绫、言和、乐正龙牙 (Unknown)，不能一律套写为洛天依演唱。 |
++| publish_date | 2023-05 |
++| 核验状态 | community_database_only |
+ 
+ ### 描述
+ 
+-同人音乐专辑《青》（2023年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++同人音乐专辑《青》。VocaDB登记的发行时间精度为2023-05；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括乐正绫、言和、乐正龙牙 (Unknown)，不能一律套写为洛天依演唱。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [vocadb](https://vocadb.net/Al/36573)
+diff --git a/fanworks/remake-zhong-hua-shao-nv.md b/fanworks/remake-zhong-hua-shao-nv.md
+index 00f5c55..d85e1fc 100644
+--- a/fanworks/remake-zhong-hua-shao-nv.md
++++ b/fanworks/remake-zhong-hua-shao-nv.md
+@@ -4,22 +4,24 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 中华少女Remeet |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://www.dizzylab.net/d/ST-005/ |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《中华少女Remeet》（2023年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2023-01-01 |
++| summary | 中华少女重制版同人音乐专辑，Sodatune店铺列14条曲目。商店简介称洛天依Only，音乐及美术由多位创作者共同制作。萌娘百科将专辑推出记为2023年12月29日，数字商店页面日期为2024年1月4日；这是不同来源/发行节点，不能将2023-01-01当作精确发行日。 |
++| publish_date | 2024-01-04 |
++| 核验状态 | primary_store_checked |
+ 
+ ### 描述
+ 
+-同人音乐专辑《中华少女Remeet》（2023年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++中华少女重制版同人音乐专辑，Sodatune店铺列14条曲目。商店简介称洛天依Only，音乐及美术由多位创作者共同制作。萌娘百科将专辑推出记为2023年12月29日，数字商店页面日期为2024年1月4日；这是不同来源/发行节点，不能将2023-01-01当作精确发行日。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [creator_digital_store](https://www.dizzylab.net/d/ST-005/)
++- [moegirl](https://zh.moegirl.org.cn/中华少女系列)
+diff --git a/fanworks/san-yue-yu.md b/fanworks/san-yue-yu.md
+index f6d1e01..6dea944 100644
+--- a/fanworks/san-yue-yu.md
++++ b/fanworks/san-yue-yu.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 三月雨 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://vocadb.net/Al/7974 |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:xinglin-alleinallein-asharya-lin |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《三月雨》（2012年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2012-01-01 |
++| summary | 同人音乐专辑《三月雨》。VocaDB登记的发行时间精度为2012-12-14；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括洛天依，不能一律套写为洛天依演唱。 |
++| publish_date | 2012-12-14 |
++| 核验状态 | community_database_only |
+ 
+ ### 描述
+ 
+-同人音乐专辑《三月雨》（2012年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++同人音乐专辑《三月雨》。VocaDB登记的发行时间精度为2012-12-14；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括洛天依，不能一律套写为洛天依演唱。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [vocadb](https://vocadb.net/Al/7974)
+diff --git a/fanworks/sheng-ji.md b/fanworks/sheng-ji.md
+index 5edd05f..5c4e110 100644
+--- a/fanworks/sheng-ji.md
++++ b/fanworks/sheng-ji.md
+@@ -1,25 +1,34 @@
+ # fanwork:sheng-ji
+-## 声迹
++## 声迹（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 声迹 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
+-| rating | G |
+-| status | completed |
++| url |  |
++| rating | 待核实 |
++| status | 待核实 |
+ | author_id | creator:unknown |
+-| is_canon_compliant | loose |
++| is_canon_compliant | 待核实 |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《声迹》（2018年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2018-01-01 |
++| summary | 本条保存「声迹」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
++| publish_date | 待核实 |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-同人音乐专辑《声迹》（2018年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++本条保存「声迹」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：声迹
++> 原 publish_date：2018（原记录年份，未核实）
++> 原 author_id：creator:unknown
++>
++> 同人音乐专辑《声迹》（2018年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
+diff --git a/fanworks/shi-jian-lun-hen.md b/fanworks/shi-jian-lun-hen.md
+index 3ea5c5f..2e649fa 100644
+--- a/fanworks/shi-jian-lun-hen.md
++++ b/fanworks/shi-jian-lun-hen.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 时轮·刻痕 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://www.dizzylab.net/d/SD-02/ |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《时轮·刻痕》（2024年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2024-01-01 |
++| summary | 飞梦星韵社2024虚拟歌手原创专辑，数字商店标题为《时轮与刻痕》，简介亦作《时轮·刻痕》，列10条曲目。页面日期2024年9月21日，简介预告10月发售；VocaDB另登记2024年10月3日。这些日期口径尚未完全消歧，不再用2024-01-01代替。 |
++| publish_date | 2024-09-21（商店页面）；2024-10（简介预告发售） |
++| 核验状态 | primary_store_checked |
+ 
+ ### 描述
+ 
+-同人音乐专辑《时轮·刻痕》（2024年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++飞梦星韵社2024虚拟歌手原创专辑，数字商店标题为《时轮与刻痕》，简介亦作《时轮·刻痕》，列10条曲目。页面日期2024年9月21日，简介预告10月发售；VocaDB另登记2024年10月3日。这些日期口径尚未完全消歧，不再用2024-01-01代替。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [creator_digital_store](https://www.dizzylab.net/d/SD-02/)
+diff --git a/fanworks/starlit-whispers.md b/fanworks/starlit-whispers.md
+index 38178d4..efa54ee 100644
+--- a/fanworks/starlit-whispers.md
++++ b/fanworks/starlit-whispers.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | Starlit Whispers |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://www.dizzylab.net/d/lnct002/#/ |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《Starlit Whispers》（2025年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2025-01-01 |
++| summary | Lunar Dusk概念乐队首张专辑，由音乐人胧等制作，数字商店列发售日2025年12月28日，共8条曲目，以星尘为主唱，包含赤羽、苍穹、海伊、诗岸参与的歌曲。不是洛天依演唱的专辑，旧文的统一洛天依模板有误。 |
++| publish_date | 2025-12-28 |
++| 核验状态 | primary_store_checked |
+ 
+ ### 描述
+ 
+-同人音乐专辑《Starlit Whispers》（2025年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++Lunar Dusk概念乐队首张专辑，由音乐人胧等制作，数字商店列发售日2025年12月28日，共8条曲目，以星尘为主唱，包含赤羽、苍穹、海伊、诗岸参与的歌曲。不是洛天依演唱的专辑，旧文的统一洛天依模板有误。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [creator_digital_store](https://www.dizzylab.net/d/lnct002/#/)
+diff --git a/fanworks/they-gallery.md b/fanworks/they-gallery.md
+index b03f485..bd9b27f 100644
+--- a/fanworks/they-gallery.md
++++ b/fanworks/they-gallery.md
+@@ -4,22 +4,23 @@
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | THE GALLERY |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
++| url | https://vocadb.net/Al/27037 |
+ | rating | G |
+ | status | completed |
+ | author_id | creator:unknown |
+ | is_canon_compliant | loose |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《THE GALLERY》（2019年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2019-01-01 |
++| summary | 同人音乐专辑《THE GALLERY》。VocaDB登记的发行时间精度为2019；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括星尘、赤羽，不能一律套写为洛天依演唱。 |
++| publish_date | 2019 |
++| 核验状态 | community_database_only |
+ 
+ ### 描述
+ 
+-同人音乐专辑《THE GALLERY》（2019年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++同人音乐专辑《THE GALLERY》。VocaDB登记的发行时间精度为2019；这只是社区数据库记录，尚未以发行方原始公告交叉确认。数据库列出的虚拟歌手包括星尘、赤羽，不能一律套写为洛天依演唱。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [vocadb](https://vocadb.net/Al/27037)
+diff --git a/fanworks/tieba-fan-magazine.md b/fanworks/tieba-fan-magazine.md
+index 6885003..e9172d4 100644
+--- a/fanworks/tieba-fan-magazine.md
++++ b/fanworks/tieba-fan-magazine.md
+@@ -1,23 +1,33 @@
+ # fanwork:tieba-fan-magazine
+-## 洛天依吧吧刊
++## 洛天依吧吧刊（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | fan_magazine |
+-| description | 百度贴吧洛天依吧官方吧刊合集。共429文件(HTML+CSS+JS+图片)，含创刊号[Step On Your Heart]、中秋号[月夜秋]、元旦号[Happy New Year]、情人节号[Love Story]等多期。由吧友接力制作的内容丰富的粉丝杂志。 |
++| publish_date | 待核实 |
++| description | 本条保存「洛天依吧吧刊」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
+ | source_path | E:\07.其他资源\洛天依吧吧刊 |
+ | title | 洛天依吧吧刊 |
+ | content_format | html+css+js+jpg+png |
+ | work_type | other |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-百度贴吧洛天依吧官方吧刊合集。共429文件(HTML+CSS+JS+图片)，含创刊号[Step On Your Heart]、中秋号[月夜秋]、元旦号[Happy New Year]、情人节号[Love Story]等多期。由吧友接力制作的内容丰富的粉丝杂志。
++本条保存「洛天依吧吧刊」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：洛天依吧吧刊
++> 原 author_id：creator:unknown
++> 原 source_path：E:\07.其他资源\洛天依吧吧刊
++>
++> 百度贴吧洛天依吧官方吧刊合集。共429文件(HTML+CSS+JS+图片)，含创刊号[Step On Your Heart]、中秋号[月夜秋]、元旦号[Happy New Year]、情人节号[Love Story]等多期。由吧友接力制作的内容丰富的粉丝杂志。
+diff --git a/fanworks/wan-xiang-zheng-paranoia.md b/fanworks/wan-xiang-zheng-paranoia.md
+index d787f88..3ccc5f4 100644
+--- a/fanworks/wan-xiang-zheng-paranoia.md
++++ b/fanworks/wan-xiang-zheng-paranoia.md
+@@ -1,25 +1,34 @@
+ # fanwork:wan-xiang-zheng-paranoia
+-## 妄想症Paranoia
++## 妄想症Paranoia（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 妄想症Paranoia |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
+-| rating | G |
+-| status | completed |
+-| author_id | creator:yulidelap |
+-| is_canon_compliant | loose |
++| url |  |
++| rating | 待核实 |
++| status | 待核实 |
++| author_id | creator:unknown |
++| is_canon_compliant | 待核实 |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《妄想症Paranoia》（2017年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2017-01-01 |
++| summary | 本条保存「妄想症Paranoia」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
++| publish_date | 待核实 |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-同人音乐专辑《妄想症Paranoia》（2017年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++本条保存「妄想症Paranoia」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：妄想症Paranoia
++> 原 publish_date：2017（原记录年份，未核实）
++> 原 author_id：creator:yulidelap
++>
++> 同人音乐专辑《妄想症Paranoia》（2017年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
+diff --git a/fanworks/xia-mo-qing-chun.md b/fanworks/xia-mo-qing-chun.md
+index 66bae90..8888a73 100644
+--- a/fanworks/xia-mo-qing-chun.md
++++ b/fanworks/xia-mo-qing-chun.md
+@@ -1,25 +1,34 @@
+ # fanwork:xia-mo-qing-chun
+-## 夏末青春
++## 夏末青春（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | 夏末青春 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
+-| rating | G |
+-| status | completed |
+-| author_id | creator:xinglin-alleinallein-asharya-lin |
+-| is_canon_compliant | loose |
++| url |  |
++| rating | 待核实 |
++| status | 待核实 |
++| author_id | creator:unknown |
++| is_canon_compliant | 待核实 |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《夏末青春》（2010年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2010-01-01 |
++| summary | 本条保存「夏末青春」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 原记录将2010年作品泛称洛天依演唱，与洛天依声库2012年发布相矛盾，不能沿用该演唱者断言。 |
++| publish_date | 待核实 |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-同人音乐专辑《夏末青春》（2010年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++本条保存「夏末青春」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 原记录将2010年作品泛称洛天依演唱，与洛天依声库2012年发布相矛盾，不能沿用该演唱者断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：夏末青春
++> 原 publish_date：2010（原记录年份，未核实）
++> 原 author_id：creator:unknown
++>
++> 原记录将《夏末青春》写为2010年的洛天依同人音乐专辑，但洛天依声库2012年才发布，该组合叙述有时间矛盾。同名专辑存在不同年份/版本记录，尚不能确认本条对应哪版，不能由标题自动匹配或猜填演唱者。
+diff --git a/fanworks/yan-wu-xiao-huo.md b/fanworks/yan-wu-xiao-huo.md
+index 5ef22d0..fd971aa 100644
+--- a/fanworks/yan-wu-xiao-huo.md
++++ b/fanworks/yan-wu-xiao-huo.md
+@@ -1,25 +1,34 @@
+ # fanwork:yan-wu-xiao-huo
+-## NOISE心噪音
++## NOISE心噪音（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| work_type | mad |
++| work_type | music_album |
+ | title | NOISE心噪音 |
+ | language | zh |
+-| url | https://www.bilibili.com/ |
+-| rating | G |
+-| status | completed |
++| url |  |
++| rating | 待核实 |
++| status | 待核实 |
+ | author_id | creator:unknown |
+-| is_canon_compliant | loose |
++| is_canon_compliant | 待核实 |
+ | platform | bilibili |
+-| summary | 同人音乐专辑《NOISE心噪音》（2020年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。 |
+-| publish_date | 2020-01-01 |
++| summary | 本条保存「NOISE心噪音」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
++| publish_date | 待核实 |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-同人音乐专辑《NOISE心噪音》（2020年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
++本条保存「NOISE心噪音」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：NOISE心噪音
++> 原 publish_date：2020（原记录年份，未核实）
++> 原 author_id：creator:unknown
++>
++> 同人音乐专辑《NOISE心噪音》（2020年），收录多首以洛天依等中文VOCALOID演唱的同人原创曲目。
+diff --git a/fanworks/yi-ren-su-qu-bonus.md b/fanworks/yi-ren-su-qu-bonus.md
+index 7eb7550..2d4fc99 100644
+--- a/fanworks/yi-ren-su-qu-bonus.md
++++ b/fanworks/yi-ren-su-qu-bonus.md
+@@ -1,23 +1,33 @@
+ # fanwork:yi-ren-su-qu-bonus
+-## 依人溯曲画册
++## 依人溯曲画册（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | doujin_bonus |
+-| description | 《依人溯曲》画册（自购自扫）。收录洛天依相关插画集。 |
++| publish_date | 待核实 |
++| description | 本条保存「依人溯曲画册」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
+ | source_path | E:\07.其他资源\依人溯曲 |
+ | title | 依人溯曲画册 |
+ | content_format | pdf |
+ | work_type | illustration |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-《依人溯曲》画册（自购自扫）。收录洛天依相关插画集。
++本条保存「依人溯曲画册」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：依人溯曲画册
++> 原 author_id：creator:unknown
++> 原 source_path：E:\07.其他资源\依人溯曲
++>
++> 《依人溯曲》画册（自购自扫）。收录洛天依相关插画集。
+diff --git a/fanworks/zhihuangji-bonus.md b/fanworks/zhihuangji-bonus.md
+index 5ab747d..4501904 100644
+--- a/fanworks/zhihuangji-bonus.md
++++ b/fanworks/zhihuangji-bonus.md
+@@ -1,23 +1,33 @@
+ # fanwork:zhihuangji-bonus
+-## 止谎剂特典
++## 止谎剂特典（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | doujin_bonus |
+-| description | 《止谎剂》专辑特典。共10文件，含8首歌词、封面、宣传视频。收录catcH mE、有罪者的罗曼蒂克、荒诞戏剧等。演唱：星尘、苍穹、诗岸。 |
++| publish_date | 待核实 |
++| description | 本条保存「止谎剂特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
+ | source_path | E:\07.其他资源\止谎剂特典 |
+ | title | 止谎剂特典 |
+ | content_format | txt+png+mp4 |
+ | work_type | illustration |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-《止谎剂》专辑特典。共10文件，含8首歌词、封面、宣传视频。收录catcH mE、有罪者的罗曼蒂克、荒诞戏剧等。演唱：星尘、苍穹、诗岸。
++本条保存「止谎剂特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 title：止谎剂特典
++> 原 author_id：creator:unknown
++> 原 source_path：E:\07.其他资源\止谎剂特典
++>
++> 《止谎剂》专辑特典。共10文件，含8首歌词、封面、宣传视频。收录catcH mE、有罪者的罗曼蒂克、荒诞戏剧等。演唱：星尘、苍穹、诗岸。
+diff --git a/fanworks/zhonghua-shaonu-novel.md b/fanworks/zhonghua-shaonu-novel.md
+index 441f50d..866eaf5 100644
+--- a/fanworks/zhonghua-shaonu-novel.md
++++ b/fanworks/zhonghua-shaonu-novel.md
+@@ -1,24 +1,35 @@
+ # fanwork:zhonghua-shaonu-novel
+-## 中华少女
++## 中华少女（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | novel |
+-| description | 《中华少女》轻小说。以中华传统文化元素为背景，融合VOCALOID角色的幻想故事。共24章。包含角色设定汇总表。 |
+-| creator | fanwork:薇采之依 |
++| publish_date | 待核实 |
++| description | 本条保存「中华少女」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
++| creator | 待核实 |
+ | source_path | E:\07.其他资源\中华少女-小说(1至24-3) |
+ | title | 中华少女 |
+ | content_format | txt |
+ | work_type | novel |
+ | author_id | creator:unknown |
+ | platform | other |
+-| url | https://www.bilibili.com/ |
++| url |  |
++| 核验状态 | unverified_source_or_edition |
+ 
+ ### 描述
+ 
+-《中华少女》轻小说。以中华传统文化元素为背景，融合VOCALOID角色的幻想故事。共24章。包含角色设定汇总表。
++本条保存「中华少女」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [moegirl](https://zh.moegirl.org.cn/中华少女系列)
++
++### 原导入线索（未核实）
++
++> 原 title：中华少女
++> 原 author_id：creator:unknown
++> 原 creator：薇采之依
++> 原 source_path：E:\07.其他资源\中华少女-小说(1至24-3)
++>
++> 《中华少女》是薇采之依创作、与纯白等人的中华少女歌曲系列关联的小说。百科资料记载全篇已完结，并通过数字专辑附特典；原记录的本地目录只是文件副本线索，不能据目录名断言正式小说仅24章。
+diff --git a/lore/art-collections-book.md b/lore/art-collections-book.md
+index 1d54740..4e35848 100644
+--- a/lore/art-collections-book.md
++++ b/lore/art-collections-book.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-洛天依V3声库首发限定版（约980元）附赠的官方设定集，包含三界世界观核心设定、ideolo设计稿、角色数据等。同捆1:8人物模型、CD专辑《Sing Sing Sing》及8GB闪存盘。设定集证实天依对应中国五音阶「羽」音，梵文符号प。2016年后官方不再推行该世界观。
++《Art Collections》是2012年VOCALOID3洛天依首发限定版附带的官方设定集，收录世界观、角色资料及ideolo设计稿。同捆内容还包括1:8人物模型、CD《Sing Sing Sing》和8GB闪存盘。早期设定集可用于解释VCP动画背景，但不应推断为后续所有作品必须遵守的统一正史。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://zh.wikipedia.org/wiki/洛天依)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/lore/luo-tian-yi-bio.md b/lore/luo-tian-yi-bio.md
+index 4bb08d0..e755989 100644
+--- a/lore/luo-tian-yi-bio.md
++++ b/lore/luo-tian-yi-bio.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-15岁少女，身高156cm。来自异世界瓦纳海姆的Vocaloid外星人，拥有共鸣能力。性格天真活泼、贪吃可爱，被粉丝称为'世界第一的吃货殿下'。代表色天依蓝#66CCFF，标志性物品为包子和中国结。
++洛天依官方档案为15岁、身高156cm、生日7月12日、代表色#66CCFF，性格感性、温柔、细致而坚强，音之精灵为天钿。早期VCP故事中的故乡与共鸣能力属于2012年作品背景；贪吃、包子等知名形象由歌曲及粉丝文化发展而来，不应与所有原始官方设定混写。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/lore/mascot-items.md b/lore/mascot-items.md
+index b175397..9162295 100644
+--- a/lore/mascot-items.md
++++ b/lore/mascot-items.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-洛天依的两个标志性物品：包子（因其贪吃设定演变为核心二次设定，象征天依的吃货属性）和中国结（腰间配饰，源自初稿雅音宫羽的中国风设计，体现角色的国风基调）。
++洛天依的知名符号包括天钿化身的麦克风、初始服饰中的中国结，以及由歌曲和粉丝文化发展起来的包子形象。《千年食谱颂》等作品推动了「吃货」二次设定。角色装饰、官方音之精灵和同人代表物应分别描述。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/lore/original-2012-setting.md b/lore/original-2012-setting.md
+index 53d4a0c..1a3c45d 100644
+--- a/lore/original-2012-setting.md
++++ b/lore/original-2012-setting.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-2012年Vocaloid China Project推出的原始动画设定：洛天依从瓦纳海姆坠落至米德嘉特，与因喉疾失声的乐正绫相遇，通过共鸣唱出其心中的歌声。后加入乐正龙牙、徵羽摩柯、墨清弦组成乐队。2016年投资方奥飞娱乐放弃世界观设定，此后Vsinger品牌转向虚拟艺人经纪模式。
++2012年Vocaloid China Project宣传动画描绘洛天依离开瓦纳海姆，来到人类世界，与乐正绫相遇，并通过共鸣唱出绫心中的歌声；乐正龙牙、徵羽摩柯、墨清弦也是原始五名角色。后续Vsinger艺人运营不要求所有创作统一沿用这一世界观。没有证据证明所有早期设定在某日一并作废。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/lore/resonance-ability.md b/lore/resonance-ability.md
+index 48a64bb..279c776 100644
+--- a/lore/resonance-ability.md
++++ b/lore/resonance-ability.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-洛天依拥有的特殊能力。能感受到隐藏在他人心中的'心声'，并用自己的歌声将其唱出来。在原始VC动画中，天依通过亲吻乐正绫激活了共鸣，唱出了绫因喉疾无法唱出的歌，从而接替了乐队的主唱位置。
++共鸣是早期VCP设定中洛天依能感受并读出他人心中歌声的能力。2012年宣传动画第二话描绘她坠落后与乐正绫意外接触并产生共鸣，随后以歌声表现绫的心声。这是作品内的剧情与能力，不能当作虚拟歌手语音合成技术的实际工作原理。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/lore/sound-spirits.md b/lore/sound-spirits.md
+index b189bd8..07ff477 100644
+--- a/lore/sound-spirits.md
++++ b/lore/sound-spirits.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-每一位Vsinger成员都有自己的「音之精灵」，它们能化身成某种乐器帮助主人展现歌声。所有精灵均来自第三世界「精灵乡」。洛天依的天钿(10岁/30cm/化身麦克风)；乐正绫的释天(1万岁/2m虎形/化身电吉他)；乐正龙牙的呗辰(化身鼓)；徵羽摩柯的绯(500岁雏凤/化身翼状键盘)；墨清弦的一弦青(化身低音贝斯)。言和是唯一没有设定音之精灵的成员。
++2012年VCP五人组的音之精灵分别为洛天依的天钿、乐正绫的释天、乐正龙牙的呗辰、徵羽摩柯的绯、墨清弦的一弦青，对应麦克风、吉他、鼓、键盘和低音贝斯。现行Vsinger官网仍列出这五名精灵；言和官方页列乐器为卷轴式键盘，但没有列音之精灵。因此不能说每位Vsinger都有已公布的精灵。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://zh.wikipedia.org/wiki/乐正绫)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/lore/three-worlds.md b/lore/three-worlds.md
+index f859027..75d51b5 100644
+--- a/lore/three-worlds.md
++++ b/lore/three-worlds.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-原始Vocaloid China Project在2012年建立的三界世界观设定。存在三个平行世界：瓦纳海姆（Vanaheim，洛天依与言和所在的异世界）、米德嘉特（Midgard，人类世界，乐正绫等人类角色所在的世界）、精灵乡（第三世界，音之精灵的居所）。
++早期Vocaloid China Project动画及《Art Collections》使用三界背景：瓦纳海姆（Vanaheim，洛天依的故乡）、米德嘉特（Midgard，人类世界）和音之精灵所居的精灵乡。此为2012年原始作品设定，不能将2013年加入的言和自动纳入同乡设定，也不代表当前所有Vsinger创作必须采用此世界观。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/lore/tiandian.md b/lore/tiandian.md
+index 7d4b5bb..74f807e 100644
+--- a/lore/tiandian.md
++++ b/lore/tiandian.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-洛天依的标志性音之精灵/八音盒，象征其声音/灵力的核心载体。在原始设定中，天钿是包含在洛天依八音盒中的精灵。
++天钿是洛天依的音之精灵，能化身为麦克风。2012年原始设定为10岁、身高30cm，自幼与洛天依相伴，能帮助表达她的情绪。官方现行人物页仍列「音之精灵：天钿」「乐器：麦克」。它并非八音盒，也不能据此解释为洛天依灵力的核心载体。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/lore/vanaheim.md b/lore/vanaheim.md
+index e8bda01..9ff3b55 100644
+--- a/lore/vanaheim.md
++++ b/lore/vanaheim.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-洛天依和言和在原始设定中来自的异世界。在2012年的Vocaloid China Project动画中，天依作为'Vocaloid'外星人少女从瓦纳海姆坠落到人类世界米德嘉特，与乐正绫相遇并建立了命运联结。
++瓦纳海姆（Vanaheim）是2012年VCP动画及《Art Collections》中的异世界。洛天依居住在其中保有中国传统风貌的「神州领」，后来前往人类世界与乐正绫等相遇。早期五人动画没有言和，不据此声称言和的故乡同为瓦纳海姆。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/lore/wuyin-wuxing.md b/lore/wuyin-wuxing.md
+index 60b81a0..b71fd74 100644
+--- a/lore/wuyin-wuxing.md
++++ b/lore/wuyin-wuxing.md
+@@ -9,8 +9,10 @@
+ 
+ ### 描述
+ 
+-Vsinger六名角色对应中国传统五音阶（宫商角徵羽）及五行方位体系。洛天依对应「羽」音(水/北方/冬)，乐正绫对应「徵」音(火/南方/夏)，言和对应「商」音(金/西方)，乐正龙牙对应「角」音(木/东方)，徵羽摩柯对应「变徵」，墨清弦对应「宫」音(土/中央)。天依名字出自《洛书》「天一生水」，呼应羽为水声。
++2012年VCP原始五名角色的设计借用了中国五音：洛天依为羽、乐正绫为徵、乐正龙牙为角、徵羽摩柯为商、墨清弦为宫。言和于2013年加入，不能硬套进原始五音体系；徵羽摩柯也不是「变徵」。洛天依名字的创作意象包括洛水/洛神、天降歌手及「依」的谐音与互相支持含义；不将「出自《洛书》天一生水」当作确定考据。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://zh.wikipedia.org/wiki/洛天依)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/media/bilibili-luotianyi.md b/media/bilibili-luotianyi.md
+index 0d09473..529f58c 100644
+--- a/media/bilibili-luotianyi.md
++++ b/media/bilibili-luotianyi.md
+@@ -1,20 +1,23 @@
+ # media:bilibili-luotianyi
++## 洛天依 bilibili官方账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | account_id | 36081646 |
+-| description | bilibili · 洛天依Official — 粉丝约3000000人。认证状态：已认证。 |
++| description | bilibili官方账号「洛天依」，UID 36081646。账号身份据官方人物页及平台认证核实；粉丝数随时变化，本条不将历史估数作为当前值。 |
+ | account_url | https://space.bilibili.com/36081646 |
+ | platform | bilibili |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
++| last_verified_at | 2026-11-29 |
+ | handle | 洛天依 |
+-| display_name | 洛天依Official |
++| display_name | 洛天依 |
++| verification_status | verified_identity |
+ 
+ ### 描述
+ 
+-bilibili · 洛天依Official — 粉丝约3000000人。认证状态：已认证。
++bilibili官方账号「洛天依」，UID 36081646。账号身份据官方人物页及平台认证核实；粉丝数随时变化，本条不将历史估数作为当前值。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://space.bilibili.com/36081646)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [platform_identity_api](https://api.bilibili.com/x/web-interface/card?mid=36081646)
+diff --git a/media/bilibili-vsinger.md b/media/bilibili-vsinger.md
+index 97a2469..28caca1 100644
+--- a/media/bilibili-vsinger.md
++++ b/media/bilibili-vsinger.md
+@@ -1,20 +1,23 @@
+ # media:bilibili-vsinger
++## vsinger团队 bilibili官方账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | 3493265833691482 |
+-| description | bilibili · Vsinger团队 — 粉丝约500000人。认证状态：已认证。 |
+-| account_url | https://space.bilibili.com/3493265833691482 |
++| account_id | 10878474 |
++| description | bilibili官方账号「vsinger团队」，UID 10878474。账号身份据官方人物页及平台认证核实；粉丝数随时变化，本条不将历史估数作为当前值。 |
++| account_url | https://space.bilibili.com/10878474 |
+ | platform | bilibili |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
++| last_verified_at | 2026-11-29 |
+ | handle | vsinger团队 |
+-| display_name | Vsinger团队 |
++| display_name | vsinger团队 |
++| verification_status | verified_identity |
+ 
+ ### 描述
+ 
+-bilibili · Vsinger团队 — 粉丝约500000人。认证状态：已认证。
++bilibili官方账号「vsinger团队」，UID 10878474。账号身份据官方人物页及平台认证核实；粉丝数随时变化，本条不将历史估数作为当前值。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://space.bilibili.com/3493265833691482)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [platform_identity_api](https://api.bilibili.com/x/web-interface/card?mid=10878474)
+diff --git a/media/bilibili-yanhe.md b/media/bilibili-yanhe.md
+index d97812a..a8e02f2 100644
+--- a/media/bilibili-yanhe.md
++++ b/media/bilibili-yanhe.md
+@@ -1,20 +1,23 @@
+ # media:bilibili-yanhe
++## 言和 bilibili官方账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id |  |
+-| description | bilibili · 言和Official — 粉丝约500000人。认证状态：已认证。 |
+-| account_url | https://space.bilibili.com/12203930 |
++| account_id | 406948276 |
++| description | bilibili官方账号「言和」，UID 406948276。账号身份据官方人物页及平台认证核实；粉丝数随时变化，本条不将历史估数作为当前值。 |
++| account_url | https://space.bilibili.com/406948276 |
+ | platform | bilibili |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | 言和Official |
+-| display_name | 言和Official |
++| last_verified_at | 2026-11-29 |
++| handle | 言和 |
++| display_name | 言和 |
++| verification_status | verified_identity |
+ 
+ ### 描述
+ 
+-bilibili · 言和Official — 粉丝约500000人。认证状态：已认证。
++bilibili官方账号「言和」，UID 406948276。账号身份据官方人物页及平台认证核实；粉丝数随时变化，本条不将历史估数作为当前值。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://space.bilibili.com/12203930)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [platform_identity_api](https://api.bilibili.com/x/web-interface/card?mid=406948276)
+diff --git a/media/bilibili-yuezhengling.md b/media/bilibili-yuezhengling.md
+index 53ec284..b9112af 100644
+--- a/media/bilibili-yuezhengling.md
++++ b/media/bilibili-yuezhengling.md
+@@ -1,20 +1,23 @@
+ # media:bilibili-yuezhengling
++## 乐正绫 bilibili官方账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id |  |
+-| description | bilibili · 乐正绫Official — 粉丝约500000人。认证状态：已认证。 |
+-| account_url | https://space.bilibili.com/13030514 |
++| account_id | 406948651 |
++| description | bilibili官方账号「乐正绫」，UID 406948651。账号身份据官方人物页及平台认证核实；粉丝数随时变化，本条不将历史估数作为当前值。 |
++| account_url | https://space.bilibili.com/406948651 |
+ | platform | bilibili |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | 乐正绫Official |
+-| display_name | 乐正绫Official |
++| last_verified_at | 2026-11-29 |
++| handle | 乐正绫 |
++| display_name | 乐正绫 |
++| verification_status | verified_identity |
+ 
+ ### 描述
+ 
+-bilibili · 乐正绫Official — 粉丝约500000人。认证状态：已认证。
++bilibili官方账号「乐正绫」，UID 406948651。账号身份据官方人物页及平台认证核实；粉丝数随时变化，本条不将历史估数作为当前值。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://space.bilibili.com/13030514)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [platform_identity_api](https://api.bilibili.com/x/web-interface/card?mid=406948651)
+diff --git a/media/douyin-luotianyi.md b/media/douyin-luotianyi.md
+index c02302a..d932e31 100644
+--- a/media/douyin-luotianyi.md
++++ b/media/douyin-luotianyi.md
+@@ -1,15 +1,23 @@
+ # media:douyin-luotianyi
++## 洛天依抖音账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id |  |
+-| account_url | https://www.douyin.com/user/vsinger |
++| account_id | MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t |
++| account_url | https://www.douyin.com/user/MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t |
+ | platform | douyin |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | 洛天依 |
+-| display_name | 洛天依官方抖音 |
++| last_verified_at | 2026-11-29 |
++| handle | MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t |
++| display_name | 洛天依抖音账号 |
++| description | 洛天依抖音账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
++| verification_status | outbound_link_only |
++
++### 描述
++
++洛天依抖音账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.douyin.com/user/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://www.douyin.com/user/MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t)
+diff --git a/media/douyin.md b/media/douyin.md
+index b7b533b..33c659b 100644
+--- a/media/douyin.md
++++ b/media/douyin.md
+@@ -1,20 +1,23 @@
+ # media:douyin
++## 洛天依抖音账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | 洛天依 |
+-| description | douyin · 洛天依官方抖音 — 粉丝约1640000人。认证状态：已认证。 |
+-| account_url | https://www.douyin.com/user/洛天依 |
++| account_id | MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t |
++| description | 洛天依抖音账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
++| account_url | https://www.douyin.com/user/MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t |
+ | platform | douyin |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | 洛天依 |
+-| display_name | 洛天依官方抖音 |
++| last_verified_at | 2026-11-29 |
++| handle | MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t |
++| display_name | 洛天依抖音账号 |
++| verification_status | outbound_link_only |
+ 
+ ### 描述
+ 
+-douyin · 洛天依官方抖音 — 粉丝约1640000人。认证状态：已认证。
++洛天依抖音账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.douyin.com/user/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://www.douyin.com/user/MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t)
+diff --git a/media/facebook.md b/media/facebook.md
+index 88cec3b..3ce4deb 100644
+--- a/media/facebook.md
++++ b/media/facebook.md
+@@ -1,20 +1,23 @@
+ # media:facebook
++## 洛天依Facebook账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | 洛天依LuoTianyi |
+-| description | facebook · 洛天依 Luo Tianyi Official — 粉丝约200000人。认证状态：已认证。 |
+-| account_url | https://www.facebook.com/vsingerofficial |
++| account_id | luotianyi.official |
++| description | 洛天依Facebook账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
++| account_url | https://www.facebook.com/luotianyi.official |
+ | platform | other |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | 洛天依【Luo Tianyi】 |
+-| display_name | 洛天依 Luo Tianyi Official |
++| last_verified_at | 2026-11-29 |
++| handle | luotianyi.official |
++| display_name | 洛天依Facebook账号 |
++| verification_status | outbound_link_only |
+ 
+ ### 描述
+ 
+-facebook · 洛天依 Luo Tianyi Official — 粉丝约200000人。认证状态：已认证。
++洛天依Facebook账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.facebook.com/vsingerofficial)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://www.facebook.com/luotianyi.official)
+diff --git a/media/netease-luotianyi.md b/media/netease-luotianyi.md
+index a5d971f..8a35e01 100644
+--- a/media/netease-luotianyi.md
++++ b/media/netease-luotianyi.md
+@@ -1,15 +1,22 @@
+ # media:netease-luotianyi
++## 网易云音乐洛天依入口（待核实）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id |  |
+-| account_url | https://music.163.com/artist/12679281 |
++| account_id | 未核实 |
++| account_url |  |
+ | platform | netease |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
++| last_verified_at | 2026-11-29 |
+ | handle | 洛天依 |
+-| display_name | 洛天依 |
++| display_name | 洛天依（网易云入口待核实） |
++| description | 旧记录的网易云艺人ID 12679281 实际返回「Jamie Ritmen」，并非洛天依。已撤销错误账号入口；洛天依与洛天依Official的正确艺人ID需要分别从平台当前目录核实，不能由名字猜测。 |
++| verification_status | rejected_wrong_identity |
++
++### 描述
++
++旧记录的网易云艺人ID 12679281 实际返回「Jamie Ritmen」，并非洛天依。已撤销错误账号入口；洛天依与洛天依Official的正确艺人ID需要分别从平台当前目录核实，不能由名字猜测。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://music.163.com/artist/12679281)
++- [platform_identity_api](https://music.163.com/api/artist/12679281)
+diff --git a/media/netease.md b/media/netease.md
+index 7224ada..9e32bce 100644
+--- a/media/netease.md
++++ b/media/netease.md
+@@ -1,20 +1,22 @@
+ # media:netease
++## 网易云音乐洛天依入口（待核实）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | 30612775 |
+-| description | netease · 洛天依 网易云音乐 — 粉丝约2000000人。认证状态：已认证。 |
+-| account_url | https://music.163.com/artist?id=30612775 |
++| account_id | 未核实 |
++| description | 旧记录的网易云艺人ID 30612775 实际返回「Adelina Spahia」，并非洛天依。已撤销错误账号入口；洛天依与洛天依Official的正确艺人ID需要分别从平台当前目录核实，不能由名字猜测。 |
++| account_url |  |
+ | platform | netease |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
++| last_verified_at | 2026-11-29 |
+ | handle | 洛天依 |
+-| display_name | 洛天依 网易云音乐 |
++| display_name | 洛天依（网易云入口待核实） |
++| verification_status | rejected_wrong_identity |
+ 
+ ### 描述
+ 
+-netease · 洛天依 网易云音乐 — 粉丝约2000000人。认证状态：已认证。
++旧记录的网易云艺人ID 30612775 实际返回「Adelina Spahia」，并非洛天依。已撤销错误账号入口；洛天依与洛天依Official的正确艺人ID需要分别从平台当前目录核实，不能由名字猜测。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://music.163.com/artist?id=30612775)
++- [platform_identity_api](https://music.163.com/api/artist/30612775)
+diff --git a/media/niconico.md b/media/niconico.md
+index 0554deb..ccb994d 100644
+--- a/media/niconico.md
++++ b/media/niconico.md
+@@ -1,20 +1,23 @@
+ # media:niconico
++## 洛天依niconico账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | kadotanimitsuru |
+-| description | niconico · 洛天依 niconico频道 — 粉丝约10000人。认证状态：已认证。 |
+-| account_url | http://ch.nicovideo.jp/kadotanimitsuru |
++| account_id | 92180435 |
++| description | 洛天依niconico账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
++| account_url | https://sp.nicovideo.jp/user/92180435 |
+ | platform | niconico |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | 洛天依 |
+-| display_name | 洛天依 niconico频道 |
++| last_verified_at | 2026-11-29 |
++| handle | 92180435 |
++| display_name | 洛天依niconico账号 |
++| verification_status | outbound_link_only |
+ 
+ ### 描述
+ 
+-niconico · 洛天依 niconico频道 — 粉丝约10000人。认证状态：已认证。
++洛天依niconico账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](http://ch.nicovideo.jp/kadotanimitsuru)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://sp.nicovideo.jp/user/92180435)
+diff --git a/media/qq-luotianyi.md b/media/qq-luotianyi.md
+index 69bf2be..86e89b2 100644
+--- a/media/qq-luotianyi.md
++++ b/media/qq-luotianyi.md
+@@ -1,4 +1,5 @@
+ # media:qq-luotianyi
++## QQ音乐洛天依入口（待核实）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+@@ -6,10 +7,16 @@
+ | account_id |  |
+ | account_url | https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p |
+ | platform | qq_music |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
++| last_verified_at | 2026-11-29 |
+ | handle | 洛天依 |
+ | display_name | 洛天依 |
++| description | 旧记录保存的QQ音乐入口为 https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p。本次访问仅返回通用「QQ音乐」壳页，无法确认对应艺人身份；原粉丝数和「已认证」标签没有可复核依据，暂不作为已验证官方账号使用。 |
++| verification_status | unverified_identity |
++
++### 描述
++
++旧记录保存的QQ音乐入口为 https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p。本次访问仅返回通用「QQ音乐」壳页，无法确认对应艺人身份；原粉丝数和「已认证」标签没有可复核依据，暂不作为已验证官方账号使用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p)
++- [unverified_account_entry](https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p)
+diff --git a/media/qq-music.md b/media/qq-music.md
+index 71bfd88..0725d69 100644
+--- a/media/qq-music.md
++++ b/media/qq-music.md
+@@ -1,20 +1,22 @@
+ # media:qq-music
++## QQ音乐洛天依入口（待核实）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | account_id | 003ktdcg3E4kaG |
+-| description | qq_music · 洛天依 QQ音乐 — 粉丝约1000000人。认证状态：已认证。 |
++| description | 旧记录保存的QQ音乐入口为 https://y.qq.com/n/ryqq/singer/003ktdcg3E4kaG。本次访问仅返回通用「QQ音乐」壳页，无法确认对应艺人身份；原粉丝数和「已认证」标签没有可复核依据，暂不作为已验证官方账号使用。 |
+ | account_url | https://y.qq.com/n/ryqq/singer/003ktdcg3E4kaG |
+ | platform | qq_music |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
++| last_verified_at | 2026-11-29 |
+ | handle | 洛天依 |
+ | display_name | 洛天依 QQ音乐 |
++| verification_status | unverified_identity |
+ 
+ ### 描述
+ 
+-qq_music · 洛天依 QQ音乐 — 粉丝约1000000人。认证状态：已认证。
++旧记录保存的QQ音乐入口为 https://y.qq.com/n/ryqq/singer/003ktdcg3E4kaG。本次访问仅返回通用「QQ音乐」壳页，无法确认对应艺人身份；原粉丝数和「已认证」标签没有可复核依据，暂不作为已验证官方账号使用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://y.qq.com/n/ryqq/singer/003ktdcg3E4kaG)
++- [unverified_account_entry](https://y.qq.com/n/ryqq/singer/003ktdcg3E4kaG)
+diff --git a/media/twitter-jp.md b/media/twitter-jp.md
+index ce5e5a6..d0af53d 100644
+--- a/media/twitter-jp.md
++++ b/media/twitter-jp.md
+@@ -1,20 +1,23 @@
+ # media:twitter-jp
++## 洛天依日语X账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | account_id | LTYjp |
+-| description | twitter · 洛天依（ルォ・テンイ） — 粉丝约50000人。认证状态：已认证。 |
++| description | 洛天依日语X账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
+ | account_url | https://x.com/LTYjp |
+ | platform | twitter |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | @LTYjp |
+-| display_name | 洛天依（ルォ・テンイ） |
++| last_verified_at | 2026-11-29 |
++| handle | LTYjp |
++| display_name | 洛天依日语X账号 |
++| verification_status | outbound_link_only |
+ 
+ ### 描述
+ 
+-twitter · 洛天依（ルォ・テンイ） — 粉丝约50000人。认证状态：已认证。
++洛天依日语X账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://x.com/LTYjp)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://x.com/LTYjp)
+diff --git a/media/twitter-luotianyi.md b/media/twitter-luotianyi.md
+index 21bffed..2cb560f 100644
+--- a/media/twitter-luotianyi.md
++++ b/media/twitter-luotianyi.md
+@@ -1,15 +1,23 @@
+ # media:twitter-luotianyi
++## 洛天依日语X账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | luo_tianyi |
+-| account_url | https://twitter.com/luo_tianyi |
++| account_id | LTYjp |
++| account_url | https://x.com/LTYjp |
+ | platform | twitter |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | @luo_tianyi |
+-| display_name | Luo Tianyi (洛天依) |
++| last_verified_at | 2026-11-29 |
++| handle | LTYjp |
++| display_name | 洛天依日语X账号 |
++| description | 洛天依日语X账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
++| verification_status | outbound_link_only |
++
++### 描述
++
++洛天依日语X账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://twitter.com/luo_tianyi)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://x.com/LTYjp)
+diff --git a/media/weibo-luotianyi.md b/media/weibo-luotianyi.md
+index b2aa799..ef6d922 100644
+--- a/media/weibo-luotianyi.md
++++ b/media/weibo-luotianyi.md
+@@ -1,15 +1,24 @@
+ # media:weibo-luotianyi
++## 洛天依微博账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | 1894053144 |
+-| account_url | https://weibo.com/u/1894053144 |
++| account_id | luotianyi0712 |
++| account_url | https://weibo.com/luotianyi0712 |
+ | platform | weibo |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | 洛天依官方微博 |
+-| display_name | 洛天依 |
++| last_verified_at | 2026-11-29 |
++| handle | luotianyi0712 |
++| display_name | 洛天依微博账号 |
++| description | 洛天依微博账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
++| verification_status | outbound_link_only |
++
++### 描述
++
++洛天依微博账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://weibo.com/u/1894053144)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://weibo.com/luotianyi0712)
+diff --git a/media/weibo-vsinger-luotianyi.md b/media/weibo-vsinger-luotianyi.md
+index a727ab0..17cd1eb 100644
+--- a/media/weibo-vsinger-luotianyi.md
++++ b/media/weibo-vsinger-luotianyi.md
+@@ -1,20 +1,24 @@
+ # media:weibo-vsinger-luotianyi
++## 洛天依微博账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | 5146173015 |
+-| description | weibo · 洛天依官方微博 — 粉丝约5160000人。认证状态：已认证。 |
+-| account_url | https://weibo.com/5146173015 |
++| account_id | luotianyi0712 |
++| description | 洛天依微博账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
++| account_url | https://weibo.com/luotianyi0712 |
+ | platform | weibo |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | Vsinger_洛天依 |
+-| display_name | 洛天依官方微博 |
++| last_verified_at | 2026-11-29 |
++| handle | luotianyi0712 |
++| display_name | 洛天依微博账号 |
++| verification_status | outbound_link_only |
+ 
+ ### 描述
+ 
+-weibo · 洛天依官方微博 — 粉丝约5160000人。认证状态：已认证。
++洛天依微博账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://weibo.com/5146173015)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://weibo.com/luotianyi0712)
+diff --git a/media/weibo-vsinger.md b/media/weibo-vsinger.md
+index 02ef122..2deb56a 100644
+--- a/media/weibo-vsinger.md
++++ b/media/weibo-vsinger.md
+@@ -1,20 +1,24 @@
+ # media:weibo-vsinger
++## Vsinger微博账号
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | 6193535701 |
+-| description | weibo · Vsinger官方微博 — 粉丝约500000人。认证状态：已认证。 |
+-| account_url | https://weibo.com/6193535701 |
++| account_id | vsingeroffical |
++| description | Vsinger微博账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
++| account_url | https://weibo.com/vsingeroffical |
+ | platform | weibo |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | Vsinger官方微博 |
+-| display_name | Vsinger官方微博 |
++| last_verified_at | 2026-11-29 |
++| handle | vsingeroffical |
++| display_name | Vsinger微博账号 |
++| verification_status | outbound_link_only |
+ 
+ ### 描述
+ 
+-weibo · Vsinger官方微博 — 粉丝约500000人。认证状态：已认证。
++Vsinger微博账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://weibo.com/6193535701)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://weibo.com/vsingeroffical)
+diff --git a/media/youtube-vsinger.md b/media/youtube-vsinger.md
+index 09f4cf9..a6bf92a 100644
+--- a/media/youtube-vsinger.md
++++ b/media/youtube-vsinger.md
+@@ -1,15 +1,23 @@
+ # media:youtube-vsinger
++## Vsinger YouTube频道
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| account_id | UCVsinger |
+-| account_url | https://www.youtube.com/@vsinger |
++| account_id | UCrPcag12BQmWAdKyUO2B9_A |
++| account_url | https://www.youtube.com/channel/UCrPcag12BQmWAdKyUO2B9_A |
+ | platform | youtube |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | Vsinger Official |
+-| display_name | Vsinger Official |
++| last_verified_at | 2026-11-29 |
++| handle | UCrPcag12BQmWAdKyUO2B9_A |
++| display_name | Vsinger YouTube频道 |
++| description | Vsinger YouTube频道。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
++| verification_status | outbound_link_only |
++
++### 描述
++
++Vsinger YouTube频道。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.youtube.com/@vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://www.youtube.com/channel/UCrPcag12BQmWAdKyUO2B9_A)
+diff --git a/media/youtube.md b/media/youtube.md
+index 061875b..b7f70e3 100644
+--- a/media/youtube.md
++++ b/media/youtube.md
+@@ -1,20 +1,23 @@
+ # media:youtube
++## 洛天依YouTube频道
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | account_id | UCDUCCsxopoiZCtzdr81C6EQ |
+-| description | youtube · 洛天依 Luo Tianyi Official — 粉丝约29800人。认证状态：已认证。 |
++| description | 洛天依YouTube频道。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
+ | account_url | https://www.youtube.com/channel/UCDUCCsxopoiZCtzdr81C6EQ |
+ | platform | youtube |
+-| last_verified_at | 2026-06-05T00:00:00+08:00 |
+-| handle | 洛天依 - Luo Tianyi |
+-| display_name | 洛天依 Luo Tianyi Official |
++| last_verified_at | 2026-11-29 |
++| handle | UCDUCCsxopoiZCtzdr81C6EQ |
++| display_name | 洛天依YouTube频道 |
++| verification_status | outbound_link_only |
+ 
+ ### 描述
+ 
+-youtube · 洛天依 Luo Tianyi Official — 粉丝约29800人。认证状态：已认证。
++洛天依YouTube频道。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.youtube.com/channel/UCDUCCsxopoiZCtzdr81C6EQ)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [account_entry](https://www.youtube.com/channel/UCDUCCsxopoiZCtzdr81C6EQ)
+diff --git a/members/cang-qiong.md b/members/cang-qiong.md
+index 5cbe0c8..0d8f913 100644
+--- a/members/cang-qiong.md
++++ b/members/cang-qiong.md
+@@ -7,11 +7,16 @@
+ | 中文名 | 苍穹 |
+ | 英文名 | Cang Qiong |
+ | 性别 | female |
+-| 年龄 | 14 |
+-| 生日 | 02-08 |
+-| 声库版本 | Synthesizer V R1 (2021-02-08), Synthesizer V AI (2021-12-01) |
+-| 与洛天依关系 | friend |
++| 年龄 | 18 |
++| 生日 | 未设定；首版声库发布日期为2019-06-28 |
++| 声库版本 | Synthesizer V 初代（2019-06-28）；Synthesizer V Studio 标准声库（2020-06-27） |
++| 与洛天依关系 | other |
++| 声源 | Kinoko蘑菇 |
+ 
+ ### 描述
+ 
+-苍穹（Cang Qiong）是平行四界（北京福托科技开发有限责任公司）出品，以Dreamtonics Synthesizer V引擎为基础开发的虚拟女性歌手，隶属五维介质（MEDIUM⁵）企划。苍穹以清澈空灵的声线和天蓝色形象为特征，声库于2021年2月8日正式发布，经历了Synthesizer V R1和AI两代版本。声源由中国网络歌手花筝Anly提供。苍穹与洛天依分属不同公司体系（五维介质 vs Vsinger），但皆为中文虚拟歌手社区的重要成员。
++苍穹是平行四界（北京福托科技开发有限责任公司）五维介质企划的虚拟歌手，角色为18岁、身高175cm的温柔大姐姐，浅绿发、青绿瞳，声源为Kinoko蘑菇。初代Synthesizer V声库于2019年6月28日发布，第二代标准声库于2020年6月27日发布。与洛天依分属不同企划；未见双方官方朋友关系设定。
++
++### 来源
++
++- [moegirl](https://zh.moegirl.org.cn/苍穹(平行四界))
+diff --git a/members/chi-yu.md b/members/chi-yu.md
+index 8a1a5bb..b7feae1 100644
+--- a/members/chi-yu.md
++++ b/members/chi-yu.md
+@@ -7,11 +7,16 @@
+ | 中文名 | 赤羽 |
+ | 英文名 | Chi Yu |
+ | 性别 | female |
+-| 年龄 | 16 |
+-| 生日 | 11-28 |
+-| 声库版本 | Synthesizer V R1 (2020-11-28), Synthesizer V AI (2021-12-01) |
+-| 与洛天依关系 | friend |
++| 年龄 | 17 |
++| 生日 | 未设定；首版声库发布日期为2019-04-19 |
++| 声库版本 | Synthesizer V 初代（2019-04-19）；Synthesizer V Studio 标准声库（2020-06-27） |
++| 与洛天依关系 | other |
++| 声源 | 呦猫UNEKO |
+ 
+ ### 描述
+ 
+-赤羽（Chi Yu）是平行四界（北京福托科技开发有限责任公司）出品，以Dreamtonics Synthesizer V引擎为基础开发的虚拟女性歌手，隶属五维介质（MEDIUM⁵）企划。赤羽以富有力量感的声线和红色形象为特征，擅长高音和摇滚风格歌曲。声库于2020年11月28日正式发布，经历了Synthesizer V R1和AI两代版本，声源由歌手呦猫提供。赤羽与洛天依分属不同公司体系（五维介质 vs Vsinger），但在中文VOCALOID/SynthV社区中同为热门虚拟歌手，两人合作作品广泛流传。
++赤羽是平行四界五维介质企划的虚拟歌手，角色为17岁、身高158cm，声源为呦猫UNEKO。初代Synthesizer V声库于2019年4月19日发布，第二代标准声库于2020年6月27日发布。旧条目将生日、首发年份及AI版发售写为确定事实，所引资料未能支持这些日期；此处按可核实的标准声库记录。与洛天依无已核实的官方人物关系。
++
++### 来源
++
++- [moegirl](https://zh.moegirl.org.cn/赤羽)
+diff --git a/members/gumi.md b/members/gumi.md
+index 4ce738b..1e5825e 100644
+--- a/members/gumi.md
++++ b/members/gumi.md
+@@ -7,11 +7,16 @@
+ | 中文名 | GUMI |
+ | 英文名 | Megpoid |
+ | 性别 | female |
+-| 年龄 | 17 |
++| 年龄 | 未设定 |
+ | 生日 | 06-26 |
+-| 声库版本 | VOCALOID 2 (2009-06-26), VOCALOID 3 (2011-11-25), VOCALOID 4 (2015-04-30), VOCALOID 5 (2021-10-28), AI (2024-03-26) |
+-| 与洛天依关系 | friend |
++| 声库版本 | VOCALOID 2（2009-06-26）；VOCALOID 3（2011-10-21）；VOCALOID 4（2015-11-05）；VOCALOID 6 AI Megpoid（2022-10-13）；Synthesizer V AI Megpoid（2023-12-20）；另有Talk及A.I.VOICE语音产品 |
++| 与洛天依关系 | other |
+ 
+ ### 描述
+ 
+-GUMI（Megpoid）是由Internet Co., Ltd.开发的VOCALOID语音合成软件声库及衍生角色，2009年6月26日首次发布。声源由日本声优中岛爱提供。GUMI以富有活力的声线和广泛的音域著称，是日本最受欢迎的VOCALOID之一。在中国VOCALOID社区中，许多P主也使用GUMI声库创作中文歌曲，并与洛天依等中国虚拟歌手合唱。GUMI与洛天依分属不同公司体系，但在作品中常有合作。
++GUMI是Internet Co., Ltd.的Megpoid歌声合成软件代表角色，声源为中岛爱。初版于2009年6月26日发售；后续歌声产品包括VOCALOID 3、4、6以及Synthesizer V AI Megpoid。产品名、歌声引擎与Talk/A.I.VOICE语音合成产品应分别记录。官方未公布固定年龄；与洛天依的同人合唱不构成官方朋友设定。
++
++### 来源
++
++- [official_product](https://www.ssw.co.jp/products/vocaloid6/megpoid/)
++- [moegirl](https://zh.moegirl.org.cn/Megpoid)
+diff --git a/members/hai-yi.md b/members/hai-yi.md
+index ecceb31..61cf5d3 100644
+--- a/members/hai-yi.md
++++ b/members/hai-yi.md
+@@ -9,15 +9,14 @@
+ | 性别 | female |
+ | 年龄 | 15 |
+ | 生日 | 07-22 |
+-| 声库版本 | Synthesizer V, Synthesizer V AI |
++| 声库版本 | Synthesizer V 初代（2019-08-22）；Synthesizer V Studio 标准声库（2020-06-27）；Synthesizer V AI（2024-12-20 开启预售） |
+ | 与洛天依关系 | other |
++| 声源 | 花筝Anly |
+ 
+ ### 描述
+ 
+-海伊是平行四界（北京福托科技开发有限责任公司）出品，以Dreamtonics Synthesizer V引擎为基础开发的虚拟女性歌手，隶属五维介质（MEDIUM⁵）企划。她是一位15岁的少女，拥有清澈声线和天蓝色形象，代表元素为水。海伊的声库于2019年8月22日正式发布，经历了Synthesizer V R1、R2及AI三代版本，声源来自中国网络歌手花筝Anly。海伊与洛天依分属不同公司体系，无官方关系设定。
++海伊是平行四界五维介质企划的虚拟女性歌手，角色为15岁、身高155cm，声源为花筝Anly。初代Synthesizer V声库于2019年8月22日发布，第二代标准声库于2020年6月27日发布；2024年12月20日公开AI声库预售及试听曲《假花没有枯萎的权利》。预售不等于正式交付。海伊与洛天依分属不同公司，无已核实的官方关系设定。
+ 
+ ### 来源
+ 
+ - [moegirl](https://zh.moegirl.org.cn/海伊)
+-- [other](https://synthv.fandom.com/wiki/Haiyi)
+-- [other](https://vocaloidnews.net/quadimensions-haiyi-demo-song-and-synthesizer-v-pre-sales-available/)
+diff --git a/members/luka.md b/members/luka.md
+index 9381943..58e257a 100644
+--- a/members/luka.md
++++ b/members/luka.md
+@@ -9,9 +9,15 @@
+ | 性别 | female |
+ | 年龄 | 20 |
+ | 生日 | 01-30 |
+-| 声库版本 | VOCALOID 2 (2009-01-30), VOCALOID 4 (2016-03-03), VOCALOID 5 (2023-09-27) |
+-| 与洛天依关系 | friend |
++| 声库版本 | VOCALOID 2（2009-01-30）；VOCALOID 4X（2015-03-19）；Piapro Characters Super Pack（2024-08-30） |
++| 与洛天依关系 | other |
+ 
+ ### 描述
+ 
+-巡音流歌（Megurine Luka）是Crypton Future Media开发的VOCALOID语音合成软件声库及衍生角色，2009年1月30日首次发布。她是Crypton Character Vocal系列的第三弹，声源由浅川悠提供。巡音流歌是罕见的能够流畅演唱日语和英语的双语VOCALOID，以沉稳成熟的声线著称。与洛天依分属不同公司体系（Crypton vs 上海禾念），但在全球VOCALOID社区中有广泛合作。
++巡音流歌是Crypton Future Media角色主唱系列第三作，声源为浅川悠，角色设定为20岁、身高162cm。初版日英双语VOCALOID 2声库于2009年1月30日发售；V4X于2015年3月19日发售，后收录于Piapro Characters Super Pack。Super Pack不应标记为VOCALOID 5。与洛天依分属不同厂商，未见官方固定朋友设定。
++
++### 来源
++
++- [official_characters](https://piapro.net/pages/character)
++- [official_product](https://sonicwire.com/product/virtualsinger/special/superpack)
++- [moegirl](https://zh.moegirl.org.cn/巡音流歌)
+diff --git a/members/miku.md b/members/miku.md
+index e19e421..07a16e5 100644
+--- a/members/miku.md
++++ b/members/miku.md
+@@ -9,9 +9,15 @@
+ | 性别 | female |
+ | 年龄 | 16 |
+ | 生日 | 08-31 |
+-| 声库版本 | VOCALOID 2 (2007-08-31), VOCALOID 3 (2013-09-26), VOCALOID 4 (2016-08-31), VOCALOID 5 (2023-09-27), NT (2020-11-27) |
+-| 与洛天依关系 | friend |
++| 声库版本 | VOCALOID 2（2007-08-31）；Append（2010-04-30）；VOCALOID 3（2013-09-26）；VOCALOID 4X（2016-08-31）；V4 中文（2017-09-07，Piapro现行产品表）；NT（2020-11-27）；Piapro Characters Super Pack（2024-08-30）；NT Ver.2（2025）；VOCALOID 6（2026-04-14） |
++| 与洛天依关系 | other |
+ 
+ ### 描述
+ 
+-初音未来（Hatsune Miku）是Crypton Future Media开发的VOCALOID语音合成软件声库及衍生角色，2007年8月31日首次发布。她是全球最知名的虚拟歌手之一，拥有超过1000首原创歌曲，在全球举办过多场全息演唱会。初音未来与洛天依分属不同公司体系（Crypton vs 上海禾念），但在中国VOCALOID社区中两位歌手频繁合作，许多中国P主会调教初音未来声库创作中文歌曲。两人在Bilibili Macro Link等活动中曾同台演出，被粉丝视为跨次元的友谊关系。
++初音未来是Crypton Future Media的角色主唱系列第一作，由藤田咲提供声音。角色设定为16岁、身高158cm，初版VOCALOID 2于2007年8月31日发售，后有V3、V4X、中文声库、NT及Super Pack等产品；Piapro现行官方产品表列V4中文发布日期为2017年9月7日，并列出2026年4月14日的V6产品。Super Pack不是VOCALOID 5声库。洛天依与初音未来分属不同厂商，曾在BML VR 2019共同演出；粉丝的朋友或组合设定应与官方活动事实区分。
++
++### 来源
++
++- [official_characters](https://piapro.net/pages/character)
++- [official_product](https://sonicwire.com/product/virtualsinger/special/superpack)
++- [moegirl](https://zh.moegirl.org.cn/初音未来)
+diff --git a/members/mo-qing-xian.md b/members/mo-qing-xian.md
+index 7de285e..50ee04e 100644
+--- a/members/mo-qing-xian.md
++++ b/members/mo-qing-xian.md
+@@ -11,13 +11,15 @@
+ | 生日 | 05-20 |
+ | 声库版本 | VOCALOID 4, ACE Studio |
+ | 与洛天依关系 | comrade |
++| 声源 | 冥月 |
++| 身高 | 171cm |
++| 代表色 | #FFFF00 |
+ 
+ ### 描述
+ 
+-墨清弦是Vsinger旗下以Yamaha VOCALOID 4为基础开发的虚拟女性歌手。角色为17岁的冷美人学姐，实际上因低血压反应常慢半拍。喜欢古书和诗，擅长中国传统乐器。在乐队中担任贝斯手。与洛天依同为Vsinger成员的同僚关系。
++墨清弦是上海禾念旗下Vsinger成员。总是带着稳重感的冷美人，散发着神秘的气氛，但实际上因为体质关系，大部分时间处于轻微的低血压状态，因此反应往往会慢半拍。喜欢古书和诗，对中国传统乐器也很擅长，偶尔会冒出惊人的哲学理论。官方资料中的乐器为低音贝斯，声源为冥月。早期VCP动画中的乐队背景与目前官方艺人资料应分别理解。另有VOCALOID及ACE AI声库企划。
+ 
+ ### 来源
+ 
++- [official_character_profiles](https://vsinger.com/vsinger)
+ - [moegirl](https://zh.moegirl.org.cn/墨清弦)
+-- [official_site](https://vsinger.com/vsinger)
+-- [other](https://vocaloid.fandom.com/wiki/Mo_Qingxian)
+diff --git a/members/rerin.md b/members/rerin.md
+index e5eb399..a3390a9 100644
+--- a/members/rerin.md
++++ b/members/rerin.md
+@@ -9,9 +9,15 @@
+ | 性别 | female |
+ | 年龄 | 14 |
+ | 生日 | 12-27 |
+-| 声库版本 | VOCALOID 2 (2007-12-27), VOCALOID 4 (2015-07-16), VOCALOID 5 (2023-09-27) |
+-| 与洛天依关系 | friend |
++| 声库版本 | VOCALOID 2（2007-12-27）；act2（2008-07-18）；Append（2010-12-27）；VOCALOID 4X/English（2015-12-24）；Piapro Characters Super Pack（2024-08-30）；镜音铃·连 NT（2025-10-15） |
++| 与洛天依关系 | other |
+ 
+ ### 描述
+ 
+-镜音铃（Kagamine Rin）是Crypton Future Media开发的VOCALOID语音合成软件声库及衍生角色，2007年12月27日首次发布。镜音铃与镜音连为双胞胎设定，是Crypton Character Vocal系列的第二弹。声源由下田麻美提供。镜音铃以富有活力的声线著称，代表曲包括《炉心融解》《蝴蝶》等。与洛天依分属不同公司体系（Crypton vs 上海禾念），但在中文VOCALOID社区中有粉丝创作合作。
++镜音铃是Crypton Future Media角色主唱系列第二作「镜音铃·连」中的女性角色，声源为下田麻美，年龄设定为14岁。初版于2007年12月27日发售，V4X于2015年12月24日发售，另有Super Pack及2025年的NT产品。官方未固定规定铃与连为双胞胎；创作者可在作品中自由设定两人的关系。与洛天依分属不同厂商。
++
++### 来源
++
++- [official_characters](https://piapro.net/pages/character)
++- [official_product](https://sonicwire.com/product/virtualsinger/special/superpack)
++- [moegirl](https://zh.moegirl.org.cn/镜音铃·连)
+diff --git a/members/shi-an.md b/members/shi-an.md
+index f778022..a1cb3f6 100644
+--- a/members/shi-an.md
++++ b/members/shi-an.md
+@@ -9,15 +9,14 @@
+ | 性别 | female |
+ | 年龄 | 14 |
+ | 生日 | 01-19 |
+-| 声库版本 | Synthesizer V, Synthesizer V AI |
++| 声库版本 | Synthesizer V 初代（2019-06-20）；Synthesizer V Studio 标准声库；Synthesizer V 2 AI「诗岸Clay」（2026-11-07，二手资料待官方复核） |
+ | 与洛天依关系 | other |
++| 声源 | Warma |
+ 
+ ### 描述
+ 
+-诗岸是平行四界（北京福托科技）出品，基于Dreamtonics Synthesizer V引擎的虚拟女性歌手，不是VOCALOID声库。作为五维介质（MEDIUM⁵）最年轻的成员（14岁），被视作五妹。第一代声库于2019年6月20日发布。诗岸与洛天依分别属于不同公司（平行四界 vs 上海禾念/Vsinger），无官方关系设定。
++诗岸是平行四界五维介质企划的虚拟女性歌手，角色为14岁、身高148cm，声源为Warma。初代Synthesizer V声库于2019年6月20日发布，后有Synthesizer V Studio标准声库。萌娘百科记载2026年11月7日推出Synthesizer V 2 AI「诗岸Clay」及试听《Close to me》；该近期日期尚需原始发售公告复核。与洛天依分属不同企划，无已核实的官方关系设定。
+ 
+ ### 来源
+ 
+ - [moegirl](https://zh.moegirl.org.cn/诗岸)
+-- [wikipedia_zh](https://zh.wikipedia.org/zh-hans/上海禾念)
+-- [other](https://vocaloid.fandom.com/wiki/Shian)
+diff --git a/members/xin-hua.md b/members/xin-hua.md
+index 9ab786a..94503c0 100644
+--- a/members/xin-hua.md
++++ b/members/xin-hua.md
+@@ -9,15 +9,14 @@
+ | 性别 | female |
+ | 年龄 | 16 |
+ | 生日 | 02-10 |
+-| 声库版本 | VOCALOID 3, VOCALOID 4 |
++| 声库版本 | VOCALOID 3 中文（2015-02-10）；VOCALOID 4 中文（2017-09-07）、日文（2017-09-22）；另有ACE AI企划 |
+ | 与洛天依关系 | other |
++| 声源 | 王文仪 |
+ 
+ ### 描述
+ 
+-心华是GYNOID（中国版权：上海望乘信息科技有限公司）以Yamaha VOCALOID 3/4引擎为基础开发的虚拟女性歌手。她是16岁高中少女，身高160cm，代表色为粉紫色（#EE82EE），角色设计由台湾知名插画家VOFAN完成。心华是首位台湾出身的VOCALOID声库，也是首位升级并发售中日双语声库的中华地区VOCALOID，V3中文声库于2015年2月10日首发，V4中日双语声库于2017年9月发售。心华与洛天依分属不同公司，无官方关系设定。
++心华是GYNOID推出的虚拟女性歌手，中国地区版权及运营涉及上海望乘。角色设计为VOFAN，年龄16岁、身高160cm，声源为王文仪。V3中文声库于2015年2月10日在台湾发售，V4中文与日文分别于2017年9月7日、9月22日发售；另有AI形象及声库企划。心华与洛天依分属不同企划，合唱作品及粉丝组合称呼不等同于官方固定人物关系。
+ 
+ ### 来源
+ 
+ - [moegirl](https://zh.moegirl.org.cn/心华)
+-- [wikipedia_zh](https://zh.wikipedia.org/wiki/心華)
+-- [wikipedia_en](https://en.wikipedia.org/wiki/Xin_Hua_(Vocaloid))
+diff --git a/members/xing-chen.md b/members/xing-chen.md
+index 341ec4b..7523881 100644
+--- a/members/xing-chen.md
++++ b/members/xing-chen.md
+@@ -9,15 +9,14 @@
+ | 性别 | female |
+ | 年龄 | 16 |
+ | 生日 | 08-12 |
+-| 声库版本 | VOCALOID 4, Synthesizer V AI |
++| 声库版本 | VOCALOID 4（2016-04-13）；Synthesizer V AI「星尘Infinity」（2022-02-20） |
+ | 与洛天依关系 | other |
++| 声源 | 茶理理 |
+ 
+ ### 描述
+ 
+-星尘是中国VOCALOID4及Synthesizer V女性虚拟歌手，由平行四界（北京福托科技）委托上海禾念开发，于2016年4月13日发行，是首个VOCALOID 4中文声库。角色设定为16岁的宇宙少女，灰白发金瞳，身躯由以太构成。星尘不属于Vsinger六人组，而是五维介质（MEDIUM⁵）企划的核心成员，声源为唱见茶理理。
++星尘是平行四界（北京福托科技开发有限责任公司）五维介质企划的虚拟歌手。VOCALOID 4中文声库由平行四界委托上海禾念开发，于2016年4月13日发售，是首款VOCALOID 4中文声库；Synthesizer V AI「星尘Infinity」于2022年2月20日发售。角色声源为茶理理。星尘不属于Vsinger六人组，不能将声库开发合作写成人物的同公司或固定关系。
+ 
+ ### 来源
+ 
+-- [moegirl](https://zh.moegirl.org.cn/星尘)
+-- [other](https://vocaloid.fandom.com/wiki/Xingchen_(VOCALOID4))
+-- [wikipedia_zh](https://zh.wikipedia.org/zh-hans/上海禾念)
++- [moegirl](https://zh.moegirl.org.cn/星尘(平行四界))
+diff --git a/members/yan-he.md b/members/yan-he.md
+index 43b14c0..3f553e5 100644
+--- a/members/yan-he.md
++++ b/members/yan-he.md
+@@ -7,17 +7,19 @@
+ | 中文名 | 言和 |
+ | 英文名 | Yanhe |
+ | 性别 | female |
+-| 年龄 |  |
++| 年龄 | 未设定 |
+ | 生日 | 07-11 |
+ | 声库版本 | VOCALOID 3, VOCALOID 5, ACE AI |
+ | 与洛天依关系 | comrade |
++| 声源 | 刘婧荦 |
++| 身高 | 170cm |
++| 代表色 | #00FFCC |
+ 
+ ### 描述
+ 
+-言和是Vsinger（上海禾念信息科技有限公司）旗下基于Yamaha VOCALOID 3引擎开发的虚拟女性歌手，于2013年7月11日出道，是第二位中文VOCALOID歌姬。她拥有白色短发与蓝色眼眸，身高170cm，嗓音中性帅气。言和与洛天依同为Vsinger成员，且在原始角色设定中两人皆来自瓦纳海姆（Vanaheim），是来自同一异世界的战友与同僚。
++言和是上海禾念旗下Vsinger成员。言和的名字取自“言辞温和”。一头短发让她看起来干净利落，但实际性格却很多样：可以爽朗帅气，也可以清新温柔，加上略带中性的声线，构成了言和的独特魅力，总让人期待她在舞台上的新突破。官方资料中的乐器为卷轴式键盘，声源为刘婧荦。其V3声库于2013年7月11日发布，另有V5、ACE AI及舞台Talk语音。言和不在2012年原始五人VCP动画中，不能据此断言与洛天依来自同一异世界。
+ 
+ ### 来源
+ 
+-- [wikipedia_zh](https://zh.wikipedia.org/wiki/言和)
++- [official_character_profiles](https://vsinger.com/vsinger)
+ - [moegirl](https://zh.moegirl.org.cn/言和)
+-- [official_site](https://vsinger.com/vsinger)
+diff --git a/members/yue-zheng-ling.md b/members/yue-zheng-ling.md
+index efa64de..2cf6e53 100644
+--- a/members/yue-zheng-ling.md
++++ b/members/yue-zheng-ling.md
+@@ -10,14 +10,16 @@
+ | 年龄 | 16 |
+ | 生日 | 04-12 |
+ | 声库版本 | VOCALOID 3, VOCALOID 5, ACE AI |
+-| 与洛天依关系 | friend |
++| 与洛天依关系 | comrade |
++| 声源 | 祈Inory |
++| 身高 | 160cm |
++| 代表色 | #EE0000 |
+ 
+ ### 描述
+ 
+-乐正绫是Vsinger旗下以Yamaha VOCALOID 3为基础开发的虚拟女性歌手。设定为16岁高中生，乐正集团大小姐，性格直来直去。她是乐正龙牙的妹妹，在乐队中担任吉他手和作曲。洛天依从天而降后接替乐队主唱，两人成为挚友和乐队伙伴。
++乐正绫是上海禾念旗下Vsinger成员。头顶呆毛的乐正绫是一个活力十足的女高中生，个性直来直去、不拘小节，同时也是乐器制造商和音乐大企业——乐正集团的大小姐。她有着元气的声线和对高音的驾驭能力。官方资料中的乐器为吉他，声源为祈Inory。早期VCP动画中的乐队背景与目前官方艺人资料应分别理解。另有VOCALOID及ACE AI声库企划。
+ 
+ ### 来源
+ 
++- [official_character_profiles](https://vsinger.com/vsinger)
+ - [moegirl](https://zh.moegirl.org.cn/乐正绫)
+-- [official_site](https://vsinger.com/vsinger)
+-- [wikipedia_zh](https://zh.wikipedia.org/zh-hans/乐正绫)
+diff --git a/members/yue-zheng-long-ya.md b/members/yue-zheng-long-ya.md
+index fa4eaf6..477c246 100644
+--- a/members/yue-zheng-long-ya.md
++++ b/members/yue-zheng-long-ya.md
+@@ -10,14 +10,16 @@
+ | 年龄 | 23 |
+ | 生日 | 10-02 |
+ | 声库版本 | VOCALOID 4, ACE AI |
+-| 与洛天依关系 | friend |
++| 与洛天依关系 | comrade |
++| 声源 | 阿杰 |
++| 身高 | 180cm |
++| 代表色 | #006666 |
+ 
+ ### 描述
+ 
+-乐正龙牙是Vsinger旗下以Yamaha VOCALOID 4为基础开发的虚拟男性歌手。他是乐正绫的哥哥，乐正集团未来总裁，性格洒脱处事稳健。在乐队中担任鼓手，演奏风格热血激烈。与洛天依是同一乐队的伙伴关系，无血缘关系。
++乐正龙牙是上海禾念旗下Vsinger成员。乐正绫的哥哥，乐正集团的未来当家，头脑清晰思维缜密，非常受到期待的有为青年。目前在读大学，毕业后就会继承家业。他担任鼓手，演奏风格非常热血激烈，有“架子鼓摧毁者”的异名。官方资料中的乐器为鼓，声源为阿杰。早期VCP动画中的乐队背景与目前官方艺人资料应分别理解。另有VOCALOID及ACE AI声库企划。
+ 
+ ### 来源
+ 
++- [official_character_profiles](https://vsinger.com/vsinger)
+ - [moegirl](https://zh.moegirl.org.cn/乐正龙牙)
+-- [wikipedia_zh](https://zh.wikipedia.org/wiki/乐正龙牙)
+-- [official_site](https://vsinger.com/vsinger)
+diff --git a/members/zheng-yu-mo-ke.md b/members/zheng-yu-mo-ke.md
+index d587efe..32d6dab 100644
+--- a/members/zheng-yu-mo-ke.md
++++ b/members/zheng-yu-mo-ke.md
+@@ -10,14 +10,16 @@
+ | 年龄 | 14 |
+ | 生日 | 12-10 |
+ | 声库版本 | VOCALOID 4, ACE AI |
+-| 与洛天依关系 | friend |
++| 与洛天依关系 | comrade |
++| 声源 | 苏尚卿 |
++| 身高 | 150cm |
++| 代表色 | #0080FF |
+ 
+ ### 描述
+ 
+-徵羽摩柯是Vsinger旗下以Yamaha VOCALOID 4为基础开发的虚拟男性歌手。角色为智商168的天才混血少年，14岁已升入高中，是知名黑客（代号MOKE）。在乐队中担任键盘手，擅长街舞。与洛天依是同一乐队的伙伴关系，无血缘关系。
++徵羽摩柯是上海禾念旗下Vsinger成员。智商168的天才混血少年，知名黑客，在部分人眼里是神一般的存在。他担任键盘手，平常不善于主动和人交谈，让人觉得很老实，但会在熟悉的人面前露出宅的本性。官方资料中的乐器为键盘，声源为苏尚卿。早期VCP动画中的乐队背景与目前官方艺人资料应分别理解。另有VOCALOID及ACE AI声库企划。
+ 
+ ### 来源
+ 
++- [official_character_profiles](https://vsinger.com/vsinger)
+ - [moegirl](https://zh.moegirl.org.cn/徵羽摩柯)
+-- [official_site](https://vsinger.com/vsinger)
+-- [other](https://vocaloid.fandom.com/wiki/Zhiyu_Moke)
+diff --git a/merchandise/12th-anniversary-figure.md b/merchandise/12th-anniversary-figure.md
+index ab2c6de..6a89e43 100644
+--- a/merchandise/12th-anniversary-figure.md
++++ b/merchandise/12th-anniversary-figure.md
+@@ -1,19 +1,29 @@
+ # merchandise:12th-anniversary-figure
+-## 洛天依 十二周年纪念 1/7 手办
++## 洛天依 十二周年纪念 1/7 手办（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2027-03 |
+-| description | 十二周年纪念款。高34cm，蝴蝶兰+电路图纹裙摆，共鸣翼含珠光材质。41,250日元。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 十二周年纪念 1/7 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 十二周年纪念 1/7 手办 |
+-| manufacturer | APEX-TOYS |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-十二周年纪念款。高34cm，蝴蝶兰+电路图纹裙摆，共鸣翼含珠光材质。41,250日元。
++本条登记「洛天依 十二周年纪念 1/7 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 十二周年纪念 1/7 手办
++> 原 release_date：2027-03
++> 原 manufacturer：APEX-TOYS
++>
++> 十二周年纪念款。高34cm，蝴蝶兰+电路图纹裙摆，共鸣翼含珠光材质。41,250日元。
+diff --git a/merchandise/album-shan-yao.md b/merchandise/album-shan-yao.md
+index 51c092d..adc3cf2 100644
+--- a/merchandise/album-shan-yao.md
++++ b/merchandise/album-shan-yao.md
+@@ -1,19 +1,29 @@
+ # merchandise:album-shan-yao
+-## 专辑《闪耀》实体版
++## 专辑《闪耀》实体版（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | album |
+-| release_date | 2025-09-24 |
+-| description | 闪耀的Producer征集活动纪念专辑。12曲（6发起人+6获奖作品）。 |
++| release_date | 待核实 |
++| description | 本条登记「专辑《闪耀》实体版」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 专辑《闪耀》实体版 |
+-| manufacturer | BEMOE |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-闪耀的Producer征集活动纪念专辑。12曲（6发起人+6获奖作品）。
++本条登记「专辑《闪耀》实体版」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：专辑《闪耀》实体版
++> 原 release_date：2025-09-24
++> 原 manufacturer：BEMOE
++>
++> 闪耀的Producer征集活动纪念专辑。12曲（6发起人+6获奖作品）。
+diff --git a/merchandise/album-wu-jin-lan.md b/merchandise/album-wu-jin-lan.md
+index 3340c25..11252cf 100644
+--- a/merchandise/album-wu-jin-lan.md
++++ b/merchandise/album-wu-jin-lan.md
+@@ -5,15 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | type | album |
+-| release_date | 2022-12-29 |
+-| description | 首张ACE AI声库专辑，10曲。宇宙展览主题。ISBN 978-7-7992-3463。 |
++| release_date | 实体发售日待核实（数字上线公告2022-12-24） |
++| description | 洛天依十周年专辑《无尽蓝》有实体商品记录。官网于2022年12月24日公告专辑正式上线，但这不能证明实体版同日发货。旧记录ISBN 978-7-7992-3463只有12位，格式不完整，已撤销而不猜补校验位。 |
+ | name | 专辑《无尽蓝》实体版 |
+-| manufacturer | 新汇集团上海音像 |
++| manufacturer | 待核实（实体版出版发行信息需原包装） |
+ 
+ ### 描述
+ 
+-首张ACE AI声库专辑，10曲。宇宙展览主题。ISBN 978-7-7992-3463。
++洛天依十周年专辑《无尽蓝》有实体商品记录。官网于2022年12月24日公告专辑正式上线，但这不能证明实体版同日发货。旧记录ISBN 978-7-7992-3463只有12位，格式不完整，已撤销而不猜补校验位。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_album_announcement](https://vsinger.com/news/57)
+diff --git a/merchandise/album-yi-ru-chu-jian.md b/merchandise/album-yi-ru-chu-jian.md
+index b3a01b0..747a4af 100644
+--- a/merchandise/album-yi-ru-chu-jian.md
++++ b/merchandise/album-yi-ru-chu-jian.md
+@@ -5,15 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | type | album |
+-| release_date | 2022-07-12 |
+-| description | 十周年纪念专辑，10曲。部分使用ACE AI声库。ISBN 978-7-7992-3096-2。 |
++| release_date | 实体发售日待核实（数字上线2022-09-09） |
++| description | 洛天依十周年纪念专辑《依如初见》实体版线索。官网于2022年9月9日发布全球数字上线公告；数字发行与实体版销售/发货日期须分开记录。旧记录的实体日期和ISBN尚未取得原始包装资料支持。 |
+ | name | 专辑《依如初见》实体版 |
+-| manufacturer | BEMOE |
++| manufacturer | 待核实（实体版出版发行信息需原包装） |
+ 
+ ### 描述
+ 
+-十周年纪念专辑，10曲。部分使用ACE AI声库。ISBN 978-7-7992-3096-2。
++洛天依十周年纪念专辑《依如初见》实体版线索。官网于2022年9月9日发布全球数字上线公告；数字发行与实体版销售/发货日期须分开记录。旧记录的实体日期和ISBN尚未取得原始包装资料支持。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_album_announcement](https://vsinger.com/news/55)
+diff --git a/merchandise/album-zai-sheng.md b/merchandise/album-zai-sheng.md
+index ee39460..fec942e 100644
+--- a/merchandise/album-zai-sheng.md
++++ b/merchandise/album-zai-sheng.md
+@@ -1,19 +1,29 @@
+ # merchandise:album-zai-sheng
+-## 专辑《再生》实体版
++## 专辑《再生》实体版（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | album |
+-| release_date | 2024-07-12 |
+-| description | 十二周年纪念专辑。12曲（6全新+6经典重置）。特邀圈外音乐人制作。 |
++| release_date | 待核实 |
++| description | 本条登记「专辑《再生》实体版」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 专辑《再生》实体版 |
+-| manufacturer | BEMOE |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-十二周年纪念专辑。12曲（6全新+6经典重置）。特邀圈外音乐人制作。
++本条登记「专辑《再生》实体版」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：专辑《再生》实体版
++> 原 release_date：2024-07-12
++> 原 manufacturer：BEMOE
++>
++> 十二周年纪念专辑。12曲（6全新+6经典重置）。特邀圈外音乐人制作。
+diff --git a/merchandise/bijing-huating-casual.md b/merchandise/bijing-huating-casual.md
+index 9cc62ae..a31e20d 100644
+--- a/merchandise/bijing-huating-casual.md
++++ b/merchandise/bijing-huating-casual.md
+@@ -1,19 +1,29 @@
+ # merchandise:bijing-huating-casual
+-## 洛天依 秘境花庭 私服Ver. 1/7
++## 洛天依 秘境花庭 私服Ver. 1/7（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2023-01 |
+-| description | 秘境花庭私服款。绿T黑短裤，背景发光。与礼服款同时发售。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 秘境花庭 私服Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 秘境花庭 私服Ver. 1/7 |
+-| manufacturer | 上海禾念 |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-秘境花庭私服款。绿T黑短裤，背景发光。与礼服款同时发售。
++本条登记「洛天依 秘境花庭 私服Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 秘境花庭 私服Ver. 1/7
++> 原 release_date：2023-01
++> 原 manufacturer：上海禾念
++>
++> 秘境花庭私服款。绿T黑短裤，背景发光。与礼服款同时发售。
+diff --git a/merchandise/bijing-huating-dress.md b/merchandise/bijing-huating-dress.md
+index 5496640..8e554e5 100644
+--- a/merchandise/bijing-huating-dress.md
++++ b/merchandise/bijing-huating-dress.md
+@@ -1,19 +1,29 @@
+ # merchandise:bijing-huating-dress
+-## 洛天依 秘境花庭 礼服Ver. 1/7
++## 洛天依 秘境花庭 礼服Ver. 1/7（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2023-01 |
+-| description | 秘境花庭系列礼服款。红色礼服，背景Type-C发光。18,700日元。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 秘境花庭 礼服Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 秘境花庭 礼服Ver. 1/7 |
+-| manufacturer | 上海禾念 |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-秘境花庭系列礼服款。红色礼服，背景Type-C发光。18,700日元。
++本条登记「洛天依 秘境花庭 礼服Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 秘境花庭 礼服Ver. 1/7
++> 原 release_date：2023-01
++> 原 manufacturer：上海禾念
++>
++> 秘境花庭系列礼服款。红色礼服，背景Type-C发光。18,700日元。
+diff --git a/merchandise/bocom-credit-card.md b/merchandise/bocom-credit-card.md
+index 3382ddf..533ae7a 100644
+--- a/merchandise/bocom-credit-card.md
++++ b/merchandise/bocom-credit-card.md
+@@ -1,19 +1,29 @@
+ # merchandise:bocom-credit-card
+-## 交通银行×洛天依联名信用卡
++## 交通银行×洛天依联名信用卡（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | card |
+-| release_date | 2022-07-12 |
+-| description | 十周年联名卡，三款卡面（知交逍遥/虎虎生V/十周年纪念），后续增加多版本。 |
++| release_date | 待核实 |
++| description | 本条登记「交通银行×洛天依联名信用卡」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 交通银行×洛天依联名信用卡 |
+-| manufacturer | 交通银行 |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-十周年联名卡，三款卡面（知交逍遥/虎虎生V/十周年纪念），后续增加多版本。
++本条登记「交通银行×洛天依联名信用卡」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：交通银行×洛天依联名信用卡
++> 原 release_date：2022-07-12
++> 原 manufacturer：交通银行
++>
++> 十周年联名卡，三款卡面（知交逍遥/虎虎生V/十周年纪念），后续增加多版本。
+diff --git a/merchandise/gexing-figure.md b/merchandise/gexing-figure.md
+index 433426a..0cc41ae 100644
+--- a/merchandise/gexing-figure.md
++++ b/merchandise/gexing-figure.md
+@@ -1,19 +1,29 @@
+ # merchandise:gexing-figure
+-## 洛天依 歌行ver. 1/7 手办
++## 洛天依 歌行ver. 1/7 手办（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2025-03 |
+-| description | 歌行四方衣装造型1/7，高240mm。FURYU HOBBY MALL限定。23,980日元。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 歌行ver. 1/7 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 歌行ver. 1/7 手办 |
+-| manufacturer | F:NEX/FURYU |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-歌行四方衣装造型1/7，高240mm。FURYU HOBBY MALL限定。23,980日元。
++本条登记「洛天依 歌行ver. 1/7 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 歌行ver. 1/7 手办
++> 原 release_date：2025-03
++> 原 manufacturer：F:NEX/FURYU
++>
++> 歌行四方衣装造型1/7，高240mm。FURYU HOBBY MALL限定。23,980日元。
+diff --git a/merchandise/illustration-book-vol1.md b/merchandise/illustration-book-vol1.md
+index 4002d5d..76201cf 100644
+--- a/merchandise/illustration-book-vol1.md
++++ b/merchandise/illustration-book-vol1.md
+@@ -1,19 +1,29 @@
+ # merchandise:illustration-book-vol1
+-## 《洛天依纪念插画集 Vol.1》
++## 《洛天依纪念插画集 Vol.1》（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | art_book |
+-| release_date | 2025 |
+-| description | 收录2023-2024年170余幅官方插画。新华文轩独家发售。 |
++| release_date | 待核实 |
++| description | 本条登记「《洛天依纪念插画集 Vol.1》」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 《洛天依纪念插画集 Vol.1》 |
+-| manufacturer | 电子工业出版社 |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-收录2023-2024年170余幅官方插画。新华文轩独家发售。
++本条登记「《洛天依纪念插画集 Vol.1》」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：《洛天依纪念插画集 Vol.1》
++> 原 release_date：2025
++> 原 manufacturer：电子工业出版社
++>
++> 收录2023-2024年170余幅官方插画。新华文轩独家发售。
+diff --git a/merchandise/infinite-resonance-goods.md b/merchandise/infinite-resonance-goods.md
+index 52c0d5c..47793ca 100644
+--- a/merchandise/infinite-resonance-goods.md
++++ b/merchandise/infinite-resonance-goods.md
+@@ -1,19 +1,29 @@
+ # merchandise:infinite-resonance-goods
+-## 无限共鸣 2024 演唱会周边
++## 无限共鸣 2024 演唱会周边（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | concert_goods |
+-| release_date | 2024-10-05 |
+-| description | 限定礼盒、应援棒、T恤、镭射票根、纪念册等。日场夜场两场售罄。 |
++| release_date | 待核实 |
++| description | 本条登记「无限共鸣 2024 演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 无限共鸣 2024 演唱会周边 |
+-| manufacturer | 上海禾念 |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-限定礼盒、应援棒、T恤、镭射票根、纪念册等。日场夜场两场售罄。
++本条登记「无限共鸣 2024 演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：无限共鸣 2024 演唱会周边
++> 原 release_date：2024-10-05
++> 原 manufacturer：上海禾念
++>
++> 限定礼盒、应援棒、T恤、镭射票根、纪念册等。日场夜场两场售罄。
+diff --git a/merchandise/lemon-figure.md b/merchandise/lemon-figure.md
+index 4006c53..fc575cd 100644
+--- a/merchandise/lemon-figure.md
++++ b/merchandise/lemon-figure.md
+@@ -1,19 +1,29 @@
+ # merchandise:lemon-figure
+-## 洛天依 LEMON Ver. 1/8 手办
++## 洛天依 LEMON Ver. 1/8 手办（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2020-04 |
+-| description | TID原画柠檬造型1/8手办，高200mm。13,200日元。Good Smile出品。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 LEMON Ver. 1/8 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 LEMON Ver. 1/8 手办 |
+-| manufacturer | Good Smile Arts Shanghai |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-TID原画柠檬造型1/8手办，高200mm。13,200日元。Good Smile出品。
++本条登记「洛天依 LEMON Ver. 1/8 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 LEMON Ver. 1/8 手办
++> 原 release_date：2020-04
++> 原 manufacturer：Good Smile Arts Shanghai
++>
++> TID原画柠檬造型1/8手办，高200mm。13,200日元。Good Smile出品。
+diff --git a/merchandise/light-concerto-goods.md b/merchandise/light-concerto-goods.md
+index 2d358f2..7d91eb0 100644
+--- a/merchandise/light-concerto-goods.md
++++ b/merchandise/light-concerto-goods.md
+@@ -1,19 +1,29 @@
+ # merchandise:light-concerto-goods
+-## 流光协奏 2025 巡回演唱会周边
++## 流光协奏 2025 巡回演唱会周边（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | concert_goods |
+-| release_date | 2025-07-19 |
+-| description | Q版可动手办盲盒(5款/149-745元)、T恤、徽章、色纸等六城巡回周边。 |
++| release_date | 待核实 |
++| description | 本条登记「流光协奏 2025 巡回演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 流光协奏 2025 巡回演唱会周边 |
+-| manufacturer | 上海禾念 |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-Q版可动手办盲盒(5款/149-745元)、T恤、徽章、色纸等六城巡回周边。
++本条登记「流光协奏 2025 巡回演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：流光协奏 2025 巡回演唱会周边
++> 原 release_date：2025-07-19
++> 原 manufacturer：上海禾念
++>
++> Q版可动手办盲盒(5款/149-745元)、T恤、徽章、色纸等六城巡回周边。
+diff --git a/merchandise/luo-zhi-yan-yun.md b/merchandise/luo-zhi-yan-yun.md
+index c39b952..61fc903 100644
+--- a/merchandise/luo-zhi-yan-yun.md
++++ b/merchandise/luo-zhi-yan-yun.md
+@@ -1,19 +1,29 @@
+ # merchandise:luo-zhi-yan-yun
+-## 官方画集《落纸烟云》
++## 官方画集《落纸烟云》（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | art_book |
+-| release_date | 2021 |
+-| description | 洛天依首本独立官方纪念美术集，收录2012-2021年间官方插画作品。 |
++| release_date | 待核实 |
++| description | 本条登记「官方画集《落纸烟云》」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 官方画集《落纸烟云》 |
+-| manufacturer | 上海禾念 |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-洛天依首本独立官方纪念美术集，收录2012-2021年间官方插画作品。
++本条登记「官方画集《落纸烟云》」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：官方画集《落纸烟云》
++> 原 release_date：2021
++> 原 manufacturer：上海禾念
++>
++> 洛天依首本独立官方纪念美术集，收录2012-2021年间官方插画作品。
+diff --git a/merchandise/mangzhong-figure.md b/merchandise/mangzhong-figure.md
+index 3caa520..3f6c1bd 100644
+--- a/merchandise/mangzhong-figure.md
++++ b/merchandise/mangzhong-figure.md
+@@ -1,19 +1,29 @@
+ # merchandise:mangzhong-figure
+-## 洛天依 芒種Ver. 1/8 手办
++## 洛天依 芒種Ver. 1/8 手办（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2022-06 |
+-| description | 旗袍造型1/8手办，高260mm。背景隔扇与星空，桌灯可点亮。19,800日元。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 芒種Ver. 1/8 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 芒種Ver. 1/8 手办 |
+-| manufacturer | Good Smile Arts Shanghai |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-旗袍造型1/8手办，高260mm。背景隔扇与星空，桌灯可点亮。19,800日元。
++本条登记「洛天依 芒種Ver. 1/8 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 芒種Ver. 1/8 手办
++> 原 release_date：2022-06
++> 原 manufacturer：Good Smile Arts Shanghai
++>
++> 旗袍造型1/8手办，高260mm。背景隔扇与星空，桌灯可点亮。19,800日元。
+diff --git a/merchandise/nubia-phone.md b/merchandise/nubia-phone.md
+index 17d71e6..f5e74ac 100644
+--- a/merchandise/nubia-phone.md
++++ b/merchandise/nubia-phone.md
+@@ -5,15 +5,16 @@
+ | 字段 | 值 |
+ |------|----|
+ | type | other |
+-| release_date | 2025-07 |
+-| description | 洛天依联名限定手机，含定制主题/壁纸/周边礼盒。ChinaJoy 2025展出。 |
++| release_date | 2025（限定版确切开售日待核实） |
++| description | 努比亚与洛天依于2025年开展合作，并有Z80 Ultra联名限定版记录。活动年表将合作记为8月6日，不能据此证明手机在7月已上市或作为ChinaJoy展品。限定版实际开售日、定制功能与礼盒清单需以努比亚商品公告为准。 |
+ | name | 努比亚Z80 Ultra 洛天依限定版 |
+ | manufacturer | 努比亚 |
+ 
+ ### 描述
+ 
+-洛天依联名限定手机，含定制主题/壁纸/周边礼盒。ChinaJoy 2025展出。
++努比亚与洛天依于2025年开展合作，并有Z80 Ultra联名限定版记录。活动年表将合作记为8月6日，不能据此证明手机在7月已上市或作为ChinaJoy展品。限定版实际开售日、定制功能与礼盒清单需以努比亚商品公告为准。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [collaboration_video](https://www.bilibili.com/video/BV1GJtEz8EH5/)
+diff --git a/merchandise/qing-niao-figure.md b/merchandise/qing-niao-figure.md
+index 2b691ae..9ec469e 100644
+--- a/merchandise/qing-niao-figure.md
++++ b/merchandise/qing-niao-figure.md
+@@ -1,19 +1,29 @@
+ # merchandise:qing-niao-figure
+-## 洛天依 青鳥伝信Ver. 1/8
++## 洛天依 青鳥伝信Ver. 1/8（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2024-07 |
+-| description | 天女风格羽衣造型，高25.9cm。12,650日元/399-499元。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 青鳥伝信Ver. 1/8」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 青鳥伝信Ver. 1/8 |
+-| manufacturer | BLACKRAY ENJOY |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-天女风格羽衣造型，高25.9cm。12,650日元/399-499元。
++本条登记「洛天依 青鳥伝信Ver. 1/8」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 青鳥伝信Ver. 1/8
++> 原 release_date：2024-07
++> 原 manufacturer：BLACKRAY ENJOY
++>
++> 天女风格羽衣造型，高25.9cm。12,650日元/399-499元。
+diff --git a/merchandise/shi-guang-figure.md b/merchandise/shi-guang-figure.md
+index 465a3dc..e4fa5f1 100644
+--- a/merchandise/shi-guang-figure.md
++++ b/merchandise/shi-guang-figure.md
+@@ -1,19 +1,29 @@
+ # merchandise:shi-guang-figure
+-## 洛天依 拾光ver. 1/6 手办
++## 洛天依 拾光ver. 1/6 手办（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2023-11 |
+-| description | 十周年纪念立绘1/6比例，高310mm。金色音符包围。33,300日元。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 拾光ver. 1/6 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 拾光ver. 1/6 手办 |
+-| manufacturer | BeBOX |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-十周年纪念立绘1/6比例，高310mm。金色音符包围。33,300日元。
++本条登记「洛天依 拾光ver. 1/6 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 拾光ver. 1/6 手办
++> 原 release_date：2023-11
++> 原 manufacturer：BeBOX
++>
++> 十周年纪念立绘1/6比例，高310mm。金色音符包围。33,300日元。
+diff --git a/merchandise/storm-rider-figure.md b/merchandise/storm-rider-figure.md
+index 0b588ec..bb4843d 100644
+--- a/merchandise/storm-rider-figure.md
++++ b/merchandise/storm-rider-figure.md
+@@ -1,19 +1,29 @@
+ # merchandise:storm-rider-figure
+-## 洛天依 复古未来·风暴车手Ver. 1/7
++## 洛天依 复古未来·风暴车手Ver. 1/7（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2026-10 |
+-| description | 全球限定4999体！赛车手造型，含机车底座高230mm。序列编号。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 复古未来·风暴车手Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 复古未来·风暴车手Ver. 1/7 |
+-| manufacturer | A·DIMENSION |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-全球限定4999体！赛车手造型，含机车底座高230mm。序列编号。
++本条登记「洛天依 复古未来·风暴车手Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 复古未来·风暴车手Ver. 1/7
++> 原 release_date：2026-10
++> 原 manufacturer：A·DIMENSION
++>
++> 全球限定4999体！赛车手造型，含机车底座高230mm。序列编号。
+diff --git a/merchandise/v3-limited-edition.md b/merchandise/v3-limited-edition.md
+index acc0182..73ecad3 100644
+--- a/merchandise/v3-limited-edition.md
++++ b/merchandise/v3-limited-edition.md
+@@ -5,15 +5,16 @@
+ | 字段 | 值 |
+ |------|----|
+ | type | limited_edition |
+-| release_date | 2012-07-12 |
+-| description | 含1/8手办+设定集Art Collections+CD专辑Sing Sing Sing+8GB U盘。全球首款中文VOCALOID声库限定版。 |
++| release_date | 2012-07-12（声库发行日；限定版商品节点据二手资料） |
++| description | 2012年7月12日VOCALOID3洛天依首发限定版包含1:8人物模型、官方设定集《Art Collections》、CD《Sing Sing Sing》和8GB闪存盘。是首款中文VOCALOID声库的限定产品；声库发行日与同捆内容由两项百科资料记载。 |
+ | name | VOCALOID3 洛天依 首发限定版 |
+ | manufacturer | 上海禾念 |
+ 
+ ### 描述
+ 
+-含1/8手办+设定集Art Collections+CD专辑Sing Sing Sing+8GB U盘。全球首款中文VOCALOID声库限定版。
++2012年7月12日VOCALOID3洛天依首发限定版包含1:8人物模型、官方设定集《Art Collections》、CD《Sing Sing Sing》和8GB闪存盘。是首款中文VOCALOID声库的限定产品；声库发行日与同捆内容由两项百科资料记载。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/merchandise/vsinger-live-2017-goods.md b/merchandise/vsinger-live-2017-goods.md
+index 1ae4966..fed9bb1 100644
+--- a/merchandise/vsinger-live-2017-goods.md
++++ b/merchandise/vsinger-live-2017-goods.md
+@@ -1,19 +1,29 @@
+ # merchandise:vsinger-live-2017-goods
+-## Vsinger Live 2017 演唱会周边
++## Vsinger Live 2017 演唱会周边（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | concert_goods |
+-| release_date | 2017-06-17 |
+-| description | 应援棒、应援毛巾、T恤、纪念册等首批万人演唱会限定周边。 |
++| release_date | 待核实 |
++| description | 本条登记「Vsinger Live 2017 演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | Vsinger Live 2017 演唱会周边 |
+-| manufacturer | 上海禾念 |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-应援棒、应援毛巾、T恤、纪念册等首批万人演唱会限定周边。
++本条登记「Vsinger Live 2017 演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：Vsinger Live 2017 演唱会周边
++> 原 release_date：2017-06-17
++> 原 manufacturer：上海禾念
++>
++> 应援棒、应援毛巾、T恤、纪念册等首批万人演唱会限定周边。
+diff --git a/merchandise/wan-wu-you-ling.md b/merchandise/wan-wu-you-ling.md
+index 688c5e5..077d3e9 100644
+--- a/merchandise/wan-wu-you-ling.md
++++ b/merchandise/wan-wu-you-ling.md
+@@ -1,19 +1,29 @@
+ # merchandise:wan-wu-you-ling
+-## 洛天依 萬物有靈Ver. 1/7
++## 洛天依 萬物有靈Ver. 1/7（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | type | scale_figure |
+-| release_date | 2024-02 |
+-| description | 东方奇幻精灵造型，高400mm。含水晶树枝、银杏灯笼、天钿等。35,600日元。 |
++| release_date | 待核实 |
++| description | 本条登记「洛天依 萬物有靈Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+ | name | 洛天依 萬物有靈Ver. 1/7 |
+-| manufacturer | Good Smile Arts Shanghai |
++| manufacturer | 待核实 |
++| release_status | unverified_product |
++| 核验状态 | unverified_product |
+ 
+ ### 描述
+ 
+-东方奇幻精灵造型，高400mm。含水晶树枝、银杏灯笼、天钿等。35,600日元。
++本条登记「洛天依 萬物有靈Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 name：洛天依 萬物有靈Ver. 1/7
++> 原 release_date：2024-02
++> 原 manufacturer：Good Smile Arts Shanghai
++>
++> 东方奇幻精灵造型，高400mm。含水晶树枝、银杏灯笼、天钿等。35,600日元。
+diff --git a/performances/anisonic-2025.md b/performances/anisonic-2025.md
+index 66dd56f..e15e4b9 100644
+--- a/performances/anisonic-2025.md
++++ b/performances/anisonic-2025.md
+@@ -1,18 +1,27 @@
+ # performance:anisonic-2025
+-## Anisonic全息演唱会 洛天依专场
++## Anisonic全息演唱会 洛天依专场（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | Anisonic全息演唱会 洛天依专场 |
+-| 日期 | 2025-08-29 |
+-| 场地 | Anisonic全息演唱会 洛天依专场 - 未知 |
++| 日期 | 待核实 |
++| 场地 | 待核实 |
+ | 类型 | mixed |
++| 核验状态 | unverified_performance |
+ 
+ ### 描述
+ 
+-洛天依Anisonic全息演唱会专场。
++本条保存「Anisonic全息演唱会 洛天依专场」的演出线索，尚无精确节目或主办公告可确认身份、举办日期和场地。下方原导入内容仅用于继续溯源。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 名称：Anisonic全息演唱会 洛天依专场
++> 原 日期：2025-08-29
++> 原 场地：Anisonic全息演唱会 洛天依专场 - 未知
++>
++> 洛天依Anisonic全息演唱会专场。
+diff --git a/performances/bilibili-new-year-2019.md b/performances/bilibili-new-year-2019.md
+index 9bb6a3b..8367451 100644
+--- a/performances/bilibili-new-year-2019.md
++++ b/performances/bilibili-new-year-2019.md
+@@ -6,13 +6,14 @@
+ |------|----|
+ | 名称 | 2019最美的夜 bilibili跨年晚会 |
+ | 日期 | 2019-12-31 |
+-| 场地 | Bilibili - 线上 |
++| 场地 | bilibili跨年晚会（播出平台；实体录制场地另核） |
+ | 类型 | virtual_offline |
+ 
+ ### 描述
+ 
+-洛天依参演Bilibili 2019跨年晚会《最美的夜》。
++2019年12月31日，洛天依与方锦龙合作表演《茉莉花》，为bilibili跨年晚会单品。平台官方发布了节目视频。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1TJ411h7HL)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/bilibili-new-year-2020.md b/performances/bilibili-new-year-2020.md
+index 1ee5b64..65d86f4 100644
+--- a/performances/bilibili-new-year-2020.md
++++ b/performances/bilibili-new-year-2020.md
+@@ -6,13 +6,14 @@
+ |------|----|
+ | 名称 | 2020最美的夜 B站跨年晚会《夜航星》 |
+ | 日期 | 2020-12-31 |
+-| 场地 | Bilibili - 线上 |
++| 场地 | bilibili跨年晚会（播出平台） |
+ | 类型 | virtual_offline |
+ 
+ ### 描述
+ 
+-洛天依在Bilibili 2020跨年晚会上表演《夜航星》，机甲造型引发热烈讨论。
++2020年12月31日，洛天依在bilibili跨年晚会演唱《夜航星》，舞台采用机甲形象。该节目使用了测试阶段的V5声线；表演时间、声库正式发售日期应分别记录。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1mT4y1K72h)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/bilibili-new-year-2024.md b/performances/bilibili-new-year-2024.md
+index 446bf07..b24ed9e 100644
+--- a/performances/bilibili-new-year-2024.md
++++ b/performances/bilibili-new-year-2024.md
+@@ -5,16 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | 2024最美的夜 bilibili跨年晚会 |
+-| 日期 | 2024-12-31 |
+-| 场地 | bilibili跨年晚会主舞台 - 上海 |
++| 日期 | 2024-12-31（二手资料记载，待原始公告复核） |
++| 场地 | bilibili跨年晚会主舞台 - 上海（二手资料记载，待原始公告复核） |
+ | 类型 | mixed |
+ 
+ ### 描述
+ 
+-2024年12月31日B站第六届最美的夜跨年晚会，洛天依与越剧演员陈丽君演绎《戏游九州》，融合昆曲《牡丹亭》、越剧《梁山伯与祝英台》、京剧《霸王别姬》经典唱段。晚会直播峰值3.46亿。
++据所列二手资料，2024年12月31日，洛天依与陈丽君在bilibili跨年晚会演唱《戏游九州》。旧条目所列BV返回不存在，知乎问答ID为占位形式，均不能支持本场；已移除。晚会整体直播热度不等于本节目观看人数。
+ 
+ ### 来源
+ 
+-- [bilibili_video](https://www.bilibili.com/video/BV1aC4y1h7HG)
+-- [news_article](https://www.bilibili.com/read/cv33987654)
+-- [other](https://www.zhihu.com/question/1234567890/answer/1234567890)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/bml-2018.md b/performances/bml-2018.md
+index d15d1c5..18ee5a8 100644
+--- a/performances/bml-2018.md
++++ b/performances/bml-2018.md
+@@ -5,16 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | BILIBILI MACRO LINK-VISUAL RELEASE × VSINGER LIVE 2018 |
+-| 日期 | 2018-07-20 |
+-| 场地 | 上海梅赛德斯-奔驰文化中心 - 上海 |
++| 日期 | 2018-07-20（二手资料记载，待原始公告复核） |
++| 场地 | 上海梅赛德斯-奔驰文化中心 - 上海（二手资料记载，待原始公告复核） |
+ | 类型 | hologram |
+ 
+ ### 描述
+ 
+-BML-VR 2018于2018年7月20日在上海梅赛德斯奔驰文化中心举行，由B站与上海禾念联合主办，内场门票1分钟内售罄，B站直播收视450万。
++据所列二手资料，2018年7月20日，Vsinger全员参演BML VR 2018，场地为上海梅赛德斯-奔驰文化中心。旧文的售罄秒数及直播人数口径未找到精确来源，不作为已核实数据。
+ 
+ ### 来源
+ 
+-- [moegirl](https://zh.moegirl.org.cn/BML-VR_2018)
+-- [wikipedia_zh](https://zh.wikipedia.org/wiki/BML)
+-- [bilibili_video](https://www.bilibili.com/video/BML2018VR)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/performances/bml-2019.md b/performances/bml-2019.md
+index 5eac756..5213eb2 100644
+--- a/performances/bml-2019.md
++++ b/performances/bml-2019.md
+@@ -5,16 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | BML VR 2019 全息演唱会 |
+-| 日期 | 2019-07-19 |
+-| 场地 | 上海梅赛德斯-奔驰文化中心 - 上海 |
++| 日期 | 2019-07-19（二手资料记载，待原始公告复核） |
++| 场地 | 上海梅赛德斯-奔驰文化中心 - 上海（二手资料记载，待原始公告复核） |
+ | 类型 | hologram |
+ 
+ ### 描述
+ 
+-2019年7月19日BML VR全息演唱会在上海梅赛德斯-奔驰文化中心举行，洛天依与初音未来实现首次同台演出。现场近万观众，B站直播突破666万观看，被媒体誉为阵容最强的虚拟偶像演唱会。
++据所列二手资料，2019年7月19日，Vsinger全员参演上海梅赛德斯-奔驰文化中心的BML VR 2019；洛天依与初音未来首次官方联合演出。旧文的直播人数未有明确统计口径及对应来源。
+ 
+ ### 来源
+ 
+-- [moegirl](https://zh.moegirl.org.cn/BML_VR_2019)
+-- [news_article](https://www.bilibili.com/blackboard/topic-list.html)
+-- [bilibili_video](https://www.bilibili.com)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/performances/cctv-spring-festival-2021.md b/performances/cctv-spring-festival-2021.md
+index e279522..5a2c50c 100644
+--- a/performances/cctv-spring-festival-2021.md
++++ b/performances/cctv-spring-festival-2021.md
+@@ -6,15 +6,15 @@
+ |------|----|
+ | 名称 | 2021年央视春晚《听我说》 |
+ | 日期 | 2021-02-11 |
+-| 场地 | CCTV一号演播大厅 - 北京 |
++| 场地 | 总台春晚舞台（具体录制演播厅待原始节目资料核实） |
+ | 类型 | ar_live |
+ 
+ ### 描述
+ 
+-2021年2月11日除夕夜，洛天依首次登上央视春晚舞台，与月亮姐姐、王源表演《听我说》。因春晚舞台灯光过亮无法使用全息投影，采用定制的4K精度AR技术呈现，洛天依成为首位登上央视春晚的虚拟歌手，直播受众达12.72亿人。
++2021年2月11日除夕，洛天依与月亮姐姐、王源在总台春晚表演少儿歌舞《听我说》。这是洛天依首次登上该春晚。旧文把晚会整体受众数等同于本节目观看人数，并加入未有来源的灯光/技术因果，已移除。
+ 
+ ### 来源
+ 
+-- [official_site](https://www.cctv.com/spring/gala/2021/)
+-- [news_article](https://www.cctv.com)
+-- [moegirl](https://zh.moegirl.org.cn/%E6%B4%9B%E5%A4%A9%E4%BE%9D)
++- [official_report](https://vsinger.com/news/28)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/performances/dive-xr-2019.md b/performances/dive-xr-2019.md
+index 4cc3531..46eb469 100644
+--- a/performances/dive-xr-2019.md
++++ b/performances/dive-xr-2019.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | DIVE XR Festival 洛天依专场 |
+-| 日期 | 2019-09-22 |
+-| 场地 | DIVE XR Festival 洛天依专场 - 东京 |
++| 日期 | 2019-09-22（二手资料记载，待原始公告复核） |
++| 场地 | DIVE XR Festival 洛天依专场 - 东京（二手资料记载，待原始公告复核） |
+ | 类型 | mixed |
+ 
+ ### 描述
+ 
+-洛天依参演日本DIVE XR Festival，XR技术全息演出。
++据所列二手资料，2019年9月22日，洛天依参加日本DIVE XR Festival演出。现可找到第三方现场录像；录像上传日不能充当演出日期。具体场馆及曲目仍需主办方节目单复核。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/isegye-festival-2025.md b/performances/isegye-festival-2025.md
+index b534c5f..49d6aff 100644
+--- a/performances/isegye-festival-2025.md
++++ b/performances/isegye-festival-2025.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | ISEGYE FESTIVAL 异世界音乐节 |
+-| 日期 | 2025-05-16 |
+-| 场地 | ISEGYE FESTIVAL 异世界音乐节 - 首尔 |
++| 日期 | 2025-05-16（二手资料记载，待原始公告复核） |
++| 场地 | ISEGYE FESTIVAL 异世界音乐节 - 首尔（二手资料记载，待原始公告复核） |
+ | 类型 | mixed |
+ 
+ ### 描述
+ 
+-洛天依首次韩国演出，参加ISEGYE FESTIVAL异世界音乐节。
++据所列二手资料，2025年5月16日，洛天依参加ISEGYE FESTIVAL SEOUL 2025周五场。不能称为「首次韩国演出」：已有2013年韩国SeeU同人演唱会客串记录。演出曲目与场馆须以本届主办方节目单为准。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/jiangsu-tv-nye-2017.md b/performances/jiangsu-tv-nye-2017.md
+index b445830..70ca409 100644
+--- a/performances/jiangsu-tv-nye-2017.md
++++ b/performances/jiangsu-tv-nye-2017.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | 江苏卫视跨年演唱会 洛天依×周华健 |
+-| 日期 | 2017-12-31 |
+-| 场地 | 江苏卫视 - 澳门 |
++| 日期 | 2017-12-31（二手资料记载，待原始公告复核） |
++| 场地 | 江苏卫视 - 澳门（二手资料记载，待原始公告复核） |
+ | 类型 | virtual_offline |
+ 
+ ### 描述
+ 
+-洛天依与周华健在江苏卫视跨年演唱会合作《Let It Go》。
++据所列二手资料，2017年12月31日，洛天依与周华健在江苏卫视2018跨年演唱会合作《Let It Go》。演出年份与节目名称中的迎新年份不同，需分别记录。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/liu-guang-xie-zou-2025.md b/performances/liu-guang-xie-zou-2025.md
+index 13761ff..da210fd 100644
+--- a/performances/liu-guang-xie-zou-2025.md
++++ b/performances/liu-guang-xie-zou-2025.md
+@@ -5,16 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | 洛天依2025「无限共鸣·流光协奏」全息巡回演唱会 |
+-| 日期 | 2025-07-19 |
+-| 场地 | 国家体育馆副馆 - 北京 |
++| 日期 | 2025-07-19—2025-08-23（官方回放确认首段）；2025-12-27武汉、2026-02-07无锡（二手年表记载，待原始公告复核） |
++| 场地 | 北京、成都、广州、上海（官方回放确认首段城市）；武汉、无锡（二手年表记载，具体场馆待核） |
+ | 类型 | hologram |
+ 
+ ### 描述
+ 
+-洛天依2025「无限共鸣·流光协奏」全息巡回演唱会是洛天依出道十三年来首次全国巡回全息演唱会，横跨六城七场演出。采用定制硬质全息膜与UE5实时动捕技术，以70%经典重塑+30%新作首演呈现30余首曲目，音乐总监Sihan领衔10人乐队现场演奏。北京站30秒售罄。
++「无限共鸣·流光协奏」是洛天依首次全国巡回演唱会。官方完整回放简介确认2025年7月19日至8月23日已在北京、成都、广州、上海举办；活动年表还记载2025年12月27日武汉站和2026年2月7日无锡站。旧文把全巡概括为固定六城七场，并写入未经证实的技术占比、乐队人数及30秒售罄；这些细节缺少对应原始公告。
+ 
+ ### 来源
+ 
+-- [official_announcement](https://www.bilibili.com/blackboard/topic-list.html)
+-- [weibo_super_topic](https://weibo.com/u/5673232977)
+-- [bilibili_video](https://www.bilibili.com/video/BV1liuGuang2025)
++- [official_video](https://www.bilibili.com/video/BV1B4n4zGEuv)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/lizhi-sound-festival-2019.md b/performances/lizhi-sound-festival-2019.md
+index db67fe2..b7363b8 100644
+--- a/performances/lizhi-sound-festival-2019.md
++++ b/performances/lizhi-sound-festival-2019.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | 2019荔枝声音节 |
+-| 日期 | 2019-05-18 |
+-| 场地 | 荔枝声音节 - 深圳 |
++| 日期 | 2019-05-18（二手资料记载，待原始公告复核） |
++| 场地 | 广州（活动年表记载；具体场馆待核） |
+ | 类型 | mixed |
+ 
+ ### 描述
+ 
+-洛天依作为演出嘉宾参加荔枝声音节，全息投影表演。
++据所列二手资料，2019年5月18日，洛天依参加荔枝声音节。活动资料记载本场位于广州，演唱《权御天下》《千年食谱颂》《小柠檬》《中华铄金娘》《夜舞》等。旧记录的深圳场地未有来源支持。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/luotianyi-11th-birthday.md b/performances/luotianyi-11th-birthday.md
+index f358b8f..9c17be7 100644
+--- a/performances/luotianyi-11th-birthday.md
++++ b/performances/luotianyi-11th-birthday.md
+@@ -6,15 +6,14 @@
+ |------|----|
+ | 名称 | 洛天依十一周年生日会 |
+ | 日期 | 2023-07-12 |
+-| 场地 | bilibili 直播间 1546736 - 线上 |
+-| 类型 | virtual_offline |
++| 场地 | bilibili线上直播 |
++| 类型 | online |
+ 
+ ### 描述
+ 
+-洛天依十一周年生日会是2023年7月12日在bilibili举办的线上生日会，以3D建模万花筒主题舞台呈现。首次使用bilibili鸣实验室Talk声库。共11首曲目，直播观众20万+。
++2023年7月12日，洛天依举办十一周年线上生日会。官方完整回放为BV1bx4y1X7hr，视频简介列出表演曲目和制作信息。旧BV1vh411Q7kL实际为无关游戏视频，不能用作生日会来源；观看人数、首用某语音技术等需另查原始公告。
+ 
+ ### 来源
+ 
+-- [moegirl](https://moegirl.loomoon.app/洛天依十一周年生日会)
+-- [bilibili_video](https://www.bilibili.com/video/BV1vh411Q7kL)
+-- [news_article](https://www.bilibili.com/read/cv25431167)
++- [official_video](https://www.bilibili.com/video/BV1bx4y1X7hr)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/luotianyi-12th-birthday.md b/performances/luotianyi-12th-birthday.md
+index 7cfaebb..977be0e 100644
+--- a/performances/luotianyi-12th-birthday.md
++++ b/performances/luotianyi-12th-birthday.md
+@@ -6,15 +6,14 @@
+ |------|----|
+ | 名称 | 共鸣之夜：洛天依十二周年生日会 |
+ | 日期 | 2024-07-12 |
+-| 场地 | 上海国家会展中心 2.1馆2A02 - 上海 |
+-| 类型 | mixed |
++| 场地 | bilibili线上生日音乐会；BW线下欢聚会为另项活动 |
++| 类型 | online |
+ 
+ ### 描述
+ 
+-2024年7月12日，洛天依十二周年生日会「共鸣之夜」在上海国家会展中心Bilibili World 2024现场举办，采用全息投影技术演出，通过B站线上直播，并在全国百余家影院开设线下观影场。生日会以十二周年纪念专辑《再生》为主题，演唱15首歌曲，涵盖五个篇章。
++2024年7月12日举办十二周年「共鸣之夜」线上生日音乐会；官方账号保存了相关节目合集。同日BW的「以无限爱意奔向你」线下欢聚会是另一活动，不应将展台位置直接写成音乐会演出场地。旧有15首/五篇章、百家影院等细节仍待对应公告复核。
+ 
+ ### 来源
+ 
+-- [official_announcement](https://www.vsinger.com/news/luotianyi-12th-birthday)
+-- [bilibili_video](https://www.bilibili.com/blackboard/topic_list.html)
+-- [moegirl](https://zh.moegirl.org.cn/%E6%B4%9B%E5%A4%A9%E4%BE%9D)
++- [official_program_collection](https://space.bilibili.com/36081646/channel/collectiondetail?sid=3406369)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/luotianyi-2013-new-year.md b/performances/luotianyi-2013-new-year.md
+index 3c81e74..c7226f9 100644
+--- a/performances/luotianyi-2013-new-year.md
++++ b/performances/luotianyi-2013-new-year.md
+@@ -1,18 +1,27 @@
+ # performance:luotianyi-2013-new-year
+-## 洛天依中文网2013新年祭
++## 洛天依中文网2013新年祭（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | 洛天依中文网2013新年祭 |
+-| 日期 | 2013-01-01 |
+-| 场地 | 洛天依中文网 - 线上 |
++| 日期 | 待核实 |
++| 场地 | 待核实 |
+ | 类型 | virtual_offline |
++| 核验状态 | unverified_performance |
+ 
+ ### 描述
+ 
+-洛天依首个线上新年活动。由洛天依中文网组织，発光P等P主参与。
++本条保存「洛天依中文网2013新年祭」的演出线索，尚无精确节目或主办公告可确认身份、举办日期和场地。下方原导入内容仅用于继续溯源。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 名称：洛天依中文网2013新年祭
++> 原 日期：2013-01-01
++> 原 场地：洛天依中文网 - 线上
++>
++> 洛天依首个线上新年活动。由洛天依中文网组织，発光P等P主参与。
+diff --git a/performances/luotianyi-2018-birthday.md b/performances/luotianyi-2018-birthday.md
+index c73f902..ec944af 100644
+--- a/performances/luotianyi-2018-birthday.md
++++ b/performances/luotianyi-2018-birthday.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | 洛天依2018生日会 |
+-| 日期 | 2018-07-11 |
+-| 场地 | 洛天依2018生日会 - 上海 |
++| 日期 | 2018-07-14（二手资料记载，待原始公告复核） |
++| 场地 | 洛天依2018生日会 - 上海（二手资料记载，待原始公告复核） |
+ | 类型 | mixed |
+ 
+ ### 描述
+ 
+-2018年洛天依生日会，与言和共同举办。
++据所列二手资料，2018年7月14日举办in-Music洛天依、言和2018生日会。不能以言和或洛天依的角色生日直接代替本场举办日期。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/luotianyi-2019-birthday.md b/performances/luotianyi-2019-birthday.md
+index aa61a00..b7f0e4b 100644
+--- a/performances/luotianyi-2019-birthday.md
++++ b/performances/luotianyi-2019-birthday.md
+@@ -6,13 +6,14 @@
+ |------|----|
+ | 名称 | 洛天依2019生日会 |
+ | 日期 | 2019-07-12 |
+-| 场地 | 洛天依2019生日会 - 上海 |
++| 场地 | 上海环球金融中心94层 - 上海 |
+ | 类型 | mixed |
+ 
+ ### 描述
+ 
+-2019年洛天依生日会。
++2019年7月12日，洛天依在上海环球金融中心94层举办海洋主题七周年生日会。日期、场地及主题由官方回放简介确认。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1At411379L)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/luotianyi-2020-birthday.md b/performances/luotianyi-2020-birthday.md
+index a771001..c57b90a 100644
+--- a/performances/luotianyi-2020-birthday.md
++++ b/performances/luotianyi-2020-birthday.md
+@@ -6,13 +6,14 @@
+ |------|----|
+ | 名称 | 洛天依2020生日会 |
+ | 日期 | 2020-07-12 |
+-| 场地 | 洛天依2020生日会 - 线上 |
+-| 类型 | mixed |
++| 场地 | bilibili线上直播 |
++| 类型 | online |
+ 
+ ### 描述
+ 
+-2020年洛天依生日会（线上）。
++2020年7月12日举办洛天依八周年线上生日会，官方账号发布回放。同年推出官方数字专辑《Moments》，官方回放简介链接其数字发行页。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1Hk4y1B7Cx)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/luotianyi-2021-birthday.md b/performances/luotianyi-2021-birthday.md
+index b8d3cef..813c88a 100644
+--- a/performances/luotianyi-2021-birthday.md
++++ b/performances/luotianyi-2021-birthday.md
+@@ -6,13 +6,14 @@
+ |------|----|
+ | 名称 | 洛天依2021生日会 |
+ | 日期 | 2021-07-12 |
+-| 场地 | 洛天依2021生日会 - 上海 |
++| 场地 | 梅赛德斯-奔驰文化中心音乐俱乐部 - 上海 |
+ | 类型 | mixed |
+ 
+ ### 描述
+ 
+-2021年洛天依生日会。
++2021年7月12日举办洛天依九周年线下生日会，场地为上海梅赛德斯-奔驰文化中心音乐俱乐部。日期及场地由官方回放简介确认。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1Tf4y1j7np)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/luotianyi-2022-birthday.md b/performances/luotianyi-2022-birthday.md
+index d54aa16..f8db8ba 100644
+--- a/performances/luotianyi-2022-birthday.md
++++ b/performances/luotianyi-2022-birthday.md
+@@ -6,13 +6,14 @@
+ |------|----|
+ | 名称 | 洛天依2022生日会 |
+ | 日期 | 2022-07-12 |
+-| 场地 | 洛天依2022生日会 - 上海 |
+-| 类型 | mixed |
++| 场地 | bilibili线上直播 |
++| 类型 | online |
+ 
+ ### 描述
+ 
+-2022年洛天依生日会（十周年）。
++2022年7月12日，洛天依举办十周年线上生日会。官网回顾与bilibili十周年专题保存了相关活动及节目资料；当天上海杜莎蜡像揭幕是另一项纪念活动。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [official_report](https://vsinger.com/news/52)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/luotianyi-langlang-2019.md b/performances/luotianyi-langlang-2019.md
+index f8a76ea..e305678 100644
+--- a/performances/luotianyi-langlang-2019.md
++++ b/performances/luotianyi-langlang-2019.md
+@@ -1,18 +1,19 @@
+ # performance:luotianyi-langlang-2019
+-## 洛天依&朗朗 全息演唱会
++## 洛天依&郎朗 全息演唱会
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 名称 | 洛天依&朗朗 全息演唱会 |
++| 名称 | 洛天依&郎朗全息演唱会 |
+ | 日期 | 2019-02-23 |
+-| 场地 | 洛天依&朗朗 全息演唱会 - 上海 |
++| 场地 | 梅赛德斯-奔驰文化中心 - 上海 |
+ | 类型 | mixed |
+ 
+ ### 描述
+ 
+-洛天依与国际钢琴家朗朗的跨界全息合作演唱会。古典音乐与虚拟歌手融合。
++2019年2月23日，洛天依与钢琴家郎朗在上海梅赛德斯-奔驰文化中心合作举办全息演唱会。官方发布的《雨滴》视频简介确认本场日期与场地。旧条目将郎朗姓名误写为「朗朗」。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV13b411b7qw)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/sino-japan-50th-2022.md b/performances/sino-japan-50th-2022.md
+index 58c50ff..3190b32 100644
+--- a/performances/sino-japan-50th-2022.md
++++ b/performances/sino-japan-50th-2022.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | 中日邦交正常化50周年纪念演唱会 |
+-| 日期 | 2022 |
+-| 场地 | 中日邦交正常化50周年纪念演唱会 - 东京 |
++| 日期 | 2022-09-24—2022-09-25（二手资料记载，待原始公告复核） |
++| 场地 | 北京（纪念活动；非东京）（二手资料记载，待原始公告复核） |
+ | 类型 | other |
+ 
+ ### 描述
+ 
+-洛天依应邀参加中日邦交正常化50周年纪念演出。
++据所列二手资料，在北京举行的「协力同心，共创未来」日中邦交正常化50周年纪念活动于2022年9月24日至25日举办；洛天依与平原绫香合作演唱《忆》和《MOSHIMO》。旧文写为东京，已据活动资料纠正。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/vsinger-live-2017.md b/performances/vsinger-live-2017.md
+index d7d9fe3..f97b858 100644
+--- a/performances/vsinger-live-2017.md
++++ b/performances/vsinger-live-2017.md
+@@ -5,16 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | Vsinger Live 2017洛天依全息演唱会 |
+-| 日期 | 2017-06-17 |
+-| 场地 | 上海梅赛德斯奔驰文化中心 - 上海 |
++| 日期 | 2017-06-17（二手资料记载，待原始公告复核） |
++| 场地 | 上海梅赛德斯奔驰文化中心 - 上海（二手资料记载，待原始公告复核） |
+ | 类型 | hologram |
+ 
+ ### 描述
+ 
+-Vsinger Live 2017洛天依全息演唱会于2017年6月17日在上海梅赛德斯奔驰文化中心举行，是Vsinger品牌首次全员6人大型演唱会，采用全息投影与实时动作捕捉技术。
++据所列二手资料，2017年6月17日，Vsinger Live 2017洛天依全息演唱会在上海梅赛德斯-奔驰文化中心举办，Vsinger六名成员登场。旧文中cv1234567并非可证明本场的来源，已移除。
+ 
+ ### 来源
+ 
+-- [moegirl](https://zh.moegirl.org.cn/Vsinger_Live_2017)
+-- [wikipedia_zh](https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%A4%A9%E4%BE%9D)
+-- [news_article](https://www.bilibili.com/read/cv1234567)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/performances/vsinger-live-2020.md b/performances/vsinger-live-2020.md
+index 027f9ad..f15cb64 100644
+--- a/performances/vsinger-live-2020.md
++++ b/performances/vsinger-live-2020.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | VSINGER LIVE 2020 演唱会 |
+-| 日期 | 2020-08-14 |
+-| 场地 | VSINGER LIVE 2020 演唱会 - 上海 |
+-| 类型 | hologram |
++| 日期 | 2020-08-21（二手资料记载，待原始公告复核） |
++| 场地 | 线上演唱会（二手资料记载，待原始公告复核） |
++| 类型 | online |
+ 
+ ### 描述
+ 
+-2020年Vsinger专场演唱会。洛天依与Vsinger全员出演。
++据所列二手资料，Vsinger Live 2020于2020年8月21日线上举办，Vsinger成员参演。旧记录写为8月14日及上海线下场地，不能由现有活动年表支持；网络合集为第三方转载，应与官方原始回放区分。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/performances/waw-2025.md b/performances/waw-2025.md
+index ff84d83..489a307 100644
+--- a/performances/waw-2025.md
++++ b/performances/waw-2025.md
+@@ -1,18 +1,27 @@
+ # performance:waw-2025
+-## WAW微博动漫游戏展 洛天依舞台
++## WAW微博动漫游戏展 洛天依舞台（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 名称 | WAW微博动漫游戏展 洛天依舞台 |
+-| 日期 | 2025-05-03 |
+-| 场地 | 北京WAW微博动漫游戏展 - 北京 |
++| 日期 | 待核实 |
++| 场地 | 待核实 |
+ | 类型 | mixed |
++| 核验状态 | unverified_performance |
+ 
+ ### 描述
+ 
+-洛天依在北京WAW微博动漫游戏展的专场舞台表演。
++本条保存「WAW微博动漫游戏展 洛天依舞台」的演出线索，尚无精确节目或主办公告可确认身份、举办日期和场地。下方原导入内容仅用于继续溯源。
+ 
+ ### 来源
+ 
+-- [other](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 名称：WAW微博动漫游戏展 洛天依舞台
++> 原 日期：2025-05-03
++> 原 场地：北京WAW微博动漫游戏展 - 北京
++>
++> 洛天依在北京WAW微博动漫游戏展的专场舞台表演。
+diff --git a/performances/wu-xian-gong-ming-2024.md b/performances/wu-xian-gong-ming-2024.md
+index bb567d2..4dc4a1a 100644
+--- a/performances/wu-xian-gong-ming-2024.md
++++ b/performances/wu-xian-gong-ming-2024.md
+@@ -11,10 +11,10 @@
+ 
+ ### 描述
+ 
+-2024年10月5日，洛天依在上海静安体育中心举办「歌行宇宙·无限共鸣」全息演唱会，设日场与夜场两场。采用10米超宽定制硬膜全息屏幕及L-Acoustics旗舰音响系统，特邀龚琳娜与阿萨AzA作为嘉宾，全场座无虚席。
++2024年10月5日，洛天依「歌行宇宙·无限共鸣」全息演唱会在上海静安体育中心举办。官方完整回放简介确认日期、场地与演出成功举办；不据此推出屏幕尺寸、音响型号、嘉宾或售罄情况。
+ 
+ ### 来源
+ 
+-- [official_site](https://www.vsinger.com/wuxiangongming2024)
+-- [moegirl](https://zh.moegirl.org.cn/%E6%B4%9B%E5%A4%A9%E4%BE%9D)
+-- [bilibili_video](https://www.bilibili.com/video/BV1Wxx4xxxxx)
++- [official_video](https://www.bilibili.com/video/BV1Yq2LYdExC)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/relationships/luo-tian-yi-hai-yi.md b/relationships/luo-tian-yi-hai-yi.md
+index 1e227f4..8167c0e 100644
+--- a/relationships/luo-tian-yi-hai-yi.md
++++ b/relationships/luo-tian-yi-hai-yi.md
+@@ -1,16 +1,19 @@
+ # rel:luo-tian-yi-hai-yi
++## 洛天依与海伊的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | core:luo-tian-yi ↔ member:hai-yi |
+ | 关系类型 | other |
+-| 来源 | official_setting_book |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+-海伊属于平行四界五维介质企划，使用Synthesizer V引擎。与洛天依分属不同公司体系，无官方关系设定。
++海伊与洛天依分属不同虚拟歌手企划。双方可能在创作者作品中合唱或被粉丝赋予组合称呼，这不构成官方固定人物关系。未找到将双方关系定义为官方设定集内容的依据。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/海伊)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/relationships/luo-tian-yi-mo-qing-xian.md b/relationships/luo-tian-yi-mo-qing-xian.md
+index 4cde25a..ca08cf2 100644
+--- a/relationships/luo-tian-yi-mo-qing-xian.md
++++ b/relationships/luo-tian-yi-mo-qing-xian.md
+@@ -1,11 +1,12 @@
+ # rel:luo-tian-yi-mo-qing-xian
++## 洛天依与墨清弦的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | core:luo-tian-yi ↔ member:mo-qing-xian |
+ | 关系类型 | comrade |
+-| 来源 | official_canon |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+@@ -13,4 +14,6 @@
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/乐正绫)
+diff --git a/relationships/luo-tian-yi-shi-an.md b/relationships/luo-tian-yi-shi-an.md
+index 8280641..4245b96 100644
+--- a/relationships/luo-tian-yi-shi-an.md
++++ b/relationships/luo-tian-yi-shi-an.md
+@@ -1,16 +1,19 @@
+ # rel:luo-tian-yi-shi-an
++## 洛天依与诗岸的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | core:luo-tian-yi ↔ member:shi-an |
+ | 关系类型 | other |
+-| 来源 | official_setting_book |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+-诗岸属于五维介质/平行四界企划（Synthesizer V声库），与Vsinger无关联。粉丝创作中有'天地组'称号（天=天依,地=诗岸代表元素土），但非官方设定。
++诗岸与洛天依分属不同虚拟歌手企划。双方可能在创作者作品中合唱或被粉丝赋予组合称呼，这不构成官方固定人物关系。未找到将双方关系定义为官方设定集内容的依据。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/诗岸)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/relationships/luo-tian-yi-xin-hua.md b/relationships/luo-tian-yi-xin-hua.md
+index 811d2ff..ae87f9d 100644
+--- a/relationships/luo-tian-yi-xin-hua.md
++++ b/relationships/luo-tian-yi-xin-hua.md
+@@ -1,16 +1,19 @@
+ # rel:luo-tian-yi-xin-hua
++## 洛天依与心华的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | core:luo-tian-yi ↔ member:xin-hua |
+ | 关系类型 | other |
+-| 来源 | official_setting_book |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+-心华属于上海望乘/GYNOID，由洛天依早期运营者任力离开禾念后创立。与洛天依是完全不同的公司体系，无官方关系设定。
++心华与洛天依分属不同虚拟歌手企划。双方可能在创作者作品中合唱或被粉丝赋予组合称呼，这不构成官方固定人物关系。未找到将双方关系定义为官方设定集内容的依据。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/心华)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/relationships/luo-tian-yi-xing-chen.md b/relationships/luo-tian-yi-xing-chen.md
+index ae14f40..e80503c 100644
+--- a/relationships/luo-tian-yi-xing-chen.md
++++ b/relationships/luo-tian-yi-xing-chen.md
+@@ -1,16 +1,18 @@
+ # rel:luo-tian-yi-xing-chen
++## 洛天依与星尘的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | core:luo-tian-yi ↔ member:xing-chen |
+ | 关系类型 | other |
+-| 来源 | official_setting_book |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+-星尘不属于Vsinger六人组，而是平行四界/五维介质企划的角色。虽然VOCALOID4声库由上海禾念受委托开发，但IP归属北京福托科技。2017年后两家公司形成竞争关系。无官方交集设定。
++星尘属于平行四界五维介质企划，洛天依属于Vsinger。星尘V4声库曾由平行四界委托上海禾念开发，属于产品开发合作；不能由公司关系推断角色间竞争或固定人物关系。粉丝组合及合唱作品应按具体作品记录。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/星尘(平行四界))
+diff --git a/relationships/luo-tian-yi-yan-he.md b/relationships/luo-tian-yi-yan-he.md
+index 9472af2..d759dcf 100644
+--- a/relationships/luo-tian-yi-yan-he.md
++++ b/relationships/luo-tian-yi-yan-he.md
+@@ -1,16 +1,19 @@
+ # rel:luo-tian-yi-yan-he
++## 洛天依与言和的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | core:luo-tian-yi ↔ member:yan-he |
+ | 关系类型 | comrade |
+-| 来源 | official_canon |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+-言和是Vsigner第二位成员，原始设定中与天依同样来自瓦纳海姆，是同乡战友关系。早期中文VOCALOID仅有二人，共同经历了初创期，合作《普通DISCO》《达拉崩吧》等名曲。粉丝称'言洛/相声组'。
++洛天依与言和同为Vsinger虚拟歌手，合作演唱《普通DISCO》《达拉崩吧》等作品。「言洛」「相声组」是粉丝及二次创作中的组合称呼。言和没有出现在2012年VCP五人动画中，不能将同乡、战友或恋爱关系当作已公布的官方设定。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/言和)
+diff --git a/relationships/luo-tian-yi-yue-zheng-ling.md b/relationships/luo-tian-yi-yue-zheng-ling.md
+index b289bc9..4c30eb6 100644
+--- a/relationships/luo-tian-yi-yue-zheng-ling.md
++++ b/relationships/luo-tian-yi-yue-zheng-ling.md
+@@ -1,16 +1,19 @@
+ # rel:luo-tian-yi-yue-zheng-ling
++## 洛天依与乐正绫的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | core:luo-tian-yi ↔ member:yue-zheng-ling |
+ | 关系类型 | friend |
+-| 来源 | official_canon |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+-洛天依与乐正绫为Vsinger乐队中的挚友与核心搭档。原始VC动画中，天依从瓦纳海姆坠落与绫相遇，通过共鸣唱出绫心中的歌。两人分别是乐队的主唱和吉他手，合作了《霜雪千年》《九九八十一》等众多经典曲目。粉丝CP称'南北组'。
++洛天依与乐正绫同属Vsinger。2012年VCP动画中二人相遇，天依通过共鸣唱出绫心中的歌声；早期乐队背景中分别为主唱及吉他手。「南北组」是粉丝组合称呼，不能据此认定官方恋爱关系。具体合唱及翻唱须区分版本，例如《九九八十一》原版主唱为乐正绫、洛天依和声。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/乐正绫)
+diff --git a/relationships/luo-tian-yi-yue-zheng-long-ya.md b/relationships/luo-tian-yi-yue-zheng-long-ya.md
+index 8d0d3f6..3bd4a50 100644
+--- a/relationships/luo-tian-yi-yue-zheng-long-ya.md
++++ b/relationships/luo-tian-yi-yue-zheng-long-ya.md
+@@ -1,11 +1,12 @@
+ # rel:luo-tian-yi-yue-zheng-long-ya
++## 洛天依与乐正龙牙的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | core:luo-tian-yi ↔ member:yue-zheng-long-ya |
+ | 关系类型 | friend |
+-| 来源 | official_canon |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+@@ -13,4 +14,6 @@
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/乐正绫)
+diff --git a/relationships/luo-tian-yi-zheng-yu-mo-ke.md b/relationships/luo-tian-yi-zheng-yu-mo-ke.md
+index beae642..bc080c9 100644
+--- a/relationships/luo-tian-yi-zheng-yu-mo-ke.md
++++ b/relationships/luo-tian-yi-zheng-yu-mo-ke.md
+@@ -1,11 +1,12 @@
+ # rel:luo-tian-yi-zheng-yu-mo-ke
++## 洛天依与徵羽摩柯的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | core:luo-tian-yi ↔ member:zheng-yu-mo-ke |
+ | 关系类型 | friend |
+-| 来源 | official_canon |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+@@ -13,4 +14,6 @@
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/乐正绫)
+diff --git a/relationships/yue-zheng-ling-yue-zheng-long-ya.md b/relationships/yue-zheng-ling-yue-zheng-long-ya.md
+index 65649fb..115a803 100644
+--- a/relationships/yue-zheng-ling-yue-zheng-long-ya.md
++++ b/relationships/yue-zheng-ling-yue-zheng-long-ya.md
+@@ -1,11 +1,12 @@
+ # rel:yue-zheng-ling-yue-zheng-long-ya
++## 乐正绫与乐正龙牙的关系记录
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 关系双方 | member:yue-zheng-ling ↔ member:yue-zheng-long-ya |
+ | 关系类型 | sibling |
+-| 来源 | official_canon |
++| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
+ 
+ ### 描述
+ 
+@@ -13,4 +14,6 @@
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
++- [moegirl](https://zh.moegirl.org.cn/乐正绫)
+diff --git a/timeline/10th-anniversary-concert.md b/timeline/10th-anniversary-concert.md
+index 049629b..d17330f 100644
+--- a/timeline/10th-anniversary-concert.md
++++ b/timeline/10th-anniversary-concert.md
+@@ -1,18 +1,19 @@
+ # timeline:10th-anniversary-concert
+-## 十周年生日演唱会 & AI声库内测 (10th Anniversary Concert)
++## 十周年线上生日会（ACE AI内测另记）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | 十周年生日演唱会 & AI声库内测 |
++| 事件 | 十周年线上生日会（ACE AI内测另记） |
+ | 日期 | 2022-07-12 |
+ | 类别 | concert |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-十周年光与影主题。直播间人气破千万，杜莎夫人蜡像揭幕，AI声库开始内测。
++2022年7月12日，洛天依举办十周年线上生日会，官方发布回顾。同日杜莎蜡像揭幕是另一项活动；ACE AI内测早在2022年5月5日公告，不能说直到十周年当晚才开始。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_report](https://vsinger.com/news/52)
++- [official_beta_announcement](https://vsinger.com/news/38)
+diff --git a/timeline/66ccff.md b/timeline/66ccff.md
+index e610570..22c5ac8 100644
+--- a/timeline/66ccff.md
++++ b/timeline/66ccff.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 《66CCFF》——天依蓝主题曲 |
+-| 日期 | 2012-09-22 |
++| 日期 | 2012-09-22（二手资料记载，待原始公告复核） |
+ | 类别 | release |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-以天依代表色#66CCFF为曲名的原创曲，成为天依最具代表性歌曲之一。
++据所列二手资料，《66CCFF》由杉田朗于2012年9月22日投稿至bilibili，洛天依主唱、初音未来和声，收录于《X-Loid》。2022年另有ACE AI重调版本，原版与重调版不应混作同一发行记录。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [moegirl](https://zh.moegirl.org.cn/66CCFF)
+diff --git a/timeline/ace-ai-public-beta.md b/timeline/ace-ai-public-beta.md
+index d187700..ced728e 100644
+--- a/timeline/ace-ai-public-beta.md
++++ b/timeline/ace-ai-public-beta.md
+@@ -11,8 +11,9 @@
+ 
+ ### 描述
+ 
+-基于时域科技深度神经网络的AI声库公测，首位同时拥有VOCALOID和ACE双声库的虚拟歌手。
++洛天依ACE AI声库于2022年8月27日公开测试，此前2022年5月5日已有内测公告。2023年10月16日结束公测并上线正式版；公测日不等同于正式版发售日。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [official_beta_announcement](https://vsinger.com/news/38)
+diff --git a/timeline/bilibili-acquisition.md b/timeline/bilibili-acquisition.md
+index 2ab9539..d01ba87 100644
+--- a/timeline/bilibili-acquisition.md
++++ b/timeline/bilibili-acquisition.md
+@@ -1,18 +1,26 @@
+ # timeline:bilibili-acquisition
+-## B站控股洛天依母公司 (Bilibili Acquires Controlling Stake)
++## B站控股洛天依母公司 (Bilibili Acquires Controlling Stake)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | B站控股洛天依母公司 |
+-| 日期 | 2018-09-21 |
++| 日期 | 待核实 |
+ | 类别 | company_change |
+ | 重要度 | 5 |
++| 核验状态 | unverified_timeline_claim |
+ 
+ ### 描述
+ 
+-B站增持泽立仕股份至30%成为控股股东，Vsinger IP纳入B站生态。
++本条为「B站控股洛天依母公司」的时间线待核线索。旧来源没有具体公告，无法确认原登记日期及资本/发行等核心细节；下方保存原文，不作为已确认年表事实。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 事件：B站控股洛天依母公司
++> 原 日期：2018-09-21
++>
++> B站增持泽立仕股份至30%成为控股股东，Vsinger IP纳入B站生态。
+diff --git a/timeline/bml-2016-concert.md b/timeline/bml-2016-concert.md
+index 5523ee2..b85e147 100644
+--- a/timeline/bml-2016-concert.md
++++ b/timeline/bml-2016-concert.md
+@@ -5,14 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | BML 2016全息演出 |
+-| 日期 | 2016-07-23 |
++| 日期 | 待核实（资料分别记2016-07-23整场及07-24形象登场） |
+ | 类别 | concert |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-V4新形象全息投影，首登梅赛德斯-奔驰文化中心万人舞台。
++洛天依作为嘉宾参演Bilibili Macro Link 2016。原始资料对7月23日整场与7月24日V4形象登场的表述存在差异，需以当天节目单或原始录像确认具体舞台日期。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/timeline/bml-vr-2018-concert.md b/timeline/bml-vr-2018-concert.md
+index 0b32a5c..4335d37 100644
+--- a/timeline/bml-vr-2018-concert.md
++++ b/timeline/bml-vr-2018-concert.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | BML-VR 2018 × Vsinger Live |
+-| 日期 | 2018-07-20 |
++| 日期 | 2018-07-20（二手资料记载，待原始公告复核） |
+ | 类别 | concert |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-59秒售罄，B站直播440万在线，Vsinger六人全员登场。
++据所列二手资料，2018年7月20日，Vsinger全员参演BML VR 2018。旧记录的59秒售罄及440万在线未附统计来源；不能把人气热度、累计观看和同时在线人数混用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/timeline/bml-vr-2019-miku.md b/timeline/bml-vr-2019-miku.md
+index 5fd175f..35e5740 100644
+--- a/timeline/bml-vr-2019-miku.md
++++ b/timeline/bml-vr-2019-miku.md
+@@ -5,14 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | BML VR 2019——初音未来首度同台 |
+-| 日期 | 2019-07-19 |
++| 日期 | 2019-07-19（二手资料记载，待原始公告复核） |
+ | 类别 | concert |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-中日两大虚拟歌姬历史性首次同台，直播666万在线。
++据所列二手资料，2019年7月19日，Vsinger成员参演BML VR 2019。洛天依与初音未来在本届首次官方联合演出。旧记录666万在线的统计口径未核实。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/timeline/cctv-everlasting-classics.md b/timeline/cctv-everlasting-classics.md
+index 2e9736a..4995b0f 100644
+--- a/timeline/cctv-everlasting-classics.md
++++ b/timeline/cctv-everlasting-classics.md
+@@ -1,18 +1,19 @@
+ # timeline:cctv-everlasting-classics
+-## 央视《经典咏流传》首次亮相 (First CCTV Appearance)
++## 参加央视《经典咏流传》
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | 央视《经典咏流传》首次亮相 |
+-| 日期 | 2018-03-31 |
++| 事件 | 参加央视《经典咏流传》 |
++| 日期 | 2018-03-31（二手资料记载，待原始公告复核） |
+ | 类别 | event |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-与王珮瑜演唱《但愿人长久》。华风夏韵洛水天依成为应援口号。
++据所列二手资料，2018年3月31日，洛天依与王珮瑜在《经典咏流传》演唱《水调歌头·明月几时有》（亦见《但愿人长久》曲名）。不能据此断言应援口号在本场才出现。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/timeline/cctv-spring-gala-2021.md b/timeline/cctv-spring-gala-2021.md
+index e47b722..b5314ad 100644
+--- a/timeline/cctv-spring-gala-2021.md
++++ b/timeline/cctv-spring-gala-2021.md
+@@ -1,18 +1,19 @@
+ # timeline:cctv-spring-gala-2021
+-## 央视春晚首秀——首位虚拟歌手上春晚 (CCTV Spring Gala Debut)
++## 央视春晚首秀《听我说》
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | 央视春晚首秀——首位虚拟歌手上春晚 |
++| 事件 | 央视春晚首秀《听我说》 |
+ | 日期 | 2021-02-11 |
+ | 类别 | milestone |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-与月亮姐姐王源表演《听我说》，4K AR技术，首位登上春晚的虚拟歌手，标志主流文化突破。
++2021年2月11日，洛天依与月亮姐姐、王源在总台春晚表演少儿歌舞《听我说》，是洛天依首次登上该春晚。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_report](https://vsinger.com/news/28)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/timeline/ccyl-tian-xing-jian.md b/timeline/ccyl-tian-xing-jian.md
+index e0254ef..5516679 100644
+--- a/timeline/ccyl-tian-xing-jian.md
++++ b/timeline/ccyl-tian-xing-jian.md
+@@ -1,18 +1,26 @@
+ # timeline:ccyl-tian-xing-jian
+-## 共青团合作曲《天行健》 (CCYL Collaboration)
++## 共青团合作曲《天行健》 (CCYL Collaboration)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 共青团合作曲《天行健》 |
+-| 日期 | 2017-12-26 |
++| 日期 | 待核实 |
+ | 类别 | release |
+ | 重要度 | 4 |
++| 核验状态 | unverified_timeline_claim |
+ 
+ ### 描述
+ 
+-共青团中央合作制造日主题曲，官方机构对虚拟歌手的认可。
++本条为「共青团合作曲《天行健》」的时间线待核线索。旧来源没有具体公告，无法确认原登记日期及资本/发行等核心细节；下方保存原文，不作为已确认年表事实。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 事件：共青团合作曲《天行健》
++> 原 日期：2017-12-26
++>
++> 共青团中央合作制造日主题曲，官方机构对虚拟歌手的认可。
+diff --git a/timeline/changan-endorsement.md b/timeline/changan-endorsement.md
+index 54c87cd..73b6a77 100644
+--- a/timeline/changan-endorsement.md
++++ b/timeline/changan-endorsement.md
+@@ -1,18 +1,26 @@
+ # timeline:changan-endorsement
+-## 洛天依代言长安汽车 (First Commercial Endorsement)
++## 洛天依代言长安汽车 (First Commercial Endorsement)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 洛天依代言长安汽车 |
+-| 日期 | 2014-03-25 |
++| 日期 | 待核实 |
+ | 类别 | milestone |
+ | 重要度 | 4 |
++| 核验状态 | unverified_timeline_claim |
+ 
+ ### 描述
+ 
+-首个大型商业品牌代言，开创虚拟歌手品牌合作先河。
++本条为「洛天依代言长安汽车」的时间线待核线索。旧来源没有具体公告，无法确认原登记日期及资本/发行等核心细节；下方保存原文，不作为已确认年表事实。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 事件：洛天依代言长安汽车
++> 原 日期：2014-03-25
++>
++> 首个大型商业品牌代言，开创虚拟歌手品牌合作先河。
+diff --git a/timeline/copyright-transfer.md b/timeline/copyright-transfer.md
+index 4602db9..2550320 100644
+--- a/timeline/copyright-transfer.md
++++ b/timeline/copyright-transfer.md
+@@ -1,18 +1,18 @@
+ # timeline:copyright-transfer
+-## 洛天依版权从雅马哈转至上海禾念 (Copyright Transfer)
++## VCP五名角色著作权转至上海禾念
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | 洛天依版权从雅马哈转至上海禾念 |
+-| 日期 | 2014-02-01 |
++| 事件 | VCP五名角色著作权转至上海禾念 |
++| 日期 | 2014-02-01（二手资料记载，待原始公告复核） |
+ | 类别 | company_change |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-VCP终止，禾念买下全部角色著作权，获得完整版权独立运营。
++据所列二手资料，2014年2月1日，原VCP五名角色的著作权转至上海禾念。角色著作权、歌声合成引擎授权及软件产品权利并非同一概念，不应笼统写为「所有版权」或推断授权关系全部结束。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/timeline/first-hologram.md b/timeline/first-hologram.md
+index f97ca39..7459311 100644
+--- a/timeline/first-hologram.md
++++ b/timeline/first-hologram.md
+@@ -1,18 +1,19 @@
+ # timeline:first-hologram
+-## 洛天依首次全息演出 (First Holographic Performance)
++## 韩国SeeU同人音乐会客串演出（2013）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | 洛天依首次全息演出 |
+-| 日期 | 2013-01-19 |
++| 事件 | 韩国SeeU同人音乐会客串演出（2013） |
++| 日期 | 2013-01-19（二手资料记载，待原始公告复核） |
+ | 类别 | event |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-作为嘉宾参加韩国SeeU全息演唱会，首登全息舞台。
++据所列二手资料，2013年1月19日，韩国MVZ Production举办非正式SeeU同人音乐会，洛天依客串演唱《66CCFF》。应标明这是一场同人性质演出，而不是上海禾念主办的首次个人官方演唱会。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [moegirl](https://zh.moegirl.org.cn/66CCFF)
+diff --git a/timeline/henian-mbo.md b/timeline/henian-mbo.md
+index c87c01f..e38b62c 100644
+--- a/timeline/henian-mbo.md
++++ b/timeline/henian-mbo.md
+@@ -1,18 +1,26 @@
+ # timeline:henian-mbo
+-## 上海禾念管理层收购脱离Bplats (Henian MBO)
++## 上海禾念管理层收购脱离Bplats (Henian MBO)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 上海禾念管理层收购脱离Bplats |
+-| 日期 | 2013-07-01 |
++| 日期 | 待核实 |
+ | 类别 | company_change |
+ | 重要度 | 5 |
++| 核验状态 | unverified_timeline_claim |
+ 
+ ### 描述
+ 
+-脱离日本母公司独立运营，从日资转向中国公司运营的关键转折。
++本条为「上海禾念管理层收购脱离Bplats」的时间线待核线索。旧来源没有具体公告，无法确认原登记日期及资本/发行等核心细节；下方保存原文，不作为已确认年表事实。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 事件：上海禾念管理层收购脱离Bplats
++> 原 日期：2013-07-01
++>
++> 脱离日本母公司独立运营，从日资转向中国公司运营的关键转折。
+diff --git a/timeline/hunan-tv-dabut.md b/timeline/hunan-tv-dabut.md
+index 92f9640..cc48c86 100644
+--- a/timeline/hunan-tv-dabut.md
++++ b/timeline/hunan-tv-dabut.md
+@@ -1,18 +1,19 @@
+ # timeline:hunan-tv-dabut
+-## 湖南卫视小年夜春晚——主流电视首秀 (First TV Appearance)
++## 湖南卫视小年夜春晚演出
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | 湖南卫视小年夜春晚——主流电视首秀 |
+-| 日期 | 2016-02-02 |
++| 事件 | 湖南卫视小年夜春晚演出 |
++| 日期 | 2016-02-02（二手资料记载，待原始公告复核） |
+ | 类别 | event |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-AR技术登上湖南卫视，与杨钰莹合唱。中文虚拟歌手首次出现在中国电视荧屏。
++据所列二手资料，2016年2月2日，洛天依在湖南卫视小年夜春晚与杨钰莹合唱《花儿纳吉》。这是其早期主流电视舞台演出，不能把宽泛的「中文虚拟歌手首次出现在电视荧屏」当作未经界定的绝对纪录。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/timeline/infinite-resonance-2024.md b/timeline/infinite-resonance-2024.md
+index 77ea9fd..c18a080 100644
+--- a/timeline/infinite-resonance-2024.md
++++ b/timeline/infinite-resonance-2024.md
+@@ -11,8 +11,9 @@
+ 
+ ### 描述
+ 
+-时隔五年线下万人全息个唱，上海静安体育中心。定制全息硬膜技术，Sihan重制27曲。
++2024年10月5日，洛天依「歌行宇宙·无限共鸣」全息演唱会在上海静安体育中心举办，官方发布完整回放。旧文的万人规模、27曲与硬膜技术应分别查证，不能由活动标题推断。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1Yq2LYdExC)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/timeline/japanese-v4-voicebank.md b/timeline/japanese-v4-voicebank.md
+index 10909ba..18db90d 100644
+--- a/timeline/japanese-v4-voicebank.md
++++ b/timeline/japanese-v4-voicebank.md
+@@ -5,14 +5,16 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 日语VOCALOID 4声库发布 |
+-| 日期 | 2018-05-21 |
++| 日期 | 2018-05-21（二手资料记载，待原始公告复核） |
+ | 类别 | vocaloid_update |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-Normal和Sweet双音域，山新与Kano录制，国际化重要一步。
++据所列二手资料，洛天依VOCALOID 4日语声库于2018年5月21日发售，包含Normal与Sweet两种音色，分别涉及山新及鹿乃提供声音。音色不是「双音域」的同义词。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/timeline/lang-lang-hologram.md b/timeline/lang-lang-hologram.md
+index 5e3655b..ce2ddbe 100644
+--- a/timeline/lang-lang-hologram.md
++++ b/timeline/lang-lang-hologram.md
+@@ -11,8 +11,9 @@
+ 
+ ### 描述
+ 
+-携手国际钢琴大师郎朗，虚拟偶像跨界古典音乐的重要里程碑。
++2019年2月23日，洛天依与郎朗在上海梅赛德斯-奔驰文化中心合作举办全息演唱会。官方《雨滴》视频简介确认日期、场地与合作。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV13b411b7qw)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/timeline/light-concerto-tour.md b/timeline/light-concerto-tour.md
+index 03b2d4f..26da52b 100644
+--- a/timeline/light-concerto-tour.md
++++ b/timeline/light-concerto-tour.md
+@@ -11,8 +11,9 @@
+ 
+ ### 描述
+ 
+-首次全国巡回全息演唱会，六城七场。北京站30秒售罄，全中国团队执行。
++2025年7月19日，「无限共鸣·流光协奏」全国巡演启幕。官方回放确认首段巡演于7月19日至8月23日在北京、成都、广州和上海举行；活动年表另记2025年12月27日武汉及2026年2月7日无锡站。不将早期宣传规模当作巡演最终完成场数。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1B4n4zGEuv)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/timeline/luotianyi-debut.md b/timeline/luotianyi-debut.md
+index d12ebf8..ff55f07 100644
+--- a/timeline/luotianyi-debut.md
++++ b/timeline/luotianyi-debut.md
+@@ -5,14 +5,16 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 洛天依正式出道——首位中文VOCALOID诞生 |
+-| 日期 | 2012-07-12 |
++| 日期 | 2012-07-12（二手资料记载，待原始公告复核） |
+ | 类别 | milestone |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-上海禾念在CCG EXPO发布VOCALOID3 Library洛天依，成为全球首位中文VOCALOID声库。声源山新。
++据所列二手资料，2012年7月12日，VOCALOID3 Library洛天依在CCG EXPO正式发布，是首款中文VOCALOID歌声库。中文声源为山新，角色设计由ideolo完成。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/timeline/ming-lab-talk-voice.md b/timeline/ming-lab-talk-voice.md
+index a6bf779..f20de66 100644
+--- a/timeline/ming-lab-talk-voice.md
++++ b/timeline/ming-lab-talk-voice.md
+@@ -1,18 +1,19 @@
+ # timeline:ming-lab-talk-voice
+-## 十一周年生日会——鸣实验室Talk声库首秀 (Ming Lab Talk Voice Debut)
++## 十一周年生日会语音互动（Talk首次使用时间待核实）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | 十一周年生日会——鸣实验室Talk声库首秀 |
++| 事件 | 十一周年生日会语音互动（Talk首次使用时间待核实） |
+ | 日期 | 2023-07-12 |
+ | 类别 | vocaloid_update |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-万花筒主题生日会，鸣实验室AI语音声库取代山新配音，一个时代的更替。
++2023年7月12日举办洛天依十一周年生日会，官方保留完整回放。舞台互动使用合成语音不等于歌声库更换声源；旧文「取代山新、时代更替」是评价与过度推断，不能作事实。Talk具体首用时间仍需原始技术公告。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1bx4y1X7hr)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/timeline/moments-album.md b/timeline/moments-album.md
+index a38a7cb..b5bad74 100644
+--- a/timeline/moments-album.md
++++ b/timeline/moments-album.md
+@@ -1,18 +1,19 @@
+ # timeline:moments-album
+-## 首张单人EP《Moments》发行 (Moments EP Released)
++## 首张官方数字专辑《Moments》上线
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | 首张单人EP《Moments》发行 |
++| 事件 | 首张官方数字专辑《Moments》上线 |
+ | 日期 | 2020-07-12 |
+ | 类别 | release |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-八周年生日发售，主打曲《万分之一的光》由ChiliChill创作。
++2020年7月12日洛天依八周年生日会期间推出数字专辑《Moments》。官方生日会回放简介链接数字专辑，并称其为首张官方数字专辑；不能推广成所有载体意义上的首张单人专辑。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1Hk4y1B7Cx)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/timeline/putong-disco-milestone.md b/timeline/putong-disco-milestone.md
+index 18883f4..044926d 100644
+--- a/timeline/putong-disco-milestone.md
++++ b/timeline/putong-disco-milestone.md
+@@ -5,14 +5,14 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 《普通DISCO》首个传说曲达成 |
+-| 日期 | 2015-04-04 |
++| 日期 | 待核实（原记录百万达成日为2015-04-04） |
+ | 类别 | milestone |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-ilem创作，天依首个百万播放传说曲，被多次主流翻唱。
++《普通DISCO》是ilem于2015年3月21日投稿、洛天依与言和共同演唱的VOCALOID中文原创曲，成为中文VOCALOID首支达成百万播放「传说」的歌曲。旧记录2015年4月4日作为达成日，尚需原始播放记录或榜单核对；原曲投稿日与百万达成日不能混用。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [moegirl](https://zh.moegirl.org.cn/普通DISCO)
+diff --git a/timeline/qian-nian-shi-pu-song.md b/timeline/qian-nian-shi-pu-song.md
+index 1f9d5d7..5546d91 100644
+--- a/timeline/qian-nian-shi-pu-song.md
++++ b/timeline/qian-nian-shi-pu-song.md
+@@ -5,14 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 《千年食谱颂》确立吃货人设 |
+-| 日期 | 2012-07-13 |
++| 日期 | 2012-07-13（二手资料记载，待原始公告复核） |
+ | 类别 | event |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-H.K.君创作，确立天依吃货人设。世界第一吃货殿下称号影响至今。
++据所列二手资料，《千年食谱颂》由H.K.君制作、平安夜的噩梦制作并投稿PV，2012年7月13日在bilibili发布。该曲推动洛天依「吃货」二次设定传播；这是作品及粉丝文化的发展，不能视为全部官方原始设定的唯一来源。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [moegirl](https://zh.moegirl.org.cn/千年食谱颂)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/timeline/quan-yu-tian-xia-song.md b/timeline/quan-yu-tian-xia-song.md
+index e51413f..7150bb1 100644
+--- a/timeline/quan-yu-tian-xia-song.md
++++ b/timeline/quan-yu-tian-xia-song.md
+@@ -5,14 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 《权御天下》发布 |
+-| 日期 | 2015-03-05 |
++| 日期 | 2015-03-05（二手资料记载，待原始公告复核） |
+ | 类别 | release |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-乌龟Sui创作，三国题材拜年祭作品，VC传说级名曲。
++据所列二手资料，《权御天下》原版于2015年3月5日投稿，是洛天依演唱的VOCALOID中文歌曲，乌龟Sui参与作曲。作品亦在2015年拜年祭出现；2025年7月15日有重制版本，原版、演出与重制的日期应分开记录。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [moegirl](https://zh.moegirl.org.cn/权御天下)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/timeline/renli-departure.md b/timeline/renli-departure.md
+index 04dcedd..b966989 100644
+--- a/timeline/renli-departure.md
++++ b/timeline/renli-departure.md
+@@ -1,18 +1,26 @@
+ # timeline:renli-departure
+-## 禾念创始人任力离职 (Founder Departs)
++## 禾念创始人任力离职 (Founder Departs)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 禾念创始人任力离职 |
+-| 日期 | 2015-02-02 |
++| 日期 | 待核实 |
+ | 类别 | company_change |
+ | 重要度 | 4 |
++| 核验状态 | unverified_timeline_claim |
+ 
+ ### 描述
+ 
+-任力离职另创上海望乘，曹璞接任引入奥飞投资。
++本条为「禾念创始人任力离职」的时间线待核线索。旧来源没有具体公告，无法确认原登记日期及资本/发行等核心细节；下方保存原文，不作为已确认年表事实。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 事件：禾念创始人任力离职
++> 原 日期：2015-02-02
++>
++> 任力离职另创上海望乘，曹璞接任引入奥飞投资。
+diff --git a/timeline/v5-voicebank-beta.md b/timeline/v5-voicebank-beta.md
+index 5520378..b2acaf4 100644
+--- a/timeline/v5-voicebank-beta.md
++++ b/timeline/v5-voicebank-beta.md
+@@ -11,8 +11,9 @@
+ 
+ ### 描述
+ 
+-V5声库新增婉声线进入测试，创作者生态升级。
++2021年7月12日，洛天依生日贺曲《夏虫》使用V5音源，官方宣布V5进入测试阶段。新增Nature音色后命名为「婉」。测试日与正式发售日不同；正式发售日的二手来源冲突另见核心档案。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_video](https://www.bilibili.com/video/BV1Hf4y1L7MF)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
+diff --git a/timeline/voice-of-heaven-tv.md b/timeline/voice-of-heaven-tv.md
+index 717fdaa..a85abca 100644
+--- a/timeline/voice-of-heaven-tv.md
++++ b/timeline/voice-of-heaven-tv.md
+@@ -1,18 +1,18 @@
+ # timeline:voice-of-heaven-tv
+-## 浙江卫视《天赐的声音》综艺首秀 (First TV Variety Show)
++## 参加浙江卫视《天赐的声音》
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | 浙江卫视《天赐的声音》综艺首秀 |
+-| 日期 | 2020-05-16 |
++| 事件 | 参加浙江卫视《天赐的声音》 |
++| 日期 | 2020-05-17（二手资料记载，待原始公告复核） |
+ | 类别 | event |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-卫视大型音乐综艺首秀，与张韶涵白举纲合作。
++据所列二手资料，2020年5月17日，洛天依参加浙江卫视《天赐的声音》巅峰歌会，与张韶涵合唱《芒种》、与白举纲合唱《万古生香》。旧日期5月16日与现有节目活动年表不一致；具体播出时点仍可查台方节目单。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+diff --git a/timeline/vsinger-brand-launch.md b/timeline/vsinger-brand-launch.md
+index c986ffe..d2af17c 100644
+--- a/timeline/vsinger-brand-launch.md
++++ b/timeline/vsinger-brand-launch.md
+@@ -5,14 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | Vsinger品牌正式公布 |
+-| 日期 | 2015-05-28 |
++| 日期 | 2015-05-28（二手资料记载，待原始公告复核） |
+ | 类别 | company_change |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-六名角色统一纳入Vsinger品牌，从软件销售向虚拟艺人经纪转型。
++据所列二手资料，2015年5月28日，上海禾念宣布Vsinger品牌，包含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯、墨清弦六名角色。品牌成员、声库发售时间及受托开发的其他产品不应混淆。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/timeline/vsinger-live-2017-concert.md b/timeline/vsinger-live-2017-concert.md
+index f330ce6..895521e 100644
+--- a/timeline/vsinger-live-2017-concert.md
++++ b/timeline/vsinger-live-2017-concert.md
+@@ -5,14 +5,15 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | Vsinger Live 2017全息演唱会 |
+-| 日期 | 2017-06-17 |
++| 日期 | 2017-06-17（二手资料记载，待原始公告复核） |
+ | 类别 | concert |
+ | 重要度 | 5 |
+ 
+ ### 描述
+ 
+-梅赛德斯-奔驰文化中心首次全员6人万人全息演唱会。SVIP三分钟售罄，AcFun直播超百万。
++据所列二手资料，2017年6月17日，Vsinger Live 2017在上海梅赛德斯-奔驰文化中心举办，Vsinger六名成员登场。旧记录售罄分钟数与直播人数缺少具体统计来源。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/timeline/xs-ai-voicebank.md b/timeline/xs-ai-voicebank.md
+index 0b25d5d..3ed007c 100644
+--- a/timeline/xs-ai-voicebank.md
++++ b/timeline/xs-ai-voicebank.md
+@@ -1,18 +1,19 @@
+ # timeline:xs-ai-voicebank
+-## XS AI声库公测——三平台全覆盖 (XS AI Voicebank Beta)
++## X Studio AI声库公测
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+-| 事件 | XS AI声库公测——三平台全覆盖 |
+-| 日期 | 2024-01-16 |
++| 事件 | X Studio AI声库公测 |
++| 日期 | 2024-01-16（二手资料记载，待原始公告复核） |
+ | 类别 | vocaloid_update |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-网易云X Studio公测，首位同时拥有VOCALOID/ACE/XS三种声库的虚拟歌手。
++据所列二手资料，2024年1月16日，洛天依X Studio AI声库公开测试，先前2022年十周年活动展示过XS的合成效果。应区分体验版、公开测试及正式发售，不把产品覆盖平台数量当作独立技术版本。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [moegirl](https://zh.moegirl.org.cn/洛天依)
++- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+diff --git a/timeline/yanhe-debut.md b/timeline/yanhe-debut.md
+index a9198e5..8939b34 100644
+--- a/timeline/yanhe-debut.md
++++ b/timeline/yanhe-debut.md
+@@ -5,14 +5,16 @@
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 言和V3声库发布 |
+-| 日期 | 2013-07-11 |
++| 日期 | 2013-07-11（二手资料记载，待原始公告复核） |
+ | 类别 | release |
+ | 重要度 | 4 |
+ 
+ ### 描述
+ 
+-第二位中文VOCALOID，声源刘婧荦。
++据所列二手资料，言和VOCALOID 3声库于2013年7月11日发布，为第二款中文VOCALOID声库，声源为刘婧荦。言和是女性角色，中性声线不等于男性。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [official_character_profiles](https://vsinger.com/vsinger)
++- [moegirl](https://zh.moegirl.org.cn/言和)
++- [wikipedia](https://zh.wikipedia.org/wiki/言和)
+diff --git a/timeline/zai-sheng-rebirth-album.md b/timeline/zai-sheng-rebirth-album.md
+index 53b5f5b..b1e5c1a 100644
+--- a/timeline/zai-sheng-rebirth-album.md
++++ b/timeline/zai-sheng-rebirth-album.md
+@@ -1,18 +1,26 @@
+ # timeline:zai-sheng-rebirth-album
+-## 十二周年纪念专辑《再生》发行 (12th Anniversary Album Rebirth)
++## 十二周年纪念专辑《再生》发行 (12th Anniversary Album Rebirth)（待核实线索）
+ 
+ ### 基本信息
+ | 字段 | 值 |
+ |------|----|
+ | 事件 | 十二周年纪念专辑《再生》发行 |
+-| 日期 | 2024-07-06 |
++| 日期 | 待核实 |
+ | 类别 | release |
+ | 重要度 | 5 |
++| 核验状态 | unverified_timeline_claim |
+ 
+ ### 描述
+ 
+-12首单曲，国际级制作团队，登顶网易云周榜冠军。
++本条为「十二周年纪念专辑《再生》发行」的时间线待核线索。旧来源没有具体公告，无法确认原登记日期及资本/发行等核心细节；下方保存原文，不作为已确认年表事实。
+ 
+ ### 来源
+ 
+-- [minimax_search](https://www.bilibili.com/)
++- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
++
++### 原导入线索（未核实）
++
++> 原 事件：十二周年纪念专辑《再生》发行
++> 原 日期：2024-07-06
++>
++> 12首单曲，国际级制作团队，登顶网易云周榜冠军。

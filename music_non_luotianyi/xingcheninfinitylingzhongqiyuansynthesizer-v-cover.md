@@ -1,6 +1,8 @@
 # music:xingcheninfinitylingzhongqiyuansynthesizer-v-cover
 ## 【星尘infinity】泠重乞愿【SYNTHESIZER V COVER】
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -14,8 +16,6 @@
 | 标签 | 独唱, Synthesizer V, COVER |
 
 ### 基本信息补充（bilibili来源）
-| 字段 | 值 |
-|------|----|
 | 作词 | 雨狸（原曲） |
 | 作曲 | DELA（原曲） |
 | 编曲 | DELA（原曲） |
@@ -43,6 +43,10 @@
 ### 描述
 
 《【星尘infinity】泠重乞愿【SYNTHESIZER V COVER】》是由huaqilinnaihanasaki-rinna翻调的Synthesizer V COVER作品，由星尘infinity演唱。
+
+### 来源核查记录（2026-11-29）
+
+- 所引 [BV16s411B79x](https://www.bilibili.com/video/BV16s411B79x/) 的实际视频标题为“【洛天依原创】泠重乞愿”，投稿者“DELA_P”，投稿日期 2016-05-20。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
 ### 来源
 

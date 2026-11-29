@@ -1,0 +1,136 @@
+{
+  "as_of": "2026-11-29",
+  "independent_author_scripts_imported_or_run": false,
+  "complete_markdown_coverage": true,
+  "counts": {
+    "original_texts_equal_git_baseline": 12053,
+    "unresolved_documents": 10079,
+    "source_metadata_and_scope_note_only": 1010,
+    "documents_read": 12058,
+    "existing_cross_checked_documents": 1974,
+    "structural_repeated_header_repairs": 4986,
+    "existing_substantive_fact_correction": 2250,
+    "structure_plus_scope_note_without_fact_replacement": 4194,
+    "scope_note_only": 4599,
+    "downgraded_files_original_fields_restored": 19,
+    "new_official_records": 5,
+    "cross_checked_entities": 1359,
+    "gender_corrections": 276,
+    "qualified_engine_conflicts": 561,
+    "support_json_files": 15
+  },
+  "unique_entities": 8147,
+  "initial_files": 12053,
+  "catalog_pages_rehashed": 250,
+  "catalog_unique_songs": 19472,
+  "metadata_attempts_read": 2962,
+  "metadata_unique_BVs": 2952,
+  "metadata_statuses": {
+    "ok": 2863,
+    "api_error": 89
+  },
+  "field_change_counts_independently_recomputed": {
+    "B站投稿日期": 1979,
+    "核验状态": 1979,
+    "VocaDB": 1974,
+    "播放量查询时间": 1979,
+    "播放量": 1979,
+    "视频ID": 1292,
+    "发行日期": 644,
+    "引擎": 566,
+    "演唱": 37,
+    "标签": 9,
+    "客演署名（原投稿标题）": 1,
+    "曲名": 5,
+    "P主": 5,
+    "发布平台": 5,
+    "声库记录（VocaDB）": 5,
+    "风格": 5,
+    "官方投稿账号": 5,
+    "首发平台": 5,
+    "调教": 3,
+    "作词": 3,
+    "作曲": 3,
+    "编曲": 2,
+    "混音": 1
+  },
+  "defects": [
+    {
+      "path": "music/neijuanrensheng.md",
+      "code": "vocalist_set_mismatch",
+      "detail": {
+        "database": [
+          [
+            "洛天依",
+            false
+          ]
+        ],
+        "final": "core:luo-tian-yi（据投稿标题；简介阵容/版本待核）"
+      },
+      "severity": "P2"
+    },
+    {
+      "path": "music_non_luotianyi/guanyunideshikonglvxing.md",
+      "code": "vocalist_set_mismatch",
+      "detail": {
+        "database": [
+          [
+            "诗岸",
+            false
+          ]
+        ],
+        "final": "member:shi-an（据投稿标题；简介阵容/版本待核）"
+      },
+      "severity": "P2"
+    },
+    {
+      "path": "music_non_luotianyi/xingseyuezhang.md",
+      "code": "vocalist_set_mismatch",
+      "detail": {
+        "database": [
+          [
+            "星尘",
+            false
+          ]
+        ],
+        "final": "member:xing-chen（据投稿标题；简介阵容/版本待核）"
+      },
+      "severity": "P2"
+    },
+    {
+      "path": "*",
+      "code": "overbroad_descriptive_sections_replacement",
+      "detail": "All accepted documents had their original non-basic sections replaced. Distinct source-supported background, production/relay details, lyrics and other-version references were removed from visible text indiscriminately. Complete originals remain in the archive, but archive availability is not adequate visible-content preservation.",
+      "severity": "P1"
+    },
+    {
+      "path": "*",
+      "code": "primary_vocalist_reverse_omissions",
+      "detail": "The initial eligibility rule checked that database-listed singers were present in primary metadata but did not check primary-source additional performers, including Nekomura Iroha, human singer Wen Jinsong, and a feat. Yuezheng Longya source/database discrepancy.",
+      "severity": "P1"
+    }
+  ],
+  "defect_counts": {
+    "vocalist_set_mismatch": 3,
+    "overbroad_descriptive_sections_replacement": 1,
+    "primary_vocalist_reverse_omissions": 1
+  },
+  "notes": [
+    {
+      "kind": "preexisting_duplicate_entities_current_fields_differ",
+      "count": 0,
+      "examples": []
+    }
+  ],
+  "risk_candidates_counts": {
+    "short_or_common_titles": 621,
+    "cover_remix_or_version": 126,
+    "singer_evidence_in_description": 30,
+    "changed_BV": 58,
+    "longest_original_prose": 30,
+    "uploader_name_disagreements": 19,
+    "precise_non_bilibili_sources": 277
+  },
+  "status": "fail_pending_corrections",
+  "factual_scope": "Full local coverage and cached-evidence linkage are not fresh external verification of every factual sentence."
+}

@@ -87,7 +87,7 @@ def parse_basic_info_table(text: str) -> dict[str, str]:
             continue
 
         if in_table and stripped.startswith("|") and stripped.endswith("|"):
-            parts = [p.strip() for p in stripped.split("|")]
+            parts = [p.strip() for p in re.split(r"(?<!\\)\|", stripped)]
             if len(parts) >= 3:
                 key = parts[1]
                 if key and key != "---":
@@ -170,112 +170,85 @@ def migrate_creator_slug(text: str, migration_map: dict[str, str]) -> tuple[str,
 #  Operation 2 — fill_creator_name
 # ══════════════════════════════════════════════════════════════════════════
 
-def fill_creator_name(text: str, name_map: dict[str, str]) -> tuple[str, list[str]]:
-    """Replace slug-form display names in the ``P主/作者`` line with human-readable names."""
-    changes: list[str] = []
+def _creator_credit_aliases(
+    creator_full: str,
+    migration_map: dict[str, str] | None = None,
+    slug_map: dict[str, str] | None = None,
+) -> set[str]:
+    """Return explicit aliases for this identity, never arbitrary Latin names."""
+    if migration_map is None:
+        migration_map = load_json(CREATOR_ID_MIGRATION_PATH, "creator-id-migration.json")
+    if slug_map is None:
+        slug_map = load_json(CREATOR_SLUG_MAP_PATH, "creator-slug-map.json")
+    aliases = {creator_full, creator_full.removeprefix("creator:")}
+    for old, current in migration_map.items():
+        if current == creator_full:
+            aliases.update({old, old.removeprefix("creator:")})
+    for name, target in slug_map.items():
+        if migration_map.get(target, target) == creator_full:
+            aliases.add(name)
+    return aliases
 
-    # Get the (possibly migrated) creator slug from the table
-    fields = parse_basic_info_table(text)
-    creator_full = extract_creator_full(fields)
-    if creator_full is None:
-        return text, changes
 
-    slug = creator_full[len("creator:"):]
-    display_name = name_map.get(slug)
-
-    if display_name is None:
-        return text, changes  # nothing to fill
-
-    # Locate the P主/作者 line inside ### 创作团队
-    lines = text.splitlines()
+def _crew_creator_value(text: str) -> tuple[int, str, str] | None:
+    """Read one recognized creator-credit line without interpreting its identity."""
     in_crew = False
-
-    for i, line in enumerate(lines):
-        stripped = line.strip()
-        if stripped == HEADING_CREW:
+    for index, line in enumerate(text.splitlines()):
+        if line.strip() == HEADING_CREW:
             in_crew = True
             continue
-        if in_crew and stripped.startswith("##"):
+        if in_crew and line.strip().startswith("##"):
             break
-        if not in_crew or "**P主/作者**" not in stripped:
-            continue
+        if in_crew:
+            match = re.fullmatch(r"(\s*(?:[-*]\s*)?\*\*P主/作者\*\*\s*[:：]\s*)(.*)", line)
+            if match:
+                return index, match.group(1), match.group(2)
+    return None
 
-        # ── Split the value after "**: " into name_part and suffix ──
-        # The value has one of these forms:
-        #   slug（display） - description        (with space before dash)
-        #   slug（display）- description         (no space before dash)
-        #   slug - description
-        #   slug
-        #   暂无资料
-        full_value = stripped.split("**: ", 1)[1] if "**: " in stripped else ""
 
-        paren_open = full_value.find("（")
-        paren_close = full_value.find("）")
+def _creator_credit_name(value: str) -> tuple[str, str]:
+    """Keep the existing descriptive suffix separate from the identity token."""
+    name, separator, description = value.partition(" - ")
+    return name.strip(), separator + description
 
-        if paren_open >= 0 and paren_close > paren_open:
-            # Has parens format: slug（display）<suffix>
-            slug_part = full_value[:paren_open].strip()
-            paren_content = full_value[paren_open + 1 : paren_close].strip()
-            name_part = full_value[: paren_close + 1]  # "slug（display）"
-            suffix = full_value[paren_close + 1 :]
 
-            # Build the corrected name portion
-            if slug_part == slug and paren_content != display_name and display_name:
-                new_name_part = f"{slug_part}（{display_name}）"
-                new_full_value = new_name_part + suffix
+def fill_creator_name(
+    text: str,
+    name_map: dict[str, str],
+    migration_map: dict[str, str] | None = None,
+    slug_map: dict[str, str] | None = None,
+) -> tuple[str, list[str]]:
+    """Fill only an exact known alias/slug or explicit empty placeholder.
 
-                if new_full_value == full_value:
-                    break  # no effective change
-
-                # Replace in the raw (unstripped) line
-                old_line = lines[i]
-                prefix = stripped.replace(full_value, "", 1)
-                new_line = old_line.replace(prefix + full_value, prefix + new_full_value, 1)
-                if new_line != old_line:
-                    lines[i] = new_line
-                    changes.append(
-                        f"fill_creator_name — paren-content \"{paren_content}\" → "
-                        f"\"{display_name}\" for slug \"{slug}\"",
-                    )
-            break
-
-        # No parens → split at first " - " to separate name from description
-        if " - " in full_value:
-            name_part, suffix = full_value.split(" - ", 1)
-            name_part = name_part.strip()
-            suffix = " - " + suffix
-        else:
-            name_part = full_value.strip()
-            suffix = ""
-
-        # Determine if replacement is needed
-        needs_replace = False
-
-        if name_part == "暂无资料":
-            needs_replace = True
-        elif _is_slug_like(name_part) and not _has_cjk(name_part):
-            needs_replace = True
-
-        if needs_replace and display_name:
-            if name_part == display_name:
-                break  # no effective change
-
-            old_line = lines[i]
-            prefix = stripped.replace(full_value, "", 1)
-            new_line = old_line.replace(
-                prefix + full_value,
-                prefix + display_name + suffix,
-                1,
-            )
-            if new_line != old_line:
-                lines[i] = new_line
-                changes.append(
-                    f"fill_creator_name — \"{name_part}\" → \"{display_name}\" "
-                    f"for slug \"{slug}\"",
-                )
-        break
-
-    return _join_lines(text, lines), changes
+    A different existing credit is evidence of an unresolved discrepancy. It is
+    preserved and reported by report_anomalies, even when it looks like a slug.
+    """
+    creator_full = extract_creator_full(parse_basic_info_table(text))
+    if creator_full is None:
+        return text, []
+    slug = creator_full.removeprefix("creator:")
+    display_name = name_map.get(slug)
+    credit = _crew_creator_value(text)
+    if not display_name or credit is None:
+        return text, []
+    index, prefix, value = credit
+    name, suffix = _creator_credit_name(value)
+    aliases = _creator_credit_aliases(creator_full, migration_map, slug_map)
+    if name == display_name:
+        return text, []
+    if name in aliases or name in {"", "暂无资料"}:
+        replacement = display_name + suffix
+    else:
+        # A parenthesized different name is retained, not silently corrected.
+        match = re.fullmatch(r"([^（）]+)（([^（）]*)）", name)
+        if not match or match.group(1).strip() not in aliases or match.group(2).strip() not in {"", "暂无资料"}:
+            return text, []
+        replacement = f"{match.group(1)}（{display_name}）" + suffix
+    if replacement == value:
+        return text, []
+    lines = text.splitlines()
+    lines[index] = prefix + replacement
+    return _join_lines(text, lines), [f'fill_creator_name — "{name}" → "{display_name}" for slug "{slug}"']
 
 
 # ══════════════════════════════════════════════════════════════════════════
@@ -283,26 +256,34 @@ def fill_creator_name(text: str, name_map: dict[str, str]) -> tuple[str, list[st
 # ══════════════════════════════════════════════════════════════════════════
 
 def _normalize_singer_tokens(raw: str) -> tuple[str, list[str]]:
-    """Prepend ``core:`` to any 演唱 token that is missing a prefix."""
+    """Resolve only known local names/IDs; preserve human names and uncertainty."""
     changes: list[str] = []
+    known = load_json(MEMBER_NAME_MAP_PATH, "member-name-map.json")
+    by_name = {name: ident for ident, name in known.items()}
+    by_slug = {ident.split(":", 1)[1]: ident for ident in known}
     tokens = [t.strip() for t in raw.split(",")]
     out: list[str] = []
 
     for t in tokens:
         if not t:
             continue
-        if t.startswith("core:") or t.startswith("member:"):
-            out.append(t)
+        if ":" in t:
+            prefix, bare = t.split(":", 1)
+            if prefix not in {"core", "member"}:
+                out.append(t)
+                continue
         else:
-            normalized = f"core:{t}"
-            out.append(normalized)
+            bare = t
+        normalized = t if t in known else by_name.get(bare, by_slug.get(bare, t))
+        out.append(normalized)
+        if normalized != t:
             changes.append(f"normalize_singer_prefix — \"{t}\" → \"{normalized}\"")
 
     return ", ".join(out), changes
 
 
 def normalize_singer_prefix(text: str) -> tuple[str, list[str]]:
-    """Ensure consistent prefix on every 演唱 token (bare slug → ``core:``)."""
+    """Normalize known singer identities without inventing IDs for unknown tokens."""
     changes: list[str] = []
     lines = text.splitlines()
     in_basic = False
@@ -358,7 +339,7 @@ def report_anomalies(
 
         # Check that the slug (or its ``creator:`` form) appears somewhere
         in_name = slug in creator_name_map
-        in_slug = slug in creator_slug_map
+        in_slug = creator_full in creator_slug_map.values()
         # Check both old-key and new-value side of the migration map
         in_migration_key = creator_full in creator_id_migration
         in_migration_val = creator_full in creator_id_migration.values()
@@ -367,6 +348,16 @@ def report_anomalies(
             anomalies.append(
                 f"[ANOMALY] {filename}: P主 slug \"{slug}\" not found in any reference map",
             )
+
+    # Preserve and surface a different existing team credit rather than treating
+    # a Latin/slug-like string as proof that it should name the table identity.
+    credit = _crew_creator_value(text)
+    if creator_full is not None and credit is not None:
+        name, _ = _creator_credit_name(credit[2])
+        display = creator_name_map.get(creator_full.removeprefix("creator:"))
+        aliases = _creator_credit_aliases(creator_full, creator_id_migration, creator_slug_map)
+        if name and name not in aliases | {display, "暂无资料"}:
+            anomalies.append(f'[ANOMALY] {filename}: preserved different P主/作者 credit "{name}"; table references "{creator_full}" — needs review')
 
     # Check 演唱 field
     singer_raw = extract_singer_raw(fields)
@@ -428,7 +419,8 @@ def process_file(
 
     # Read file (UTF-8 with or without BOM)
     try:
-        original = filepath.read_bytes().decode("utf-8-sig")
+        original_bytes = filepath.read_bytes()
+        original = original_bytes.decode("utf-8-sig")
     except (OSError, UnicodeDecodeError) as exc:
         print(f"  [WARN] Cannot read {filename}: {exc}", file=sys.stderr)
         return 0
@@ -441,7 +433,7 @@ def process_file(
     all_changes.extend(changes)
 
     # ── Operation 2 ──────────────────────────────────────────────────────
-    text, changes = fill_creator_name(text, creator_name_map)
+    text, changes = fill_creator_name(text, creator_name_map, creator_id_migration, creator_slug_map)
     all_changes.extend(changes)
 
     # ── Operation 3 ──────────────────────────────────────────────────────
@@ -473,9 +465,9 @@ def process_file(
 
     # ── Backup ───────────────────────────────────────────────────────────
     QA_BACKUP_DIR.mkdir(parents=True, exist_ok=True)
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
     backup_path = QA_BACKUP_DIR / f"{filepath.stem}_{timestamp}.md"
-    backup_path.write_bytes(original.encode("utf-8"))
+    backup_path.write_bytes(original_bytes)
     print(f"  [BACKUP] {backup_path}", file=out)
 
     # ── Write modified file ─────────────────────────────────────────────

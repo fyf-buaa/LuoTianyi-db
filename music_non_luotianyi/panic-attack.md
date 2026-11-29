@@ -7,21 +7,46 @@
 | 曲名 | PANIC ATTACK |
 | P主 | creator:shangkoup |
 | 演唱 | member:xing-chen |
-| 发行日期 |  |
+| 发行日期 | 2023-09-22 |
 | 首发平台 | bilibili |
-| 引擎 | vocaloid |
+| 引擎 | 待核实（原收录 vocaloid；VocaDB声库类型：SynthesizerV） |
 | 风格 | 流行 |
 | 标签 | 独唱, VOCALOID |
-
-### 演唱者
-- **xing-chen** (中文名: 星尘/Xingchen): 2015年由Quadimension与上海禾念合作推出的中文VOCALOID虚拟歌手，使用VOCALOID4引擎，以沉稳成熟的青年男性声线著称。
-
-### 创作团队
-- **P主/作者**: shangkoup - 中文VOCALOID创作者。
+| 视频ID | BV1dj411k7nz |
+| B站投稿日期 | 2023-09-22 |
+| VocaDB | https://vocadb.net/S/531144 |
+| 播放量 | 4300 |
+| 播放量查询时间 | 2026-11-29T13:50:56+08:00 |
+| 核验状态 | 作品及指定投稿对应关系已核对；演唱全阵容与主辅分工未逐项确认；其他字段见核验说明 |
 
 ### 歌曲背景
-《PANIC ATTACK》是由shangkoup创作、星尘演唱的VOCALOID中文原创歌曲，投稿至bilibili。
+
+本条对应 VocaDB 收录的《PANIC ATTACK》（伤口p feat. 星尘Infinity）。原投稿视频标题为“【星尘原创】PANIC ATTACK”，投稿者为“伤口SchazkeLF_p”，B站投稿日期为 2023-09-22（北京时间）。
+
+### 核验说明
+
+核验截止日期：2026-11-29。作品与指定投稿的对应关系以题名、创作者和投稿信息交叉核对，匹配级别：较高。B站投稿日期仅指该视频，不自动等于原曲最早发行日。表内作词、作曲、编曲、调教、风格、标签及其他未单独引证字段仍保留原始收录值，待逐项核实。演唱全阵容、主辅分工及角色/声库版本未逐项确认；数据库列示的歌手可能只是主源阵容的子集。原导入独特信息与歌词已在下方作为未核历史线索恢复；来源可直接支持的署名另列，人物/作者模板简介的排除可逐项追溯。
+
+### 原投稿署名与版本信息（来源限定）
+
+以下信息据[本条指定投稿说明](https://www.bilibili.com/video/BV1dj411k7nz/)记录，仅表示投稿者的署名或版本说明；原曲、翻唱、PV旧版、主唱与辅助人声按来源原有措辞区分，不据此宣称演唱全阵容已穷尽。
+
+该投稿说明未提取出可安全结构化的制作署名；本条不据数据库题名匹配推断其他背景、阵容或版本事实。
+
+### 原导入线索（未逐项核实）
+
+以下逐段保留本库原导入资料，仅供检索与追溯；未逐项核实，可能混有其他演唱版本、错误日期、错误链接、歌词转录或主观解读。它们不属于上述指定投稿已核对的事实。人物/作者通用模板简介已逐行记录于本次修复日志，未作为歌曲事实恢复。
+
+> 原段落：歌曲背景
+>
+> 《PANIC ATTACK》是由shangkoup创作、星尘演唱的VOCALOID中文原创歌曲，投稿至bilibili。
+
+> 原段落：来源
+>
+> - [other](https://www.bilibili.com/)
 
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [bilibili 原投稿](https://www.bilibili.com/video/BV1dj411k7nz/)
+- [VocaDB 作品记录](https://vocadb.net/S/531144)
+- [bilibili 元数据](https://api.bilibili.com/x/web-interface/view?bvid=BV1dj411k7nz)

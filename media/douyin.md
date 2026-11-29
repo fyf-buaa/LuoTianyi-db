@@ -1,20 +1,23 @@
 # media:douyin
+## 洛天依抖音账号
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
-| account_id | 洛天依 |
-| description | douyin · 洛天依官方抖音 — 粉丝约1640000人。认证状态：已认证。 |
-| account_url | https://www.douyin.com/user/洛天依 |
+| account_id | MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t |
+| description | 洛天依抖音账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
+| account_url | https://www.douyin.com/user/MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t |
 | platform | douyin |
-| last_verified_at | 2026-06-05T00:00:00+08:00 |
-| handle | 洛天依 |
-| display_name | 洛天依官方抖音 |
+| last_verified_at | 2026-11-29 |
+| handle | MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t |
+| display_name | 洛天依抖音账号 |
+| verification_status | outbound_link_only |
 
 ### 描述
 
-douyin · 洛天依官方抖音 — 粉丝约1640000人。认证状态：已认证。
+洛天依抖音账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
 
 ### 来源
 
-- [minimax_search](https://www.douyin.com/user/洛天依)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)
+- [account_entry](https://www.douyin.com/user/MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t)

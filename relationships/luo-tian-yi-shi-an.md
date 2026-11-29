@@ -1,16 +1,19 @@
 # rel:luo-tian-yi-shi-an
+## 洛天依与诗岸的关系记录
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | 关系双方 | core:luo-tian-yi ↔ member:shi-an |
 | 关系类型 | other |
-| 来源 | official_setting_book |
+| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
 
 ### 描述
 
-诗岸属于五维介质/平行四界企划（Synthesizer V声库），与Vsinger无关联。粉丝创作中有'天地组'称号（天=天依,地=诗岸代表元素土），但非官方设定。
+诗岸与洛天依分属不同虚拟歌手企划。双方可能在创作者作品中合唱或被粉丝赋予组合称呼，这不构成官方固定人物关系。未找到将双方关系定义为官方设定集内容的依据。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [moegirl](https://zh.moegirl.org.cn/诗岸)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)

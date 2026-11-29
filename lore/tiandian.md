@@ -9,8 +9,10 @@
 
 ### 描述
 
-洛天依的标志性音之精灵/八音盒，象征其声音/灵力的核心载体。在原始设定中，天钿是包含在洛天依八音盒中的精灵。
+天钿是洛天依的音之精灵，能化身为麦克风。2012年原始设定为10岁、身高30cm，自幼与洛天依相伴，能帮助表达她的情绪。官方现行人物页仍列「音之精灵：天钿」「乐器：麦克」。它并非八音盒，也不能据此解释为洛天依灵力的核心载体。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)

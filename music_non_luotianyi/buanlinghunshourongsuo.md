@@ -1,6 +1,8 @@
 # music:buanlinghunshourongsuo
 ## 不安灵魂收容所
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -17,7 +19,7 @@
 
 ### 演唱者
 - **yue-zheng-ling** (中文名: 乐正绫): V4引擎中文VOCALOID虚拟歌手，于2015年7月17日推出，少女声线，活泼可爱，适合青春风格的作品，是Vsinger旗下成员之一。
-- **yan-he** (中文名: 言和): V3引擎中文VOCALOID虚拟歌手，首个男性中文VOCALOID声库，于2013年7月11日推出，声线温和稳重，适合演绎活力或深情类作品，是Vsinger旗下成员之一。
+- **yan-he**（言和）：Vsinger旗下女性虚拟歌手，官方角色介绍称其具有略带中性的声线。
 
 ### 创作团队
 - **P主/作者**: DannyP - 中文VOCALOID创作者，活跃于B站社区。
@@ -32,3 +34,6 @@
 
 ### 来源
 - [other](https://www.bilibili.com/)
+- [言和官方角色/账号资料](https://vsinger.com/vsinger)
+- [言和官方角色/账号资料](https://vsinger.com/api/vsinger)
+- [言和官方角色/账号资料](https://api.bilibili.com/x/web-interface/card?mid=406948276)

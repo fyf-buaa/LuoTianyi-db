@@ -127,3 +127,46 @@ def test_has_cjk():
     mod = _import_correct_refs()
     assert mod._has_cjk("洛天依") == True
     assert mod._has_cjk("test-p") == False
+
+
+def test_unknown_singer_and_uncertainty_are_preserved():
+    mod = _import_correct_refs()
+    raw = "文劲松, 待核实（原收录角色存在版本歧义）"
+    assert mod._normalize_singer_tokens(raw) == (raw, [])
+
+
+def test_known_singer_identity_uses_actual_type():
+    mod = _import_correct_refs()
+    result, changes = mod._normalize_singer_tokens("洛天依, 言和")
+    assert result == "core:luo-tian-yi, member:yan-he"
+    assert len(changes) == 2
+
+
+def test_different_latin_creator_credit_preserved_and_reported():
+    mod = _import_correct_refs()
+    text = "### 基本信息\n| P主 | creator:ilem |\n### 创作团队\n- **P主/作者**: AnotherProducer - retained conflicting credit\n"
+    result, changes = mod.fill_creator_name(text, {"ilem": "ilem"})
+    assert result == text
+    assert changes == []
+    anomalies = mod.report_anomalies(text, "fixture.md", {"ilem": "ilem"}, {}, {}, {})
+    assert any("preserved different P主/作者 credit" in item and "AnotherProducer" in item for item in anomalies)
+
+
+def test_explicit_creator_alias_and_empty_placeholder_can_be_filled():
+    mod = _import_correct_refs()
+    prefix = "### 基本信息\n| P主 | creator:known |\n### 创作团队\n- **P主/作者**: "
+    for old in ["known", "old-known", "暂无资料", ""]:
+        text = prefix + old + "\n"
+        result, changes = mod.fill_creator_name(text, {"known": "Known Name"}, {"creator:old-known": "creator:known"}, {})
+        assert result == prefix + "Known Name\n"
+        assert len(changes) == 1
+    text = prefix + "known（Other Name） - preserve explanation\n"
+    assert mod.fill_creator_name(text, {"known": "Known Name"}, {}, {}) == (text, [])
+
+
+def test_uncertainty_and_unknown_singer_prefixes_are_preserved():
+    mod = _import_correct_refs()
+    for raw in ["待核:yan-he", "待核:言和", "other:yan-he", "human:洛天依", "core:待核:yan-he"]:
+        assert mod._normalize_singer_tokens(raw) == (raw, [])
+    assert mod._normalize_singer_tokens("core:yan-he")[0] == "member:yan-he"
+    assert mod._normalize_singer_tokens("member:洛天依")[0] == "core:luo-tian-yi"

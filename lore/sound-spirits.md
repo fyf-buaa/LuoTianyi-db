@@ -9,8 +9,10 @@
 
 ### 描述
 
-每一位Vsinger成员都有自己的「音之精灵」，它们能化身成某种乐器帮助主人展现歌声。所有精灵均来自第三世界「精灵乡」。洛天依的天钿(10岁/30cm/化身麦克风)；乐正绫的释天(1万岁/2m虎形/化身电吉他)；乐正龙牙的呗辰(化身鼓)；徵羽摩柯的绯(500岁雏凤/化身翼状键盘)；墨清弦的一弦青(化身低音贝斯)。言和是唯一没有设定音之精灵的成员。
+2012年VCP五人组的音之精灵分别为洛天依的天钿、乐正绫的释天、乐正龙牙的呗辰、徵羽摩柯的绯、墨清弦的一弦青，对应麦克风、吉他、鼓、键盘和低音贝斯。现行Vsinger官网仍列出这五名精灵；言和官方页列乐器为卷轴式键盘，但没有列音之精灵。因此不能说每位Vsinger都有已公布的精灵。
 
 ### 来源
 
-- [minimax_search](https://zh.wikipedia.org/wiki/乐正绫)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)

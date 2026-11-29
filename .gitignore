@@ -1,2 +1,7 @@
 # OpenCode run continuation data
 .omo/
+
+# Local Python/test caches are not knowledge-base content.
+__pycache__/
+*.py[cod]
+.pytest_cache/

@@ -19,6 +19,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 from typing import Any
 
 # ── Constants ──────────────────────────────────────────────────────────────
@@ -57,7 +58,7 @@ INVENTORY_PATH = PROJECT_DIR / "qa" / "inventory.json"
 
 def fix_heading(text: str) -> str:
     """Replace ``### 描述`` heading with ``### 歌曲背景``."""
-    return text.replace("### 描述", "### 歌曲背景")
+    return re.sub(r"(?m)^([ \t]*)### 描述[ \t]*$", r"\1### 歌曲背景", text)
 
 
 # ── Operation 2: strip_placeholders ────────────────────────────────────────
@@ -88,9 +89,8 @@ def normalize_table_rows(text: str) -> str:
     Standard rows (in order): 曲名, P主, 演唱, 发行日期, 首发平台, 引擎,
     风格, 标签, 作词, 作曲, 编曲, 调教, 视频ID, 播放量.
 
-    Missing rows are inserted at their correct position with empty values.
-    Non-standard rows (custom fields, blank lines, etc.) are preserved in
-    their original relative order after the standard rows.
+    Missing rows are appended to the existing table with empty values.
+    Existing rows, custom fields and surrounding sections stay in place.
     """
     lines = text.split("\n")
 
@@ -101,32 +101,19 @@ def normalize_table_rows(text: str) -> str:
     for i, line in enumerate(lines):
         if line.strip() == "### 基本信息":
             basic_info_idx = i
-        elif basic_info_idx is not None and line.strip().startswith("## ") and i > basic_info_idx:
+        elif basic_info_idx is not None and re.match(r"^#{1,3}\s", line.strip()) and i > basic_info_idx:
             section_end_idx = i
             break
 
     if basic_info_idx is None:
         return text  # nothing to do
 
-    # Collect existing rows and any non-standard content
-    existing_rows: dict[str, str] = {}
-    other_lines: list[str] = []
-
-    for j in range(basic_info_idx + 1, section_end_idx):
-        line = lines[j]
-        stripped = line.strip()
-        if stripped.startswith("|") and stripped.endswith("|"):
-            parts = [p.strip() for p in stripped.split("|")]
-            if len(parts) >= 4 and parts[1] and parts[1] not in ("---", "字段"):
-                field = parts[1]
-                value = parts[2] if len(parts) > 2 else ""
-                if field in STANDARD_FIELDS:
-                    existing_rows[field] = value
-                else:
-                    other_lines.append(line)
-                continue  # skip table data rows (will be rebuilt)
-        # Keep non-table lines intact
-        other_lines.append(line)
+    # Preserve every original row and all prose; insert only missing rows.
+    # Rebuilding the table used to duplicate its header and could consume later
+    # ### sections, silently moving or dropping values from unrelated tables.
+    existing_rows = _compute_existing_fields(text)
+    table_rows = [j for j in range(basic_info_idx + 1, section_end_idx)
+                  if lines[j].strip().startswith("|") and lines[j].strip().endswith("|")]
 
     # Short-circuit if nothing is missing
     missing = [f for f in STANDARD_FIELDS if f not in existing_rows]
@@ -134,18 +121,11 @@ def normalize_table_rows(text: str) -> str:
         return text
 
     # Rebuild the section
-    new_lines = lines[: basic_info_idx + 1]
-    new_lines.append("| 字段 | 值 |")
-    new_lines.append("|------|----|")
-
-    for field in STANDARD_FIELDS:
-        value = existing_rows.get(field, "")
-        new_lines.append(f"| {field} | {value} |")
-
-    new_lines.extend(other_lines)
-    new_lines.extend(lines[section_end_idx:])
-
-    return "\n".join(new_lines)
+    insertion = table_rows[-1] + 1 if table_rows else basic_info_idx + 1
+    added = [f"| {field} |  |" for field in missing]
+    if not table_rows:
+        added = ["| 字段 | 值 |", "|------|----|"] + added
+    return "\n".join(lines[:insertion] + added + lines[insertion:])
 
 
 # ── Operation 4: fix_bare_url (detection only) ─────────────────────────────
@@ -174,8 +154,8 @@ def detect_bare_urls(text: str) -> list[str]:
         # Match any URL (markdown link target or bare)
         for match in re.finditer(r"https?://[^\s)]+", stripped):
             url = match.group(0)
-            normalized = url.rstrip("/")
-            if normalized in BARE_BILIBILI_URLS or url in BARE_BILIBILI_URLS:
+            parsed = urlsplit(url)
+            if parsed.hostname in {"bilibili.com", "www.bilibili.com"} and parsed.path in {"", "/"}:
                 findings.append(url)
 
     return findings
@@ -185,10 +165,10 @@ def detect_bare_urls(text: str) -> list[str]:
 
 
 def strip_trailing_whitespace(text: str) -> str:
-    """Remove trailing whitespace from all lines; normalise line endings to \\n."""
+    """Remove incidental whitespace, preserving Markdown hard breaks; normalise endings to \\n."""
     text = text.replace("\r\n", "\n").replace("\r", "\n")
     lines = text.split("\n")
-    lines = [line.rstrip() for line in lines]
+    lines = [line.rstrip() + ("  " if line.rstrip() and line.endswith("  ") else "") for line in lines]
     return "\n".join(lines)
 
 
@@ -208,7 +188,7 @@ def apply_all(text: str) -> tuple[str, ChangeReport]:
 
     # ── Op 1 ──────────────────────────────────────────────────────────
     t = fix_heading(text)
-    report["heading_fixed"] = "### 描述" in original
+    report["heading_fixed"] = t != text
 
     # ── Op 2 ──────────────────────────────────────────────────────────
     t = strip_placeholders(t)
@@ -221,7 +201,8 @@ def apply_all(text: str) -> tuple[str, ChangeReport]:
     t = normalize_table_rows(t)
     # Detect missing rows from original (before modification)
     existing_set: set[str] = _compute_existing_fields(original)
-    missing = [f for f in STANDARD_FIELDS if f not in existing_set]
+    missing = ([f for f in STANDARD_FIELDS if f not in existing_set]
+               if re.search(r"(?m)^### 基本信息\s*$", original) else [])
     report["rows_added"] = len(missing)
     report["missing_rows"] = missing
 
@@ -230,9 +211,7 @@ def apply_all(text: str) -> tuple[str, ChangeReport]:
     report["bare_urls_found"] = bare_urls
 
     # ── Op 5 ──────────────────────────────────────────────────────────
-    has_trailing = any(
-        line != line.rstrip() for line in original.split("\n")
-    ) or "\r" in original
+    has_trailing = strip_trailing_whitespace(original) != original
     t = strip_trailing_whitespace(t)
     report["trailing_whitespace_fixed"] = has_trailing
 
@@ -248,7 +227,7 @@ def _compute_existing_fields(text: str) -> set[str]:
         if s == "### 基本信息":
             in_basic = True
         elif in_basic:
-            if s.startswith("## "):
+            if re.match(r"^#{1,3}\s", s):
                 break
             if s.startswith("|") and s.endswith("|"):
                 parts = [p.strip() for p in s.split("|")]

@@ -5,12 +5,25 @@
 | 字段 | 值 |
 |------|----|
 | 昵称 | 海鲜面 |
-| 角色 | producer |
+| 角色 | 音乐创作者（具体分工以作品署名为准） |
+| B站 | https://space.bilibili.com/935899 |
+| VocaDB身份分类 | Producer |
+| 核验日期 | 2026-11-29 |
+| 核验状态 | 部分核实，仍有履历待补 |
 
 ### 描述
 
-昵称接地气且富有趣味，作品风格轻松诙谐，常为洛天依创作活泼有趣的音乐内容。
+VocaDB 将本记录对应的创作者登记为“海鲜面”，分类为Producer。该库列出的 B站 UID 与下列原投稿账号一致；这些记录可用于核对身份及发布情况，不能仅凭投稿者身份推定其独自完成词、曲、编曲或调校。
 
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [database：VocaDB 创作者条目](https://vocadb.net/Ar/32636)
+- [primary：【言和&洛天依原创】丧Day【海鲜面】](https://www.bilibili.com/video/BV1rx411e7KR/)
+- [primary：【洛天依原创曲】全世界都死了【海鲜面】](https://www.bilibili.com/video/BV1Ex411r7UH/)
+- [primary：【洛天依原创】桥驿听雨落【海鲜面】【pv附】](https://www.bilibili.com/video/BV1zs411U7Pj/)
+
+### 可核实的发布记录
+
+- [【言和&洛天依原创】丧Day【海鲜面】](https://www.bilibili.com/video/BV1rx411e7KR/)
+- [【洛天依原创曲】全世界都死了【海鲜面】](https://www.bilibili.com/video/BV1Ex411r7UH/)
+- [【洛天依原创】桥驿听雨落【海鲜面】【pv附】](https://www.bilibili.com/video/BV1zs411U7Pj/)

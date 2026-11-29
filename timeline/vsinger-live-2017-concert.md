@@ -5,14 +5,15 @@
 | 字段 | 值 |
 |------|----|
 | 事件 | Vsinger Live 2017全息演唱会 |
-| 日期 | 2017-06-17 |
+| 日期 | 2017-06-17（二手资料记载，待原始公告复核） |
 | 类别 | concert |
 | 重要度 | 5 |
 
 ### 描述
 
-梅赛德斯-奔驰文化中心首次全员6人万人全息演唱会。SVIP三分钟售罄，AcFun直播超百万。
+据所列二手资料，2017年6月17日，Vsinger Live 2017在上海梅赛德斯-奔驰文化中心举办，Vsinger六名成员登场。旧记录售罄分钟数与直播人数缺少具体统计来源。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [activity_chronology](https://zh.moegirl.org.cn/上海禾念信息科技有限公司/相关活动)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)

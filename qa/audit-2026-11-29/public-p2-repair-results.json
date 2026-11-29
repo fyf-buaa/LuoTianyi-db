@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-11-29",
+  "status": "author_repair_complete_pending_independent_recheck",
+  "scope": [
+    "P2-PUBLIC-001",
+    "P2-PUBLIC-002"
+  ],
+  "meaning": "Records actual author rerun of the unchanged independent fixture and full pytest command; not a final independent acceptance verdict.",
+  "code_path": "bin/correct-refs.py",
+  "before_code_sha256_from_independent_stage1": "655acf0e980286e62870c99ccdc35a2c76cba968fb8f4d617be2f8058f0139f2",
+  "after_code_sha256": "f37011ba143175d40732473fe6febba85616ed3cfee7bb96984dd13c1e67aee4",
+  "independent_fixture_command": "python -X utf8 qa/audit-2026-11-29/acceptance-public-regression-probes.py",
+  "independent_fixture_exit_code": 0,
+  "checks": [
+    {
+      "id": "P2-PUBLIC-001",
+      "input": "### 基本信息\n| P主 | creator:ilem |\n### 创作团队\n- **P主/作者**: AnotherProducer - retained conflicting credit\n",
+      "expected": "### 基本信息\n| P主 | creator:ilem |\n### 创作团队\n- **P主/作者**: AnotherProducer - retained conflicting credit\n",
+      "observed": "### 基本信息\n| P主 | creator:ilem |\n### 创作团队\n- **P主/作者**: AnotherProducer - retained conflicting credit\n",
+      "changes": [],
+      "passed": true
+    },
+    {
+      "id": "P2-PUBLIC-002",
+      "input": "待核:yan-he",
+      "expected": "待核:yan-he",
+      "observed": "待核:yan-he",
+      "changes": [],
+      "passed": true
+    }
+  ],
+  "full_test_command": "python -X utf8 -m pytest qa/tests -q",
+  "pytest_exit_code": 0,
+  "pytest_output": "....................................                                     [100%]\n36 passed in 6.03s\n",
+  "new_regression_tests": [
+    "test_different_latin_creator_credit_preserved_and_reported",
+    "test_explicit_creator_alias_and_empty_placeholder_can_be_filled",
+    "test_uncertainty_and_unknown_singer_prefixes_are_preserved"
+  ],
+  "independent_files_read_not_modified": [
+    {
+      "path": "qa/audit-2026-11-29/acceptance-public-regression-probes.py",
+      "sha256": "14c8464a46ed29570e6070a318e92629dae16f8d2b5e753822c862f4c077437a"
+    },
+    {
+      "path": "qa/audit-2026-11-29/acceptance-public-stage1-check-results.json",
+      "sha256": "82d750e1c06dc7da9b9ec2427670d67b93816c793f7dd2ea01da35c5bcabb3f9"
+    },
+    {
+      "path": "qa/audit-2026-11-29/acceptance-public-stage1-report.md",
+      "sha256": "6ecccbcb453cc1e03ccd6352aea4b7b7264c10d7481ad1ee20571215ddd92026"
+    }
+  ]
+}

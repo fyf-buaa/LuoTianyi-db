@@ -9,15 +9,14 @@
 | 性别 | female |
 | 年龄 | 14 |
 | 生日 | 01-19 |
-| 声库版本 | Synthesizer V, Synthesizer V AI |
+| 声库版本 | Synthesizer V 初代（2019-06-20）；Synthesizer V Studio 标准声库；Synthesizer V 2 AI「诗岸Clay」（2026-11-07，二手资料待官方复核） |
 | 与洛天依关系 | other |
+| 声源 | Warma |
 
 ### 描述
 
-诗岸是平行四界（北京福托科技）出品，基于Dreamtonics Synthesizer V引擎的虚拟女性歌手，不是VOCALOID声库。作为五维介质（MEDIUM⁵）最年轻的成员（14岁），被视作五妹。第一代声库于2019年6月20日发布。诗岸与洛天依分别属于不同公司（平行四界 vs 上海禾念/Vsinger），无官方关系设定。
+诗岸是平行四界五维介质企划的虚拟女性歌手，角色为14岁、身高148cm，声源为Warma。初代Synthesizer V声库于2019年6月20日发布，后有Synthesizer V Studio标准声库。萌娘百科记载2026年11月7日推出Synthesizer V 2 AI「诗岸Clay」及试听《Close to me》；该近期日期尚需原始发售公告复核。与洛天依分属不同企划，无已核实的官方关系设定。
 
 ### 来源
 
 - [moegirl](https://zh.moegirl.org.cn/诗岸)
-- [wikipedia_zh](https://zh.wikipedia.org/zh-hans/上海禾念)
-- [other](https://vocaloid.fandom.com/wiki/Shian)

@@ -1,6 +1,8 @@
 # music:luotianyi-shenwei-maocunready-steadyvocaloid-coverfanzi-p
 ## 【洛天依 · 神威がくぽ · 猫村いろは】Ready Steady【VOCALOID COVER】（翻自 ギガP）
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|

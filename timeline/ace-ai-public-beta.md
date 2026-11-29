@@ -11,8 +11,9 @@
 
 ### 描述
 
-基于时域科技深度神经网络的AI声库公测，首位同时拥有VOCALOID和ACE双声库的虚拟歌手。
+洛天依ACE AI声库于2022年8月27日公开测试，此前2022年5月5日已有内测公告。2023年10月16日结束公测并上线正式版；公测日不等同于正式版发售日。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)
+- [official_beta_announcement](https://vsinger.com/news/38)

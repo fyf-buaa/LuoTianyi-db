@@ -1,6 +1,8 @@
 # music:zhongyintetofanchangmystic-light-questpeipeiep
 ## 【重音teto翻唱】Mystic Light Quest【佩佩EP】
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -14,8 +16,6 @@
 | 标签 | 独唱, VOCALOID |
 
 ### 基本信息补充（bilibili来源）
-| 字段 | 值 |
-|------|----|
 | 作词 |  |
 | 作曲 |  |
 | 编曲 |  |
@@ -35,6 +35,10 @@
 ### 描述
 
 《【重音teto翻唱】Mystic Light Quest【佩佩EP】》是由shuangningyue使用星尘声库翻唱的VOCALOID作品，原曲为《明日方舟》佩佩EP。
+
+### 来源核查记录（2026-11-29）
+
+- 所引 [BV1Ky411q7QC](https://www.bilibili.com/video/BV1Ky411q7QC/) 的实际视频标题为“《明日方舟》EP - Mystic Light Quest”，投稿者“明日方舟”，投稿日期 2024-08-01。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
 ### 来源
 

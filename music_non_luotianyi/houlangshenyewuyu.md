@@ -1,6 +1,8 @@
 # music:houlangshenyewuyu
 ## 后浪深夜物语
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -20,7 +22,7 @@
 | 播放量 | 0.1万 |
 
 ### 演唱者
-- **yan-he** (中文名: 言和): 2013年推出的中文VOCALOID虚拟歌手，性别为男性声线女性形象设定，名字取自"言出必行，和而不同"，声线偏向中性的青年音。
+- **yan-he**（言和）：Vsinger旗下女性虚拟歌手，官方角色介绍称其具有略带中性的声线。
 - **xing-chen** (中文名: 星尘): 2015年由Quadimension与上海禾念合作推出的中文VOCALOID虚拟歌手，使用VOCALOID4引擎，以沉稳成熟的青年男性声线著称。
 
 ### 创作团队
@@ -34,6 +36,13 @@
 
 《后浪深夜物语》作为UndecideD的首套完整VOCALOID PV作品，获得了画师Hasiru的曲绘支持，在言和与星尘的演绎下呈现出独特的深夜质感。
 
+### 来源核查记录（2026-11-29）
+
+- 所引 [BV1jz411v7oB](https://www.bilibili.com/video/BV1jz411v7oB/) 的实际视频标题为“后浪深夜物语【feat. 言和/星尘】（ppt pv付）”，投稿者“_UndecideD_”，投稿日期 2020-07-03。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/video/BV1jz411v7oB/)
+- [言和官方角色/账号资料](https://vsinger.com/vsinger)
+- [言和官方角色/账号资料](https://vsinger.com/api/vsinger)
+- [言和官方角色/账号资料](https://api.bilibili.com/x/web-interface/card?mid=406948276)

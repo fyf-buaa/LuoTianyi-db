@@ -1,16 +1,18 @@
 # rel:luo-tian-yi-xing-chen
+## 洛天依与星尘的关系记录
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | 关系双方 | core:luo-tian-yi ↔ member:xing-chen |
 | 关系类型 | other |
-| 来源 | official_setting_book |
+| 来源 | official_profiles / early_VCP_work / fan_convention（按描述区分） |
 
 ### 描述
 
-星尘不属于Vsinger六人组，而是平行四界/五维介质企划的角色。虽然VOCALOID4声库由上海禾念受委托开发，但IP归属北京福托科技。2017年后两家公司形成竞争关系。无官方交集设定。
+星尘属于平行四界五维介质企划，洛天依属于Vsinger。星尘V4声库曾由平行四界委托上海禾念开发，属于产品开发合作；不能由公司关系推断角色间竞争或固定人物关系。粉丝组合及合唱作品应按具体作品记录。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [moegirl](https://zh.moegirl.org.cn/星尘(平行四界))

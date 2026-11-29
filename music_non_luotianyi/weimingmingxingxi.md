@@ -7,50 +7,83 @@
 | 曲名 | 未命名星系 |
 | P主 | creator:aolianduohuanxiangqupbuyueshuicangqpanqingp |
 | 演唱 | member:xing-chen |
-| 发行日期 |  |
+| 发行日期 | 2025-08-12 |
 | 首发平台 | bilibili |
-| 引擎 | vocaloid |
+| 引擎 | 待核实（原收录 vocaloid；VocaDB声库类型：SynthesizerV） |
 | 风格 | 流行 |
 | 标签 | 独唱, VOCALOID |
-
-### 描述
-
-《未命名星系》是由aolianduohuanxiangqupbuyueshuicangqpanqingp创作由星尘演唱的vocaloid风格音乐作品。
-
-### 演唱者
-
-- 星尘
-
-### 创作团队
-
-- 作词：奥莉安多幻想曲
-- 作曲：在虚无中永存
-- 编曲：奥莉安多幻想曲
+| B站投稿日期 | 2025-08-12 |
+| VocaDB | https://vocadb.net/S/826042 |
+| 播放量查询时间 | 2026-11-29T13:30:11+08:00 |
+| 核验状态 | 作品及指定投稿对应关系已核对；演唱全阵容与主辅分工未逐项确认；其他字段见核验说明 |
+| 视频ID | BV1wPbVzFEn7 |
+| 播放量 | 466569 |
 
 ### 歌曲背景
 
-"未命名星系/Untitled Galaxy"——星尘原创作品，主题关于宇宙中孤独的星球和寻觅挚友。2025年投稿，获极高播放量。
+本条对应 VocaDB 收录的《未命名星系》（命运结构_p, 奥莉安多, 卡莱米诺 feat. 星尘Infinity）。原投稿视频标题为““未命名星系𝔘𝔫𝔱𝔦𝔱𝔩𝔢𝔡 𝔊𝔞𝔩𝔞𝔵𝔶”/星尘原创”，投稿者为“奥莉安多幻想曲”，B站投稿日期为 2025-08-12（北京时间）。
 
-### Bilibili 视频信息
+### 核验说明
 
-| 字段 | 值 |
-|------|----|
-| 视频ID | BV1wPbVzFEn7 |
-| 标题 | "未命名星系/Untitled Galaxy"/星尘原创 |
-| UP主 | 奥莉安多幻想曲 |
-| 播放量 | ~38.9万 |
-| 发行日期 | 2025-08-12 |
-| 弹幕 | 555 |
+核验截止日期：2026-11-29。作品与指定投稿的对应关系以题名、创作者和投稿信息交叉核对，匹配级别：高。B站投稿日期仅指该视频，不自动等于原曲最早发行日。表内作词、作曲、编曲、调教、风格、标签及其他未单独引证字段仍保留原始收录值，待逐项核实。演唱全阵容、主辅分工及角色/声库版本未逐项确认；数据库列示的歌手可能只是主源阵容的子集。原导入独特信息与歌词已在下方作为未核历史线索恢复；来源可直接支持的署名另列，人物/作者模板简介的排除可逐项追溯。
 
-### 基本信息表（补充）
+### 原投稿署名与版本信息（来源限定）
 
-| 字段 | 值 |
-|------|----|
-| 作词 | 奥莉安多幻想曲 |
-| 作曲 | 在虚无中永存 |
-| 编曲 | 奥莉安多幻想曲 |
+以下信息据[本条指定投稿说明](https://www.bilibili.com/video/BV1wPbVzFEn7/)记录，仅表示投稿者的署名或版本说明；原曲、翻唱、PV旧版、主唱与辅助人声按来源原有措辞区分，不据此宣称演唱全阵容已穷尽。
+
+- 投稿署名：调校/混音：卡莱米诺
+- 投稿署名：曲绘：落叶brs
+- 投稿署名：演唱：星尘
+
+### 原导入线索（未逐项核实）
+
+以下逐段保留本库原导入资料，仅供检索与追溯；未逐项核实，可能混有其他演唱版本、错误日期、错误链接、歌词转录或主观解读。它们不属于上述指定投稿已核对的事实。人物/作者通用模板简介已逐行记录于本次修复日志，未作为歌曲事实恢复。
+
+> 原段落：描述
+>
+> 《未命名星系》是由aolianduohuanxiangqupbuyueshuicangqpanqingp创作由星尘演唱的vocaloid风格音乐作品。
+
+> 原段落：演唱者
+>
+> - 星尘
+
+> 原段落：创作团队
+>
+> - 作词：奥莉安多幻想曲
+> - 作曲：在虚无中永存
+> - 编曲：奥莉安多幻想曲
+
+> 原段落：歌曲背景
+>
+> "未命名星系/Untitled Galaxy"——星尘原创作品，主题关于宇宙中孤独的星球和寻觅挚友。2025年投稿，获极高播放量。
+
+> 原段落：Bilibili 视频信息
+>
+> | 字段 | 值 |
+> |------|----|
+> | 视频ID | BV1wPbVzFEn7 |
+> | 标题 | "未命名星系/Untitled Galaxy"/星尘原创 |
+> | UP主 | 奥莉安多幻想曲 |
+> | 播放量 | ~38.9万 |
+> | 发行日期 | 2025-08-12 |
+> | 弹幕 | 555 |
+
+> 原段落：基本信息表（补充）
+>
+> | 字段 | 值 |
+> |------|----|
+> | 作词 | 奥莉安多幻想曲 |
+> | 作曲 | 在虚无中永存 |
+> | 编曲 | 奥莉安多幻想曲 |
+
+> 原段落：来源
+>
+> - [BV1wPbVzFEn7](https://www.bilibili.com/video/BV1wPbVzFEn7/)
+> - [BV1jzhQziEDi](https://www.bilibili.com/video/BV1jzhQziEDi/)（Phigros自制）
 
 ### 来源
 
-- [BV1wPbVzFEn7](https://www.bilibili.com/video/BV1wPbVzFEn7/)
-- [BV1jzhQziEDi](https://www.bilibili.com/video/BV1jzhQziEDi/)（Phigros自制）
+- [bilibili 原投稿](https://www.bilibili.com/video/BV1wPbVzFEn7/)
+- [VocaDB 作品记录](https://vocadb.net/S/826042)
+- [bilibili 元数据](https://api.bilibili.com/x/web-interface/view?bvid=BV1wPbVzFEn7)
+- [历史导入参考链接，可能错误或对应其他版本，未作当前事实证据](https://www.bilibili.com/video/BV1jzhQziEDi/)

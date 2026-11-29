@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-11-29",
+  "findings": [
+    {
+      "code": "overbroad_descriptive_sections_replacement",
+      "severity": "P1",
+      "status": "open_remediation_in_progress",
+      "affected_documents": 1974,
+      "affected_entities": 1359,
+      "description": "All accepted documents had their original non-basic sections replaced. Distinct source-supported background, production/relay details, lyrics and other-version references were removed from visible text indiscriminately. Complete originals remain in the archive, but archive availability is not adequate visible-content preservation.",
+      "required_resolution": "Independently verify every affected file retains traceable original unique information as explicitly unverified historical leads, restores primary-source-supported facts with source limits, preserves exact-source/version distinctions, and does not restore unsupported prose as confirmed fact. Template biographies may remain excluded with per-file traceable exclusions."
+    },
+    {
+      "code": "primary_vocalist_reverse_omissions",
+      "severity": "P1",
+      "status": "open_remediation_in_progress",
+      "paths": [
+        "music/buzhisuoyun.md",
+        "music/lianchuishenyuan.md",
+        "music_non_luotianyi/wangyizhedezaoyu.md"
+      ],
+      "description": "The initial eligibility rule checked that database-listed singers were present in primary metadata but did not check primary-source additional performers, including Nekomura Iroha, human singer Wen Jinsong, and a feat. Yuezheng Longya source/database discrepancy.",
+      "required_resolution": "Review source-to-table/database omissions across all 1974 accepted documents, distinguish actual current-version credits from original-song staff, disclose specific confirmed omissions/conflicts, and remove any blanket complete-vocalist-verification claim when completeness cannot be established."
+    },
+    {
+      "code": "plain_text_vocalist_conflict_bypass",
+      "severity": "P2",
+      "status": "closed_independently_reverified",
+      "paths": ["music_non_luotianyi/yuhuibu.md"],
+      "resolution": "Full independent ID/Chinese-alias scan found one actual mismatch among eight nonempty plain-name accepted records. Final table includes Yan He and Yuezheng Longya, explicitly scoped to the 2020-11-30 cover upload; first-release/version scope and solo tag corrected."
+    },
+    {
+      "code": "duplicate_exact_source_sections",
+      "severity": "P2",
+      "status": "closed_independently_reverified",
+      "affected_documents": 21,
+      "resolution": "All exact duplicate Source bodies were consolidated into one final section. Independent normalized full-text comparison confirms every inherited word and source body was preserved."
+    },
+    {
+      "code": "untitled_placeholder_missing_unverified_banner",
+      "severity": "P2",
+      "status": "closed_independently_reverified",
+      "paths": ["suspicious_music/song-5196-5196.md"],
+      "resolution": "Added a neutral unconfirmed-title placeholder heading and inherited-facts warning without inventing a song name, changing entity ID, or changing original basic fields."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "as_of": "2026-11-29T16:52:52.452314+08:00",
+  "reviewer": "public_independent_acceptance",
+  "kind": "independent_local_public_checks_not_business_factual_external_verification",
+  "errors": [
+    {
+      "check": "historic_only_two_quote_escapes",
+      "detail": {
+        "path": "verification_report_50files.json",
+        "offsets": [
+          2,
+          2
+        ],
+        "inserts": []
+      }
+    },
+    {
+      "check": "historic_only_two_quote_escapes",
+      "detail": {
+        "path": ".pipeline/verification_reports/Batch_047_verification.json",
+        "offsets": [
+          2,
+          2
+        ],
+        "inserts": []
+      }
+    },
+    {
+      "check": "fixed_public45_paths",
+      "detail": null
+    }
+  ],
+  "error_count": 3,
+  "checks": [
+    {
+      "name": "independent_navigation_and_mapping",
+      "counts": {
+        "music": 4326,
+        "music_non_luotianyi": 3378,
+        "music_review": 3461,
+        "suspicious_music": 893,
+        "albums": 297,
+        "creators": 344,
+        "core": 1,
+        "members": 15,
+        "timeline": 33,
+        "events": 17,
+        "performances": 26,
+        "relationships": 10,
+        "lore": 10,
+        "fandom": 1,
+        "fanworks": 30,
+        "media": 19,
+        "merchandise": 22
+      },
+      "music_entity_ids": 8147,
+      "business_entities": 8972,
+      "root_batches": 87,
+      "creator_migrations": 317,
+      "music_migrations": 8141,
+      "creator_name_keys": 661,
+      "creator_slug_keys": 350,
+      "member_ids": 16,
+      "duplicate_creator_names": {}
+    },
+    {
+      "name": "independent_inventory_local_fields",
+      "paths": 4326,
+      "statement": "Presence/unverified status only; no field promoted to externally verified."
+    },
+    {
+      "name": "historical_and_license_preservation",
+      "license_raw_identical_to_HEAD": true,
+      "backup_paths": 1103,
+      "backup_git_diff_empty": true,
+      "syntax_repairs": [
+        {
+          "path": "verification_report_50files.json",
+          "original_sha256": "5015b8c587e883deea4ee6745f0f2d807d8b72b1bb8ab684675a50a708a19ca8",
+          "current_sha256": "008cc2386d28b47863c1cbb5cd64e7fc0f8912b69e6d4c2314b5750fc15e4175",
+          "normalized_text_only_inserted_backslashes": [],
+          "raw_line_endings_preserved": true
+        },
+        {
+          "path": ".pipeline/verification_reports/Batch_047_verification.json",
+          "original_sha256": "251385956a00df469caca1e2fa5153ceb014c21ebd0d0d5ecc5228b9caee7cdf",
+          "current_sha256": "f9cd0afc7e48014384252d9342a2bbff996994d82215bb45d1cbfeb63fe480a4",
+          "normalized_text_only_inserted_backslashes": [],
+          "raw_line_endings_preserved": true
+        }
+      ]
+    },
+    {
+      "name": "independent_public_tool_smokes",
+      "source_counter": {
+        "meaning": "Source-link occurrences, not external fact verification",
+        "counts": {
+          "1 source link": 1,
+          "no source section": 1,
+          "0 source links": 1,
+          "2 source links": 1
+        },
+        "files_scanned": 4
+      },
+      "pending_job_count": 4326,
+      "pending_batches": 128,
+      "all_source_hashes_current": true,
+      "overwrite_refused": true,
+      "network_performed": false,
+      "temporary_outputs_removed": true
+    },
+    {
+      "name": "independent_whole_repository_integrity_and_classification",
+      "snapshot_paths": 15415,
+      "content_paths": 15350,
+      "exclusions": 65,
+      "classification_counts": {
+        "active_public": 32,
+        "historical_pipeline": 110,
+        "historical_reference": 9,
+        "active_business": 12883,
+        "historical_music_result": 15,
+        "current_audit_evidence": 545,
+        "historical_business_backup": 1103,
+        "public_prechange_snapshot": 12,
+        "historical_verification_job_or_test": 641
+      },
+      "integrity_counts": {
+        "utf8_text": 14031,
+        "json_parsed": 1243,
+        "bytes_read": 7,
+        "python_ast": 62,
+        "gzip_integrity": 4,
+        "zip_crc": 1,
+        "intentionally_preserved_invalid_json": 2
+      },
+      "new_current_QA_since_author_snapshot": [
+        "qa/audit-2026-11-29/acceptance-public-final-local-check.py"
+      ],
+      "author_snapshot_SHA_drifts": [],
+      "author_snapshot_paths": 15349,
+      "author_classification_agreement": true,
+      "fixed_public_paths": 46,
+      "fixed_public_revision": 4
+    }
+  ],
+  "snapshot_note": "Snapshot includes the check script itself, and was captured before writing these two result/coverage outputs. Later QA additions do not alter business counts.",
+  "public_freeze_revision_observed": 4,
+  "public_freeze_sha256": "a0528ef2061ace52047270008b4b682b4c0f8bb6714eab08a8cc3b0eea454da0"
+}

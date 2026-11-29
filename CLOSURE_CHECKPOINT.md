@@ -1,53 +1,34 @@
-# Pipeline Closure Checkpoint
+# 当前审查检查点
 
-## Status: Functional — Externally Blocked
+检查截止：2026-11-29（Asia/Shanghai）。这是一份当前状态入口；旧流水线检查点原文保存在 `qa/history/pre-public-review-2026-11-29/CLOSURE_CHECKPOINT.md`。
 
-## What Was Completed
-- **Pipeline architecture**: 5-phase data pipeline (Preprocessing → Format → Verify → Audit → Integrate)
-- **Scripts**: inventory.py, clean.py, correct-refs.py, verify-online.py (all tested and operational)
-- **Tests**: 26 tests (18 passing, 8 pre-skipped for future work)
-- **Format cleaning**: All 4,764 files processed. Wrong headings 2,341→0. Placeholder files 862→660.
-- **Reference corrections**: 1,000+ applied across all files. 132+ slug fixes (core:中文名→core:slug).
-- **Batch generation**: 146 verification batches generated (21 BV priority, 125 non-BV)
-- **Verification sample**: Batch-001 (50 files), Batch-002 (50 files), Batch-003 (50 files) = 150 files verified
-- **Cross audit**: 150 files audited with verdicts
-- **Quarantine**: 443 critical-quality files isolated to `suspicious_music/`
+## 当前状态
 
-## What Was NOT Completed
-- Phase 3 verification execution for remaining 4,614 files (96.9%)
-- Phase 4 cross-audit for remaining 4,614 files
+**已完成分组逐文件作者审查；音乐/实体接续修复与独立验收状态分开记录，公共索引已按音乐81份当前业务冻结同步，公共作者交付待独验。尚未宣称全库事实核实完成。**
 
-## External Blocker
-- **bilibili 412 anti-scrape**: All direct HTTP fetch attempts blocked
-- **MiniMax web search**: Lacks precision for individual song verification
-- **No bilibili API key available** (wbi signature required)
+| 范围 | 作者覆盖 | 独立验收 |
+|---|---:|---|
+| 专辑/创作者 | 641份（297+344） | 已通过声明范围内的独立验收；239份身份未确认、32份单库候选、31份来源冲突仍保留 |
+| 四个音乐目录 | 12,058份；8,147个实体ID | 最终有条件通过（明确事实覆盖限制），0开放确认P1/P2；101冲突实体及10079份更宽事实范围未决保留 |
+| 角色/事件等11目录 | 184份；接续局部修复75份 | 正式独验限范围PASS；154份191条未决保留 |
+| 公共文档、脚本、索引、历史分类 | 32份活跃公共文件逐一审查完成 | 待另一代理独立验收 |
 
-## Resume Command
-```bash
-cd /path/to/rag
-python bin/verify-online.py --batch music/ --output qa/verify-batches
-python scripts/execute-verification.py  # (requires bilibili API or bulk moegirl scraper)
-```
+184份实体当前状态为103部分核实、20交叉核实、2官方公告、4原始商店、53无法核实、2确认冲突；154份包含191条未决记录。强证据也只覆盖各台账列明事实。实体接续作者报告为 `qa/audit-2026-11-29/entities-finish-report.md`。
 
-## Recommended Approach to Unblock
-1. Deploy bulk 萌娘百科 scraper (covers 40-60% of VOCALOID songs)
-2. OR integrate bilibili API with wbi signature
-3. OR use Playwright/stealth browser to bypass Cloudflare 412
+## 当前有效入口
 
-## Known Fragility
-- bilibili anti-bot measures may change (412 → new method)
-- 萌娘百科 may also deploy blocking
-- Batch 003 format was marked ⏳ but verification exists (minor ordering issue)
+- 公共索引一致性：`python -X utf8 bin/sync-public-indexes.py`。默认只读；`--write` 仅重建公共导航/字段存在清单。
+- 工具回归：`python -X utf8 -m pytest qa/tests -q`。
+- 专辑/创作者限范围独立验收：`qa/audit-2026-11-29/acceptance-albums-creators-report.md`。
+- 音乐与实体阶段自检必须与最后一层接续清单配合；旧快照SHA失配先辨认版本，不能直接当业务回归。
+- 逐路径覆盖、作者与独立验收分栏将在 `qa/audit-2026-11-29/public-repository-coverage.json` 汇总。
 
-## Pipeline File Summary
-| Artifact | Path | Description |
-|----------|------|-------------|
-| Inventory | `qa/inventory.json` | Per-file quality metrics |
-| Summary | `qa/summary.json` | Aggregate statistics |
-| Tests | `qa/tests/` | 26 test files |
-| Backups | `qa/backups/` | 981 pre-modification backups |
-| Batches | `qa/verify-batches/` | 146 verification job files |
-| Results | `qa/verify-batches/batch-001_results.json` | 12 verified entries |
-| Suspicious | `suspicious_music/` | 443 quarantined files |
-| Report | `qa/final-report.md` | Full pipeline report |
-| Progress | `todo.md` | Audit tracking |
+`bin/verify-online.py` 是任务生成器，实际联网取证由另一个执行者完成；生成的 `pending_not_executed` 任务不是验证结果。仓库不存在旧检查点提到的 `scripts/execute-verification.py`，不再将其作为恢复命令。
+
+## 历史范围
+
+`todo.md` 的2026年6月96批进度、`qa/final-report.md`、`qa/known_issues.json`、`.pipeline/` 及 `qa/verify-batches*/` 均为历史快照或测试产物。来源限制、统计与旧“verified”标签不能平移到当前文件。完整分类见 `qa/README.md`；现有历史业务备份保留原文，不作为活跃条目重复计数。
+
+公共独验阶段发现两项P2，作者已修复并运行未改动的独立夹具2/2通过、完整测试36项通过；复验结论仍待独立验收者。证据：`qa/audit-2026-11-29/public-p2-repair-results.json`。
+
+实体最终独验：184份0缺陷，21新主源端点及2海报，154份191条未决保留。详见`qa/audit-2026-11-29/acceptance-entities-final-independent-report.md`。音乐正式独验见`qa/audit-2026-11-29/acceptance-music-final-report.md`，结论为有条件通过；公共与总报告仍待独立复验。

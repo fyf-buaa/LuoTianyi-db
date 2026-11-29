@@ -1,6 +1,8 @@
 # music:xingcheninfinitymystic-light-questzhongwenfantian
 ## 【星尘Infinity】Mystic Light Quest【中文翻填】
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -14,8 +16,6 @@
 | 标签 | 独唱, Synthesizer V, 中文翻填 |
 
 ### 基本信息补充（bilibili来源）
-| 字段 | 值 |
-|------|----|
 | 作词（翻填） | yulidelap |
 | 作曲（原曲） |  |
 | 编曲（原曲） |  |

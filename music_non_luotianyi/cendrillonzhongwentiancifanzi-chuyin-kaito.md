@@ -1,6 +1,8 @@
 # music:cendrillonzhongwentiancifanzi-chuyin-kaito
 ## Cendrillon（中文填词）（翻自 初音ミク - KAITO）
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -31,6 +33,10 @@
 
 ### 歌曲背景
 《Cendrillon》（サンドリヨン）是シグナルP（SignalP）创作的经典VOCALOID歌曲，原曲由初音ミク和KAITO演唱。本次翻唱由踏云社制作，心华和星尘共同演唱，是中文填词版本，于2019年8月12日在bilibili发布。
+
+### 来源核查记录（2026-11-29）
+
+- 所引 [BV1Y4411D79w](https://www.bilibili.com/video/BV1Y4411D79w/) 的实际视频标题为“【心华、星尘翻唱】Cendrillon【Creuzerx坐标P】【踏云社】”，投稿者“坐标P”，投稿日期 2019-08-12。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
 ### 来源
 - [bilibili](https://www.bilibili.com/video/BV1Y4411D79w)

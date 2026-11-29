@@ -1,20 +1,23 @@
 # media:twitter-jp
+## 洛天依日语X账号
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | account_id | LTYjp |
-| description | twitter · 洛天依（ルォ・テンイ） — 粉丝约50000人。认证状态：已认证。 |
+| description | 洛天依日语X账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。 |
 | account_url | https://x.com/LTYjp |
 | platform | twitter |
-| last_verified_at | 2026-06-05T00:00:00+08:00 |
-| handle | @LTYjp |
-| display_name | 洛天依（ルォ・テンイ） |
+| last_verified_at | 2026-11-29 |
+| handle | LTYjp |
+| display_name | 洛天依日语X账号 |
+| verification_status | outbound_link_only |
 
 ### 描述
 
-twitter · 洛天依（ルォ・テンイ） — 粉丝约50000人。认证状态：已认证。
+洛天依日语X账号。本次以官方外链或百科外链目录核对入口；未取得平台实时粉丝数和认证页，故不保留旧有粉丝估数与「已认证」断言。
 
 ### 来源
 
-- [minimax_search](https://x.com/LTYjp)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)
+- [account_entry](https://x.com/LTYjp)

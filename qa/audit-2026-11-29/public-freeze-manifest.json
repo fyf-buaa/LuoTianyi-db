@@ -1,0 +1,255 @@
+{
+  "as_of": "2026-11-29",
+  "status": "public_author_history_JSON_byte_preservation_corrected_pending_independent_recheck",
+  "meaning": "P3-only byte-preservation correction;both historical JSON outputs now differ from originals by exactly two inserted backslashes each,with original CRLF retained. Business/facts and completed tool test stages unchanged.",
+  "active_public_files": 32,
+  "modified_existing_public_files": 24,
+  "new_active_public_files": 5,
+  "unchanged_active_public_files": 5,
+  "tests": "36 pytest passed;unchanged independent regression fixture2/2 passed when rerun by author;previous6 smoke checks retained as phase evidence",
+  "business_content_paths": 12883,
+  "scope_snapshot_nonruntime_paths": 15358,
+  "pending": [
+    "Independent strict raw-byte recheck of two history JSON repairs and final public acceptance signature"
+  ],
+  "excluded_self_outputs": [
+    "public-freeze-manifest.json",
+    "public-repository-coverage.json",
+    "public-files-ledger.json",
+    "public-check-results.json"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "9aa281061287030f77190d5cae20c8b8d223059ce3a9147e2b14e656ab7ae218"
+    },
+    {
+      "path": ".pipeline/README.md",
+      "sha256": "6a206e1176854e28b92745a3b66e56e756f5946ee274edade4ca9ea777eb9345"
+    },
+    {
+      "path": ".pipeline/verification_reports/Batch_047_verification.json",
+      "sha256": "7b6d517270ce288498161def108f1a5592f1c16617ac75a7e55dc00c37e0da6b"
+    },
+    {
+      "path": "CLOSURE_CHECKPOINT.md",
+      "sha256": "dd070969eb085815dfb0176babc70591334dc33b9f97fac1e03d689e2f9f1564"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "efd7336236909411f2a2cec3e3081cfd7f5b267abadf872512dab8ff9d25d62c"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1db96788023cf0885559b8e3df6d3c315f8707216e0db1ed34578915f95805c0"
+    },
+    {
+      "path": "batch_assignments.json",
+      "sha256": "d0a85492c6ba6df2d40f5708dc0eb1eebce44ad3ad0c8fd0fadee017d5553dc9"
+    },
+    {
+      "path": "bin/clean.py",
+      "sha256": "3fed0f1b251dc3dbc0b6413823c325d8a777d6e8e88e386c864c1513931e6192"
+    },
+    {
+      "path": "bin/correct-refs.py",
+      "sha256": "f37011ba143175d40732473fe6febba85616ed3cfee7bb96984dd13c1e67aee4"
+    },
+    {
+      "path": "bin/inventory.py",
+      "sha256": "788676013c14e91a2ba155d03f4c3a83a42ef6cceb29f3cef780349dfb0e9b41"
+    },
+    {
+      "path": "bin/sync-public-indexes.py",
+      "sha256": "594f2709fda14d7053867341564d0a3b718a6c4efaf7e75751530abed89d7578"
+    },
+    {
+      "path": "bin/verify-online.py",
+      "sha256": "3ed1aced360dc616683dca2fb4dd4ccd9d86aed2571828fda95928956b2b03eb"
+    },
+    {
+      "path": "check_bare_urls.py",
+      "sha256": "63a825e98fe7563a239cf0811ea2a4d92a280f727b5e4a1ae87670651e018f3e"
+    },
+    {
+      "path": "count_sources.ps1",
+      "sha256": "1da06e5366e6190f7150d1df7878ebb9f38b3efc2164e87eb01ab23e712ec2ad"
+    },
+    {
+      "path": "creator-id-migration.json",
+      "sha256": "4b7f346fa50d014f1b3995a14a63842d021bcaaa2a50cfd0d1bdaf2476b32e8d"
+    },
+    {
+      "path": "creator-name-map.json",
+      "sha256": "3137f1bf1a60dd401f7c4425a4a7e6c4cbdffcb6ca974c8b0907da0da3db3e7e"
+    },
+    {
+      "path": "creator-slug-map.json",
+      "sha256": "8caf0fdd5bb64a3368f8df86d270ce7a2afd4a359e79d88bbbad247574da28cd"
+    },
+    {
+      "path": "member-name-map.json",
+      "sha256": "ea20dfe78caffc43ae1c9a7261e352293843833cd2c8912e4d686dc98a8a07e9"
+    },
+    {
+      "path": "music-id-migration.json",
+      "sha256": "fee35eb5f0444a8874acc0e9fc70419ec69ded3375ef185250e3c095e1fc9290"
+    },
+    {
+      "path": "music_file_index.json",
+      "sha256": "f5418e0e14f25fdbb93f00233b2b872e8408b45f70ac7b3a816ca20133d95edb"
+    },
+    {
+      "path": "qa/README.md",
+      "sha256": "5583c8080a508c2fc08cb377b6fa58e5ab82b2a7c866e216d94bc3298b9a32cb"
+    },
+    {
+      "path": "qa/audit-2026-11-29/final-audit-report.md",
+      "sha256": "54768dfe6912da702412479984a386f8659e2edd9013c61d722d3a9685da0b62"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-build-open-issues.py",
+      "sha256": "c0082af865961c0ba65b1c296fbf7acdf2cab15c04a2964b747a5e2c0286d699"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-change-summary.json",
+      "sha256": "9fc85206692a5c82b008f8c6144c2c1b9c6eccffe83bea0ef487bf21529d475b"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-files-report.md",
+      "sha256": "d348096ab3ad632e1023bc453b69b49b09b34595cc64ac9349f2aeefd139bc11"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-final-sync-results.json",
+      "sha256": "4f2fe9b258f2bd0211eba17553b604b912426362f080d5694448260baef0eb84"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-history-byte-preservation-results.json",
+      "sha256": "778a18deb966642515b99ca62228aafdf3c76e86d5437956fae7aaa239cc85bb"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-history-syntax-fixes.json",
+      "sha256": "aed6ebd2a8651630c45026e56d154915754c82da00e59e781f726188ecce0c7b"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-open-issues.json",
+      "sha256": "6b3588331a5d1189390c3131cc61bdd16ed35e1dd3aaffd4a262c027cd52a9cc"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-p2-repair-results.json",
+      "sha256": "941312a8b5799e0bac53e4962e80aa55710190ae42b1a71dbf764cccc65d1559"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-review-handoffs.json",
+      "sha256": "842f0d5365827612a959f38616b2a760dd0fcc757a2cff348d5544f078c010c2"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-review.py",
+      "sha256": "f6c5a5a17657e9b11c12fb4397d8a69b46974ef953d7efb9f8d0967f435c69d4"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-tool-check-results.json",
+      "sha256": "adad85c780ac3ee8b0b9cafccf42a9faaef55d6ae1583916d0f5965481546a7c"
+    },
+    {
+      "path": "qa/audit-2026-11-29/public-tool-check.py",
+      "sha256": "a46654696fae910167659dcb9400ffc1c4407284e5d8c94fd4702ef8d4773290"
+    },
+    {
+      "path": "qa/current-all-music-index.json",
+      "sha256": "d02d6cb390fb3f70fbc19d8fe1851adb303c9187de616f49ab6019f032c92fef"
+    },
+    {
+      "path": "qa/current-index-metadata.json",
+      "sha256": "e319e92eb5de9cc6efb2dcae300e38991276371ad0764a3b80f1b3ea2b892ecd"
+    },
+    {
+      "path": "qa/inventory.json",
+      "sha256": "acbb5e25d948ebe738b037e74e92e0d692a6a9ec8b65bb0873e3ccc3f87f4ab1"
+    },
+    {
+      "path": "qa/summary.json",
+      "sha256": "755217eafb822e7a6961bc73a365c34bb33c1fa4fb17c75985815dda5b5279e0"
+    },
+    {
+      "path": "qa/tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qa/tests/conftest.py",
+      "sha256": "1807320050e6b1847e631610da86e24589031d1215534b29092047575d33de48"
+    },
+    {
+      "path": "qa/tests/test_clean.py",
+      "sha256": "cb4e2fa2a61b303209a98d0ed41c4dfca9b77f9c20459c18a6d97e86b5361447"
+    },
+    {
+      "path": "qa/tests/test_clean_integration.py",
+      "sha256": "20efeb92c8797ca67a7255fb7443ea54314b741c71bec17024e673326f4e3885"
+    },
+    {
+      "path": "qa/tests/test_inventory.py",
+      "sha256": "7a9d3f2d219506f0fdb95f5e417e19f352faa789e699e1cd99e05c93f6ee0f66"
+    },
+    {
+      "path": "qa/tests/test_refs_integration.py",
+      "sha256": "0071b2c90eb2ff3c6c04d4fc442c6b8b01ddcd9060f6fb6c1c79e67e3c9f4f68"
+    },
+    {
+      "path": "qa/tests/test_schema.py",
+      "sha256": "438312b9d84116333238e7c727d9af19caf308f0843888cac29706a0be2e7184"
+    },
+    {
+      "path": "todo.md",
+      "sha256": "4464d0f4c0a8ea9bf27b1be52098733d8ebe9765b1567db5f6e7681cda0361e3"
+    },
+    {
+      "path": "verification_report_50files.json",
+      "sha256": "61c5358436f9be54afb692278cd9500e1e9f3381bbc8f99de95955439ff764ac"
+    }
+  ],
+  "revision": 5,
+  "music_manifest_sha256": "d68ba26bf3e9ccaafed4b19c4cd38fcd93cab7b96642d9801f1b9193d2ce7223",
+  "index_consistency": "Four affected index files refreshed against81-path business freeze;subsequent read-only check differences=[]",
+  "previous_manifest": "public-freeze-before-p2-repair.json",
+  "entities_independent_report": "acceptance-entities-final-independent-report.md",
+  "music_independent_report": "acceptance-music-final-report.md",
+  "scope_snapshot_classification_counts": {
+    "active_public": 32,
+    "historical_pipeline": 110,
+    "historical_reference": 9,
+    "active_business": 12883,
+    "historical_music_result": 15,
+    "current_audit_evidence": 553,
+    "historical_business_backup": 1103,
+    "public_prechange_snapshot": 12,
+    "historical_verification_job_or_test": 641
+  },
+  "music_independent_results": "acceptance-music-final-independent-results.json",
+  "upstream_sha256": {
+    "music-continuation-manifest.json": "d68ba26bf3e9ccaafed4b19c4cd38fcd93cab7b96642d9801f1b9193d2ce7223",
+    "music-continuation-report.md": "d92ea69f663307d19a73e54921be45ff405c8199ea507bf743220dae1d9a3f50",
+    "music-continuation-final-checks.json": "fefce4fd4a79dcd683129bc81f8f84765d6a542bfd2d556475140919e6581ea6",
+    "acceptance-music-final-report.md": "cc77aae427356ddd8adc1ff54a9620b0d34fcc2abdba307e29c70284c86ed750",
+    "acceptance-music-final-independent-results.json": "076358ab262b9e23285920821e35b7bb006da40e5b86c64c437c0bec094f5957",
+    "acceptance-music-final-findings.json": "b1db639db1225cbb7de46c25a8aa7eeb857eafa424cd500805e1e561dad69b9f",
+    "acceptance-music-final-legacy-flag-adjudication.json": "74a5cb4b4d447c0dd2d89dc63a06237616b36cd059f038682ff807aab7c52e81",
+    "acceptance-entities-final-independent-report.md": "25405f8e6484ab47a90d1b90cccfa87c689d01a0ac3958bd03f29f2f8f036d06",
+    "acceptance-entities-final-independent-results.json": "900b6e0ac06cb67d40c713bb21dcc466781c44572d0d5b907900ae429404fd4c"
+  },
+  "remaining_business_factual_scope": {
+    "music_unresolved_vocalist_conflict_entities": 101,
+    "music_original_documents_without_full_identity_version_roster_scope": 10079,
+    "entities_remaining_files": 154,
+    "entities_remaining_issue_records": 191,
+    "album_creator_unconfirmed_identities": 239,
+    "single_database_creator_candidates": 32,
+    "album_source_version_conflict_files": 31
+  },
+  "final_sync_evidence": "public-final-sync-results.json",
+  "previous_revision_manifest": {
+    "path": "qa/audit-2026-11-29/public-freeze-before-history-byte-repair.json",
+    "sha256": "a0528ef2061ace52047270008b4b682b4c0f8bb6714eab08a8cc3b0eea454da0"
+  },
+  "P3_byte_preservation_evidence": "public-history-byte-preservation-results.json"
+}

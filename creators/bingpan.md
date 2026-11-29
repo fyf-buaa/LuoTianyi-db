@@ -5,12 +5,21 @@
 | 字段 | 值 |
 |------|----|
 | 昵称 | 冰泮 |
-| 角色 | producer |
+| 角色 | 音乐创作者（具体分工以作品署名为准） |
+| B站 | https://space.bilibili.com/688173372 |
+| VocaDB身份分类 | Producer |
+| 核验日期 | 2026-11-29 |
+| 核验状态 | 部分核实，仍有履历待补 |
 
 ### 描述
 
-名字寓意冰层消融，作品在冷冽外壳下蕴含温柔内核，擅长洛天依的抒情慢歌创作。
+VocaDB 将本记录对应的创作者登记为“冰泮”，分类为Producer。该库列出的 B站 UID 与下列原投稿账号一致；这些记录可用于核对身份及发布情况，不能仅凭投稿者身份推定其独自完成词、曲、编曲或调校。
 
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [database：VocaDB 创作者条目](https://vocadb.net/Ar/147973)
+- [primary：【洛天依原创】好久好久](https://www.bilibili.com/video/BV14oyUYNEoT/)
+
+### 可核实的发布记录
+
+- [【洛天依原创】好久好久](https://www.bilibili.com/video/BV14oyUYNEoT/)

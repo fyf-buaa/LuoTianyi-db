@@ -1,6 +1,8 @@
 # music:beixunfudexiangyanhe
 ## 被驯服的象【言和】
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -16,7 +18,7 @@
 | 播放量 | 2.4万 |
 
 ### 演唱者
-- **yan-he** (中文名: 言和): 中国虚拟歌手，由上海禾念于2013年7月11日推出，使用VOCALOID3引擎，声音温和中性，适合演绎抒情和轻快曲目，是中文VOCALOID中人气较高的男性声线虚拟歌手之一。
+- **yan-he**（言和）：Vsinger旗下女性虚拟歌手，官方角色介绍称其具有略带中性的声线。
 
 ### 创作团队
 - **P主/作者**: 花绮凛奈Rinna（huaqilinnaihanasaki-rinna） - 中文VOCALOID/AI翻调创作者，活跃于B站社区，使用ACE Studio等引擎制作多引擎合唱及AI翻唱作品，代表作包括四假象系列曲翻唱等。
@@ -29,6 +31,13 @@
 
 该翻唱作品由花绮凛奈Rinna使用ACE Studio言和AI声库制作，于2024年1月8日投稿至bilibili。相比原曲的人声演绎，言和AI版以虚拟歌手特有的电子音色赋予歌曲不同的质感，配合言和中性温和的声线，表达了对人生妥协与失去自我的感慨。花绮凛奈Rinna在B站以多引擎AI翻调作品知名，其制作的"四假象系列"翻唱等作品受到社区关注。
 
+### 来源核查记录（2026-11-29）
+
+- 所引 [BV1N5411B7Ky](https://www.bilibili.com/video/BV1N5411B7Ky/) 的实际视频标题为“【言和AI】被驯服的象【ACE StudioCOVER】【noaiy】”，投稿者“花绮凛奈Rinna”，投稿日期 2024-01-08。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/video/BV1N5411B7Ky/)
+- [言和官方角色/账号资料](https://vsinger.com/vsinger)
+- [言和官方角色/账号资料](https://vsinger.com/api/vsinger)
+- [言和官方角色/账号资料](https://api.bilibili.com/x/web-interface/card?mid=406948276)

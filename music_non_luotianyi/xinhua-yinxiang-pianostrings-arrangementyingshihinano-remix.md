@@ -1,6 +1,8 @@
 # music:xinhua-yinxiang-pianostrings-arrangementyingshihinano-remix
 ## 心华-印象 Piano&Strings Arrangement（萤失Hinano Remix）
 
+> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
+
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -18,8 +20,6 @@
 《心华-印象 Piano&Strings Arrangement（萤失Hinano Remix）》是由萤失Hinano编曲混音的纯音乐/伴奏Remix作品。原曲《印象-Piano》为萤失Hinano创作的心华原创歌曲的Piano&Strings改编版本，本次Remix在原版基础上进行了进一步改编。
 
 ### 基本信息补充（bilibili来源）
-| 字段 | 值 |
-|------|----|
 | 作词 | - |
 | 作曲 | 萤失Hinano（原曲） |
 | 编曲 | 萤失Hinano（Remix） |

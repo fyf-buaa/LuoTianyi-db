@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-11-29",
+  "purpose": "Publication packaging: two lossless frozen originals and two privacy-redacted semantic projections. A redacted projection never reconstructs private frozen raw bytes; old audit SHA references map explicitly to public restored SHA here.",
+  "frozen_public_manifest_sha256": "d3761791d7f3ba01dd368e94423fb6320aab7179687eceaf94077653eb22a58e",
+  "entries": [
+    {
+      "restore_path": "qa/audit-2026-11-29/albums-creators-albums-primary-pages.json",
+      "content_mode": "lossless_frozen_original",
+      "local_frozen_bytes": 67533554,
+      "local_frozen_sha256": "bd55e7344befa43e7dab2105d49cf74a30e6b657e1147f4efebb6c0754d78e9c",
+      "restored_bytes": 67533554,
+      "restored_sha256": "bd55e7344befa43e7dab2105d49cf74a30e6b657e1147f4efebb6c0754d78e9c",
+      "archive_path": "qa/audit-2026-11-29/publication/albums-creators-albums-primary-pages.json.gz",
+      "archive_bytes": 5454448,
+      "archive_sha256": "469630b10544d7e7715df4ba640827312a7d700102121f3b351c01ea38b9fcd5",
+      "transformations": []
+    },
+    {
+      "restore_path": "qa/audit-2026-11-29/public-repository-coverage.json",
+      "content_mode": "lossless_frozen_original",
+      "local_frozen_bytes": 59050134,
+      "local_frozen_sha256": "8d43e00b9f3ab3d6dc7b5b18c6b19c90a923e8c8194bedd09d0c0282aebb2fe5",
+      "restored_bytes": 59050134,
+      "restored_sha256": "8d43e00b9f3ab3d6dc7b5b18c6b19c90a923e8c8194bedd09d0c0282aebb2fe5",
+      "archive_path": "qa/audit-2026-11-29/publication/public-repository-coverage.json.gz",
+      "archive_bytes": 1496220,
+      "archive_sha256": "52da8e916e2ad0b402f982caaf69ee9fe53a354b0a742305a3d70d2af8ccaa18",
+      "transformations": []
+    },
+    {
+      "restore_path": "qa/audit-2026-11-29/music-ledger.json",
+      "content_mode": "privacy_redacted_semantic_projection",
+      "local_frozen_bytes": 49425114,
+      "local_frozen_sha256": "39ee491c405f1e1e59bbf71f68570f1d32834622e00f0febcd40ad1579272480",
+      "restored_bytes": 47925546,
+      "restored_sha256": "2f2becb68db2e2b3c6f475a98740d63623f9cdc4f8e0b29f3a56b12991591a69",
+      "archive_path": "qa/audit-2026-11-29/publication/music-ledger.public.json.gz",
+      "archive_bytes": 3482341,
+      "archive_sha256": "61419612f0cefc889633198862e25116a7934c642e3032d90e31168ada89b844",
+      "transformations": [
+        {
+          "operation": "remove_field",
+          "json_pointer_pattern": "/entries/*/absolute_path",
+          "count": 12058,
+          "reason": "Machine-specific local filesystem location; repo-relative path retained"
+        }
+      ]
+    },
+    {
+      "restore_path": "qa/audit-2026-11-29/public-tool-check-results.json",
+      "content_mode": "privacy_redacted_semantic_projection",
+      "local_frozen_bytes": 2000,
+      "local_frozen_sha256": "adad85c780ac3ee8b0b9cafccf42a9faaef55d6ae1583916d0f5965481546a7c",
+      "restored_bytes": 1927,
+      "restored_sha256": "a8f750869a55a3fec37310f97c3f38cd13eac284a1fd23a8b6808eb96d3fcb38",
+      "archive_path": "qa/audit-2026-11-29/publication/public-tool-check-results.public.json.gz",
+      "archive_bytes": 833,
+      "archive_sha256": "c60b516ad1b5d6704af94488a70c20c0b3c9c48bcfa4bf87455f829bae72ce00",
+      "transformations": [
+        {
+          "operation": "replace_machine_output_directory_with_placeholder",
+          "json_pointer": "/checks/4/output",
+          "count": 1,
+          "replacement": "<LOCAL_TEMP_OUTPUT>"
+        }
+      ]
+    }
+  ],
+  "omitted_private_diagnostics": [
+    {
+      "path": "qa/audit-2026-11-29/public-tool-check-initial-host-encoding-result.json",
+      "local_frozen_bytes": 141035,
+      "local_frozen_sha256": "5c204e2316d93aac6897986b7b82d57e890a83bb571b3f872ca71377e037df17",
+      "reason": "Nonessential initial host-encoding diagnostic with 373 machine-path error strings; excluded from public Git, not restored. Historical references remain as provenance, not a missing factual source."
+    }
+  ]
+}

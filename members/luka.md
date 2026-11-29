@@ -9,9 +9,15 @@
 | 性别 | female |
 | 年龄 | 20 |
 | 生日 | 01-30 |
-| 声库版本 | VOCALOID 2 (2009-01-30), VOCALOID 4 (2016-03-03), VOCALOID 5 (2023-09-27) |
-| 与洛天依关系 | friend |
+| 声库版本 | VOCALOID 2（2009-01-30）；VOCALOID 4X（2015-03-19）；Piapro Characters Super Pack（2024-08-30） |
+| 与洛天依关系 | other |
 
 ### 描述
 
-巡音流歌（Megurine Luka）是Crypton Future Media开发的VOCALOID语音合成软件声库及衍生角色，2009年1月30日首次发布。她是Crypton Character Vocal系列的第三弹，声源由浅川悠提供。巡音流歌是罕见的能够流畅演唱日语和英语的双语VOCALOID，以沉稳成熟的声线著称。与洛天依分属不同公司体系（Crypton vs 上海禾念），但在全球VOCALOID社区中有广泛合作。
+巡音流歌是Crypton Future Media角色主唱系列第三作，声源为浅川悠，角色设定为20岁、身高162cm。初版日英双语VOCALOID 2声库于2009年1月30日发售；V4X于2015年3月19日发售，后收录于Piapro Characters Super Pack。Super Pack不应标记为VOCALOID 5。与洛天依分属不同厂商，未见官方固定朋友设定。
+
+### 来源
+
+- [official_characters](https://piapro.net/pages/character)
+- [official_product](https://sonicwire.com/product/virtualsinger/special/superpack)
+- [moegirl](https://zh.moegirl.org.cn/巡音流歌)

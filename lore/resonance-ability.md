@@ -9,8 +9,10 @@
 
 ### 描述
 
-洛天依拥有的特殊能力。能感受到隐藏在他人心中的'心声'，并用自己的歌声将其唱出来。在原始VC动画中，天依通过亲吻乐正绫激活了共鸣，唱出了绫因喉疾无法唱出的歌，从而接替了乐队的主唱位置。
+共鸣是早期VCP设定中洛天依能感受并读出他人心中歌声的能力。2012年宣传动画第二话描绘她坠落后与乐正绫意外接触并产生共鸣，随后以歌声表现绫的心声。这是作品内的剧情与能力，不能当作虚拟歌手语音合成技术的实际工作原理。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_character_profiles](https://vsinger.com/vsinger)
+- [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
+- [moegirl](https://zh.moegirl.org.cn/洛天依)

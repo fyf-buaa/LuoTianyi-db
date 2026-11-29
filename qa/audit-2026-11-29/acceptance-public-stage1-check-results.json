@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-11-29T16:05:35.301201+08:00",
+  "reviewer": "public_independent_acceptance",
+  "independent_of_public_author": true,
+  "verdict": "FAIL_PENDING_AUTHOR_REPAIR",
+  "is_final_acceptance": false,
+  "checks": [
+    {
+      "name": "independently_rerun_pytest",
+      "command": "python -X utf8 -m pytest qa/tests -q",
+      "exit_code": 0,
+      "output": "33 passed in 8.84s",
+      "skipped": 0
+    },
+    {
+      "name": "independently_rerun_readonly_index_sync",
+      "command": "python -X utf8 bin/sync-public-indexes.py",
+      "exit_code": 1,
+      "differences": [
+        "music_file_index.json",
+        "batch_assignments.json",
+        "qa/inventory.json",
+        "qa/current-all-music-index.json"
+      ],
+      "interpretation": "Upstream music third-freeze changes pending final public index refresh; not yet closed."
+    },
+    {
+      "name": "independent_data_preservation_probes",
+      "command": "python -X utf8 qa/audit-2026-11-29/acceptance-public-regression-probes.py",
+      "exit_code": 1,
+      "code_path": "bin/correct-refs.py",
+      "code_sha256": "655acf0e980286e62870c99ccdc35a2c76cba968fb8f4d617be2f8058f0139f2",
+      "checks": [
+        {
+          "id": "P2-PUBLIC-001",
+          "name": "preserve_different_latin_creator_credit",
+          "input": "### 基本信息\n| P主 | creator:ilem |\n### 创作团队\n- **P主/作者**: AnotherProducer - retained conflicting credit\n",
+          "expected": "### 基本信息\n| P主 | creator:ilem |\n### 创作团队\n- **P主/作者**: AnotherProducer - retained conflicting credit\n",
+          "observed": "### 基本信息\n| P主 | creator:ilem |\n### 创作团队\n- **P主/作者**: ilem - retained conflicting credit\n",
+          "changes": [
+            "fill_creator_name — \"AnotherProducer\" → \"ilem\" for slug \"ilem\""
+          ],
+          "passed": false
+        },
+        {
+          "id": "P2-PUBLIC-002",
+          "name": "preserve_uncertainty_prefixed_singer",
+          "input": "待核:yan-he",
+          "expected": "待核:yan-he",
+          "observed": "member:yan-he",
+          "changes": [
+            "normalize_singer_prefix — \"待核:yan-he\" → \"member:yan-he\""
+          ],
+          "passed": false
+        }
+      ]
+    },
+    {
+      "name": "fixed_public_delivery_snapshot",
+      "paths": 44,
+      "missing_paths": [],
+      "sha_mismatches": []
+    }
+  ],
+  "remaining": [
+    "P2-PUBLIC-001: preserve a different existing Latin creator credit.",
+    "P2-PUBLIC-002: preserve uncertain/unknown colon prefixes in singer tokens.",
+    "Author must add two regressions and refresh frozen code/tests/hashes.",
+    "Final music freeze and music/entities independent acceptance must be reflected in local indexes, handoffs and final report.",
+    "Finish independent index/mapping semantics, historical minimal syntax/license preservation and whole-scope classification checks.",
+    "Final public and final-audit-report verdict remains pending."
+  ],
+  "not_performed": [
+    "No online music/entity/album factual verification by this reviewer.",
+    "No business Markdown rewritten.",
+    "No commit."
+  ]
+}

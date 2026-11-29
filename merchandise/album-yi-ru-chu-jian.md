@@ -5,15 +5,15 @@
 | 字段 | 值 |
 |------|----|
 | type | album |
-| release_date | 2022-07-12 |
-| description | 十周年纪念专辑，10曲。部分使用ACE AI声库。ISBN 978-7-7992-3096-2。 |
+| release_date | 实体发售日待核实（数字上线2022-09-09） |
+| description | 洛天依十周年纪念专辑《依如初见》实体版线索。官网于2022年9月9日发布全球数字上线公告；数字发行与实体版销售/发货日期须分开记录。旧记录的实体日期和ISBN尚未取得原始包装资料支持。 |
 | name | 专辑《依如初见》实体版 |
-| manufacturer | BEMOE |
+| manufacturer | 待核实（实体版出版发行信息需原包装） |
 
 ### 描述
 
-十周年纪念专辑，10曲。部分使用ACE AI声库。ISBN 978-7-7992-3096-2。
+洛天依十周年纪念专辑《依如初见》实体版线索。官网于2022年9月9日发布全球数字上线公告；数字发行与实体版销售/发货日期须分开记录。旧记录的实体日期和ISBN尚未取得原始包装资料支持。
 
 ### 来源
 
-- [minimax_search](https://www.bilibili.com/)
+- [official_album_announcement](https://vsinger.com/news/55)

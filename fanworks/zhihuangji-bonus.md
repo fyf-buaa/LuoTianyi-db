@@ -1,23 +1,33 @@
 # fanwork:zhihuangji-bonus
-## 止谎剂特典
+## 止谎剂特典（待核实线索）
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | doujin_bonus |
-| description | 《止谎剂》专辑特典。共10文件，含8首歌词、封面、宣传视频。收录catcH mE、有罪者的罗曼蒂克、荒诞戏剧等。演唱：星尘、苍穹、诗岸。 |
+| publish_date | 待核实 |
+| description | 本条保存「止谎剂特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
 | source_path | E:\07.其他资源\止谎剂特典 |
 | title | 止谎剂特典 |
 | content_format | txt+png+mp4 |
 | work_type | illustration |
 | author_id | creator:unknown |
 | platform | other |
-| url | https://www.bilibili.com/ |
+| url |  |
+| 核验状态 | unverified_source_or_edition |
 
 ### 描述
 
-《止谎剂》专辑特典。共10文件，含8首歌词、封面、宣传视频。收录catcH mE、有罪者的罗曼蒂克、荒诞戏剧等。演唱：星尘、苍穹、诗岸。
+本条保存「止谎剂特典」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
 
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+
+### 原导入线索（未核实）
+
+> 原 title：止谎剂特典
+> 原 author_id：creator:unknown
+> 原 source_path：E:\07.其他资源\止谎剂特典
+>
+> 《止谎剂》专辑特典。共10文件，含8首歌词、封面、宣传视频。收录catcH mE、有罪者的罗曼蒂克、荒诞戏剧等。演唱：星尘、苍穹、诗岸。

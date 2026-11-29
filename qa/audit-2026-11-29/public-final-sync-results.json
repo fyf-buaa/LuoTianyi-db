@@ -1,0 +1,77 @@
+{
+  "as_of": "2026-11-29",
+  "operation": "bounded final upstream status/SHA/navigation/coverage synchronization",
+  "independent_music_status": "pass_with_explicit_factual_coverage_limits",
+  "music_open_confirmed_P1_P2": 0,
+  "music_full_raw_hash_rechecked": 12058,
+  "music_independent_valid_new_endpoints": 141,
+  "music_manifest_sha256": "d68ba26bf3e9ccaafed4b19c4cd38fcd93cab7b96642d9801f1b9193d2ce7223",
+  "legacy_scanner_flags_retained": 21,
+  "legacy_flag_files": 3,
+  "independent_semantic_adjudications": 21,
+  "legacy_flags_open_actionable_defects": 0,
+  "entities_independent_status": "pass_bounded_independent_acceptance",
+  "entity_remaining_files": 154,
+  "entity_remaining_issue_records": 191,
+  "upstream_sha256": {
+    "music-continuation-manifest.json": "d68ba26bf3e9ccaafed4b19c4cd38fcd93cab7b96642d9801f1b9193d2ce7223",
+    "music-continuation-report.md": "d92ea69f663307d19a73e54921be45ff405c8199ea507bf743220dae1d9a3f50",
+    "music-continuation-final-checks.json": "fefce4fd4a79dcd683129bc81f8f84765d6a542bfd2d556475140919e6581ea6",
+    "acceptance-music-final-report.md": "cc77aae427356ddd8adc1ff54a9620b0d34fcc2abdba307e29c70284c86ed750",
+    "acceptance-music-final-independent-results.json": "076358ab262b9e23285920821e35b7bb006da40e5b86c64c437c0bec094f5957",
+    "acceptance-music-final-findings.json": "b1db639db1225cbb7de46c25a8aa7eeb857eafa424cd500805e1e561dad69b9f",
+    "acceptance-music-final-legacy-flag-adjudication.json": "74a5cb4b4d447c0dd2d89dc63a06237616b36cd059f038682ff807aab7c52e81",
+    "acceptance-entities-final-independent-report.md": "25405f8e6484ab47a90d1b90cccfa87c689d01a0ac3958bd03f29f2f8f036d06",
+    "acceptance-entities-final-independent-results.json": "900b6e0ac06cb67d40c713bb21dcc466781c44572d0d5b907900ae429404fd4c"
+  },
+  "read_only_index_check": {
+    "command": "python -X utf8 bin/sync-public-indexes.py",
+    "exit_code": 0,
+    "result": {
+      "mode": "check",
+      "differences": [],
+      "counts": {
+        "music": 4326,
+        "music_non_luotianyi": 3378,
+        "music_review": 3461,
+        "suspicious_music": 893,
+        "core": 1,
+        "members": 15,
+        "timeline": 33,
+        "events": 17,
+        "performances": 26,
+        "relationships": 10,
+        "lore": 10,
+        "fandom": 1,
+        "fanworks": 30,
+        "media": 19,
+        "merchandise": 22,
+        "albums": 297,
+        "creators": 344
+      }
+    }
+  },
+  "tests": "Prior36 pytest and2 author reruns of unchanged independent probes remain the completed test evidence; not rerun in this metadata-only operation.",
+  "business_files_edited": false,
+  "independent_files_edited": false,
+  "public_final_independent_acceptance": "pending_recheck_by_another_agent",
+  "coverage_snapshot_nonruntime_paths": 15349,
+  "coverage_snapshot_classes": {
+    "active_public": 32,
+    "historical_reference": 9,
+    "historical_pipeline": 110,
+    "active_business": 12883,
+    "historical_music_result": 15,
+    "current_audit_evidence": 544,
+    "historical_business_backup": 1103,
+    "historical_verification_job_or_test": 641,
+    "public_prechange_snapshot": 12
+  },
+  "affected_document_readback": {
+    "README.md": "1db96788023cf0885559b8e3df6d3c315f8707216e0db1ed34578915f95805c0",
+    "todo.md": "4464d0f4c0a8ea9bf27b1be52098733d8ebe9765b1567db5f6e7681cda0361e3",
+    "CLOSURE_CHECKPOINT.md": "dd070969eb085815dfb0176babc70591334dc33b9f97fac1e03d689e2f9f1564",
+    "qa/audit-2026-11-29/final-audit-report.md": "1971dc9f105d5c5284e25f550850d23926a27503b3afc2b48d9b4dcad7bcc317",
+    "qa/audit-2026-11-29/public-files-report.md": "8a9633b771a6303544fe8aae722b7c3f0790759982ce8ee5eb13b067a4ea4d9e"
+  }
+}

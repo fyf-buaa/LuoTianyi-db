@@ -1,0 +1,68 @@
+{
+  "as_of": "2026-11-29T16:56:13.570892+08:00",
+  "reviewer": "public_independent_acceptance",
+  "status": "targeted_final_signature_pending_historical_CRLF_repair",
+  "completed_independent_reruns": [
+    {
+      "name": "original_independent_preservation_probes",
+      "command": "python -X utf8 qa/audit-2026-11-29/acceptance-public-regression-probes.py",
+      "exit_code": 0,
+      "passed": 2,
+      "source_code_sha256": "f37011ba143175d40732473fe6febba85616ed3cfee7bb96984dd13c1e67aee4"
+    },
+    {
+      "name": "full_pytest_regression",
+      "command": "python -X utf8 -m pytest qa/tests -q",
+      "exit_code": 0,
+      "passed": 36,
+      "skipped": 0,
+      "output": "36 passed in 4.99s"
+    },
+    {
+      "name": "readonly_index_synchronizer",
+      "command": "python -X utf8 bin/sync-public-indexes.py",
+      "exit_code": 0,
+      "differences": []
+    },
+    {
+      "name": "independent_powershell_syntax_only",
+      "files": 13,
+      "exit_code": 0,
+      "errors": [],
+      "historical_scripts_executed": false
+    }
+  ],
+  "completed_local_check_results": "acceptance-public-local-initial-results.json",
+  "completed_local_check_results_sha256": "863276a7f9666c7fc3adff01d677feb06bee34de618f15df58a2c75f92e0bd21",
+  "completed_snapshot_coverage": "acceptance-public-local-initial-coverage.json",
+  "completed_snapshot_coverage_sha256": "2b7091dcedd32ef3bb06e22109c0e7a8c192c6887b0e53dcd0ad1aedc58bcf46",
+  "initial_errors_interpretation": [
+    {
+      "check": "historic_only_two_quote_escapes",
+      "occurrences": 2,
+      "disposition": "Real extra CR on every historical JSON line; author minimal repair requested, independent closure required."
+    },
+    {
+      "check": "fixed_public45_paths",
+      "occurrences": 1,
+      "disposition": "Independent checker expected earlier revision3 count45; revision4 legitimately adds public-final-sync-results.json to46. Final signature pins actual notified revision/count/hash; no delivery omission."
+    }
+  ],
+  "P1_P2_closure": {
+    "P2-PUBLIC-001": "independently_closed",
+    "P2-PUBLIC-002": "independently_closed"
+  },
+  "pending_preservation_cleanup": {
+    "id": "P3-PUBLIC-003",
+    "paths": [
+      "verification_report_50files.json",
+      ".pipeline/verification_reports/Batch_047_verification.json"
+    ],
+    "expected_after_bytes": [
+      66950,
+      98606
+    ],
+    "expected_only_change": "Two backslashes inserted before the two embedded unescaped double quotes in each original. All CRLF bytes and all other bytes preserved."
+  },
+  "rules": "Do not rerun completed full regression, mapping and integrity stages without a relevant new change; final signature rechecks only repairs, fixed delivery hashes, frozen code/test identity, upstream references and report boundaries."
+}

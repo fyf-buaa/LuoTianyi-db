@@ -9,15 +9,14 @@
 | 性别 | female |
 | 年龄 | 16 |
 | 生日 | 02-10 |
-| 声库版本 | VOCALOID 3, VOCALOID 4 |
+| 声库版本 | VOCALOID 3 中文（2015-02-10）；VOCALOID 4 中文（2017-09-07）、日文（2017-09-22）；另有ACE AI企划 |
 | 与洛天依关系 | other |
+| 声源 | 王文仪 |
 
 ### 描述
 
-心华是GYNOID（中国版权：上海望乘信息科技有限公司）以Yamaha VOCALOID 3/4引擎为基础开发的虚拟女性歌手。她是16岁高中少女，身高160cm，代表色为粉紫色（#EE82EE），角色设计由台湾知名插画家VOFAN完成。心华是首位台湾出身的VOCALOID声库，也是首位升级并发售中日双语声库的中华地区VOCALOID，V3中文声库于2015年2月10日首发，V4中日双语声库于2017年9月发售。心华与洛天依分属不同公司，无官方关系设定。
+心华是GYNOID推出的虚拟女性歌手，中国地区版权及运营涉及上海望乘。角色设计为VOFAN，年龄16岁、身高160cm，声源为王文仪。V3中文声库于2015年2月10日在台湾发售，V4中文与日文分别于2017年9月7日、9月22日发售；另有AI形象及声库企划。心华与洛天依分属不同企划，合唱作品及粉丝组合称呼不等同于官方固定人物关系。
 
 ### 来源
 
 - [moegirl](https://zh.moegirl.org.cn/心华)
-- [wikipedia_zh](https://zh.wikipedia.org/wiki/心華)
-- [wikipedia_en](https://en.wikipedia.org/wiki/Xin_Hua_(Vocaloid))

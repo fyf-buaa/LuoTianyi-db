@@ -5,12 +5,21 @@
 | 字段 | 值 |
 |------|----|
 | 昵称 | 洛微 |
-| 角色 | producer |
+| 角色 | 音乐创作者（具体分工以作品署名为准） |
+| B站 | https://space.bilibili.com/20381193 |
+| VocaDB身份分类 | Producer |
+| 核验日期 | 2026-11-29 |
+| 核验状态 | 部分核实，仍有履历待补 |
 
 ### 描述
 
-与洛天依结缘的创作者，专注于为天依创作歌曲，作品风格多样。
+VocaDB 将本记录对应的创作者登记为“洛微”，分类为Producer。该库列出的 B站 UID 与下列原投稿账号一致；这些记录可用于核对身份及发布情况，不能仅凭投稿者身份推定其独自完成词、曲、编曲或调校。
 
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [database：VocaDB 创作者条目](https://vocadb.net/Ar/42944)
+- [primary：【天依萌·心华原创曲】纯白色的梦【舞台歌付·情人节特典】](https://www.bilibili.com/video/BV1SW411E7i9/)
+
+### 可核实的发布记录
+
+- [【天依萌·心华原创曲】纯白色的梦【舞台歌付·情人节特典】](https://www.bilibili.com/video/BV1SW411E7i9/)
