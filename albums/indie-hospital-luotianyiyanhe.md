@@ -1,18 +1,33 @@
 # album:indie-hospital-luotianyiyanhe
-## Indie Hospital--洛天依&言和
+## Indie Hospital
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
-| 专辑名 | Indie Hospital--洛天依&言和 |
-| 类型 | compilation |
-| 发行日期 |  |
-| 曲目数 | 5 |
+| 专辑名 | Indie Hospital |
+| 类型 | Compilation（VocaDB 登记） |
+| 发行日期 | 待独立核实（各来源登记日期见下） |
+| 曲目数 | 5（VocaDB登记轨数；版本及完整性待复核） |
+| VocaDB登记发行日期 | 2024-07-06 |
+| VocaDB登记轨数 | 5 |
+| 参与演唱（VocaDB登记） | 洛天依AI |
+| 核验日期 | 2026-11-29 |
+| 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
 
-Indie Hospital--洛天依&言和 · 2024年同人专辑 · 219MB · 5曲
+此记录对应《Indie Hospital》。VocaDB 登记的参与演唱声库/歌手包括洛天依AI。发行日期和曲目按来源分别记录；平台上架日期、实体发行日期及不同版本的轨数不能混为同一口径。
 
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/42515)
+
+### 曲目
+
+| 碟号 | 轨号 | 曲名（VocaDB登记，可能含伴奏/不同版本） |
+|------|------|------|
+| 1 | 1 | 十七岁前想做的事除了去死一时竟无可想起 |
+| 1 | 2 | 凌晨四时 零下四度 |
+| 1 | 3 | 行为矫正Rock |
+| 1 | 4 | 可是身体未曾忘记 |
+| 1 | 5 | 只有创伤不会欺骗 |

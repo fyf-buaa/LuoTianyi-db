@@ -5,14 +5,31 @@
 | 字段 | 值 |
 |------|----|
 | 专辑名 | Dance Dance Dance |
-| 类型 | compilation |
-| 发行日期 | 2021-01-01 |
-| 曲目数 | 7 |
+| 类型 | Compilation（VocaDB 登记） |
+| 发行日期 | 待独立核实（各来源登记日期见下） |
+| 曲目数 | 7（VocaDB登记轨数；版本及完整性待复核） |
+| VocaDB登记发行日期 | 2012-12-18 |
+| VocaDB登记轨数 | 7 |
+| 参与演唱（VocaDB登记） | 洛天依 |
+| 核验日期 | 2026-11-29 |
+| 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
 
-舞曲主题合集
+此记录对应《Dance Dance Dance》。VocaDB 登记的参与演唱声库/歌手包括洛天依。发行日期和曲目按来源分别记录；平台上架日期、实体发行日期及不同版本的轨数不能混为同一口径。
 
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/2174)
+
+### 曲目
+
+| 碟号 | 轨号 | 曲名（VocaDB登记，可能含伴奏/不同版本） |
+|------|------|------|
+| 1 | 1 | 三原色 |
+| 1 | 2 | Pinocchio |
+| 1 | 3 | Wonderful Pain |
+| 1 | 4 | miRage |
+| 1 | 5 | Shout for life |
+| 1 | 6 | Evolution |
+| 1 | 7 | Glitcher |
