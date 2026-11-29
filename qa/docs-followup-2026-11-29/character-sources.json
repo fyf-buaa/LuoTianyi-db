@@ -1,0 +1,62 @@
+[
+  {
+    "id": "quad-store",
+    "requested_url": "https://oversea.quad-stardust.com/",
+    "final_url": "https://oversea.quad-stardust.com/",
+    "status": 200,
+    "retrieved_at": "2026-11-29T23:28:22.320112+08:00",
+    "path": "qa/docs-followup-2026-11-29/character-source-quad-store.html",
+    "sha256": "5d0a4d7c373d2393445a36e2b61f2993cdd81f05f9d09e27c6c9d6d6672a166c",
+    "bytes": 46577,
+    "used_for_claims": true,
+    "content_validation": "valid_product_catalog",
+    "visible_text_path": "qa/docs-followup-2026-11-29/character-extract-quad-store.txt",
+    "visible_text_sha256": "8356871a5748dc28ea1d8264cbb8cced03f80de684ddca385ad0b00bff4e3f50"
+  },
+  {
+    "id": "vocaloid-luotianyi-v5",
+    "requested_url": "https://www.vocaloid.com/products/show/v5l_tianyi",
+    "final_url": "https://www.vocaloid.com/products/show/v5l_tianyi",
+    "status": 200,
+    "retrieved_at": "2026-11-29T23:28:23.882087+08:00",
+    "path": "qa/docs-followup-2026-11-29/character-source-vocaloid-luotianyi-v5.html",
+    "sha256": "8e87f0e7753bbdac7a5944a2f4afad20b4ef87e4b6dabc4cbc5e419fe830d1ab",
+    "bytes": 40781,
+    "used_for_claims": true,
+    "content_validation": "valid_specific_product_page",
+    "visible_text_path": "qa/docs-followup-2026-11-29/character-extract-vocaloid-luotianyi-v5.txt",
+    "visible_text_sha256": "41e2128ae77b254c4550b88a9034c2bb99c501e8896a1143372594cc5e9062e8"
+  },
+  {
+    "id": "vsinger-presale-weibo",
+    "requested_url": "https://weibo.com/5582156776/MafTUw4Ze",
+    "final_url": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2F5582156776%2FMafTUw4Ze&domain=weibo.com&ua=Mozilla%2F5.0&_rand=1795966106283&sudaref=",
+    "status": 200,
+    "retrieved_at": "2026-11-29T23:28:25.456533+08:00",
+    "path": "qa/docs-followup-2026-11-29/character-source-vsinger-presale-weibo.html",
+    "sha256": "fa1504ced9a522f03c9b34d934d066185b3bcc747592a6fcbd8f83c1cc5cb82f",
+    "bytes": 9606,
+    "used_for_claims": false,
+    "content_validation": "visitor_gate_no_post_body"
+  },
+  {
+    "id": "vsinger-presale-weibo-mobile",
+    "requested_url": "https://m.weibo.cn/detail/4824532093116650",
+    "final_url": "https://visitor.passport.weibo.cn/visitor/visitor?entry=sinawap&a=enter&url=https%3A%2F%2Fm.weibo.cn%2Fdetail%2F4824532093116650&domain=.weibo.cn&sudaref=&ua=php-sso_sdk_client-0.6.36&_rand=1795966107.2624",
+    "status": 200,
+    "retrieved_at": "2026-11-29T23:28:26.849343+08:00",
+    "path": "qa/docs-followup-2026-11-29/character-source-vsinger-presale-weibo-mobile.html",
+    "sha256": "d8dee7374d85e8cebb03c9353529b412e25b3edcf7f1b0056f7004a70693f458",
+    "bytes": 9606,
+    "used_for_claims": false,
+    "content_validation": "visitor_gate_no_post_body"
+  },
+  {
+    "id": "quad-official",
+    "requested_url": "https://www.quad-stardust.com/",
+    "retrieved_at": "2026-11-29T23:28:27.858536+08:00",
+    "error": "HTTP Error 402: Payment Required",
+    "used_for_claims": false,
+    "content_validation": "fetch_failed"
+  }
+]

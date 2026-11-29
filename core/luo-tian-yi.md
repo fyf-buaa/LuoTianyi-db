@@ -15,6 +15,7 @@
 | 出道日期 | 2012-07-12 |
 | 运营公司 | 上海禾念信息科技有限公司 |
 | 声源 | 山新（中文及日语 Normal）；鹿乃（V4 日语 Sweet） |
+| V5产品编号 | LTYV5CN（Yamaha官方商店） |
 
 ### 描述
 
@@ -22,8 +23,13 @@
 
 V5正式发售日存在来源冲突：萌娘百科记为2022年10月14日，中文维基百科记为2023年2月11日；在找到原始发售公告前不将两者混作同一确定日期。声库测试、开放兑换和正式发售亦分别记录。
 
+### V5产品规格补充
+
+2026-11-29 核对 Yamaha 运营的 VOCALOID 官方商店具体产品页，VOCALOID5 洛天依为中文女声歌声库，列有 Meng（Normal）、Ning（Power）与 Wan（Nature）三种声色，对应萌、凝、婉；产品编号为 LTYV5CN。页面明确说明该产品不是 VOCALOID AI 声库，在 VOCALOID6 中使用 VOCALOID 轨道。因此名称中的“V5”与 ACE AI、X Studio AI 应分开记录，不将不同引擎混为同一声库版本。该产品页还直接署名声源山新、角色设计 TID；未载明首次正式发售日，不能据当前列售状态消除上节日期冲突。
+
 ### 来源
 
+- [Yamaha VOCALOID官方商店：VOCALOID5洛天依产品规格](https://www.vocaloid.com/products/show/v5l_tianyi)
 - [official_character_profiles](https://vsinger.com/vsinger)
 - [moegirl](https://zh.moegirl.org.cn/洛天依)
 - [wikipedia](https://zh.wikipedia.org/wiki/洛天依)
