@@ -1,0 +1,177 @@
+{
+  "as_of": "2026-11-29",
+  "scope": "Confirmed repair candidates after independent false-positive removal; validator is independent of author code.",
+  "defects": [
+    {
+      "path": "music_non_luotianyi/shianxchiyuzutuanmousha.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "music_non_luotianyi/shianximu.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "music_non_luotianyi/yuhuibu.md",
+      "code": "vocalist_set_mismatch",
+      "detail": {
+        "database": [
+          [
+            "言和",
+            false
+          ],
+          [
+            "乐正龙牙 (淳)",
+            false
+          ]
+        ],
+        "final": "言和"
+      },
+      "severity": "P2"
+    },
+    {
+      "path": "music_non_luotianyi/yuyaowuqifeatxiayuyaoxingzhuan.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxiangneishengzhangsuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxiangshenyiyangasuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxiayuyaochaonidakuanieyibasuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxiayuyaofeizhengjiesuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxiayuyaomeiwa.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxingyisuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxintiaotongbudeshiguangsuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxinzhimiulunremixsuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxinzhimiulunsuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianxixingsynthesizer-v-coverwangchuanfenghualunoaiy.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianyanfannvhaisuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianyequsuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianyijianzhe.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianyikehuixingdewangshisuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianyimengguazhousuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianyincangbosssuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianyituosuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/shianyuezhusuohun.md",
+      "code": "required_heading",
+      "detail": "来源",
+      "severity": "P2"
+    },
+    {
+      "path": "suspicious_music/song-5196-5196.md",
+      "code": "unresolved_banner_absent",
+      "detail": "Inherited body must be explicitly unconfirmed.",
+      "severity": "P2"
+    }
+  ],
+  "systemic_singer_scan": {
+    "accepted_documents": 1974,
+    "accepted_entities": 1359,
+    "accepted_nonempty_plain_text_singer_documents": 8,
+    "accepted_mixed_or_ID_singers_also_checked": true,
+    "confirmed_plain_text_mismatch_paths": [
+      "music_non_luotianyi/yuhuibu.md"
+    ],
+    "other_seven_plain_singer_records_match_database_vocalists": true
+  },
+  "repair_boundary": [
+    "yuhuibu: 原投稿BV1qz4y1k7tV和VocaDB304589均为言和+乐正龙牙的翻唱版。不要把该视频日期改写成原曲初版日；可补全演唱并注明该翻唱版本，或按保守规则降级并恢复原值。同步处理中文姓名冲突匹配器/ledger/检查。",
+    "song-5196: 不编造曲名，补## 曲名待核实（占位记录）之类中性标题并加未证banner，保留首行entity ID、原有字段和正文，ledger记录结构变更。",
+    "21 duplicate-source paths: collect both exact ### 来源 section bodies into one final ### 来源, preserve all text/links and unrelated sections. Do not merely relax required-heading check.",
+    "all changes require localized old/new and evidence or structural reason in ledger; refresh final raw hashes and field differences."
+  ],
+  "excluded_false_positives": [
+    "我只愿爱你/布虎记 correct BV occurs in original body, even if not a formal field/source link.",
+    "seven plain Chinese singer labels equal database family; do not change only to satisfy ID syntax.",
+    "点亮奇遇时刻 VocaDB support singer 岳嘉乐Cynthia already explicitly source-qualified in核验说明 and not a主唱; no defect."
+  ]
+}

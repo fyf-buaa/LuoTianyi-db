@@ -1,0 +1,61 @@
+{
+  "albums_creators": {
+    "author_status": "641 reviewed and revised; scope-limited independent acceptance complete",
+    "independent_acceptance": {
+      "status": "pass_with_explicit_factual_coverage_limits",
+      "report": "acceptance-albums-creators-report.md"
+    },
+    "remaining": "239 identities unconfirmed; 32 single-database candidates; 31 source/version conflicts; 0 fully fact-verified documents"
+  },
+  "music": {
+    "author_status": "Current business manifest:81 changed paths;33 source-context documents/163 context changes;39 formal-role documents/34 entities;11 English gender lines; overlapping subsets",
+    "independent_acceptance": {
+      "status": "pass_with_explicit_factual_coverage_limits",
+      "report": "acceptance-music-final-report.md",
+      "results": "acceptance-music-final-independent-results.json",
+      "findings": "acceptance-music-final-findings.json",
+      "legacy_adjudication": "acceptance-music-final-legacy-flag-adjudication.json",
+      "open_confirmed_P1_P2": 0,
+      "raw_hash_recheck_files": 12058,
+      "new_valid_endpoints": 141,
+      "retained_machine_flags": 21,
+      "flagged_files": 3,
+      "independent_flag_adjudications": 21,
+      "open_actionable_flag_defects": 0,
+      "factual_limits": "101 vocalist conflict entities and10079 original documents without complete constrained identity/version/roster verification remain unresolved;no all-facts-verified claim"
+    },
+    "remaining": "10079 original documents lack full constrained identity/all-field scope;101/135 vocalist conflicts retained unresolved;85 segment reviews do not certify complete rosters;13 downgraded identities protected",
+    "author_report": "music-continuation-report.md",
+    "current_manifest": "music-continuation-manifest.json",
+    "current_manifest_sha256": "d68ba26bf3e9ccaafed4b19c4cd38fcd93cab7b96642d9801f1b9193d2ce7223",
+    "metadata_alignment": "Final signed bounded acceptance and author81/33/163 metadata synchronized to pinned d68 manifest",
+    "author_report_sha256": "d92ea69f663307d19a73e54921be45ff405c8199ea507bf743220dae1d9a3f50",
+    "author_final_checks_sha256": "fefce4fd4a79dcd683129bc81f8f84765d6a542bfd2d556475140919e6581ea6",
+    "formal_independent_upstream_sha256": {
+      "acceptance-music-final-report.md": "cc77aae427356ddd8adc1ff54a9620b0d34fcc2abdba307e29c70284c86ed750",
+      "acceptance-music-final-independent-results.json": "076358ab262b9e23285920821e35b7bb006da40e5b86c64c437c0bec094f5957",
+      "acceptance-music-final-findings.json": "b1db639db1225cbb7de46c25a8aa7eeb857eafa424cd500805e1e561dad69b9f",
+      "acceptance-music-final-legacy-flag-adjudication.json": "74a5cb4b4d447c0dd2d89dc63a06237616b36cd059f038682ff807aab7c52e81"
+    }
+  },
+  "entities": {
+    "author_status": "184 covered; 75 continuation files changed and read back; author checks zero errors",
+    "author_report": "entities-finish-report.md",
+    "independent_acceptance": {
+      "status": "pass_with_explicit_factual_coverage_limits",
+      "report": "acceptance-entities-final-independent-report.md",
+      "results": "acceptance-entities-final-independent-results.json",
+      "scope": "184 documents;0 defects;21 fresh primary endpoints and2 posters;154 documents/191 remaining-issue records retained"
+    },
+    "remaining": "103 partial,20 crosschecked,2 official announcements,4 original stores,53 unverified,2 confirmed conflicts;154 files/191 remaining-issue records"
+  },
+  "public": {
+    "author_status": "32 active public files individually reviewed; two stage1 P2 author repairs complete; unchanged independent fixture2/2 passed; full pytest36 passed; earlier6 smoke checks retained as phase evidence",
+    "independent_acceptance": {
+      "status": "stage1_two_P2_repaired_by_author_pending_independent_recheck",
+      "stage1_report": "acceptance-public-stage1-report.md",
+      "author_repair_evidence": "public-p2-repair-results.json"
+    },
+    "author_report": "public-files-report.md"
+  }
+}

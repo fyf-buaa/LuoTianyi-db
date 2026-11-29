@@ -1,0 +1,228 @@
+{
+  "as_of": "2026-11-29T17:04:38.330377+08:00",
+  "reviewer": "public_independent_acceptance",
+  "verdict": "PASS_WITH_EXPLICIT_FACTUAL_COVERAGE_LIMITS",
+  "scope": "Public32 semantics and tools, frozen delivery, navigation/classification/history preservation, and final report aggregation boundaries; no renewed full business factual external review.",
+  "public_author_revision": 5,
+  "public_freeze_manifest_sha256": "d3761791d7f3ba01dd368e94423fb6320aab7179687eceaf94077653eb22a58e",
+  "fixed_delivery_paths": 47,
+  "open_confirmed_public_P1_P2": 0,
+  "open_public_preservation_findings": 0,
+  "errors": [],
+  "completed_independent_reruns": [
+    {
+      "name": "original_independent_preservation_probes",
+      "command": "python -X utf8 qa/audit-2026-11-29/acceptance-public-regression-probes.py",
+      "exit_code": 0,
+      "passed": 2,
+      "source_code_sha256": "f37011ba143175d40732473fe6febba85616ed3cfee7bb96984dd13c1e67aee4"
+    },
+    {
+      "name": "full_pytest_regression",
+      "command": "python -X utf8 -m pytest qa/tests -q",
+      "exit_code": 0,
+      "passed": 36,
+      "skipped": 0,
+      "output": "36 passed in 4.99s"
+    },
+    {
+      "name": "readonly_index_synchronizer",
+      "command": "python -X utf8 bin/sync-public-indexes.py",
+      "exit_code": 0,
+      "differences": []
+    },
+    {
+      "name": "independent_powershell_syntax_only",
+      "files": 13,
+      "exit_code": 0,
+      "errors": [],
+      "historical_scripts_executed": false
+    }
+  ],
+  "tested_code_unchanged": [
+    {
+      "path": "bin/clean.py",
+      "sha256": "3fed0f1b251dc3dbc0b6413823c325d8a777d6e8e88e386c864c1513931e6192",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "bin/correct-refs.py",
+      "sha256": "f37011ba143175d40732473fe6febba85616ed3cfee7bb96984dd13c1e67aee4",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "bin/inventory.py",
+      "sha256": "788676013c14e91a2ba155d03f4c3a83a42ef6cceb29f3cef780349dfb0e9b41",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "bin/sync-public-indexes.py",
+      "sha256": "594f2709fda14d7053867341564d0a3b718a6c4efaf7e75751530abed89d7578",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "bin/verify-online.py",
+      "sha256": "3ed1aced360dc616683dca2fb4dd4ccd9d86aed2571828fda95928956b2b03eb",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "check_bare_urls.py",
+      "sha256": "63a825e98fe7563a239cf0811ea2a4d92a280f727b5e4a1ae87670651e018f3e",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "count_sources.ps1",
+      "sha256": "1da06e5366e6190f7150d1df7878ebb9f38b3efc2164e87eb01ab23e712ec2ad",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "qa/tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "qa/tests/conftest.py",
+      "sha256": "1807320050e6b1847e631610da86e24589031d1215534b29092047575d33de48",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "qa/tests/test_clean.py",
+      "sha256": "cb4e2fa2a61b303209a98d0ed41c4dfca9b77f9c20459c18a6d97e86b5361447",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "qa/tests/test_clean_integration.py",
+      "sha256": "20efeb92c8797ca67a7255fb7443ea54314b741c71bec17024e673326f4e3885",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "qa/tests/test_inventory.py",
+      "sha256": "7a9d3f2d219506f0fdb95f5e417e19f352faa789e699e1cd99e05c93f6ee0f66",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "qa/tests/test_refs_integration.py",
+      "sha256": "0071b2c90eb2ff3c6c04d4fc442c6b8b01ddcd9060f6fb6c1c79e67e3c9f4f68",
+      "unchanged_since_completed_tests": true
+    },
+    {
+      "path": "qa/tests/test_schema.py",
+      "sha256": "438312b9d84116333238e7c727d9af19caf308f0843888cac29706a0be2e7184",
+      "unchanged_since_completed_tests": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "P2-PUBLIC-001",
+      "status": "independently_closed",
+      "evidence": "Original unchanged independent probe + full36 suite + repaired code semantic review."
+    },
+    {
+      "id": "P2-PUBLIC-002",
+      "status": "independently_closed",
+      "evidence": "Original unchanged independent probe + full36 suite + repaired prefix allowlist review."
+    },
+    {
+      "id": "P3-PUBLIC-003",
+      "status": "independently_closed",
+      "evidence": [
+        {
+          "path": "verification_report_50files.json",
+          "before_bytes": 66948,
+          "after_bytes": 66950,
+          "before_sha256": "5015b8c587e883deea4ee6745f0f2d807d8b72b1bb8ab684675a50a708a19ca8",
+          "after_sha256": "61c5358436f9be54afb692278cd9500e1e9f3381bbc8f99de95955439ff764ac",
+          "only_two_backslashes_added": true,
+          "insertions": [
+            {
+              "old_byte": 10030,
+              "new_byte": 10030
+            },
+            {
+              "old_byte": 10060,
+              "new_byte": 10061
+            }
+          ],
+          "CRLF_preserved": true
+        },
+        {
+          "path": ".pipeline/verification_reports/Batch_047_verification.json",
+          "before_bytes": 98604,
+          "after_bytes": 98606,
+          "before_sha256": "251385956a00df469caca1e2fa5153ceb014c21ebd0d0d5ecc5228b9caee7cdf",
+          "after_sha256": "7b6d517270ce288498161def108f1a5592f1c16617ac75a7e55dc00c37e0da6b",
+          "only_two_backslashes_added": true,
+          "insertions": [
+            {
+              "old_byte": 69434,
+              "new_byte": 69434
+            },
+            {
+              "old_byte": 69462,
+              "new_byte": 69463
+            }
+          ],
+          "CRLF_preserved": true
+        }
+      ]
+    }
+  ],
+  "initial_checker_version_note": "An earlier fixed45-count assertion observed legitimate revision4's46 paths. It is superseded by this exact notified revision/count/hash check, with original failed output preserved.",
+  "reused_integrity_snapshot": {
+    "results": "acceptance-public-local-initial-results.json",
+    "coverage": "acceptance-public-local-initial-coverage.json",
+    "as_of": "2026-11-29T16:52:52.452314+08:00",
+    "paths": 15350,
+    "classes": {
+      "active_public": 32,
+      "historical_pipeline": 110,
+      "historical_reference": 9,
+      "active_business": 12883,
+      "historical_music_result": 15,
+      "current_audit_evidence": 545,
+      "historical_business_backup": 1103,
+      "public_prechange_snapshot": 12,
+      "historical_verification_job_or_test": 641
+    },
+    "meaning": "Full independent bytes/parse/classification run; its two true history CRLF failures are closed by exact targeted recheck above."
+  },
+  "final_path_snapshot": {
+    "content_paths": 15358,
+    "excluded": 65,
+    "classes": {
+      "active_public": 32,
+      "historical_pipeline": 110,
+      "historical_reference": 9,
+      "active_business": 12883,
+      "historical_music_result": 15,
+      "current_audit_evidence": 553,
+      "historical_business_backup": 1103,
+      "public_prechange_snapshot": 12,
+      "historical_verification_job_or_test": 641
+    },
+    "snapshot_note": "Paths counted before writing final signature results/coverage/report. QA may subsequently grow; business/active-public counts remain fixed."
+  },
+  "upstream": {
+    "music": "conditional pass within explicit factual coverage;81 changed paths;0 open confirmed P1/P2;d68 manifest",
+    "entities": "184 records/75 changed;bounded PASS;154 records191 remaining issues",
+    "albums_creators": "641 bounded PASS;239 identities/32 candidates/31 version conflicts retained"
+  },
+  "legacy_flags": {
+    "files": 3,
+    "machine_flags_retained": 21,
+    "independent_adjudications": 21,
+    "open_actionable_defects": 0
+  },
+  "remaining_business_scope": {
+    "music_vocalist_conflict_entities": 101,
+    "music_original_documents_without_full_identity_version_roster_verification": 10079,
+    "unconfirmed_album_creator_identities": 239,
+    "single_database_creator_candidates": 32,
+    "album_source_version_conflicts": 31,
+    "entity_issue_files": 154,
+    "entity_issue_records": 191
+  },
+  "no_business_files_edited": true,
+  "no_commit": true,
+  "external_business_facts_newly_verified_by_this_public_acceptor": false
+}

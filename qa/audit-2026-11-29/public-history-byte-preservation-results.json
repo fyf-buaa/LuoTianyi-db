@@ -1,0 +1,82 @@
+{
+  "as_of": "2026-11-29",
+  "scope": "P3-only correction of extra CR bytes introduced by the earlier JSON syntax write;no business or factual rewrites",
+  "independent_reported_defect_confirmed": true,
+  "method": "Rebuild from preserved original raw bytes, insert exactly two backslashes per file, write_bytes;linear byte comparison and JSON semantic equality against the pre-P3 repaired version",
+  "checks": [
+    {
+      "path": "verification_report_50files.json",
+      "original_path": "qa/history/pre-public-review-2026-11-29/syntax-originals/verification_report_50files.json",
+      "original_sha256": "5015b8c587e883deea4ee6745f0f2d807d8b72b1bb8ab684675a50a708a19ca8",
+      "superseded_CRCRLF_sha256": "008cc2386d28b47863c1cbb5cd64e7fc0f8912b69e6d4c2314b5750fc15e4175",
+      "repaired_sha256": "61c5358436f9be54afb692278cd9500e1e9f3381bbc8f99de95955439ff764ac",
+      "original_bytes": 66948,
+      "superseded_bytes": 68907,
+      "repaired_bytes": 66950,
+      "byte_delta_from_original": 2,
+      "original_CRLF": 1957,
+      "repaired_CRLF": 1957,
+      "repaired_CRCRLF": 0,
+      "original_splitlines": 1957,
+      "superseded_splitlines": 3914,
+      "repaired_splitlines": 1957,
+      "prefix_hex": "7b0d0a2020",
+      "linear_insertions": [
+        {
+          "original_offset": 10030,
+          "repaired_offset": 10030,
+          "inserted_hex": "5c",
+          "before_original_byte_hex": "22"
+        },
+        {
+          "original_offset": 10060,
+          "repaired_offset": 10061,
+          "inserted_hex": "5c",
+          "before_original_byte_hex": "22"
+        }
+      ],
+      "all_other_original_bytes_unchanged": true,
+      "json_parsed": true,
+      "json_semantics_unchanged_from_pre_P3_repair": true
+    },
+    {
+      "path": ".pipeline/verification_reports/Batch_047_verification.json",
+      "original_path": "qa/history/pre-public-review-2026-11-29/syntax-originals/.pipeline/verification_reports/Batch_047_verification.json",
+      "original_sha256": "251385956a00df469caca1e2fa5153ceb014c21ebd0d0d5ecc5228b9caee7cdf",
+      "superseded_CRCRLF_sha256": "f9cd0afc7e48014384252d9342a2bbff996994d82215bb45d1cbfeb63fe480a4",
+      "repaired_sha256": "7b6d517270ce288498161def108f1a5592f1c16617ac75a7e55dc00c37e0da6b",
+      "original_bytes": 98604,
+      "superseded_bytes": 101111,
+      "repaired_bytes": 98606,
+      "byte_delta_from_original": 2,
+      "original_CRLF": 2505,
+      "repaired_CRLF": 2505,
+      "repaired_CRCRLF": 0,
+      "original_splitlines": 2505,
+      "superseded_splitlines": 5010,
+      "repaired_splitlines": 2505,
+      "prefix_hex": "7b0d0a2020",
+      "linear_insertions": [
+        {
+          "original_offset": 69434,
+          "repaired_offset": 69434,
+          "inserted_hex": "5c",
+          "before_original_byte_hex": "22"
+        },
+        {
+          "original_offset": 69462,
+          "repaired_offset": 69463,
+          "inserted_hex": "5c",
+          "before_original_byte_hex": "22"
+        }
+      ],
+      "all_other_original_bytes_unchanged": true,
+      "json_parsed": true,
+      "json_semantics_unchanged_from_pre_P3_repair": true
+    }
+  ],
+  "unrelated_completed_tests_repeated": false,
+  "business_files_edited": false,
+  "independent_acceptance_files_edited": false,
+  "commit_created": false
+}

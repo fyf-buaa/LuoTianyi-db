@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-11-29",
+  "independent_acceptor": "entities_finish_continue",
+  "final_verdict": "conditional_pass_with_explicit_factual_coverage_limits",
+  "findings": [
+    {
+      "code": "original_23_localized_defects",
+      "locations": 23,
+      "status": "closed_independently_reverified",
+      "basis": "21 merged source sections preserve both source bodies and other sections; yuhuibu roster/version; neutral placeholder banner."
+    },
+    {
+      "code": "overbroad_descriptive_sections_replacement",
+      "severity": "P1",
+      "documents": 1974,
+      "status": "closed_for_visible_history_preservation",
+      "basis": "Independently derived 7116 preserved original sections and 2242 logged exclusions from original/Git text; 15 lyric sections visible with explicit unverified historical limits."
+    },
+    {
+      "code": "primary_vocalist_reverse_omissions",
+      "severity": "P1",
+      "status": "closed_with_explicit_roster_completeness_limit",
+      "basis": "Three named omissions corrected; 85 candidates independently checked against exact primary responses. Full audio roster, aliases and parts not claimed complete."
+    },
+    {
+      "code": "original_88_context_failures",
+      "locations": 88,
+      "status": "closed_independently_reverified",
+      "basis": "82 stale STAFF-boundary qualifiers and 6 missing original-stf qualifiers reconciled with actual source descriptions and effective extraction."
+    },
+    {
+      "code": "active_english_yanhe_gender_error",
+      "severity": "P2",
+      "locations": 11,
+      "status": "closed_independently_reverified",
+      "basis": "Fresh official linked UID406948276 profile says female; exact male/his to female/her replacement read back. No active English yan-he male/his lines remain."
+    },
+    {
+      "code": "current_staff_attached_to_other_human_version",
+      "severity": "P2",
+      "locations": 4,
+      "credit_lines": 28,
+      "status": "closed_independently_reverified",
+      "paths": [
+        "music/mosi.md",
+        "music/sanxiaming.md",
+        "music_review/batch_088/sanxiaming.md",
+        "music_non_luotianyi/wuwangcao.md"
+      ],
+      "basis": "Fresh current-upload titles and singing credits identify virtual performers; preceding alternative-human-version entry incorrectly scoped subsequent current credits.",
+      "resolution": "All 28 source credit lines remain intact; another-human-version entry is separately quoted without scoping the current virtual-performer staff. Correct nonstandard human and original-stf qualifiers remain protected."
+    }
+  ],
+  "final_manifest_sha256": "d68ba26bf3e9ccaafed4b19c4cd38fcd93cab7b96642d9801f1b9193d2ce7223",
+  "open_confirmed_P1_P2": 0
+}
