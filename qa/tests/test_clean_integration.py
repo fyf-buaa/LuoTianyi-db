@@ -43,41 +43,6 @@ Test description with ### 描述 heading.
 - [bilibili](https://www.bilibili.com/)
 """
 
-CLEAN_CONTENT = """# music:test-song
-## Test Song
-
-### 基本信息
-| 字段 | 值 |
-|------|----|
-| 曲名 | Test Song |
-| P主 | creator:test-p |
-| 演唱 | core:luo-tian-yi |
-| 发行日期 |  |
-| 首发平台 | bilibili |
-| 引擎 | vocaloid |
-| 风格 | 流行 |
-| 标签 | 独唱, VOCALOID |
-| 作词 |  |
-| 作曲 |  |
-| 编曲 |  |
-| 调教 |  |
-| 视频ID |  |
-| 播放量 |  |
-
-### 歌曲背景
-
-Test description with ### 歌曲背景 heading.
-
-### 创作团队
-- **P主/作者**: test-p - A test producer
-- **作词**:  |
-- **作曲**:  |
-
-### 来源
-
-- [bilibili](https://www.bilibili.com/)
-"""
-
 
 def _import_clean():
     """Import clean module, handling the fact that bin/ is not a package."""
@@ -102,7 +67,7 @@ def test_fix_heading_replaces_description():
     """Verify ### 描述 is replaced with ### 歌曲背景."""
     mod = _import_clean()
     result = mod.fix_heading(DIRTY_CONTENT)
-    assert "### 描述" not in result, "描述 heading should be replaced"
+    assert "\n### 描述\n" not in result, "描述 heading should be replaced"
     assert "### 歌曲背景" in result, "歌曲背景 heading should be present"
 
 
@@ -138,7 +103,7 @@ def test_apply_all_transforms():
     result, report = mod.apply_all(DIRTY_CONTENT)
     # Headings fixed
     assert "### 歌曲背景" in result
-    assert "### 描述" not in result
+    assert "\n### 描述\n" not in result
     # Table rows normalized
     assert "| 播放量 |  |" in result, "播放量 row should exist"
     assert "| 视频ID |  |" in result, "视频ID row should exist"

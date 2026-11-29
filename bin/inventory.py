@@ -14,7 +14,10 @@ from __future__ import annotations
 import json
 import re
 import sys
+import argparse
+import hashlib
 from pathlib import Path
+from urllib.parse import urlsplit
 
 # ── Configuration ────────────────────────────────────────────────────────
 MUSIC_DIR = Path(__file__).resolve().parent.parent / "music"
@@ -73,10 +76,10 @@ def parse_table_fields(content: str) -> dict[str, str]:
 
         if in_basic_info and stripped.startswith("|") and stripped.endswith("|"):
             # Split on | and extract parts 1 (key) and 2 (value)
-            parts = [p.strip() for p in stripped.split("|")]
+            parts = [p.strip() for p in re.split(r"(?<!\\)\|", stripped)]
             if len(parts) >= 3:
                 key = parts[1]
-                if key and key != "---":  # skip table header separator: |------|----|
+                if key and key != "字段" and not re.fullmatch(r":?-+:?", key):
                     value = parts[2] if len(parts) > 2 else ""
                     fields[key] = value
 
@@ -109,16 +112,10 @@ def find_source_urls(content: str) -> list[str]:
             if stripped.startswith("#"):
                 break
             # Look for markdown links: [text](url) or bare URLs
-            link_match = re.search(r"\]\(([^)]+)\)", stripped)
-            if link_match:
-                urls.append(link_match.group(1))
-            else:
-                # Check if the line itself looks like a URL
-                url_match = re.search(
-                    r"https?://[^\s]+", stripped
-                )
-                if url_match:
-                    urls.append(url_match.group(0))
+            link_urls = re.findall(r"\]\((https?://(?:[^()\s]|\([^()]*\))*)\)", stripped)
+            urls.extend(link_urls)
+            without_links = re.sub(r"\]\((https?://(?:[^()\s]|\([^()]*\))*)\)", "]", stripped)
+            urls.extend(u.rstrip(".,;，。；") for u in re.findall(r"https?://[^\s<>]+", without_links))
 
     return urls
 
@@ -159,7 +156,7 @@ def extract_slug(filepath: Path) -> str:
 
 def has_wrong_heading(content: str) -> bool:
     """Check if ``### 描述`` is used instead of ``### 歌曲背景``."""
-    return HEADING_WRONG in content
+    return bool(re.search(r"(?m)^### 描述[ \t]*$", content))
 
 
 def has_source_section(content: str) -> bool:
@@ -180,8 +177,8 @@ def has_bare_bilibili_url(source_urls: list[str]) -> bool:
     """
     for url in source_urls:
         # Strip trailing slash before comparison
-        normalized = url.rstrip("/")
-        if normalized in BARE_BILIBILI_URLS or url in BARE_BILIBILI_URLS:
+        parsed = urlsplit(url)
+        if parsed.hostname in {"bilibili.com", "www.bilibili.com"} and parsed.path in {"", "/"}:
             return True
     return False
 
@@ -204,8 +201,8 @@ def scan_file(filepath: Path) -> dict:
     source_urls = find_source_urls(text)
 
     has_title = has_table_field_nonempty(fields, "曲名")
-    has_creator = has_table_field_nonempty(fields, "P主")
     creator_slug = extract_creator_slug(fields)
+    has_creator = creator_slug is not None
     has_singer = has_table_field_nonempty(fields, "演唱")
     singer_raw = extract_singer_field(fields)
     has_date = has_table_field_nonempty(fields, "发行日期")
@@ -214,7 +211,7 @@ def scan_file(filepath: Path) -> dict:
     has_engine = has_table_field_nonempty(fields, "引擎")
     has_style = has_table_field_nonempty(fields, "风格")
     has_tags = has_table_field_nonempty(fields, "标签")
-    has_videoid = has_table_field_nonempty(fields, "视频ID")
+    has_videoid = bool(re.fullmatch(r"(?:BV[A-Za-z0-9]{10}|av\d+)", fields.get("视频ID", "")))
     videoid_val = fields.get("视频ID") or None
     has_plays = has_table_field_nonempty(fields, "播放量")
     plays_val = fields.get("播放量") or None
@@ -240,6 +237,11 @@ def scan_file(filepath: Path) -> dict:
         "has_source_section": has_source_section(text),
         "source_urls": source_urls,
         "lines": lines_count,
+        "sha256": hashlib.sha256(filepath.read_bytes()).hexdigest(),
+        "field_status": {key: ("missing" if not value else "explicitly_unverified"
+                          if re.search(r"待核|未核|冲突|待补|未知|无法确认|原收录", value)
+                          else "recorded_not_fact_verified")
+                         for key, value in fields.items()},
     }
 
     if creator_slug is not None:
@@ -319,13 +321,17 @@ def has_errors(entry: dict) -> bool:
 
 def main() -> None:
     """Main entry point."""
-    music_path = MUSIC_DIR
+    parser = argparse.ArgumentParser(description="Scan local field presence, not external factual accuracy.")
+    parser.add_argument("--music-dir", type=Path, default=MUSIC_DIR)
+    parser.add_argument("--output-dir", type=Path, default=QA_DIR)
+    args = parser.parse_args()
+    music_path = args.music_dir
     if not music_path.is_dir():
         print(f"[ERROR] Music directory not found: {music_path}", file=sys.stderr)
         sys.exit(1)
 
     # Ensure qa/ exists
-    QA_DIR.mkdir(parents=True, exist_ok=True)
+    args.output_dir.mkdir(parents=True, exist_ok=True)
 
     # Collect all .md files
     md_files = sorted(music_path.glob("*.md"))
@@ -347,16 +353,18 @@ def main() -> None:
     summary = build_summary(inventory)
 
     # Write outputs
-    INVENTORY_PATH.write_text(
+    inventory_path = args.output_dir / "inventory.json"
+    summary_path = args.output_dir / "summary.json"
+    inventory_path.write_text(
         json.dumps(inventory, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    SUMMARY_PATH.write_text(
+    summary_path.write_text(
         json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
     print(f"\nDone.", file=sys.stderr)
-    print(f"  Inventory: {INVENTORY_PATH} ({len(inventory)} entries)", file=sys.stderr)
-    print(f"  Summary:   {SUMMARY_PATH}", file=sys.stderr)
+    print(f"  Inventory: {inventory_path} ({len(inventory)} entries)", file=sys.stderr)
+    print(f"  Summary:   {summary_path}", file=sys.stderr)
 
     # Print brief summary to stderr
     s = summary

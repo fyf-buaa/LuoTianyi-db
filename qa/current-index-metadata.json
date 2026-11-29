@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-11-29",
+  "generator": "bin/sync-public-indexes.py",
+  "kind": "local_navigation_and_field_presence_only",
+  "external_fact_verification": false,
+  "directory_counts": {
+    "music": 4326,
+    "music_non_luotianyi": 3378,
+    "music_review": 3461,
+    "suspicious_music": 893,
+    "core": 1,
+    "members": 15,
+    "timeline": 33,
+    "events": 17,
+    "performances": 26,
+    "relationships": 10,
+    "lore": 10,
+    "fandom": 1,
+    "fanworks": 30,
+    "media": 19,
+    "merchandise": 22,
+    "albums": 297,
+    "creators": 344
+  },
+  "music_documents": 12058,
+  "unique_music_entity_ids": 8147,
+  "duplicate_music_copies": 3911,
+  "business_documents": 12883,
+  "unique_business_entity_ids": 8972,
+  "batch_scope": "Current music/*.md, sorted by filename, 50 per batch; June batch numbers belong to archived assignments.",
+  "historical_snapshot": "qa/history/pre-public-review-2026-11-29/",
+  "index_scopes": {
+    "music_file_index.json": "music/*.md only",
+    "batch_assignments.json": "music/*.md only",
+    "qa/current-all-music-index.json": "four music directories; copies retained as separate paths"
+  }
+}

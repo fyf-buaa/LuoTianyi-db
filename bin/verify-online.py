@@ -3,7 +3,8 @@
 
 Generates structured verification task files that are *consumed* by a
 downstream agent (the orchestrator) that performs the actual web searches.
-This script is a JOB GENERATOR + RESULT PROCESSOR, not a web searcher itself.
+This script only generates JOBS. It does not fetch sources, verify claims,
+or certify downstream result files.
 
 Usage:
     python bin/verify-online.py --plan <file.md>                         # Show verification plan
@@ -20,6 +21,7 @@ Output:
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import re
 import sys
@@ -28,7 +30,8 @@ from typing import Any
 
 # ── Configuration ──────────────────────────────────────────────────────────
 
-INVENTORY_PATH = Path("qa/inventory.json")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+INVENTORY_PATH = PROJECT_ROOT / "qa/inventory.json"
 VERIFY_BATCHES_DIR = Path("qa/verify-batches")
 
 BATCH_SIZES: dict[int, int] = {
@@ -82,6 +85,16 @@ def load_inventory() -> list[dict[str, Any]]:
         return json.load(fh)
 
 
+def scan_current_file(filepath: Path) -> dict[str, Any]:
+    """Read the requested file now; never use a stale snapshot as claim data."""
+    spec = importlib.util.spec_from_file_location("music_inventory", PROJECT_ROOT / "bin" / "inventory.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    entry = module.scan_file(filepath)
+    entry["file"] = filepath.resolve().relative_to(PROJECT_ROOT).as_posix() if filepath.resolve().is_relative_to(PROJECT_ROOT) else filepath.resolve().as_posix()
+    return entry
+
+
 def parse_table_fields(content: str) -> dict[str, str]:
     """Extract key-value pairs from the ``### 基本信息`` markdown table.
 
@@ -104,7 +117,7 @@ def parse_table_fields(content: str) -> dict[str, str]:
             continue
 
         if in_basic_info and stripped.startswith("|") and stripped.endswith("|"):
-            parts = [p.strip() for p in stripped.split("|")]
+            parts = [p.strip() for p in re.split(r"(?<!\\)\|", stripped)]
             if len(parts) >= 3:
                 key = parts[1]
                 if key and key != "---":
@@ -146,7 +159,7 @@ def get_priority_class(entry: dict[str, Any]) -> int:
         2: No BV but has title + creator slug (can search by name)
         3: No BV and no creator slug (hardest)
     """
-    if entry.get("has_videoid"):
+    if re.fullmatch(r"BV[A-Za-z0-9]{10}", entry.get("videoid", "")):
         return 1
     if entry.get("has_title") and entry.get("has_creator_slug"):
         return 2
@@ -178,7 +191,7 @@ def generate_claims(
         value = fields.get(field_name, "")
 
         # For fields missing in table but available in inventory, reconstruct
-        if not value:
+        if field_name not in fields:
             if field_name == "P主" and entry.get("creator_slug"):
                 value = f"creator:{entry['creator_slug']}"
             elif field_name == "演唱" and entry.get("singer_field"):
@@ -192,7 +205,7 @@ def generate_claims(
 
         # Normalise: P主 slug type always uses the ``creator:xxx`` form
         if field_name == "P主" and value and not value.startswith("creator:"):
-            value = f"creator:{value}"
+            field_type = "unverified_text"
 
         # Determine if this claim is actionable
         # - Always include: 曲名, P主, 演唱, 发行日期, 视频ID
@@ -227,7 +240,8 @@ def generate_search_queries(
     """
     queries: list[str] = []
 
-    videoid = entry.get("videoid") or fields.get("视频ID", "")
+    videoid = fields.get("视频ID", entry.get("videoid", ""))
+    videoid = videoid if re.fullmatch(r"(?:BV[A-Za-z0-9]{10}|av\d+)", videoid) else ""
     if videoid:
         queries.append(f"bilibili video {videoid}")
         return queries
@@ -243,14 +257,14 @@ def generate_search_queries(
     # Build queries based on available data
     if title and creator_slug:
         queries.append(f"VOCALOID {title} {creator_slug}")
-        queries.append(f"bilibili {title} VOCALOID 洛天依")
+        queries.append(f"bilibili {title} VOCALOID")
     elif title and not creator_slug:
-        queries.append(f"VOCALOID {title} 洛天依")
+        queries.append(f"VOCALOID {title}")
         queries.append(f"bilibili {title} VOCALOID")
     else:
         # Last resort: use slug
         slug = entry.get("slug", "")
-        queries.append(f"VOCALOID {slug} 洛天依 bilibili")
+        queries.append(f"VOCALOID {slug} bilibili")
 
     return queries
 
@@ -264,7 +278,8 @@ def generate_verify_job(
     """Create a single verification job dict from an inventory entry."""
     claims = generate_claims(fields, entry)
     search_queries = generate_search_queries(entry, fields)
-    videoid = entry.get("videoid") or fields.get("视频ID", "")
+    videoid = fields.get("视频ID", entry.get("videoid", ""))
+    videoid = videoid if re.fullmatch(r"(?:BV[A-Za-z0-9]{10}|av\d+)", videoid) else ""
 
     job: dict[str, Any] = {
         "job_id": f"verify-{slug}",
@@ -273,6 +288,8 @@ def generate_verify_job(
         "bv_number": videoid if videoid else None,
         "claims_to_verify": claims,
         "search_queries": search_queries,
+        "verification_status": "pending_not_executed",
+        "source_sha256": entry.get("sha256"),
     }
 
     priority = get_priority_class(entry)
@@ -309,6 +326,8 @@ def generate_batch_manifest(
 
 def write_json(path: Path, data: Any) -> None:
     """Write JSON data to a file with pretty-printing."""
+    if path.exists():
+        raise FileExistsError(f"Refusing to overwrite an existing job/result: {path}. Use a new output directory.")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
         json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8"
@@ -345,13 +364,10 @@ def resolve_inventory_entry(
             return None
 
     slug = extract_slug(file_path)
-    # Find in inventory
-    for entry in inventory:
-        if entry.get("slug") == slug:
-            return file_path, entry, slug
-
-    print(f"[ERROR] Slug '{slug}' not found in inventory.", file=sys.stderr)
-    return None
+    if not file_path.is_file():
+        print(f"[ERROR] Not a file: {file_path}", file=sys.stderr)
+        return None
+    return file_path, scan_current_file(file_path), slug
 
 
 # ── Mode: --plan ────────────────────────────────────────────────────────────
@@ -359,7 +375,7 @@ def resolve_inventory_entry(
 
 def mode_plan(file_arg: str) -> None:
     """Display a structured verification plan for a single file."""
-    inventory = load_inventory()
+    inventory = []
     resolved = resolve_inventory_entry(file_arg, inventory)
     if resolved is None:
         sys.exit(1)
@@ -418,7 +434,7 @@ def mode_plan(file_arg: str) -> None:
 
 def mode_verify(file_arg: str, result_dir: str) -> None:
     """Generate a single verification job JSON file."""
-    inventory = load_inventory()
+    inventory = []
     resolved = resolve_inventory_entry(file_arg, inventory)
     if resolved is None:
         sys.exit(1)
@@ -456,14 +472,25 @@ def mode_batch(
       4. Write batch manifests respecting per-priority batch sizes.
       5. Optionally filter by BV presence.
     """
-    inventory = load_inventory()
+    music_path = Path(music_dir)
+    if not music_path.is_dir():
+        print(f"[ERROR] Music directory not found: {music_path}", file=sys.stderr)
+        sys.exit(1)
+    out_root = Path(output_dir)
+    if out_root.exists() and any(out_root.glob("*.json")):
+        print("[ERROR] Output directory already contains JSON. Use a new directory to preserve old jobs/results.", file=sys.stderr)
+        sys.exit(1)
+    inventory = [scan_current_file(p) for p in sorted(music_path.glob("*.md"))]
+    if any("error" in entry for entry in inventory):
+        print("[ERROR] Could not read every requested file; no jobs written.", file=sys.stderr)
+        sys.exit(1)
 
     # Apply BV filters
     if only_with_bv:
-        inventory = [e for e in inventory if e.get("has_videoid")]
+        inventory = [e for e in inventory if re.fullmatch(r"BV[A-Za-z0-9]{10}", e.get("videoid", ""))]
         print(f"[INFO] Filtered to {len(inventory)} files WITH BV number.", file=sys.stderr)
     elif only_without_bv:
-        inventory = [e for e in inventory if not e.get("has_videoid")]
+        inventory = [e for e in inventory if not re.fullmatch(r"BV[A-Za-z0-9]{10}", e.get("videoid", ""))]
         print(f"[INFO] Filtered to {len(inventory)} files WITHOUT BV number.", file=sys.stderr)
 
     if not inventory:

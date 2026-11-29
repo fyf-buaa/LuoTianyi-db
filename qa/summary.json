@@ -1,61 +1,64 @@
 {
-  "total_files": 4764,
-  "missing_title": 1,
-  "missing_creator_slug": 9,
-  "missing_singer": 658,
-  "missing_date": 3050,
-  "missing_platform": 0,
-  "missing_engine": 1,
-  "missing_style": 1,
-  "missing_tags": 1,
-  "missing_videoid": 3716,
-  "missing_plays": 3415,
-  "has_placeholder": 660,
-  "has_bare_bilibili_url": 2609,
+  "total_files": 4326,
+  "missing_title": 0,
+  "missing_creator_slug": 136,
+  "missing_singer": 213,
+  "missing_date": 2402,
+  "missing_platform": 5,
+  "missing_engine": 6,
+  "missing_style": 5,
+  "missing_tags": 0,
+  "missing_videoid": 2883,
+  "missing_plays": 2597,
+  "has_placeholder": 605,
+  "has_bare_bilibili_url": 1934,
   "has_wrong_heading": 0,
   "missing_source_section": 0,
-  "with_videoid": 1048,
-  "without_videoid": 3716,
+  "with_videoid": 1443,
+  "without_videoid": 2883,
   "field_counts": {
     "has_title": {
-      "present": 4763,
-      "missing": 1
-    },
-    "has_creator_slug": {
-      "present": 4755,
-      "missing": 9
-    },
-    "has_singer": {
-      "present": 4106,
-      "missing": 658
-    },
-    "has_date": {
-      "present": 1714,
-      "missing": 3050
-    },
-    "has_platform": {
-      "present": 4764,
+      "present": 4326,
       "missing": 0
     },
+    "has_creator_slug": {
+      "present": 4190,
+      "missing": 136
+    },
+    "has_singer": {
+      "present": 4113,
+      "missing": 213
+    },
+    "has_date": {
+      "present": 1924,
+      "missing": 2402
+    },
+    "has_platform": {
+      "present": 4321,
+      "missing": 5
+    },
     "has_engine": {
-      "present": 4763,
-      "missing": 1
+      "present": 4320,
+      "missing": 6
     },
     "has_style": {
-      "present": 4763,
-      "missing": 1
+      "present": 4321,
+      "missing": 5
     },
     "has_tags": {
-      "present": 4763,
-      "missing": 1
+      "present": 4326,
+      "missing": 0
     },
     "has_videoid": {
-      "present": 1048,
-      "missing": 3716
+      "present": 1443,
+      "missing": 2883
     },
     "has_plays": {
-      "present": 1349,
-      "missing": 3415
+      "present": 1729,
+      "missing": 2597
     }
-  }
+  },
+  "scope": "music/*.md only; field presence is not factual verification",
+  "generated_by": "bin/sync-public-indexes.py",
+  "as_of": "2026-11-29"
 }

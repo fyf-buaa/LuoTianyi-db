@@ -2,128 +2,78 @@
 
 > 华风夏韵，洛水天依
 
-本项目是一个结构化知识库（RAG 数据集），围绕全球首位中文 VOCALOID 虚拟歌手 **洛天依 (Luo Tianyi)** 及其所属的 Vsinger 生态，构建系统化的知识体系。内容涵盖角色设定、音乐作品、专辑、创作者（P主）、演出活动、商业合作、衍生文化等多个维度。
+本项目是围绕中文虚拟歌手洛天依及相关虚拟歌手生态整理的 Markdown 知识库，可作为 RAG 检索资料。内容包括角色、作品、专辑、创作者、演出、活动、周边及同人文化。条目中仍有明确标记的未核实资料；收录、格式合规和外部事实确认是不同状态。
 
-## 目录结构
+## 当前规模与目录
 
-```
-├── core/                    # 核心实体——洛天依基础档案
-├── members/                 # 相关虚拟歌手成员档案
-│   ├── yan-he.md            # 言和
-│   ├── xing-chen.md         # 星尘
-│   ├── xin-hua.md           # 心华
-│   ├── le-zheng-ling.md     # 乐正绫
-│   ├── le-zheng-long-ya.md  # 乐正龙牙
-│   └── ...                  # 其他成员
-├── timeline/                # 时间线——重大事件年表
-├── events/                  # 活动事件详录
-│   ├── first-birthday-2016.md
-│   ├── 10th-anniversary-exhibition.md
-│   ├── bocom-credit-card.md
-│   └── ...
-├── performances/            # 演出/演唱会记录
-│   ├── bml-2019.md
-│   ├── cctv-spring-festival-2021.md
-│   └── ...
-├── music/                   # 音乐作品（~4764 首）
-├── music_non_luotianyi/     # 非洛天依演唱的 VOCALOID 歌曲
-├── albums/                  # 专辑/EP（~297 张）
-├── creators/                # 创作者/P主档案（~344 位）
-├── relationships/           # 角色关系网
-├── lore/                    # 世界观设定
-│   ├── luo-tian-yi-bio.md
-│   ├── vanaheim.md
-│   ├── resonance-ability.md
-│   └── ...
-├── fandom/                  # 粉丝文化
-├── fanworks/                # 同人作品记录
-├── media/                   # 社交媒体与平台账号
-├── merchandise/             # 官方周边商品
-├── albums/                  # 专辑目录
-├── creators/                # 创作者目录
-│
-├── creator-bio-batch.json      # P主简介批量数据
-├── creator-id-migration.json   # P主 ID 迁移映射
-├── creator-name-map.json       # P主名称映射
-├── creator-slug-map.json       # P主别名映射
-├── member-name-map.json        # 成员名称映射
-├── music-id-migration.json     # 歌曲 ID 迁移映射
-├── LICENSE                     # MIT License
-└── README.md                   # 本文件
-```
+以下是 2026-11-29 的本地路径统计，不是作品数量、发行范围或事实核实率。四个音乐目录保留原有副本，不能直接相加后称为独立歌曲数。
 
-## 数据规模
+| 目录 | Markdown 文件数 | 用途 |
+|---|---:|---|
+| `music/` | 4,326 | 原主音乐目录及新增投稿记录 |
+| `music_non_luotianyi/` | 3,378 | 原非洛天依分类；逐条分类仍以证据与待核说明为准 |
+| `music_review/` | 3,461 | 复核目录；另有15份历史JSON结果 |
+| `suspicious_music/` | 893 | 历史隔离资料；不表示作品被证伪 |
+| `albums/` | 297 | 相关虚拟歌手生态专辑/EP，非全部为洛天依个人专辑 |
+| `creators/` | 344 | 创作者及投稿账号资料 |
+| `core/`、`members/` | 1、15 | 核心角色与相关歌手 |
+| `timeline/`、`events/`、`performances/` | 33、17、26 | 年表、事件与演出 |
+| `relationships/`、`lore/`、`fandom/` | 10、10、1 | 关系、设定与粉丝文化 |
+| `fanworks/`、`media/`、`merchandise/` | 30、19、22 | 同人资料、平台账号与商品 |
 
-| 类别 | 数量 |
-|------|------|
-| 音乐作品 | ~4,764 首 |
-| 专辑/EP | ~297 张 |
-| P主/创作者 | ~344 位 |
-| 相关成员 | 15 位 |
-| 时间线事件 | 40+ 件 |
-| 演出活动 | 30+ 场 |
-| 商品/周边 | 22+ 件 |
-| 社会媒体账号 | 19 个 |
+业务正文共 **12,883 份**。音乐四目录共 **12,058 份、8,147 个不同实体ID**，包含 **3,911 份重复副本**；不同ID也不必然代表不同曲作/版本。当前机器清单见 [`qa/current-index-metadata.json`](qa/current-index-metadata.json)，逐路径音乐索引见 [`qa/current-all-music-index.json`](qa/current-all-music-index.json)。
 
-## 数据格式
+## 数据格式与索引
 
-每条记录为独立的 Markdown 文件，遵循统一结构：
+每条业务记录使用稳定实体ID，例如：
 
 ```markdown
-# type:slug
-## 标题 (Title)
+# music:example
+## 示例作品
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
-| key  | value |
+| 曲名 | 示例作品 |
+| 演唱 | 待核实 |
 
-### 描述
-
-正文内容...
+### 歌曲背景
+保留来源、版本和未核实范围。
 
 ### 来源
-
-- [source_type](url)
+- [来源类别：具体页面](https://example.com/work)
 ```
 
-其中 `type` 标识记录类别（如 `core`、`music`、`creator`、`event`、`performance` 等），`slug` 为唯一标识符。
+其他类别通常使用“### 描述”；事实字段可能留空或明确标注待核，不以补满字段冒充核实。原文中的“VocaDB登记”“投稿日期”“平台上架”分别保留各自口径。
 
-## 数据来源与准确性声明
+- `music_file_index.json` 与 `batch_assignments.json`：仅当前 `music/*.md` 的路径任务索引。批次为每50份一批，任务分配不代表完成在线验证；旧批号与报告须配合历史清单使用。
+- `creator-name-map.json`、`creator-slug-map.json`、`member-name-map.json`：从当前文档读取的名称/稳定ID导航，不独立证明真实身份或歌曲署名。
+- `music-id-migration.json`、`creator-id-migration.json`：历史ID兼容映射；不为新增记录编造旧ID。
+- `creator-bio-batch.json`：保留的历史简介待处理队列，`old_bio` 不作为当前简介。
 
-> ⚠️ **重要提示**
+## 审查状态与证据边界
 
-本项目的信息是**通过 AI 模型结合搜索引擎进行交叉验证**收集整理的。具体流程包括：
+2026-11-29 审查已有逐文件作者覆盖记录，但大量事实仍待核实。公开状态从 [`todo.md`](todo.md) 与 [`CLOSURE_CHECKPOINT.md`](CLOSURE_CHECKPOINT.md) 进入；分组证据见 [`qa/audit-2026-11-29/`](qa/audit-2026-11-29/)。
 
-1. **AI 搜索聚合**：使用大语言模型通过搜索引擎（MiniMax Search、Bing 等）检索公开信息
-2. **多源交叉验证**：对关键事实进行多来源比对（Bilibili、萌娘百科、维基百科、新闻稿件等）
-3. **结构化提取**：将非结构化文本转化为统一的 Markdown 记录格式
+专辑/创作者641份已完成限范围独立验收；其中239份身份未获外部确认、32份为单库候选、31份存在日期/轨数/版本冲突，不能称为641份事实全部验证通过。音乐12058份最终独验为有条件通过（明确事实覆盖限制），开放确认P1/P2为0，仍保留101个演唱冲突实体和10079份完整身份/版本/全阵容等未决；实体184份已限范围PASS，154份191条未决保留。详见`qa/audit-2026-11-29/acceptance-music-final-report.md`与`acceptance-entities-final-independent-report.md`。公共工具及总报告仍待独立复验；阶段脚本、自检0错误或API可访问均不等于事实核验完成。
 
-### 可能的误差
+引用首页、搜索页、数据库登记或视频可访问，不自动支持条目全部断言。视频投稿时间不自动等于歌曲最早发行日，上传者不自动等于词曲作者，主源显示的部分歌手不自动代表完整阵容。关键事实请追溯具体原始来源及条目内的核验边界。
 
-由于以下原因，数据**可能包含错误或不准确之处**，请审慎对待：
+## 本地工具与复现
 
-- **AI 幻觉**：大语言模型在信息提取和归纳过程中可能产生不真实的内容
-- **来源偏差**：网络公开信息本身可能存在矛盾、过时或不完整
-- **交叉验证局限**：并非所有条目都经过了充分的交叉验证
-- **时效性**：部分信息可能已过时，尤其是声库版本、运营信息等动态内容
-- **翻译/转写误差**：中英文混排、译名差异可能导致不一致
+```powershell
+python -X utf8 -m pytest qa/tests -q
+python -X utf8 bin/sync-public-indexes.py
+python -X utf8 check_bare_urls.py
+.\count_sources.ps1
+```
 
-### 建议的使用方式
+`sync-public-indexes.py` 默认只检查差异；业务文件冻结后用 `--write` 同步公共索引。`inventory.py` 只统计本地字段和来源链接，`clean.py`、`correct-refs.py` 提供局部格式/已知ID修正，应先在目标副本上用 `--dry-run` 审阅。`verify-online.py` **只生成待执行的核验任务，不发起网络请求、不产出已验证结论**；输出须使用新目录，避免覆盖历史结果。
 
-- 作为**知识检索的起点**而非最终权威来源
-- 对关键事实进行**独立核实**
-- 发现错误欢迎提交 Issue 或 PR 修正
-- 用于 RAG 应用时，建议结合检索结果置信度进行筛选
+历史归档及工具适用范围见 [`qa/README.md`](qa/README.md)；`.pipeline/`、旧抽样报告和旧批处理脚本不构成当前全量验收。
 
-## 贡献
+## 贡献与许可
 
-欢迎通过 Issue 报告错误或通过 Pull Request 提交修正。所有贡献前请先阅读现有数据格式以保持一致。
+欢迎通过 Issue 报告具体错误或通过 Pull Request 提交带精确来源的局部修正。请保留实体ID、原始线索、证据边界与历史报告，不把来源冲突强制合并。
 
-## 许可
-
-MIT License — 详见 [LICENSE](./LICENSE) 文件。
-
----
-
-*本项目由 AI 辅助构建，可能存在错误，请审慎使用。*
+仓库现有许可为 MIT License，原文见 [`LICENSE`](LICENSE)。本轮未更改授权文本或版权署名。
