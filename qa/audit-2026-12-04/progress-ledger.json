@@ -3,9 +3,9 @@
   "baseline_date": "2026-11-29",
   "baseline_commit": "f9a5a185",
   "totals": {
-    "batches_landed": 8,
-    "files_verified_or_checked": 424,
-    "source_entries_logged": 617
+    "batches_landed": 10,
+    "files_verified_or_checked": 541,
+    "source_entries_logged": 764
   },
   "landed_batches": [
     {
@@ -222,6 +222,53 @@
       "artifacts": {
         "batch_log": "qa/audit-2026-12-04/batches/creators-worker-C2.json",
         "source_log": "qa/audit-2026-12-04/sources/creators-worker-C2.json"
+      }
+    },
+    {
+      "batch": "E1-B",
+      "worker": "entities-core",
+      "verifier": "verifier-meta",
+      "worker_commit": "71d7a64be23c5d5a4cb9d165ebe92f4b93a87669",
+      "merge_commit": "11e17c92facff197606678f2a856e08403285921",
+      "landed_at": "2026-12-04T05:31:19+08:00",
+      "counts": {
+        "verified": 21,
+        "updated": 21,
+        "retained_unresolved": 0,
+        "source_entries": 12
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1907 exact bilibili homepage citations in 1901/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/entities-core-E1-B.json",
+        "source_log": "qa/audit-2026-12-04/sources/entities-core-E1-B.json"
+      }
+    },
+    {
+      "batch": "MC-2",
+      "worker": "music-conflicts",
+      "verifier": "verifier-music",
+      "worker_commit": "5eb259f79b44239097b8804e56f2204824c444c4",
+      "merge_commit": "bc244d64e63147ddacfc350baf5e4136319a42fe",
+      "landed_at": "2026-12-04T05:32:07+08:00",
+      "counts": {
+        "entities_verified": 64,
+        "files_verified": 96,
+        "updated": 96,
+        "retained_unresolved": 0,
+        "source_entries": 135
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1888 exact bilibili homepage citations in 1882/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/music-conflicts-MC-2.json",
+        "source_log": "qa/audit-2026-12-04/sources/music-conflicts-MC-2.json"
       }
     }
   ]
