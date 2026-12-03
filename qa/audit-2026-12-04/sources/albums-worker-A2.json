@@ -1,0 +1,373 @@
+{
+  "batch_id": "A2",
+  "worker": "albums-worker",
+  "generated_at": "2026-12-03T21:40:11.993012+00:00",
+  "total_http_200_entries": 21,
+  "sources": [
+    {
+      "path": "albums/anshiying.md",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=78018923",
+      "kind": "bili_video",
+      "checked_at": "2026-12-03T21:39:34.811351+00:00",
+      "http_status": 200,
+      "raw_sha256": "1ba7e73e6f187a3c5a45720225b5b2a0211459054ad34342289860b1b7915ec3",
+      "extracted_fields": {
+        "bvid": "BV1wJ411B7g1",
+        "aid": 78018923,
+        "title": "【初音未来Only原创专辑】暗適應ЯEMOTION【专辑试听PV】",
+        "owner": "Nekock·LK",
+        "uid": 24946189,
+        "pubdate_utc": "2019-12-06"
+      }
+    },
+    {
+      "path": "albums/anshiying.md",
+      "url": "https://api.bgm.tv/v0/subjects/437722",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T21:39:36.408759+00:00",
+      "http_status": 200,
+      "raw_sha256": "2b5c7760f4e0951f2adff529ae3c9e4fab9e7971f3532ceda464a3a2ecca094c",
+      "extracted_fields": {
+        "id": 437722,
+        "name": "暗適應ЯEMOTION",
+        "date": "2019-12-21",
+        "total_episodes": 8
+      }
+    },
+    {
+      "path": "albums/anshiying.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=437722",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T21:39:38.931407+00:00",
+      "http_status": 200,
+      "raw_sha256": "ce188acbff8a7722d6b3dc9a250abf0695bd14afdb91960814091f2f22707d57",
+      "extracted_fields": {
+        "tracks_count": 8,
+        "tracks": [
+          "词穷",
+          "纸杯电话",
+          "オブザーバー",
+          "Ra in bar",
+          "自我的存在证明",
+          "沙塔",
+          "背对背战争",
+          "旋梯"
+        ]
+      }
+    },
+    {
+      "path": "albums/anshiying.md",
+      "url": "https://zh.moegirl.org.cn/Nekock%C2%B7LK",
+      "kind": "html",
+      "checked_at": "2026-12-03T21:39:40.044102+00:00",
+      "http_status": 200,
+      "raw_sha256": "dc6a4f3577bacc9e3f8b8056080c0f5a1f3af1c2370a36ddcb158ad2fd566699",
+      "extracted_fields": {
+        "title": "Nekock·LK - 萌娘百科 万物皆可萌的百科全书"
+      }
+    },
+    {
+      "path": "albums/daysyuetuanluotianyi-days-doujinsha-feat-luo-tianyi-yixiang-ver.md",
+      "url": "https://api.bgm.tv/v0/subjects/139098",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T21:39:41.683317+00:00",
+      "http_status": 200,
+      "raw_sha256": "ad08cc6dbf34293b22776e1f523728cd4afbdbc4be98426393e366a883190c51",
+      "extracted_fields": {
+        "id": 139098,
+        "name": "忆香",
+        "date": "2013-07-31",
+        "total_episodes": 8
+      }
+    },
+    {
+      "path": "albums/daysyuetuanluotianyi-days-doujinsha-feat-luo-tianyi-yixiang-ver.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=139098",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T21:39:44.578846+00:00",
+      "http_status": 200,
+      "raw_sha256": "6b5a3d78ae9d1006f215d59ac28ceb50f6b2bb58fce69c2d96d1edc4d9d09a58",
+      "extracted_fields": {
+        "tracks_count": 8,
+        "tracks": [
+          "序曲-绛紫",
+          "芝麻香",
+          "奇妙与旋律",
+          "余音",
+          "氤氲语",
+          "相见欢",
+          "门外",
+          "黑白回忆"
+        ]
+      }
+    },
+    {
+      "path": "albums/dear-wavwusun.md",
+      "url": "https://api.bgm.tv/v0/subjects/552565",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T21:39:47.248866+00:00",
+      "http_status": 200,
+      "raw_sha256": "0d9d87aec912a4855142177467a82ffd36a36631ec1bf8c54c353acb51154450",
+      "extracted_fields": {
+        "id": 552565,
+        "name": "Dear:",
+        "date": "2016-08-06",
+        "total_episodes": 10
+      }
+    },
+    {
+      "path": "albums/dear-wavwusun.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=552565",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T21:39:50.378985+00:00",
+      "http_status": 200,
+      "raw_sha256": "55a51bf20ae4539e39872608616b5c2cad2c1fa3e082b45a4e9bd9a4ddebb241",
+      "extracted_fields": {
+        "tracks_count": 10,
+        "tracks": [
+          "Dear Kids",
+          "要不要长大",
+          "单翼飞翔",
+          "学霸必胜咒语",
+          "BadGirlism",
+          "布娃娃Cryptolalia",
+          "那些我无法原谅的事",
+          "亡灵旅行",
+          "Weak Justice",
+          "蓝血贵族"
+        ]
+      }
+    },
+    {
+      "path": "albums/gao-bai-shi.md",
+      "url": "https://vocadb.net/api/albums/28265?fields=Artists,Tracks,WebLinks,Identifiers,Description",
+      "kind": "vocadb_api",
+      "checked_at": "2026-12-03T21:39:52.920606+00:00",
+      "http_status": 200,
+      "raw_sha256": "3914974a53e51d8b0edda4871afd26aac4609234636248a3543abc8ec5ae1ed7",
+      "extracted_fields": {
+        "name": "告白诗",
+        "discType": "EP",
+        "releaseDate": "2020-04-12",
+        "tracks": [
+          "悸动",
+          "花",
+          "多数人",
+          "酒心吻"
+        ]
+      }
+    },
+    {
+      "path": "albums/gao-bai-shi.md",
+      "url": "https://zh.moegirl.org.cn/%E5%91%8A%E7%99%BD%E8%AF%97",
+      "kind": "html",
+      "checked_at": "2026-12-03T21:39:53.768810+00:00",
+      "http_status": 200,
+      "raw_sha256": "b1f109f4bc40607e03871ee445ef191fae54594cc2def93b3392b3d582f967b4",
+      "extracted_fields": {
+        "title": "告白诗 - 萌娘百科 万物皆可萌的百科全书"
+      }
+    },
+    {
+      "path": "albums/lianaililunnidexinjiaxinban-love-theory-remastered.md",
+      "url": "https://api.bgm.tv/v0/subjects/524740",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T21:39:55.476228+00:00",
+      "http_status": 200,
+      "raw_sha256": "cf1b8e89513968c85031e92b1240727878eecd604bac3e36d22edac1dda4b4b8",
+      "extracted_fields": {
+        "id": 524740,
+        "name": "恋爱理论：你的·心加心版 LOVE THEORY REMASTERED",
+        "date": "2024-10-03",
+        "total_episodes": 11
+      }
+    },
+    {
+      "path": "albums/lianaililunnidexinjiaxinban-love-theory-remastered.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=524740",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T21:39:57.213966+00:00",
+      "http_status": 200,
+      "raw_sha256": "5ac1f93a9e6fc0aadbd2b36c0f2d8cd64ea74eb6a10d0d37b9a2c112ccd08c18",
+      "extracted_fields": {
+        "tracks_count": 11,
+        "tracks": [
+          "INTRO",
+          "I LOVE U -Love Theory Ver.-",
+          "远恋",
+          "左脑右脑",
+          "二人三角 -Love Theory Ver.-",
+          "依存症 -Love Theory Ver.-",
+          "白夜梦",
+          "不存在恋情",
+          "百日",
+          "最后的歌 (LA LA LA)",
+          "心加心"
+        ]
+      }
+    },
+    {
+      "path": "albums/lianaiqingxu-chuyinweilai.md",
+      "url": "https://api.bgm.tv/v0/subjects/526276",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T21:39:58.602724+00:00",
+      "http_status": 200,
+      "raw_sha256": "884ec952efe8304bb58b0e5439c893df10d5b92d7cfbd0559f2287619e42e263",
+      "extracted_fields": {
+        "id": 526276,
+        "name": "恋爱情绪 -コイバナ-",
+        "date": "2023-12-23",
+        "total_episodes": 7
+      }
+    },
+    {
+      "path": "albums/lianaiqingxu-chuyinweilai.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=526276",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T21:40:00.301543+00:00",
+      "http_status": 200,
+      "raw_sha256": "dab64172fdb4b253c6f1aea6423d61782b201199e52bac93edecab01dea0d6d5",
+      "extracted_fields": {
+        "tracks_count": 7,
+        "tracks": [
+          "溯洄夏之恋",
+          "少女的十四行诗",
+          "恋爱情绪 -コイバナ-",
+          "剩一半的弗列罗",
+          "大小姐的假日",
+          "平行流星",
+          "呐，如果能传达的到的话…"
+        ]
+      }
+    },
+    {
+      "path": "albums/luo-luo.md",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Rw411B7tp",
+      "kind": "bili_video",
+      "checked_at": "2026-12-03T21:40:00.583926+00:00",
+      "http_status": 200,
+      "raw_sha256": "19764a1771b4ad421a5148b44addb1693d90ee34ccf225bbd2433a0059520cca",
+      "extracted_fields": {
+        "bvid": "BV1Rw411B7tp",
+        "aid": 322508107,
+        "title": "全新主打曲预告来袭！洛天依X索尼音乐原创EP单曲《蝶变（Butterfly）》",
+        "owner": "洛天依",
+        "uid": 36081646,
+        "pubdate_utc": "2023-10-26"
+      }
+    },
+    {
+      "path": "albums/luo-luo.md",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=891907391333859331",
+      "kind": "bili_dynamic",
+      "checked_at": "2026-12-03T21:40:00.869064+00:00",
+      "http_status": 200,
+      "raw_sha256": "edb24894601202293a2dda0d9fb63ddd1f06c3f758659a36a636233bf4328253",
+      "extracted_fields": {
+        "author": "洛天依",
+        "mid": 36081646,
+        "pub_date_utc": "2024-01-29"
+      }
+    },
+    {
+      "path": "albums/nidelinghunzhangchuyizhimeigui.md",
+      "url": "https://api.bgm.tv/v0/subjects/569135",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T21:40:03.709705+00:00",
+      "http_status": 200,
+      "raw_sha256": "705cebfc86ef39fd65b0cba07ed4d0858bbef6de261cdd4079e47ed73e50f0f3",
+      "extracted_fields": {
+        "id": 569135,
+        "name": "你的灵魂长出一支玫瑰",
+        "date": "2025-03-21",
+        "total_episodes": 13
+      }
+    },
+    {
+      "path": "albums/nidelinghunzhangchuyizhimeigui.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=569135",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T21:40:06.092411+00:00",
+      "http_status": 200,
+      "raw_sha256": "424af304106fc94f83fc0550e742749209c2bc3cb7ec034ff74557904ec8626d",
+      "extracted_fields": {
+        "tracks_count": 13,
+        "tracks": [
+          "你的灵魂长出一枝玫瑰",
+          "我不想总写死啊",
+          "少年你为何哭泣",
+          "我在同你告别呀",
+          "无脚鸟",
+          "为什么我们如此忌讳提起死亡",
+          "人间流浪日记",
+          "请别放弃我",
+          "十四岁",
+          "桃花源",
+          "预售人间",
+          "上世纪残卷",
+          "我做了一个很长的梦"
+        ]
+      }
+    },
+    {
+      "path": "albums/qiairensheng-zhongyanban.md",
+      "url": "https://api.bgm.tv/v0/subjects/299237",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T21:40:07.472487+00:00",
+      "http_status": 200,
+      "raw_sha256": "479ea813b910a7424beb2f3748488141c1085d5c4af6b9e02020bdfe3ae14bb7",
+      "extracted_fields": {
+        "id": 299237,
+        "name": "奇爱人生",
+        "date": "2018-12-18",
+        "total_episodes": 13
+      }
+    },
+    {
+      "path": "albums/qiairensheng-zhongyanban.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=299237",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T21:40:10.156353+00:00",
+      "http_status": 200,
+      "raw_sha256": "ab2c37e39645531d076e8b8a9c1276bb81a950a583c55dd4c9b08ccf2f8f944d",
+      "extracted_fields": {
+        "tracks_count": 13,
+        "tracks": [
+          "告别曲（Love Elegia Ver.）",
+          "遗忘山丘",
+          "绝体绝命",
+          "春风来",
+          "虚无之人",
+          "爸爸",
+          "哀歌",
+          "黑血症",
+          "终结之刻",
+          "[Untiteld]",
+          "亲爱的（Love Elegia Ver.）",
+          "走马灯",
+          "Epilogue：Cleanse"
+        ]
+      }
+    },
+    {
+      "path": "albums/shenqianzhizhou.md",
+      "url": "https://vocadb.net/api/albums/27800?fields=Artists,Tracks,WebLinks,Identifiers,Description",
+      "kind": "vocadb_api",
+      "checked_at": "2026-12-03T21:40:11.779435+00:00",
+      "http_status": 200,
+      "raw_sha256": "63513472d662e47d96f6242e0f36f16df5856899043e51eb8707e687da7b0024",
+      "extracted_fields": {
+        "name": "深潜之宙",
+        "discType": "EP",
+        "releaseDate": "2019-12-21",
+        "tracks": [
+          "飞鸟",
+          "不公开的第三种结果",
+          "现代浪漫传奇",
+          "忍痛",
+          "珊瑚姬"
+        ]
+      }
+    }
+  ]
+}
