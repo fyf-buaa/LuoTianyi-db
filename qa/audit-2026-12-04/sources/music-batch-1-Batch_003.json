@@ -1,0 +1,1416 @@
+{
+  "worker": "music-batch-1",
+  "batch": "Batch_003",
+  "generated_at": "2026-12-04T05:34:25+08:00",
+  "http_200_count": 90,
+  "sources": [
+    {
+      "entity": "music:bamian",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/404360?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:29:57+08:00",
+      "http_status": 200,
+      "raw_sha256": "43a71a90fde971247a97ad41a9d0f2d951cb44341ff99463c4b7c2e5791bc7f3",
+      "extracted": {
+        "id": 404360,
+        "name": "八面",
+        "publishDate": "2022-08-29T00:00:00Z",
+        "artists": [
+          "纯白P",
+          "鲜洋芋土豆马铃薯",
+          "无形歌无形",
+          "举烛",
+          "洛天依",
+          "陸二胡"
+        ]
+      }
+    },
+    {
+      "entity": "music:bamian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gFVo62Evm",
+      "checked_at": "2026-12-04T05:29:58+08:00",
+      "http_status": 200,
+      "raw_sha256": "aa2d116062ae24a8b58c718607a9d1d903e2793146f9ff9545c65685aa2ff5e5",
+      "extracted": {
+        "bvid": "BV1gFVo62Evm",
+        "title": "谷子开箱｜洛天依｜白情之约&3月满赠",
+        "owner": "依存症__",
+        "pubdate": "2026-06-01",
+        "view": 816
+      }
+    },
+    {
+      "entity": "music:bamian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wm4y1L7xY",
+      "checked_at": "2026-12-04T05:29:58+08:00",
+      "http_status": 200,
+      "raw_sha256": "abae19488fc45c50bab57b776b6763e39922c1c2a26c9c500e52a41e1471cd01",
+      "extracted": {
+        "bvid": "BV1wm4y1L7xY",
+        "title": "【洛天依原创】八面【中国风】",
+        "owner": "純白",
+        "pubdate": "2023-09-23",
+        "view": 101148
+      }
+    },
+    {
+      "entity": "music:ban-with-lantuzip",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=-%E7%B5%86-%EF%BC%88With.+%E7%83%82%E5%85%94%E5%AD%90P%EF%BC%89&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:00+08:00",
+      "http_status": 200,
+      "raw_sha256": "aabf365372547cd857aa55c8ff3445e9570cd4a205c37d54e92347e99668acc7",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E7%B5%86&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:01+08:00",
+      "http_status": 200,
+      "raw_sha256": "b98ed858d33052ffe01ff928d53b05bb1021fa4e5dc2d9a0b8a430c8f98f1616",
+      "extracted": {
+        "total_hits": 10,
+        "hit_ids": [
+          21248,
+          30359,
+          41437,
+          107950,
+          151699,
+          151754,
+          154542,
+          161434,
+          193483,
+          206370
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/21248?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "3cd37ddcff1f94ebeda9f71595bba14dedd09de5d367ba8ba24851c369f09a39",
+      "extracted": {
+        "id": 21248,
+        "name": "絆",
+        "publishDate": "2013-01-14T00:00:00Z",
+        "artists": [
+          "IA",
+          "UZ"
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/30359?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:05+08:00",
+      "http_status": 200,
+      "raw_sha256": "96233335ecc1203f62973b9d33ffac5e9c1ab40dcbae5e0267458b7e0cac9e42",
+      "extracted": {
+        "id": 30359,
+        "name": "絆",
+        "publishDate": "2010-08-20T00:00:00Z",
+        "artists": [
+          "初音ミク",
+          "オカメP",
+          "tikuwadx"
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/41437?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:06+08:00",
+      "http_status": 200,
+      "raw_sha256": "15cafae104fd4d6ba72e4053ff123d1b84c9beb415db8d20080833e6d8e40fb5",
+      "extracted": {
+        "id": 41437,
+        "name": "絆",
+        "publishDate": "2012-10-28T00:00:00Z",
+        "artists": [
+          "CUL",
+          "BiRD(s)"
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/107950?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:08+08:00",
+      "http_status": 200,
+      "raw_sha256": "8a6414e56e568510895dfd45932d37db1e23c55b0e5bd555ae54f19e262dbbc1",
+      "extracted": {
+        "id": 107950,
+        "name": "絆",
+        "publishDate": "2012-11-19T00:00:00Z",
+        "artists": [
+          "galaco",
+          "こおりまんじゅうP"
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/151699?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:09+08:00",
+      "http_status": 200,
+      "raw_sha256": "87dab43f11d2bb5be02faed60a4fb97090483d0e4915d6201bc2482f882bc789",
+      "extracted": {
+        "id": 151699,
+        "name": "絆",
+        "publishDate": "2008-08-15T00:00:00Z",
+        "artists": [
+          "鏡音レン",
+          "ふねP",
+          "ましゅまろ"
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/151754?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:11+08:00",
+      "http_status": 200,
+      "raw_sha256": "b2fa6b1affc2fdd7e67ff5a606facc9a4b764268d7fdd1fe200c1954b5b561fa",
+      "extracted": {
+        "id": 151754,
+        "name": "絆",
+        "publishDate": null,
+        "artists": [
+          "V.C."
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/154542?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:13+08:00",
+      "http_status": 200,
+      "raw_sha256": "456ae6cbf1b496bc9547fb2667591ffdd4e3cd5e6d4d87845fa5b2e902f82287",
+      "extracted": {
+        "id": 154542,
+        "name": "絆",
+        "publishDate": "2017-03-11T00:00:00Z",
+        "artists": [
+          "歌手音ピコ",
+          "つかだこうき",
+          "裏話娘",
+          "チョコラテP"
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/161434?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:14+08:00",
+      "http_status": 200,
+      "raw_sha256": "549058d3334616d37be85648d11ded0b6daf7d7a9e9b99b05a4cc44d3f51e7c1",
+      "extracted": {
+        "id": 161434,
+        "name": "絆",
+        "publishDate": "2017-06-23T00:00:00Z",
+        "artists": [
+          "青い桜",
+          "VY1V4 (Unknown)"
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/193483?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:16+08:00",
+      "http_status": 200,
+      "raw_sha256": "d0dfc4c54e55676490b30686e03b0ea4fefcdb435704df32d1b186d4fb93ee41",
+      "extracted": {
+        "id": 193483,
+        "name": "絆",
+        "publishDate": "2018-05-05T00:00:00Z",
+        "artists": [
+          "はてぃ～"
+        ]
+      }
+    },
+    {
+      "entity": "music:ban",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/206370?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:17+08:00",
+      "http_status": 200,
+      "raw_sha256": "0215791ba98e64933a0d6a518a6b73135ee9696e1d3727c349c0d264d6ac5e53",
+      "extracted": {
+        "id": 206370,
+        "name": "絆",
+        "publishDate": "2010-03-19T00:00:00Z",
+        "artists": [
+          "鏡音リン",
+          "タドスケ",
+          "鏡音レン",
+          "魚類"
+        ]
+      }
+    },
+    {
+      "entity": "music:bangbianshi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/181877?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "804dada25415fe77b65d85bdc6346625e1aa92c2809375aa6fb90b94f7dc1e71",
+      "extracted": {
+        "id": 181877,
+        "name": "9Bang15便士",
+        "publishDate": "2018-01-18T00:00:00Z",
+        "artists": [
+          "ilem",
+          "洛天依"
+        ]
+      }
+    },
+    {
+      "entity": "music:bangbianshi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18W411v7Cx",
+      "checked_at": "2026-12-04T05:30:27+08:00",
+      "http_status": 200,
+      "raw_sha256": "e8680378533eff30e0776e6b37dd77846d283efd19eb68e9ecc94a666f0bb362",
+      "extracted": {
+        "bvid": "BV18W411v7Cx",
+        "title": "洛天依原创《9Bang15便士》",
+        "owner": "ilem",
+        "pubdate": "2018-01-18",
+        "view": 2562471
+      }
+    },
+    {
+      "entity": "music:banguiyouxi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/844338?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "552e8eaf6d99a45b3c75adabbd264a43ff8a49af32db783a95eb0857aebc65fb",
+      "extracted": {
+        "id": 844338,
+        "name": "扮鬼游戏",
+        "publishDate": "2025-07-03T00:00:00Z",
+        "artists": [
+          "谱凛",
+          "はか",
+          "洛天依AI"
+        ]
+      }
+    },
+    {
+      "entity": "music:banguiyouxi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV11A3MzkEZB",
+      "checked_at": "2026-12-04T05:34:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "fb2de565cdbaf1829d4ebad94fc62d8cef64bdc277f11acd5bcb353ef9064edf",
+      "extracted": {
+        "bvid": "BV11A3MzkEZB",
+        "title": "藏好了吗",
+        "owner": "谱凛",
+        "pubdate": "2025-07-03",
+        "view": 237296
+      }
+    },
+    {
+      "entity": "music:bangzhongyue",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/840769?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "2419f7c5e7002681b2dc24a67f5a32ef1b3b64b1f875b0c1ea37f99fb683ffa6",
+      "extracted": {
+        "id": 840769,
+        "name": "蚌中月",
+        "publishDate": "2021-09-17T00:00:00Z",
+        "artists": [
+          "著小生zoki",
+          "洛天依",
+          "半木生工作室",
+          "殇小夭",
+          "叶健",
+          "有鹤将栖",
+          "棉花P",
+          "晴纸Haruko",
+          "小夏 "
+        ]
+      }
+    },
+    {
+      "entity": "music:bangzhongyue",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P34112785",
+      "checked_at": "2026-12-04T05:30:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "5df2404c6550cd30830e7034a41a48b3f7e6e12992ac774c67f0d88f711ad39f",
+      "extracted": {
+        "bvid": "BV1P34112785",
+        "title": "【洛天依古风原创/中秋特献蚌月之恋】蚌中月（半木生出品）",
+        "owner": "著小生zoki",
+        "pubdate": "2021-09-17",
+        "view": 15337
+      }
+    },
+    {
+      "entity": "music:bannirumeng-luotianyi-ver",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E4%BC%B4%E4%BD%A0%E5%A6%82%E6%A2%A6+%28%E6%B4%9B%E5%A4%A9%E4%BE%9D+ver.%29&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:33+08:00",
+      "http_status": 200,
+      "raw_sha256": "559cb7ab249ec6b71a3a731f55cb3d3a170a804f34dacef13941cf4dcc1f2211",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:banyanbanzhen",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%8D%8A%E6%BC%94%E5%8D%8A%E7%9C%9F&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:34+08:00",
+      "http_status": 200,
+      "raw_sha256": "3e1bc0b5d68f20f0f4533003557c20550377879f923062f98f380401a4d6b2c0",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:banyanbanzhen",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b84y197XH",
+      "checked_at": "2026-12-04T05:30:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "24ed03b40c0eb9efe237f0eb3952264f5b75af3f9439baf2e950d82a2c0fc1ac",
+      "extracted": {
+        "bvid": "BV1b84y197XH",
+        "title": "【洛天依/初音原创】半演半真【PV付】葱包组♡",
+        "owner": "吉武仁",
+        "pubdate": "2023-11-03",
+        "view": 5416
+      }
+    },
+    {
+      "entity": "music:banzhairiji",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/211309?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:36+08:00",
+      "http_status": 200,
+      "raw_sha256": "24edd502e517573c6503fa66459ad2abef3321e4a53d8e0d3cfb8adda665b64c",
+      "extracted": {
+        "id": 211309,
+        "name": "伴宅日记",
+        "publishDate": "2018-10-19T00:00:00Z",
+        "artists": [
+          "BYE",
+          "洛天依",
+          "千月兔",
+          "江晓晖",
+          "復一",
+          "蓝波波",
+          "麻辣香锅"
+        ]
+      }
+    },
+    {
+      "entity": "music:banzhairiji",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pt411o7H6",
+      "checked_at": "2026-12-04T05:34:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "a6c49e2130a886d1de37be0a4fc5c53c8a9f24bdb882651ce49a8ff14506f8ba",
+      "extracted": {
+        "bvid": "BV1Pt411o7H6",
+        "title": "【洛天依原创】伴宅日记",
+        "owner": "H6音乐",
+        "pubdate": "2018-10-19",
+        "view": 38907
+      }
+    },
+    {
+      "entity": "music:banzhan",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/196373?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "085a23f9abe7f1a2ca0bd1aabc7c2a3cc15e942a713f0d8e2b09063741065f5e",
+      "extracted": {
+        "id": 196373,
+        "name": "半盏",
+        "publishDate": "2018-06-17T00:00:00Z",
+        "artists": [
+          "PoKeR",
+          "洛天依",
+          "言和",
+          "佑子",
+          "塔库",
+          "Mr.曾经",
+          "森谷moriya",
+          "系豆沙",
+          "花儿不哭",
+          "囚牛",
+          "二胡妹"
+        ]
+      }
+    },
+    {
+      "entity": "music:banzhan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uW411c7Kq",
+      "checked_at": "2026-12-04T05:34:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "e51d9f46883e81b2d58353f42b87086be6597a05a2ba3c2cd8622a2d4354b775",
+      "extracted": {
+        "bvid": "BV1uW411c7Kq",
+        "title": "【洛·言原创曲】半盏【改于真实故事】【虐心向】",
+        "owner": "PoKeR_扑克",
+        "pubdate": "2018-06-17",
+        "view": 217451
+      }
+    },
+    {
+      "entity": "music:banzhuanshijianluotianyiban",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E6%9D%BF%E7%A0%96%E6%97%B6%E9%97%B4%EF%BC%88%E6%B4%9B%E5%A4%A9%E4%BE%9D%E7%89%88%EF%BC%89&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "a29e82a25e544eae2be84a33446952603cc064fdb7997c8d16d22fef751be4c0",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:baobeibiezou",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E3%80%8A%E5%AE%9D%E8%B4%9D%EF%BC%8C%E5%88%AB%E8%B5%B0%E3%80%8B&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:41+08:00",
+      "http_status": 200,
+      "raw_sha256": "c6816ce941bd3e01c0bd1f43af943741beee33246a277f87fe9f037ab7ae35cf",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:baobeibiezou",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%AE%9D%E8%B4%9D%EF%BC%8C%E5%88%AB%E8%B5%B0&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:43+08:00",
+      "http_status": 200,
+      "raw_sha256": "731eb4b3998ccd77c32836ca84f5745dde65cb3214b88c6b7c3829b29b638abb",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:baochijuli",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/867483?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "1e5c56d010917f377ff25652e01e3388a9b9bce399dcd07c082026f898ce6ba2",
+      "extracted": {
+        "id": 867483,
+        "name": "保持距离",
+        "publishDate": "2025-01-28T00:00:00Z",
+        "artists": [
+          "防毒面具P",
+          "洛天依AI (X Studio)"
+        ]
+      }
+    },
+    {
+      "entity": "music:baochijuli",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16dFxehEJw",
+      "checked_at": "2026-12-04T05:30:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "b3ee030d19748aa70936fa9063e26a4839c6aee45f2ed7fb587298d956d89b48",
+      "extracted": {
+        "bvid": "BV16dFxehEJw",
+        "title": "【洛天依原创】《保持距离》 请你不要再靠近",
+        "owner": "PYH208",
+        "pubdate": "2025-01-28",
+        "view": 31671
+      }
+    },
+    {
+      "entity": "music:baofengyudaolaiqiandesanfensanshimiao-luotianyiai",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E6%9A%B4%E9%A3%8E%E9%9B%A8%E5%88%B0%E6%9D%A5%E5%89%8D%E7%9A%84%E4%B8%89%E5%88%86%E4%B8%89%E5%8D%81%E7%A7%92+%E6%B4%9B%E5%A4%A9%E4%BE%9DAI&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "754fea98e97dd6a0d49aec856dcf8b6fb51a2a84d38859071e149815a57cacd0",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:baozipuzhige",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%8C%85%E5%AD%90%E9%93%BA%E4%B9%8B%E6%AD%8C&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:49+08:00",
+      "http_status": 200,
+      "raw_sha256": "7e790f9da8811a92ffaf362fdac8bbd781f8e80077de3700d92157e0bc7a9364",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:barberweilaipucover-tengze",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E3%80%90Barber%E3%80%91%E6%9C%AA%E6%9D%A5%E3%81%AE%E5%83%95%E3%82%89%E3%81%B8%EF%BC%88cover+%E8%97%A4%E6%BE%A4%E3%83%8E%E3%83%AA%E3%83%9E%E3%82%B5%EF%BC%89&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:50+08:00",
+      "http_status": 200,
+      "raw_sha256": "07253b111ea1baa7320247dba699ede2796413551eed8ec980343d5ca6e4e9c9",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:barberweilaipucover-tengze",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E6%9C%AA%E6%9D%A5%E3%81%AE%E5%83%95%E3%82%89%E3%81%B8%EF%BC%88cover+%E8%97%A4%E6%BE%A4%E3%83%8E%E3%83%AA%E3%83%9E%E3%82%B5%EF%BC%89&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:30:52+08:00",
+      "http_status": 200,
+      "raw_sha256": "5a37e0528d3b5cfde725bae718a37388b88306393541bbbeccea717b12cc66d3",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:barberweilaipucover-tengze",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18y411a7Bu",
+      "checked_at": "2026-12-04T05:30:52+08:00",
+      "http_status": 200,
+      "raw_sha256": "9e863e647e21b61736180fc8adb30e9158e53f402c9d76bb6015c768c3a654be",
+      "extracted": {
+        "bvid": "BV18y411a7Bu",
+        "title": "【Barber】未来の僕らへ（cover 藤澤ノリマサ）",
+        "owner": "纳兰寻风",
+        "pubdate": "2024-05-20",
+        "view": 3170
+      }
+    },
+    {
+      "entity": "music:bashidiyudezhongsheng",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/576061?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:54+08:00",
+      "http_status": 200,
+      "raw_sha256": "22fecf497c07808396a46f418260c94ef324d6f991e91e5528ba16af2d1618bc",
+      "extracted": {
+        "id": 576061,
+        "name": "巴士底狱的钟声",
+        "publishDate": "2022-10-21T00:00:00Z",
+        "artists": [
+          "北山薇",
+          "DGLYP",
+          "洛天依",
+          "花间有鹿来",
+          "橘子",
+          "锦錦",
+          "浅梓梓梓梓梓",
+          "夜枫朔泉"
+        ]
+      }
+    },
+    {
+      "entity": "music:bashidiyudezhongsheng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1k8411Y7rv",
+      "checked_at": "2026-12-04T05:30:54+08:00",
+      "http_status": 200,
+      "raw_sha256": "b9860675898f37e68f9ca19e512c80d3bee1d72711ced603d8fa1add78db3d26",
+      "extracted": {
+        "bvid": "BV1k8411Y7rv",
+        "title": "（音量预警⚠️）巴士底狱的钟声【洛天依原创】",
+        "owner": "北山薇",
+        "pubdate": "2022-10-21",
+        "view": 32071
+      }
+    },
+    {
+      "entity": "music:bawoliuzaixiatian",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/690626?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:30:56+08:00",
+      "http_status": 200,
+      "raw_sha256": "f3a3aea09471eb0d288ace94d6187165e1d88838a086de9d2c04ac0ea2ca9f87",
+      "extracted": {
+        "id": 690626,
+        "name": "把我留在夏天",
+        "publishDate": "2023-01-16T00:00:00Z",
+        "artists": [
+          "想学吉他的落叶樱",
+          "王曦临",
+          "鸾明",
+          "洛天依AI"
+        ]
+      }
+    },
+    {
+      "entity": "music:bawoliuzaixiatian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hW4y117p6",
+      "checked_at": "2026-12-04T05:30:56+08:00",
+      "http_status": 200,
+      "raw_sha256": "443c945fb33301440c13c5769969d43e6ca2bdab9ada72d3f263fe8e116b75bd",
+      "extracted": {
+        "bvid": "BV1hW4y117p6",
+        "title": "【洛天依原创曲】把我留在夏天「少年又有几个夏天，热爱没有实现总觉亏欠」",
+        "owner": "王曦临_Xlin",
+        "pubdate": "2022-08-03",
+        "view": 2701
+      }
+    },
+    {
+      "entity": "music:bazudemoriwuyuzhangyuyuzhizhu",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%85%AB%E8%B6%B3%E7%9A%84%E6%9C%AB%E6%97%A5%E7%89%A9%E8%AF%AD%EF%BC%88%E7%AB%A0%E9%B1%BC%E4%B8%8E%E8%9C%98%E8%9B%9B%EF%BC%89&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:09+08:00",
+      "http_status": 200,
+      "raw_sha256": "3d7dcc85d8f0e88fc64d6926715d383abc2f18e45c2bbce52b61ac34c4197947",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:bazudemoriwuyuzhangyuyuzhizhu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16t411B7rL",
+      "checked_at": "2026-12-04T05:31:09+08:00",
+      "http_status": 200,
+      "raw_sha256": "fde8b568a02e7596493f37f24d487b9515e508fa509623c0ecd25003ea42b835",
+      "extracted": {
+        "bvid": "BV16t411B7rL",
+        "title": "【洛天依原创曲】八足的末日物语【PV付/洛卷卷·黑洛/JSA】",
+        "owner": "JUSF周存",
+        "pubdate": "2019-01-03",
+        "view": 918632
+      }
+    },
+    {
+      "entity": "music:be-your-own-hero",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/69077?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:31:11+08:00",
+      "http_status": 200,
+      "raw_sha256": "03c4184fe2898bcba0a89615cdb7fb19aed6200c94f0d103c3c0c57323052bbf",
+      "extracted": {
+        "id": 69077,
+        "name": "Be Your Own Hero",
+        "publishDate": "2012-08-25T00:00:00Z",
+        "artists": [
+          "GhostFinal",
+          "洛天依",
+          "唯love燕子",
+          "无知的DEVIL",
+          "唯笑兔子",
+          "o0氷倫0o",
+          "白夜end",
+          "mayo粥"
+        ]
+      }
+    },
+    {
+      "entity": "music:be-your-own-hero",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bx411F7EM",
+      "checked_at": "2026-12-04T05:31:11+08:00",
+      "http_status": 200,
+      "raw_sha256": "ee25af05a8395fc665fa16eada5cb3d2faf477e3ff048b2dd0af3d9c03b2e6fe",
+      "extracted": {
+        "bvid": "BV1bx411F7EM",
+        "title": "【洛天依原创】Be Your Own Hero【GHOSTFINAL】【PV付】",
+        "owner": "GhostFinal",
+        "pubdate": "2012-08-25",
+        "view": 128670
+      }
+    },
+    {
+      "entity": "music:be-your-own-hero",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ys411m7ap",
+      "checked_at": "2026-12-04T05:31:11+08:00",
+      "http_status": 200,
+      "raw_sha256": "c91ea47ba418391c7e8497ae86346da631ec7724a107a5392cfdfd6c47d39155",
+      "extracted": {
+        "bvid": "BV1ys411m7ap",
+        "title": "【乐正绫原创】Be Your Own Hero 【GhostFinal】",
+        "owner": "GhostFinal",
+        "pubdate": "2015-08-25",
+        "view": 31064
+      }
+    },
+    {
+      "entity": "music:beidaoerchi-luotianyiai",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%83%8C%E9%81%93%E8%80%8C%E9%A9%B0+%28%E6%B4%9B%E5%A4%A9%E4%BE%9DAI%29&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:13+08:00",
+      "http_status": 200,
+      "raw_sha256": "486977a06dbbc4982190b3d1ded40ab724f3ae482d753e7425a20653aeebba7e",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beidaoerchi",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%83%8C%E9%81%93%E8%80%8C%E9%A9%B0&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "1cc25a14594039d821ebc8ed584c9f0b9dfbe985d1ec3168384e24c1915ee29a",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beidongxidexinyuhongshisuansedejiushu-luotianyi",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%A2%AB%E6%B4%9E%E6%82%89%E7%9A%84%E5%BF%83%E4%B8%8E%E7%BA%A2%E7%9F%B3%E8%92%9C%E8%89%B2%E7%9A%84%E6%95%91%E8%B5%8E+%E6%B4%9B%E5%A4%A9%E4%BE%9D&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:17+08:00",
+      "http_status": 200,
+      "raw_sha256": "6a2d159532b16f11b2dcb0aaa8af6c509af25cd2aa4311afdbc600dbbcd50baa",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beiduizhuoxiangnian",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/149654?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:31:18+08:00",
+      "http_status": 200,
+      "raw_sha256": "a42922926c09cbe4be9fc3377724ab71b971d5c03427825d471da1eeed9e37c9",
+      "extracted": {
+        "id": 149654,
+        "name": "背对着想念",
+        "publishDate": "2017-02-17T00:00:00Z",
+        "artists": [
+          "T2o",
+          "洛天依",
+          "乐正绫"
+        ]
+      }
+    },
+    {
+      "entity": "music:beiduizhuoxiangnian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mx411y7UM",
+      "checked_at": "2026-12-04T05:31:19+08:00",
+      "http_status": 200,
+      "raw_sha256": "dbc9ba1b2fb8ed4a9f387f390810ee69495b550980ecf72e605626b3a1ec3387",
+      "extracted": {
+        "bvid": "BV1Mx411y7UM",
+        "title": "乐正绫×洛天依「背对着想念」、百合向单曲",
+        "owner": "T2o",
+        "pubdate": "2017-02-17",
+        "view": 30770
+      }
+    },
+    {
+      "entity": "music:beihaiwangxiangyiyuanchenyisheng",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%A2%AB%E5%AE%B3%E5%A6%84%E6%83%B3%E5%8C%BB%E9%99%A2%E9%99%88%E5%8C%BB%E7%94%9F&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "3480c7ca35371bd6d484e630fc921a405e2f9cba8f61d15e9d470c3630737b69",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beihaiwangxiangyiyuanchenyisheng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mi421Z7zk",
+      "checked_at": "2026-12-04T05:31:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "2c4375145f7997e5d8c78af38bbab4e5516bf15a464867f1aeb80cfaa794c1f0",
+      "extracted": {
+        "bvid": "BV1mi421Z7zk",
+        "title": "【洛天依原创】被害妄想医院陈医生【裕剑流】",
+        "owner": "裕剑流P",
+        "pubdate": "2024-03-02",
+        "view": 2033
+      }
+    },
+    {
+      "entity": "music:beihaiwangxiangyiyuanhaofangjian",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%A2%AB%E5%AE%B3%E5%A6%84%E6%83%B3%E5%8C%BB%E9%99%A2907%E5%8F%B7%E6%88%BF%E9%97%B4&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:22+08:00",
+      "http_status": 200,
+      "raw_sha256": "05cbbf2d1af95936e0909d2bd940cbb1fe7d22ab93ef9c09482620c86fc1702e",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beihaiwangxiangyiyuanhaofangjian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qj411v7pw",
+      "checked_at": "2026-12-04T05:31:22+08:00",
+      "http_status": 200,
+      "raw_sha256": "41b62c8ec479a6be6052fbe2af61097e8d28586fff7a7fb1a206857035e2e9ae",
+      "extracted": {
+        "bvid": "BV1Qj411v7pw",
+        "title": "【洛天依原创】被害妄想医院907号房间【裕剑流】",
+        "owner": "裕剑流P",
+        "pubdate": "2023-10-22",
+        "view": 9388
+      }
+    },
+    {
+      "entity": "music:beihaiwangxiangzheng",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%A2%AB%E5%AE%B3%E5%A6%84%E6%83%B3%E7%97%87&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "575d139a0a9845495bca58655e5074b5530f350ce28956a344af44f08a18919a",
+      "extracted": {
+        "total_hits": 1,
+        "hit_ids": [
+          930639
+        ]
+      }
+    },
+    {
+      "entity": "music:beihaiwangxiangzheng",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/930639?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:31:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "aeac8d27dffde364a1e9055187da6321d3fd545c130bb0815d6209effc35bbad",
+      "extracted": {
+        "id": 930639,
+        "name": "被害妄想症",
+        "publishDate": null,
+        "artists": [
+          "荼荼丸",
+          "竹咏 羽",
+          "yangc"
+        ]
+      }
+    },
+    {
+      "entity": "music:beihaiyouyujiyinhexirenlei",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%8C%97%E6%B5%B7%E6%9C%89%E9%B1%BC%C2%B7%E8%AE%B0%E9%93%B6%E6%B2%B3%E7%B3%BB%E4%BA%BA%E7%B1%BB&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "8cd57ce11ff9c120946b48b08df9f5cb815e240e5b0678d40a313de3e9340375",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beihaiyouyujiyinhexirenlei",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zW411j7Zs",
+      "checked_at": "2026-12-04T05:31:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "039d280e15d5909e7c3af2778578fb1d998239918c661222489d5bdb3f23c332",
+      "extracted": {
+        "bvid": "BV1zW411j7Zs",
+        "title": "【天依&星尘】北海有鱼.记银河系人类（重制版）",
+        "owner": "失量中子弹",
+        "pubdate": "2018-02-16",
+        "view": 10082
+      }
+    },
+    {
+      "entity": "music:beijindege",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/1027308?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:31:30+08:00",
+      "http_status": 200,
+      "raw_sha256": "3c9c9f5512464532ff0c7a7d70980047529053e66e346abfbc1cbd3b0b5ff90a",
+      "extracted": {
+        "id": 1027308,
+        "name": "被禁的歌",
+        "publishDate": "2026-07-03T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "可乐君"
+        ]
+      }
+    },
+    {
+      "entity": "music:beijindege",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hYTo6aE1x",
+      "checked_at": "2026-12-04T05:31:30+08:00",
+      "http_status": 200,
+      "raw_sha256": "e6c99a8915965ef5f166a7d926f7e77712d2b7b445a95583cc7848b1bbec6409",
+      "extracted": {
+        "bvid": "BV1hYTo6aE1x",
+        "title": "【洛天依】被禁的歌",
+        "owner": "沙雕少年可乐君",
+        "pubdate": "2026-07-04",
+        "view": 2011
+      }
+    },
+    {
+      "entity": "music:beijingdisanqujiaotongweitixingnin",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/227150?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:31:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "c3b3d9ab4bc960ce1b89fcb05c3a8debe542ebecd60dccfa7dc0ed0b901aade7",
+      "extracted": {
+        "id": 227150,
+        "name": "北京第三区交通委提醒您",
+        "publishDate": "2019-02-10T00:00:00Z",
+        "artists": [
+          "清风疾行",
+          "乐正绫",
+          "白漪风铃",
+          "汨罗河童",
+          "洛天依",
+          "天苑四",
+          "人形AI萌安24",
+          "北境枫雪",
+          "亚音速飞行的马润",
+          "一只活蹦乱跳的咖啡"
+        ]
+      }
+    },
+    {
+      "entity": "music:beijingdisanqujiaotongweitixingnin",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Lb411S769",
+      "checked_at": "2026-12-04T05:31:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "7634a36d106de6c91a07bfdaf9d396d82c3e2b38e3020c4dca422ad127a4bf9e",
+      "extracted": {
+        "bvid": "BV1Lb411S769",
+        "title": "【乐正绫原创】北京第三区交通委提醒您(feat.洛天依)——流浪地球印象曲【片尾彩蛋】",
+        "owner": "清风疾行没有q",
+        "pubdate": "2019-02-10",
+        "view": 829151
+      }
+    },
+    {
+      "entity": "music:beiming",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E6%82%B2%E9%B8%A31&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "f25debba3530a58b651cbfa3d394f4a364ca1287efd21cd77382576e8b0614e6",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beishangdedoulezhe",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/186389?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:31:42+08:00",
+      "http_status": 200,
+      "raw_sha256": "c4558942404516f3d3814b2d079ff30f3f6155c203dd63c6d237d8490904ef5a",
+      "extracted": {
+        "id": 186389,
+        "name": "悲伤的逗乐者",
+        "publishDate": "2016-12-28T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "言和",
+          "永远幻影"
+        ]
+      }
+    },
+    {
+      "entity": "music:beishangdedoulezhe",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Xs411a71c",
+      "checked_at": "2026-12-04T05:31:42+08:00",
+      "http_status": 200,
+      "raw_sha256": "6a206716371578390d2762464a89aacd3702b5cf233683abeaee0e6fdb3928cf",
+      "extracted": {
+        "bvid": "BV1Xs411a71c",
+        "title": "【洛天依言和原创曲】悲伤的逗乐者【低语者系列】",
+        "owner": "永远幻影",
+        "pubdate": "2016-12-28",
+        "view": 3598
+      }
+    },
+    {
+      "entity": "music:beishangguangshenbeilun",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%8C%97%E4%B8%8A%E5%B9%BF%E6%B7%B1%E6%82%96%E8%AE%BA&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "bc53d4675eeb54c5f6a2d43b2bbad83818bded005d15e29b2bdbdf0031af909a",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beishijiepaoqidehaizi-featchuyinweilailuotianyi",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%A2%AB%E4%B8%96%E7%95%8C%E6%8A%9B%E5%BC%83%E7%9A%84%E5%AD%A9%E5%AD%90+%28feat.%E5%88%9D%E9%9F%B3%E6%9C%AA%E6%9D%A5%26%E6%B4%9B%E5%A4%A9%E4%BE%9D%29&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:46+08:00",
+      "http_status": 200,
+      "raw_sha256": "d8c44d19c4df4cc5716ca381e4d5cb751e670bbb1d954e8765c0cf6eb2519943",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beiweidezaocanshizhe",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%8D%91%E5%BE%AE%E7%9A%84%E6%97%A9%E9%A4%90%E4%BD%BF%E8%80%85&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:50+08:00",
+      "http_status": 200,
+      "raw_sha256": "46ddbd021e78b7c0f38116862f0128e12e033827d24ee94a24a4b2418385ce72",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beiyesidinglijizhichubekuangmoqiushengxitong",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%AE%9A%E7%90%86%E2%80%94%E2%80%94%E8%AE%B0%E7%A8%9A%E6%A5%9A%E3%80%8ABE%E7%8B%82%E9%AD%94%E6%B1%82%E7%94%9F%E7%B3%BB%E7%BB%9F%E3%80%8B&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:57+08:00",
+      "http_status": 200,
+      "raw_sha256": "44c9af08b4712c497a33b1d64ac0a33c2759dcd089f9234b0aa124c0aaac0765",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beiyesidinglijizhichubekuangmoqiushengxitong",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%AE%9A%E7%90%86%E2%80%94%E2%80%94%E8%AE%B0%E7%A8%9A%E6%A5%9ABE%E7%8B%82%E9%AD%94%E6%B1%82%E7%94%9F%E7%B3%BB%E7%BB%9F&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:31:59+08:00",
+      "http_status": 200,
+      "raw_sha256": "dde39dade0af6da551315e2fbd1d5aa19c649e21c873eda9aab7cc0616426876",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beiyinyuetunmo",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%A2%AB%E9%9F%B3%E4%B9%90%E5%90%9E%E6%B2%A1&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:32:01+08:00",
+      "http_status": 200,
+      "raw_sha256": "96f46d5d22f0fe5b34b619ce19821722f3f0a81d6e41fcd604a706a8d34c5405",
+      "extracted": {
+        "total_hits": 1,
+        "hit_ids": [
+          459784
+        ]
+      }
+    },
+    {
+      "entity": "music:beiyinyuetunmo",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/459784?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:32:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "38acd82845adda28ccb903d9503fb7ef8b3ccb3833df79e450fd9973b6dde89c",
+      "extracted": {
+        "id": 459784,
+        "name": "被音乐吞没",
+        "publishDate": "2021-12-31T00:00:00Z",
+        "artists": [
+          "心脏扭蛋",
+          "初音ミク V4 (中文版)",
+          "Noka"
+        ]
+      }
+    },
+    {
+      "entity": "music:beiyiwangderen",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/773331?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:32:05+08:00",
+      "http_status": 200,
+      "raw_sha256": "8755ce23dca5d02421a26405a1765625a105a5a28d596766aa607df9f80a1936",
+      "extracted": {
+        "id": 773331,
+        "name": "被遗忘的人",
+        "publishDate": "2025-04-01T00:00:00Z",
+        "artists": [
+          "忘记了P",
+          "洛天依",
+          "AMEKI_"
+        ]
+      }
+    },
+    {
+      "entity": "music:beiyiwangdewanju",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%A2%AB%E9%81%97%E5%BF%98%E7%9A%84%E7%8E%A9%E5%85%B7&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:32:07+08:00",
+      "http_status": 200,
+      "raw_sha256": "95b669937b0109a3245b659b7e3cc8617dae42237dd39c4b54fe7318f0d18faf",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:beiyiwangdewanju",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RW411P73o",
+      "checked_at": "2026-12-04T05:32:08+08:00",
+      "http_status": 200,
+      "raw_sha256": "3c9f3efd36de67e0280de56ae4b818c62504f553a0c67c49ec643ed5be618f34",
+      "extracted": {
+        "bvid": "BV1RW411P73o",
+        "title": "【洛天依原创】被遗忘的玩具【天儿】",
+        "owner": "天儿中v子",
+        "pubdate": "2018-05-31",
+        "view": 1446
+      }
+    },
+    {
+      "entity": "music:beiyiwangdeyongshi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/658013?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:32:10+08:00",
+      "http_status": 200,
+      "raw_sha256": "d7baae272bf25d51738b548a2a9aeb7670e78c1350f3fc756d377b35d1b75b47",
+      "extracted": {
+        "id": 658013,
+        "name": "被遗忘的勇士",
+        "publishDate": "2019-08-17T00:00:00Z",
+        "artists": [
+          "Dr.ME",
+          "洛天依",
+          "举烛"
+        ]
+      }
+    },
+    {
+      "entity": "music:beiyiwangdeyongshi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q4411Z7dm",
+      "checked_at": "2026-12-04T05:32:10+08:00",
+      "http_status": 200,
+      "raw_sha256": "30fd4324d4b4ef06738f42fcd9f484f9366600e98ff31c79fdfead49cb0391c2",
+      "extracted": {
+        "bvid": "BV1Q4411Z7dm",
+        "title": "【洛天依原创】被遗忘的勇士",
+        "owner": "Dragon不吃汉堡包",
+        "pubdate": "2019-08-17",
+        "view": 1727
+      }
+    },
+    {
+      "entity": "music:beiyiwangdezuoye",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/125205?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:32:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "0f9853df4ece25dfee9a8cb7a1d4316dc2bf2e5fedf182d6dbc1ac46b59a84cb",
+      "extracted": {
+        "id": 125205,
+        "name": "被遗忘的作业",
+        "publishDate": "2015-05-08T00:00:00Z",
+        "artists": [
+          "YGY",
+          "洛天依",
+          "鸽稀拉",
+          "小五",
+          "Probe"
+        ]
+      }
+    },
+    {
+      "entity": "music:beiyiwangdezuoye",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ks411D7qh",
+      "checked_at": "2026-12-04T05:32:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "93e5943e2ce719db85771f86afc91359bca7a7e4494eb6bb3f09712dee087c0b",
+      "extracted": {
+        "bvid": "BV1ks411D7qh",
+        "title": "【洛天依原创·催泪向】被遗忘的作业【YGY / pv付】",
+        "owner": "YGY",
+        "pubdate": "2015-05-08",
+        "view": 106788
+      }
+    },
+    {
+      "entity": "music:beiyuanliangdehaizi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/682276?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:32:18+08:00",
+      "http_status": 200,
+      "raw_sha256": "dcd571fed1a17afc6e24768d847f95998e66c3bd9c87f0cd15441b8cb5b52f9d",
+      "extracted": {
+        "id": 682276,
+        "name": "被原谅的孩子",
+        "publishDate": "2023-11-10T00:00:00Z",
+        "artists": [
+          "忘记了P",
+          "洛天依"
+        ]
+      }
+    },
+    {
+      "entity": "music:beizhonghe",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%83%8C%E4%B8%AD%E5%90%88%E3%82%8F%E3%81%9B&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:32:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "7f3ea5763e8ff9196b943f90fa3972beedacca1027db4cc8caf4b45ecf31a818",
+      "extracted": {
+        "total_hits": 4,
+        "hit_ids": [
+          387575,
+          454024,
+          848466,
+          1038096
+        ]
+      }
+    },
+    {
+      "entity": "music:beizhonghe",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/387575?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:32:23+08:00",
+      "http_status": 200,
+      "raw_sha256": "852920f6275cb4c66f76ab65a554486f82f35aab17556c184c35ab893926886f",
+      "extracted": {
+        "id": 387575,
+        "name": "背中合わせ",
+        "publishDate": "2019-10-12T00:00:00Z",
+        "artists": [
+          "初音ミク",
+          "Mizuike"
+        ]
+      }
+    },
+    {
+      "entity": "music:beizhonghe",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/454024?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:32:24+08:00",
+      "http_status": 200,
+      "raw_sha256": "a72d20819ff6aed5ada8af3b8de71ccde262e46e2017eb22cc788d4589e68629",
+      "extracted": {
+        "id": 454024,
+        "name": "背中合わせ",
+        "publishDate": "2022-11-13T00:00:00Z",
+        "artists": [
+          "野良犬P",
+          "ついなちゃん AI",
+          "カトレア"
+        ]
+      }
+    },
+    {
+      "entity": "music:beizhonghe",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/848466?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:32:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "11dd47614de432160b3bc6105be856294781c54d04ef60b3c5f60fd7962762dc",
+      "extracted": {
+        "id": 848466,
+        "name": "背中合わせ",
+        "publishDate": "2016-03-03T00:00:00Z",
+        "artists": [
+          "野良犬P",
+          "歌愛ユキ"
+        ]
+      }
+    },
+    {
+      "entity": "music:beizhonghe",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/1038096?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T05:32:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "db7a501f3cd7318e65ad32453881d39420a87169c14aff7e5b9faf50733792c1",
+      "extracted": {
+        "id": 1038096,
+        "name": "背中合わせ",
+        "publishDate": "2022-05-06T00:00:00Z",
+        "artists": [
+          "けーた",
+          "初音ミク",
+          "tokki"
+        ]
+      }
+    },
+    {
+      "entity": "music:beizhonghebeikaobei",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%83%8C%E4%B8%AD%E5%90%88%E3%82%8F%E3%81%9B%EF%BD%9E%E8%83%8C%E9%9D%A0%E8%83%8C%EF%BD%9E&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:32:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "573a587361779d915d603d90a756cb20c7496e07fe9875cfbe09ee6513509023",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:bengshankalaka",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%B4%A9%E5%B1%B1%E5%8D%A1%E6%8B%89%E5%8D%A1&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:32:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "0383578c54b33b2ce2bcd675fc270b5eacb91bb325f0a5a6e552f5522668fa41",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    },
+    {
+      "entity": "music:benxiangtianjixian",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%A5%94%E5%90%91%E5%A4%A9%E9%99%85%E7%BA%BF&nameMatchMode=Exact&fields=Artists%2CNames%2CPVs&maxResults=10",
+      "checked_at": "2026-12-04T05:32:33+08:00",
+      "http_status": 200,
+      "raw_sha256": "8bc495c9f36ab6a63344a034d1a68f6928a6ca288c4457684d5c4f31ffb74758",
+      "extracted": {
+        "total_hits": 0,
+        "hit_ids": []
+      }
+    }
+  ]
+}

@@ -35,6 +35,10 @@
 
 歌曲由野良犬P创作、洛天依演唱，以"被遗忘的人"为题，描绘了被世界遗忘后的孤独与感伤。野良犬P是中文VOCALOID社区中活跃较早的创作者之一，其作品常以抒情、伤感为主题，具有日系VOCALOID抒情曲的色彩。洛天依的声线在演绎这类抒情曲目时展现出温柔中的悲伤感，赋予歌曲更深的情感层次。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、B站视频API）：VocaDB S/773331（BV1PjZ6YqEFF）收录《被遗忘的人》，但署名为“忘记了P_roducer”，与本条原导入 P主（creator:zhihuixiebaledehuapianp）不一致，暂保留待核。 待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)
