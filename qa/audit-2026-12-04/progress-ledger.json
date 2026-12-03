@@ -3,9 +3,9 @@
   "baseline_date": "2026-11-29",
   "baseline_commit": "f9a5a185",
   "totals": {
-    "batches_landed": 7,
-    "files_verified_or_checked": 384,
-    "source_entries_logged": 501
+    "batches_landed": 8,
+    "files_verified_or_checked": 424,
+    "source_entries_logged": 617
   },
   "landed_batches": [
     {
@@ -189,6 +189,39 @@
       "artifacts": {
         "batch_log": "qa/audit-2026-12-04/batches/music-batch-2-Batch_002.json",
         "source_log": "qa/audit-2026-12-04/sources/music-batch-2-Batch_002.json"
+      }
+    },
+    {
+      "batch": "C2",
+      "worker": "creators-worker",
+      "verifier": "verifier-meta",
+      "worker_commit": "645fdd48d5dbbfe34b3f5d0efd04b965694a9654",
+      "merge_commit": "eaaf577733b8b37e551b63380ae9210f6ed03715",
+      "landed_at": "2026-12-04T05:29:50+08:00",
+      "counts": {
+        "targets_checked": 40,
+        "verified_or_preserved": 35,
+        "updated": 39,
+        "retained_unresolved": 5,
+        "source_entries": 116,
+        "breakdown": {
+          "dual_source_vocadb_bili": 23,
+          "dual_source_bili_account_upload": 7,
+          "dual_source_vocadb_account_no_video": 3,
+          "single_source_staff_credit": 1,
+          "already_verified_in_C1": 1,
+          "unresolved_deactivated_upload_only": 1,
+          "unresolved_no_api_match": 4
+        }
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1907 exact bilibili homepage citations in 1901/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/creators-worker-C2.json",
+        "source_log": "qa/audit-2026-12-04/sources/creators-worker-C2.json"
       }
     }
   ]

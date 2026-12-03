@@ -22,5 +22,6 @@
 | `Batch_001` | `music-batch-1` | 96（50 实体） | 13 实体 | 37 实体 | 108 | `0fc0027a3d6a428c72f9773e8268bdc0f2126606` | `09f1bff7ca021aa5eeac6648f45946760df55ba3` | 50 项非 M0 实体 / 96 份同步副本（2 双源、5 刷新、5 B站单源、1 VocaDB 单源、37 未决保留） |
 | `E2-A` | `entities-events` | 35（更新 28） | 28 | 7（边界保留） | 43 | `060ba4a852f8878475a42e62e0f0fa3bc968de97` | `f13cdc901f091ffff284483cba80cb0026c426db` | 17 `events` + 18 `performances`（含 2026 华硕天选/OPPO 等一手源，7 份边界保留） |
 | `Batch_002` | `music-batch-2` | 87（48 实体） | 21 实体 | 27 实体 | 44 | `d2767ca10190242b853956cd009adf6cc7337bfe` | `0e4c75c0cd7b948f8e622547e59fb56e19ff7a4e` | 48 项非 M0 实体（跳过 2 项 M0；15 新核实、6 已升级保留、27 未决保留，跨 87 份副本） |
+| `C2` | `creators-worker` | 40（修改 39） | 35（含 1 复核） | 5（边界保留） | 116 | `645fdd48d5dbbfe34b3f5d0efd04b965694a9654` | `eaaf577733b8b37e551b63380ae9210f6ed03715` | 40 份 `creators/*.md`（23 双源、7 B 站账号+投稿、3 VocaDB+名片、1 单源 STAFF、1 C1 已核、5 边界未决） |
 
 详见 [`progress-ledger.json`](progress-ledger.json)。
