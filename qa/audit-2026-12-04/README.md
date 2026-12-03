@@ -18,5 +18,9 @@
 | `C1` | `creators-worker` | 33 | 33 | 0 | 124 | `773825465e6a21e886bc00527d7b4deeeb4aa1a6` | `eb523b480980bd59a826907405f846eb7092becd` | 33 份 `creators/*.md` 双源交叉核实（21 自传稿、10 合作 STAFF 署名、2 已注销账号） |
 | `MC-1` | `music-conflicts` | 80（50 实体） | 50 实体 / 80 文件 | 0 | 104 | `8bf224ae4421d1a0f08a89fe0ad2f9df12115118` | `2df568687adb55a8f5058822bd2356dec3e9e46c` | 50 项 Set-M0 实体（13 降级 + 37 歌手冲突）跨 4 个音乐目录同步更新 |
 | `E1-A` | `entities-core` | 23 | 16 | 7（边界保留） | 31 | `46ada5302a8e14f25e2f03d658818089b757627f` | `63ad2fb9c1bb2997f722ed8fa8ff92ca22e0a4a1` | 1 `core` + 7 `members` + 15 `media`；7 份保留未核身份/登录墙/JS 壳边界 |
+| `A1` | `albums-worker` | 30 | 30 | 0（边界保留） | 47 | `161fc4a5245fdeb3b9dd3736700880550e5b556c` | `b769e7c32894162ae4289cdb97149328f097bb5d` | 30 份 `albums/*.md` 来源/版本冲突核实（含 VocaDB/B 站/Apple Music 等） |
+| `Batch_001` | `music-batch-1` | 96（50 实体） | 13 实体 | 37 实体 | 108 | `0fc0027a3d6a428c72f9773e8268bdc0f2126606` | `09f1bff7ca021aa5eeac6648f45946760df55ba3` | 50 项非 M0 实体 / 96 份同步副本（2 双源、5 刷新、5 B站单源、1 VocaDB 单源、37 未决保留） |
+| `E2-A` | `entities-events` | 35（更新 28） | 28 | 7（边界保留） | 43 | `060ba4a852f8878475a42e62e0f0fa3bc968de97` | `f13cdc901f091ffff284483cba80cb0026c426db` | 17 `events` + 18 `performances`（含 2026 华硕天选/OPPO 等一手源，7 份边界保留） |
+| `Batch_002` | `music-batch-2` | 87（48 实体） | 21 实体 | 27 实体 | 44 | `d2767ca10190242b853956cd009adf6cc7337bfe` | `0e4c75c0cd7b948f8e622547e59fb56e19ff7a4e` | 48 项非 M0 实体（跳过 2 项 M0；15 新核实、6 已升级保留、27 未决保留，跨 87 份副本） |
 
 详见 [`progress-ledger.json`](progress-ledger.json)。
