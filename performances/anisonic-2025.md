@@ -1,22 +1,23 @@
 # performance:anisonic-2025
-## Anisonic全息演唱会 洛天依专场（待核实线索）
+## Anisonic全息演唱会 洛天依专场（部分核实）
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
-| 名称 | Anisonic全息演唱会 洛天依专场 |
-| 日期 | 待核实 |
-| 场地 | 待核实 |
+| 名称 | Anisonic全息演唱会 |
+| 日期 | 2025-08-30 |
+| 场地 | 广州南沙 |
 | 类型 | mixed |
-| 核验状态 | unverified_performance |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条保存「Anisonic全息演唱会 洛天依专场」的演出线索，尚无精确节目或主办公告可确认身份、举办日期和场地。下方原导入内容仅用于继续溯源。
+bilibili站内现场录像（BV1XrhBzoEwp，2025-08-30发布）确认「Anisonic全息演唱会」于2025年8月30日在广州南沙举办；但该录像为同场其他参演团体片段，洛天依本人参演曲目与官方节目单尚待独立一手视频或主办公告复核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [video_clip](https://www.bilibili.com/video/BV1XrhBzoEwp)
+- [official_video_api](https://api.bilibili.com/x/web-interface/view?bvid=BV1XrhBzoEwp)
 
 ### 原导入线索（未核实）
 
