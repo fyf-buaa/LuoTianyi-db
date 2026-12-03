@@ -1,5 +1,5 @@
 # fanwork:hong-yan-zhi
-## 红颜志（待核实线索）
+## 红颜志
 
 ### 基本信息
 | 字段 | 值 |
@@ -7,23 +7,23 @@
 | work_type | music_album |
 | title | 红颜志 |
 | language | zh |
-| url |  |
-| rating | 待核实 |
-| status | 待核实 |
+| url | https://vocadb.net/Al/19800 |
+| rating | G |
+| status | completed |
 | author_id | creator:unknown |
-| is_canon_compliant | 待核实 |
+| is_canon_compliant | loose |
 | platform | bilibili |
-| summary | 本条保存「红颜志」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
-| publish_date | 待核实 |
-| 核验状态 | unverified_source_or_edition |
+| summary | VocaDB专辑条目（Al/19800）确认《红颜志》于2016-10-02发行，制作人包括阿原Adam、時空の名前、河谐、千 本等，虚拟歌手包含洛天依、乐正绫；原发行方公告尚待补充交叉核实。 |
+| publish_date | 2016-10-02（VocaDB登记） |
+| 核验状态 | community_database_only |
 
 ### 描述
 
-本条保存「红颜志」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+VocaDB专辑条目（Al/19800）确认《红颜志》于2016-10-02发行，制作人包括阿原Adam、時空の名前、河谐、千 本等，虚拟歌手包含洛天依、乐正绫；原发行方公告尚待补充交叉核实。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [vocadb](https://vocadb.net/Al/19800)
 
 ### 原导入线索（未核实）
 

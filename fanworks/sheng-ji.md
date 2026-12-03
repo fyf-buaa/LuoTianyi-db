@@ -1,5 +1,5 @@
 # fanwork:sheng-ji
-## 声迹（待核实线索）
+## 声迹
 
 ### 基本信息
 | 字段 | 值 |
@@ -7,23 +7,23 @@
 | work_type | music_album |
 | title | 声迹 |
 | language | zh |
-| url |  |
-| rating | 待核实 |
-| status | 待核实 |
+| url | https://vocadb.net/Al/26076 |
+| rating | G |
+| status | completed |
 | author_id | creator:unknown |
-| is_canon_compliant | 待核实 |
+| is_canon_compliant | loose |
 | platform | bilibili |
-| summary | 本条保存「声迹」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
-| publish_date | 待核实 |
-| 核验状态 | unverified_source_or_edition |
+| summary | VocaDB专辑条目（Al/26076）记录同人专辑《聲跡》于2018-12-08发行（制作人EPO、BuCod、BEpharma），但该条目列出的虚拟歌手为夏語遙、心華、初音ミク V4 (中文版)，未见洛天依，与原导入线索存在差异待核。 |
+| publish_date | 2018-12-08（VocaDB登记，歌手差异待核） |
+| 核验状态 | community_database_only |
 
 ### 描述
 
-本条保存「声迹」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+VocaDB专辑条目（Al/26076）记录同人专辑《聲跡》于2018-12-08发行（制作人EPO、BuCod、BEpharma），但该条目列出的虚拟歌手为夏語遙、心華、初音ミク V4 (中文版)，未见洛天依，与原导入线索存在差异待核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [vocadb](https://vocadb.net/Al/26076)
 
 ### 原导入线索（未核实）
 
