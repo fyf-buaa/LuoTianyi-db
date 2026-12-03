@@ -5,14 +5,23 @@
 | 字段 | 值 |
 |------|----|
 | 昵称 | SVATOX |
-| 角色 | 待核实（不能仅凭导入名判定为P主） |
-| 核验日期 | 2026-11-29 |
-| 核验状态 | 身份与署名待核实 |
+| 角色 | 音乐创作者（VocaDB登记Producer，具体分工以各作品STAFF署名为准） |
+| B站 | https://space.bilibili.com/22369482 |
+| VocaDB身份分类 | Producer |
+| 核验日期 | 2026-12-04 |
+| 核验状态 | 已核实（双源交叉确认） |
 
 ### 描述
 
-未完成身份核实的创作者/署名候选记录。当前缺少能将本条目与具体原投稿、个人主页及作品职责可靠关联的证据；原先依据昵称推测创作风格、性格、擅长题材或圈内地位的描述已撤下。
+VocaDB 将本记录对应的创作者登记为“SVATOX”（分类：Producer），并关联至 B站账号（UID 22369482，当前昵称“SVATOX”）。结合下列原投稿视频的 UP 主账号或简介 STAFF 署名，完成双源身份交叉确认；具体分工以各作品原投稿 STAFF 署名为准。
 
 ### 来源
 
-- 当前无已核实的具体身份来源。旧 B站首页链接不能支持该身份，已移除。
+- [database：VocaDB 创作者条目](https://vocadb.net/Ar/82505)
+- [primary：【浅樱原创曲】浅夜【DeepVocal中文四音阶缈声库配布】](https://www.bilibili.com/video/BV1L64y1M7Na/)
+- [primary：【洛天依原创曲/电音】阴霾 【DBRT】](https://www.bilibili.com/video/BV1T441167j9/)
+
+### 可核实的发布/参与记录
+
+- [【浅樱原创曲】浅夜【DeepVocal中文四音阶缈声库配布】](https://www.bilibili.com/video/BV1L64y1M7Na/)
+- [【洛天依原创曲/电音】阴霾 【DBRT】](https://www.bilibili.com/video/BV1T441167j9/)
