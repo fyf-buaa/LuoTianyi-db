@@ -1,47 +1,85 @@
 # music:still-be-here
 ## still be here
 
-> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
-
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | 曲名 | still be here |
 | P主 | creator:zhuxiaoshengzoki |
-| 演唱 | core:luo-tian-yi, member:gumi |
+| 演唱 | core:luo-tian-yi（中文演唱，洛天依V4凝萌）；member:gumi（英文演唱）（据原投稿说明）；Ay+牙刷（人声本家） |
 | 作词 |  |
 | 作曲 | 著小生zoki（zhuxiaoshengzoki） |
 | 编曲 | 著小生zoki |
 | 调教 | 著小生zoki |
 | 视频ID | BV18W411H7Fz |
-| 播放量 | 6.5万 |
+| 播放量 | 66135 |
 | 发行日期 | 2018-02-03 |
 | 首发平台 | bilibili |
 | 引擎 | vocaloid |
 | 风格 | 流行 |
 | 标签 | 合唱, VOCALOID, 原创 |
+| B站投稿日期 | 2018-02-03 |
+| VocaDB | https://vocadb.net/S/184224 |
+| VocaDB登记发行日期 | 2018-02-03 |
+| 播放量查询时间 | 2026-12-04T05:26:25+08:00 |
+| 核验状态 | 作品及指定投稿已核对；中英文演唱分工与人声本家已区分 |
 
 ### 歌曲背景
 
-《still be here》是由zhuxiaoshengzoki创作由洛天依、GUMI演唱的vocaloid风格音乐作品。
+本条对应 VocaDB 收录的《still be here》（著小生zoki, 袁雨桐, 棉花P feat. various）。原投稿视频标题为“【洛天依V4凝萌&GUMI原创/宝石之国钻石组同人】still be here【半木生出品】”，投稿者为“著小生zoki”，B站投稿日期为 2018-02-03（北京时间）。
 
-### 演唱者
+### 核验说明
 
-- 洛天依（core:luo-tian-yi）
-- GUMI（member:gumi）
+核验截止日期：2026-12-04。B站投稿 BV18W411H7Fz 简介明确署名“中文演唱：洛天依V4凝萌 // 英文演唱：GUMI // 人声本家歌手：Ay+牙刷”。 B站投稿日期与 VocaDB 登记发行日期分别按各自来源单列，不混同。表中作词、作曲、编曲、调教、风格、标签等其余未单独引证字段仍保留原导入值，待逐项核实。
 
-### 创作团队
+### 原投稿署名与版本信息（来源限定）
 
-- 作词/作曲/编曲/调教：著小生zoki（zhuxiaoshengzoki）
+以下信息据[本条指定投稿说明](https://www.bilibili.com/video/BV18W411H7Fz/)记录，仅表示投稿者的标题、分P与简介署名，不超出来源措辞做额外推断：
 
-### 歌曲背景
+- 投稿标题：【洛天依V4凝萌&GUMI原创/宝石之国钻石组同人】still be here【半木生出品】
+- 投稿简介：宝石之国钻石组原创同人歌
+- 投稿简介：宝石之国冬巡组原创歌：av18447130
+- 投稿简介：宝石之国脆皮组原创歌：av18004979
+- 投稿简介：中文演唱：洛天依V4凝萌
+- 投稿简介：英文演唱：GUMI
+- 投稿简介：策划/和声编写/作曲: 著小生（半木生）
+- 投稿简介：作词: 南棠（半木生）
+- 投稿简介：编曲: 袁雨桐（鸾凤鸣）
+- 投稿简介：调教: 棉花花小公举（半木生）
+- 投稿简介：人声混音：April平果（半木生）
+- 投稿简介：分轨混音：零点零（半木生）
+- 投稿简介：曲绘: 空束/汐洛琪SHIROKI/京日/鹤蹊
+- 投稿简介：PV: 蒼Blue（半木生）
+- 投稿简介：海报/封面：晴纸(半木生)
+- 投稿简介：鸣谢：蝉c（半木生）
+- 投稿简介：出品：半木生工作室
+- 投稿简介：-------------------
+- 投稿简介：发布七天内上传网易云
+- 投稿简介：人声本家歌手：Ay+牙刷
+- 投稿简介：人声本家第二周周末发布
 
-该作品为宝石之国钻石组同人原创曲，由半木生出品，著小生zoki制作，洛天依V4凝萌与GUMI共同演唱。
+### 原导入线索（未逐项核实）
 
-### 来源核查记录（2026-11-29）
+以下保留本库原导入资料，仅供检索与追溯；未逐项核实，不属于上述已核对事实。
 
-- 所引 [BV18W411H7Fz](https://www.bilibili.com/video/BV18W411H7Fz/) 的实际视频标题为“【洛天依V4凝萌&GUMI原创/宝石之国钻石组同人】still be here【半木生出品】”，投稿者“著小生zoki”，投稿日期 2018-02-03。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
+> 原段落：歌曲背景
+>
+> 《still be here》是由zhuxiaoshengzoki创作由洛天依、GUMI演唱的vocaloid风格音乐作品。
+
+> 原段落：创作团队
+>
+> - 作词/作曲/编曲/调教：著小生zoki（zhuxiaoshengzoki）
+
+> 原段落：歌曲背景
+>
+> 该作品为宝石之国钻石组同人原创曲，由半木生出品，著小生zoki制作，洛天依V4凝萌与GUMI共同演唱。
+
+> 原段落：来源
+>
+> - [bilibili - 【洛天依V4凝萌&GUMI原创/宝石之国钻石组同人】still be here【半木生出品】](https://www.bilibili.com/video/BV18W411H7Fz)
 
 ### 来源
 
-- [bilibili - 【洛天依V4凝萌&GUMI原创/宝石之国钻石组同人】still be here【半木生出品】](https://www.bilibili.com/video/BV18W411H7Fz)
+- [bilibili 指定投稿](https://www.bilibili.com/video/BV18W411H7Fz/)
+- [bilibili 元数据](https://api.bilibili.com/x/web-interface/view?bvid=BV18W411H7Fz)
+- [VocaDB 作品记录](https://vocadb.net/S/184224)
