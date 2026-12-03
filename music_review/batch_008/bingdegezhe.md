@@ -42,4 +42,4 @@
 
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)（原导入主页链接，尚未核实到具体投稿URL）
+- [bilibili](https://search.bilibili.com/all?keyword=冰的歌者%20天儿)（原导入检索链接，尚未核实到具体投稿URL）

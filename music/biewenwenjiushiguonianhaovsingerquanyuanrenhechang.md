@@ -41,4 +41,4 @@
 
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)（原导入主页链接，尚未核实到具体投稿URL）
+- [bilibili](https://search.bilibili.com/all?keyword=别问%20问就是过年好%20提糯)（原导入检索链接，尚未核实到具体投稿URL）
