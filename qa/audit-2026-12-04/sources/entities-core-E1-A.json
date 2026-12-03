@@ -1,0 +1,469 @@
+{
+  "batch_id": "E1-A",
+  "worker": "entities-core",
+  "generated_at": "2026-12-04T05:19:41+08:00",
+  "sources": [
+    {
+      "id": "vocaloid_news_v5",
+      "url": "https://www.vocaloid.com/news/news_003",
+      "checked_at": "2026-12-04T05:19:01+08:00",
+      "http_status": 200,
+      "raw_sha256": "65561a5b2bccc514b5460b117aaa2adbe20368f76ca90c3963a217f746dc6e2d",
+      "extracted_fields": {
+        "title": "VOCALOID5 Voicebank 「洛天依」「言和」「乐正绫」販売開始のお知らせ - ボーカロイド公式｜エディター・ボイスバンク購入｜歌声制作｜サポート情報",
+        "datePublished": [
+          "2023-04-26T06:00:00+09:00"
+        ]
+      }
+    },
+    {
+      "id": "vocaloid_product_v5_lty",
+      "url": "https://www.vocaloid.com/products/show/v5l_tianyi",
+      "checked_at": "2026-12-04T05:19:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "4e1324249b43c105b2b2febef6263ccf608ab1d099d082d8f4ed3a2c01ace577",
+      "extracted_fields": {
+        "title": "VOCALOID5 洛天依 | 製品詳細・購入 | VOCALOID SHOP ( ボーカロイドショップ )"
+      }
+    },
+    {
+      "id": "vsinger_official",
+      "url": "https://vsinger.com/vsinger",
+      "checked_at": "2026-12-04T05:19:05+08:00",
+      "http_status": 200,
+      "raw_sha256": "efa9321f86c8a542fcda401454135e314244dde0a67eeaea157aae690f5573b3",
+      "extracted_fields": {
+        "title": "Vsinger 虚拟歌手官网 — 洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯、墨清弦"
+      }
+    },
+    {
+      "id": "vocadb_luo_tian_yi",
+      "url": "https://vocadb.net/api/artists/1778?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:19:07+08:00",
+      "http_status": 200,
+      "raw_sha256": "636eb3e96ddb4a630976b0751194ab2783d75099507d3db57abc8a301cdd6ac1",
+      "extracted_fields": {
+        "id": 1778,
+        "name": "洛天依",
+        "artistType": "Vocaloid",
+        "releaseDate": "2012-07-12T00:00:00Z",
+        "official_links": [
+          "http://www.sh-henian.com/idols/lty",
+          "http://www.weibo.com/luotianyi0712?refer_flag=1005055013_&is_hot=1",
+          "https://www.nicovideo.jp/user/92180435",
+          "https://space.bilibili.com/36081646",
+          "vsinger.com",
+          "https://luotianyi.jp/",
+          "https://x.com/LTYjp",
+          "https://www.facebook.com/luotianyi.official/",
+          "https://x.com/LTYjp",
+          "https://x.com/hn_luotianyi712"
+        ]
+      }
+    },
+    {
+      "id": "vocadb_cang_qiong",
+      "url": "https://vocadb.net/api/artists/73875?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:19:08+08:00",
+      "http_status": 200,
+      "raw_sha256": "97acba45e9b7c8b2211ed9ef1298d5343e19a2cb815548e75aad0cc87c45e5e8",
+      "extracted_fields": {
+        "id": 73875,
+        "name": "苍穹",
+        "artistType": "SynthesizerV",
+        "releaseDate": "2019-07-09T00:00:00Z",
+        "official_links": [
+          "https://weibo.com/u/6870854328",
+          "https://space.bilibili.com/15817819/favlist?fid=456195919"
+        ]
+      }
+    },
+    {
+      "id": "vocadb_chi_yu",
+      "url": "https://vocadb.net/api/artists/72386?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:19:10+08:00",
+      "http_status": 200,
+      "raw_sha256": "e07123111454be14d8cf40dd592e3b7bf1d635fc7e0bfbdd9b71374bd1f8e113",
+      "extracted_fields": {
+        "id": 72386,
+        "name": "赤羽",
+        "artistType": "SynthesizerV",
+        "releaseDate": "2019-04-19T00:00:00Z",
+        "official_links": [
+          "https://weibo.com/u/6612855476",
+          "https://www.bilibili.com/video/av48874091",
+          "https://space.bilibili.com/15817819/favlist?fid=456196819"
+        ]
+      }
+    },
+    {
+      "id": "vocadb_hai_yi",
+      "url": "https://vocadb.net/api/artists/74324?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:19:12+08:00",
+      "http_status": 200,
+      "raw_sha256": "f50586d29a7de016d54509a2669e2bc6432b2236456139f0e7c7acd411c0c0b9",
+      "extracted_fields": {
+        "id": 74324,
+        "name": "海伊",
+        "artistType": "SynthesizerV",
+        "releaseDate": "2019-09-06T00:00:00Z",
+        "official_links": [
+          "https://www.weibo.com/5056093502/HEEplk7ie",
+          "https://space.bilibili.com/277698869"
+        ]
+      }
+    },
+    {
+      "id": "vocadb_shi_an",
+      "url": "https://vocadb.net/api/artists/71416?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:19:13+08:00",
+      "http_status": 200,
+      "raw_sha256": "60d353570f603f932f02f2e598b54895205c4489c540fa0370c2b2e1e94600f5",
+      "extracted_fields": {
+        "id": 71416,
+        "name": "诗岸",
+        "artistType": "SynthesizerV",
+        "releaseDate": "2019-06-20T00:00:00Z",
+        "official_links": [
+          "https://www.bilibili.com/video/av51838924/",
+          "https://space.bilibili.com/15817819/favlist?fid=456197719",
+          "https://weibo.com/u/6612412514",
+          "https://www.bilibili.com/medialist/detail/ml456197719",
+          "https://space.bilibili.com/3546583297690257"
+        ]
+      }
+    },
+    {
+      "id": "vocadb_xing_chen",
+      "url": "https://vocadb.net/api/artists/35966?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:19:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "df7bd1377912061477d4d7b147111c812eab8d3227bca331912f754f69a24b96",
+      "extracted_fields": {
+        "id": 35966,
+        "name": "星尘",
+        "artistType": "Vocaloid",
+        "releaseDate": "2016-04-13T00:00:00Z",
+        "official_links": [
+          "https://weibo.com/quadimension",
+          "https://weibo.com/stardustofficial",
+          "https://twitter.com/quad_stardust",
+          "https://www.youtube.com/channel/UCQJzNUVrMgQDg8IslOQak_A",
+          "https://www.youtube.com/channel/UCMAhJCqth2OyeM25J3_m1dw/featured",
+          "http://quad-stardust.com/",
+          "http://space.bilibili.com/15817819/#!/index",
+          "https://www.bilibili.com/medialist/detail/ml295098919"
+        ]
+      }
+    },
+    {
+      "id": "vocadb_xin_hua_v",
+      "url": "https://vocadb.net/api/artists/30995?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:19:17+08:00",
+      "http_status": 200,
+      "raw_sha256": "ddc5637af700b54544db9d91bd1f0617eda1b3dd44db5b9b10839a48ec3ddd18",
+      "extracted_fields": {
+        "id": 30995,
+        "name": "心華",
+        "artistType": "Vocaloid",
+        "releaseDate": "2015-02-10T00:00:00Z",
+        "official_links": [
+          "https://www.facebook.com/pages/V-XinHua/815136028543466",
+          "http://www.xin-hua.tw/"
+        ]
+      }
+    },
+    {
+      "id": "vocadb_xin_hua_ace",
+      "url": "https://vocadb.net/api/artists/196828?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:19:19+08:00",
+      "http_status": 200,
+      "raw_sha256": "4fbd93e00041b3bf5a1cbd6188a410ead6c697031882270d00504b8285aef3de",
+      "extracted_fields": {
+        "id": 196828,
+        "name": "心华",
+        "artistType": "ACEVirtualSinger",
+        "releaseDate": null,
+        "official_links": [
+          "https://space.bilibili.com/188839285",
+          "https://x.com/XinHuaSinger"
+        ]
+      }
+    },
+    {
+      "id": "vocadb_miku",
+      "url": "https://vocadb.net/api/artists/1?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:19:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "defa843bbc9eb0d63b5de21d5106ba8a1b5c924289d4943079d005f904165655",
+      "extracted_fields": {
+        "id": 1,
+        "name": "初音ミク",
+        "artistType": "Vocaloid",
+        "releaseDate": "2007-08-31T00:00:00Z",
+        "official_links": [
+          "https://ec.crypton.co.jp/pages/prod/vocaloid/cv01",
+          "https://ec.crypton.co.jp/pages/prod/vocaloid/cv01_us",
+          "https://www.youtube.com/@HatsuneMiku",
+          "https://twitter.com/39ch_Official",
+          "https://twitter.com/cfm_miku",
+          "https://twitter.com/cfm_miku_en",
+          "https://www.instagram.com/cfm_miku_official/",
+          "https://www.facebook.com/HatsuneMikuOfficialPage",
+          "https://piapro.jp/Official_39ch",
+          "https://music.163.com/artist?id=159692",
+          "https://space.bilibili.com/399918500",
+          "https://www.youtube.com/channel/UCR29q3hGlpPRDrR1bk_8XqQ",
+          "https://www.youtube.com/channel/UCJwGWV914kBlV4dKRn7AEFA",
+          "https://weibo.com/mikucfm",
+          "http://weixin.qq.com/r/AUxaX2DE_aiFKCQ8bxmF",
+          "https://www.facebook.com/cfm.miku",
+          "https://soundcloud.com/hatsunemikuofficial"
+        ]
+      }
+    },
+    {
+      "id": "bili_chiyu_debut",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=48874091",
+      "checked_at": "2026-12-04T05:19:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "12003d8f63372f301be90e2380b6496c131e59af1a21f102f5d6affc5a501b6b",
+      "extracted_fields": {
+        "title": "【五维介质】【赤羽】Coming Soon",
+        "owner": {
+          "mid": 15817819,
+          "name": "星尘Official",
+          "face": "https://i1.hdslb.com/bfs/face/6a5d0f87614c7261b2c207aafccffb021ca08c98.jpg"
+        },
+        "pubdate": 1554889515
+      }
+    },
+    {
+      "id": "bili_shian_debut",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=51838924",
+      "checked_at": "2026-12-04T05:19:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "04a6c70f7c82545be274a6e5487619bfd034f65fa91b91aa52e6334fbc862bfd",
+      "extracted_fields": {
+        "title": "【五维介质】【诗岸】Coming Soon",
+        "owner": {
+          "mid": 15817819,
+          "name": "星尘Official",
+          "face": "https://i1.hdslb.com/bfs/face/6a5d0f87614c7261b2c207aafccffb021ca08c98.jpg"
+        },
+        "pubdate": 1557480627
+      }
+    },
+    {
+      "id": "yt_shian_clay_demo",
+      "url": "https://www.youtube.com/watch?v=1ab8U6_qtPQ",
+      "checked_at": "2026-12-04T05:19:22+08:00",
+      "http_status": 200,
+      "raw_sha256": "64eacaee0d22ab4d946651824831bfecccd6c1249e42a120880892859224233e",
+      "extracted_fields": {
+        "og_title": [],
+        "datePublished": [],
+        "ownerChannelName": []
+      }
+    },
+    {
+      "id": "yt_stardust_official",
+      "url": "https://www.youtube.com/channel/UCQJzNUVrMgQDg8IslOQak_A",
+      "checked_at": "2026-12-04T05:19:24+08:00",
+      "http_status": 200,
+      "raw_sha256": "b95cb3140bdcd8e16bc9289f0c3d5cf60d69ef244a06bff6d6aea1abba0f5209",
+      "extracted_fields": {
+        "channel_id": "UCQJzNUVrMgQDg8IslOQak_A",
+        "rss_or_page_status": "HTTP 200"
+      }
+    },
+    {
+      "id": "gynoid_xinhua_news",
+      "url": "https://www.gynoid.co.jp/news/view/56/",
+      "checked_at": "2026-12-04T05:19:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "ec23c322688eedbb32a2ea616572b906158d124b2b86144780f48bdecc831dd3",
+      "extracted_fields": {
+        "title": "「鳴花ヒメ・ミコト」「flower」「心華」の無料素材のダウンロードページ | NEWS | gynoid｜ガイノイド オフィシャルサイト"
+      }
+    },
+    {
+      "id": "piapro_characters",
+      "url": "https://piapro.net/pages/character",
+      "checked_at": "2026-12-04T05:19:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "57fbc53562a0faac11ba6ddc903799194230e92a00c35ef434d792fb17c645bd",
+      "extracted_fields": {
+        "title": "キャラクター|piapro.net"
+      }
+    },
+    {
+      "id": "sonicwire_superpack",
+      "url": "https://sonicwire.com/product/virtualsinger/special/superpack",
+      "checked_at": "2026-12-04T05:19:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "b31cd6536574dd9a22e3932b2dbd50e7f96227d453686b596c28ab58c7430775",
+      "extracted_fields": {
+        "title": "ピアプロキャラクターズ・スーパーパック"
+      }
+    },
+    {
+      "id": "netease_artist_906118",
+      "url": "https://music.163.com/api/artist/906118",
+      "checked_at": "2026-12-04T05:19:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "bcd15e96ec1afd4cebb191b78ed3bb078c1723d34aff8f437efc065c75e8d4fd",
+      "extracted_fields": {
+        "id": 906118,
+        "name": "洛天依Official",
+        "musicSize": 4919,
+        "albumSize": 957,
+        "hotSongs_sample": [
+          "譬如我 (枕头下发霉的梦)",
+          "我的悲伤是水做的",
+          "渡铃",
+          "花骨朵",
+          "勾指起誓",
+          "反乌托邦Pt.2",
+          "权御天下",
+          "下等马"
+        ]
+      }
+    },
+    {
+      "id": "netease_artist_59655434",
+      "url": "https://music.163.com/api/artist/59655434",
+      "checked_at": "2026-12-04T05:19:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "481213633b738214999c4a6cab8f4473908706c8f6247096478a9b0d8a8c4562",
+      "extracted_fields": {
+        "id": 59655434,
+        "name": "洛天依",
+        "musicSize": 10906,
+        "albumSize": 361,
+        "hotSongs_sample": [
+          "Montagem pitty",
+          "人是猫",
+          "鬼ごっこ",
+          "蝴蝶",
+          "若夏日终将完结",
+          "我是初音未来",
+          "遥远小镇的我",
+          "献给风和蝉鸣"
+        ]
+      }
+    },
+    {
+      "id": "qq_music_003ktdcg3E4kaG",
+      "url": "https://y.qq.com/n/ryqq/singer/003ktdcg3E4kaG",
+      "checked_at": "2026-12-04T05:19:33+08:00",
+      "http_status": 200,
+      "raw_sha256": "cde17cd940c8f141844f8bc9d59a02f3da5b777a1f4b763ef68788efd01aa7ee",
+      "extracted_fields": {
+        "title": "洛天依 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+        "has_initial_data": true,
+        "singer_name_in_ssr": true
+      }
+    },
+    {
+      "id": "qq_music_002fM1tb1rVj1p",
+      "url": "https://y.qq.com/n/ryqq/singer/002fM1tb1rVj1p",
+      "checked_at": "2026-12-04T05:19:33+08:00",
+      "http_status": 200,
+      "raw_sha256": "be8134fef2f6dfaf39a991c95252706906c561d19d894ce0f1de1380c4e0c570",
+      "extracted_fields": {
+        "title": "QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+        "has_initial_data": true,
+        "has_luotianyi": false
+      }
+    },
+    {
+      "id": "niconico_92180435",
+      "url": "https://www.nicovideo.jp/user/92180435",
+      "checked_at": "2026-12-04T05:19:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "6263ee1be927448f3eab2af08723f7fd474f5a58797c2ffe0e9ef8feae15686c",
+      "extracted_fields": {
+        "title": "洛天依 - Luo Tianyi - ニコニコ"
+      }
+    },
+    {
+      "id": "x_LTYjp",
+      "url": "https://x.com/LTYjp",
+      "checked_at": "2026-12-04T05:19:36+08:00",
+      "http_status": 200,
+      "raw_sha256": "8eb4aba561b2ef618ec193f3b5c4201bf2674ee7571c8d7a476577a08db5aa44",
+      "extracted_fields": {
+        "title": "洛天依（ルォ・テンイ） (@LTYjp) / X"
+      }
+    },
+    {
+      "id": "yt_luotianyi",
+      "url": "https://www.youtube.com/channel/UCDUCCsxopoiZCtzdr81C6EQ",
+      "checked_at": "2026-12-04T05:19:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "08f7bedf80c4de6752f003bfca58e5dc3e86c3147e190d694b1070bf5c5d5f23",
+      "extracted_fields": {
+        "og_title": [
+          "洛天依 - Luo Tianyi"
+        ]
+      }
+    },
+    {
+      "id": "yt_vsinger",
+      "url": "https://www.youtube.com/channel/UCrPcag12BQmWAdKyUO2B9_A",
+      "checked_at": "2026-12-04T05:19:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "5cd8437637d65b62aa38c810885e63aadd8d01d965165528cf1048ccbc0a4e3d",
+      "extracted_fields": {
+        "og_title": [
+          "Vsinger Official (Vsinger_Official)"
+        ]
+      }
+    },
+    {
+      "id": "weibo_luotianyi0712",
+      "url": "https://weibo.com/luotianyi0712",
+      "checked_at": "2026-12-04T05:19:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "e3a618f01d371ed22a261b2488b1d64276f1d93c897fbec6761ed3134252413e",
+      "extracted_fields": {
+        "title": "Sina Visitor System",
+        "note": "Sina Visitor System login/visitor gate"
+      }
+    },
+    {
+      "id": "weibo_vsingeroffical",
+      "url": "https://weibo.com/vsingeroffical",
+      "checked_at": "2026-12-04T05:19:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "c822a5d9ac1206c81f94dc78294fa3760723f9012505dc8879dbb485683e240d",
+      "extracted_fields": {
+        "title": "Sina Visitor System",
+        "note": "Sina Visitor System login/visitor gate"
+      }
+    },
+    {
+      "id": "douyin_luotianyi",
+      "url": "https://www.douyin.com/user/MS4wLjABAAAAF-io8D5lj7pjzdhLJj66i3jDjx8elVgnV7eKul7KZOLkbu7V8bi0HCv5GVDwU--t",
+      "checked_at": "2026-12-04T05:19:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "extracted_fields": {
+        "has_title": false,
+        "note": "JS/login shell without public profile metadata"
+      }
+    },
+    {
+      "id": "facebook_luotianyi",
+      "url": "https://www.facebook.com/luotianyi.official",
+      "checked_at": "2026-12-04T05:19:41+08:00",
+      "http_status": 200,
+      "raw_sha256": "a308192fb239a46c009fefaf0ee7439773c1a93b38ab7e0541f200cac7ba41c7",
+      "extracted_fields": {
+        "has_title": true,
+        "note": "Login/JS shell; official URL cross-referenced via VocaDB 1778"
+      }
+    }
+  ]
+}
