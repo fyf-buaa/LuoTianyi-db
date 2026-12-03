@@ -29,5 +29,6 @@
 | `Batch_003` | `music-batch-1` | 102（50 实体） | 23 实体 | 27 实体 | 90 | `e5615ed1d7ecc7f20c9c9e791c1a4798ef2c535a` | `e0779ff226830057f90a16b4c72ab2b871feaea5` | 50 项非 M0 实体 / 102 份同步副本（4 双源、12 刷新、7 B 站单源、27 未决保留） |
 | `Batch_004` | `music-batch-2` | 93（48 实体） | 18 实体 | 30 实体 | 35 | `5f0b9996fb4c3755cefde03567c58bb90f3d7e44` | `fdaa10c070f0f738c9dccc41b0103b4d7bddd6fb` | 48 项非 M0 实体（跳过 2 项 M0；13 新核实、5 已升级保留、30 未决保留，跨 93 份副本） |
 | `E2-B` | `entities-events` | 47（更新 23） | 23 | 24（边界保留） | 33 | `62a453ab56cc897c7a3c67c1a9f7c3369c4f06b1` | `2a9f1b29eba10a15e8eb215301e724cd48b41ea1` | 25 `timeline` + 22 `merchandise`（Good Smile/Hpoi/B站/央媒等一手源，24 份边界保留） |
+| `A2` | `albums-worker` | 39（修改 37） | 10 | 29（边界保留） | 21 | `8e2227816dd61a569eb910c19f11f2b6a46b7c86` | `b307082d10bfdaaee8423bb32fcd624081db6a1b` | 39 份未确认 `albums/*.md`（升级 10 份经 VocaDB/Bangumi/B站/萌百核实，保留 29 份未确认边界） |
 
 详见 [`progress-ledger.json`](progress-ledger.json)。
