@@ -1,24 +1,25 @@
 # merchandise:album-zai-sheng
-## 专辑《再生》实体版（待核实线索）
+## 专辑《再生》实体版
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | album |
-| release_date | 待核实 |
-| description | 本条登记「专辑《再生》实体版」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 2024-07（十二周年专辑发行期，实体版发货日待核） |
+| description | ACG漫音社专辑档案及中华网报道确认洛天依十二周年纪念专辑《再生》于2024年7月发行；实体版具体发货日期与包装规格仍待官方商品页复核。 |
 | name | 专辑《再生》实体版 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | 上海禾念 / BEMOE（待原包装复核） |
+| release_status | partially_verified |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条登记「专辑《再生》实体版」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+ACG漫音社专辑档案及中华网报道确认洛天依十二周年纪念专辑《再生》于2024年7月发行；实体版具体发货日期与包装规格仍待官方商品页复核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [album_archive](https://www.acgjc.com/yy/119656.html)
+- [press_report](https://m.tech.china.com/tech/article/20240715/202407151547369.html)
 
 ### 原导入线索（未核实）
 

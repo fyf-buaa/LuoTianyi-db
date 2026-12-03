@@ -1,24 +1,24 @@
 # merchandise:wan-wu-you-ling
-## 洛天依 萬物有靈Ver. 1/7（待核实线索）
+## 洛天依 萬物有靈Ver. 1/7
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | scale_figure |
-| release_date | 待核实 |
-| description | 本条登记「洛天依 萬物有靈Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 2024-02 |
+| description | Good Smile Company官方商品页确认《洛天依 萬物有靈Ver.》为1/7比例涂装完成品，全高约400mm，含税售价35,600日元，2024年2月发售，由Good Smile Arts Shanghai制作。 |
 | name | 洛天依 萬物有靈Ver. 1/7 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | Good Smile Arts Shanghai / Good Smile Company |
+| release_status | released |
+| 核验状态 | verified_product |
 
 ### 描述
 
-本条登记「洛天依 萬物有靈Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+Good Smile Company官方商品页确认《洛天依 萬物有靈Ver.》为1/7比例涂装完成品，全高约400mm，含税售价35,600日元，2024年2月发售，由Good Smile Arts Shanghai制作。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [official_product_page](https://www.goodsmile.info/ja/product/13801/%E6%B4%9B%E5%A4%A9%E4%BE%9D+%E8%90%AC%E7%89%A9%E6%9C%89%E9%9C%8AVer.html)
 
 ### 原导入线索（未核实）
 

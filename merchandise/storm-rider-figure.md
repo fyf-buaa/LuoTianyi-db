@@ -1,24 +1,24 @@
 # merchandise:storm-rider-figure
-## 洛天依 复古未来·风暴车手Ver. 1/7（待核实线索）
+## 洛天依 复古未来·风暴车手Ver. 1/7
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | scale_figure |
-| release_date | 待核实 |
-| description | 本条登记「洛天依 复古未来·风暴车手Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 预计2026-10（预售商品页信息，实际出货待核） |
+| description | 代理商预售商品页确认《阿次元 洛天依 復古未來 風暴車手》1/7比例手办；具体最终出货时间及原导入线索所述全球限定数量仍待品牌官方公告复核。 |
 | name | 洛天依 复古未来·风暴车手Ver. 1/7 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | A·DIMENSION（阿次元） |
+| release_status | preorder_announced |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条登记「洛天依 复古未来·风暴车手Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+代理商预售商品页确认《阿次元 洛天依 復古未來 風暴車手》1/7比例手办；具体最终出货时间及原导入线索所述全球限定数量仍待品牌官方公告复核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [retailer_preorder](https://www.scctoys.com.tw/products/a23135)
 
 ### 原导入线索（未核实）
 

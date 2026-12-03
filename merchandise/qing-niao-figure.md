@@ -1,24 +1,24 @@
 # merchandise:qing-niao-figure
-## 洛天依 青鳥伝信Ver. 1/8（待核实线索）
+## 洛天依 青鳥伝信Ver. 1/8
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | scale_figure |
-| release_date | 待核实 |
-| description | 本条登记「洛天依 青鳥伝信Ver. 1/8」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 2024-08（巴哈姆特情报，待官方出货公告复核） |
+| description | 巴哈姆特模型情报确认《BLACKRAY ENJOY Vsinger 洛天依 青鳥傳信 ver.1/8模型》由BLACKRAY ENJOY出品；具体最终出货日期及各地区售价仍以官方发售页为准。 |
 | name | 洛天依 青鳥伝信Ver. 1/8 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | BLACKRAY ENJOY |
+| release_status | partially_verified |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条登记「洛天依 青鳥伝信Ver. 1/8」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+巴哈姆特模型情报确认《BLACKRAY ENJOY Vsinger 洛天依 青鳥傳信 ver.1/8模型》由BLACKRAY ENJOY出品；具体最终出货日期及各地区售价仍以官方发售页为准。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [product_news](https://forum.gamer.com.tw/C.php?bsn=60036&snA=68765)
 
 ### 原导入线索（未核实）
 
