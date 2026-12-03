@@ -3,11 +3,11 @@
   "baseline_date": "2026-11-29",
   "baseline_commit": "f9a5a185",
   "totals": {
-    "batches_landed": 1,
-    "files_verified": 33,
-    "files_updated": 33,
-    "files_retained_unresolved": 0,
-    "source_entries_logged": 124
+    "batches_landed": 3,
+    "files_verified": 136,
+    "files_updated": 129,
+    "files_retained_unresolved": 7,
+    "source_entries_logged": 259
   },
   "landed_batches": [
     {
@@ -36,6 +36,54 @@
       "artifacts": {
         "batch_log": "qa/audit-2026-12-04/batches/creators-worker-C1.json",
         "source_log": "qa/audit-2026-12-04/sources/creators-worker-C1.json"
+      }
+    },
+    {
+      "batch": "MC-1",
+      "worker": "music-conflicts",
+      "verifier": "verifier-music",
+      "worker_commit": "8bf224ae4421d1a0f08a89fe0ad2f9df12115118",
+      "merge_commit": "2df568687adb55a8f5058822bd2356dec3e9e46c",
+      "landed_at": "2026-12-04T05:23:10+08:00",
+      "counts": {
+        "entities_verified": 50,
+        "files_verified": 80,
+        "updated": 80,
+        "retained_unresolved": 0,
+        "source_entries": 104
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1921 exact bilibili homepage citations in 1915/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/music-conflicts-MC-1.json",
+        "source_log": "qa/audit-2026-12-04/sources/music-conflicts-MC-1.json"
+      }
+    },
+    {
+      "batch": "E1-A",
+      "worker": "entities-core",
+      "verifier": "verifier-meta",
+      "worker_commit": "46ada5302a8e14f25e2f03d658818089b757627f",
+      "merge_commit": "63ad2fb9c1bb2997f722ed8fa8ff92ca22e0a4a1",
+      "landed_at": "2026-12-04T05:23:15+08:00",
+      "counts": {
+        "verified": 16,
+        "files_verified": 23,
+        "updated": 16,
+        "retained_unresolved": 7,
+        "source_entries": 31
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1921 exact bilibili homepage citations in 1915/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/entities-core-E1-A.json",
+        "source_log": "qa/audit-2026-12-04/sources/entities-core-E1-A.json"
       }
     }
   ]

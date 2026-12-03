@@ -16,5 +16,7 @@
 | 批次 | 工作者 | 业务文件数 | 更新/核实 | 保留未决 | 来源日志数 | 来源提交 SHA | Master 合入 SHA | 说明 |
 |---|---|---:|---:|---:|---:|---|---|---|
 | `C1` | `creators-worker` | 33 | 33 | 0 | 124 | `773825465e6a21e886bc00527d7b4deeeb4aa1a6` | `eb523b480980bd59a826907405f846eb7092becd` | 33 份 `creators/*.md` 双源交叉核实（21 自传稿、10 合作 STAFF 署名、2 已注销账号） |
+| `MC-1` | `music-conflicts` | 80（50 实体） | 50 实体 / 80 文件 | 0 | 104 | `8bf224ae4421d1a0f08a89fe0ad2f9df12115118` | `2df568687adb55a8f5058822bd2356dec3e9e46c` | 50 项 Set-M0 实体（13 降级 + 37 歌手冲突）跨 4 个音乐目录同步更新 |
+| `E1-A` | `entities-core` | 23 | 16 | 7（边界保留） | 31 | `46ada5302a8e14f25e2f03d658818089b757627f` | `63ad2fb9c1bb2997f722ed8fa8ff92ca22e0a4a1` | 1 `core` + 7 `members` + 15 `media`；7 份保留未核身份/登录墙/JS 壳边界 |
 
 详见 [`progress-ledger.json`](progress-ledger.json)。
