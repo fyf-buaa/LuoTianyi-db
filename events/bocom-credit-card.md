@@ -1,22 +1,22 @@
 # event:bocom-credit-card
-## 交通银行×洛天依十周年联名信用卡推广 (Bocom × Tianyi 10th Anniversary Credit Card)（待核实线索）
+## 交通银行×洛天依十周年联名信用卡推广 (Bocom × Tianyi 10th Anniversary Credit Card)
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
-| 活动名 | 交通银行×洛天依十周年联名信用卡推广 |
-| 日期 | 待核实 |
+| 活动名 | 交通银行洛天依主题信用卡焕新上线 |
+| 日期 | 2022-07（2022-07-18报道上线） |
 | 类型 | collaboration |
-| 地点 | 待核实 |
-| 核验状态 | unverified_event |
+| 地点 | 全国发卡（线下大屏与大悦城展另核） |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条保留「交通银行×洛天依十周年联名信用卡推广」的原始活动线索。目前没有取得能证明该活动举办日期、地点及规模的精确公告，正式字段暂记待核实。原导入内容列在下方，不能作为已发生事件或统计结果使用。
+2022年7月18日信用卡资讯报道确认，交通银行洛天依主题信用卡焕新上线，推出十周年纪念版、虎虎生V卡、知交逍遥卡三款新卡面及首刷礼活动。原导入线索中的陆家嘴LED大屏投放、大悦城展全息小屋及定制主题曲MV尚缺交通银行官方公告复核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [press_report](http://www.hsxyk.com/xk/15291.html)
 
 ### 原导入线索（未核实）
 
