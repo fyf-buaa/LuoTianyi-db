@@ -25,5 +25,9 @@
 | `C2` | `creators-worker` | 40（修改 39） | 35（含 1 复核） | 5（边界保留） | 116 | `645fdd48d5dbbfe34b3f5d0efd04b965694a9654` | `eaaf577733b8b37e551b63380ae9210f6ed03715` | 40 份 `creators/*.md`（23 双源、7 B 站账号+投稿、3 VocaDB+名片、1 单源 STAFF、1 C1 已核、5 边界未决） |
 | `E1-B` | `entities-core` | 21 | 21（边界核验） | 0（边界保留） | 12 | `71d7a64be23c5d5a4cb9d165ebe92f4b93a87669` | `11e17c92facff197606678f2a856e08403285921` | 10 `lore` + 10 `relationships` + 1 `fandom`；保留 2012 设定集原书与官方/二创边界 |
 | `MC-2` | `music-conflicts` | 96（64 实体） | 64 实体 / 96 文件 | 0 | 135 | `5eb259f79b44239097b8804e56f2204824c444c4` | `bc244d64e63147ddacfc350baf5e4136319a42fe` | 64 项 Set-M0 歌手冲突实体（完成全部 114 项 Set-M0）跨 4 个音乐目录同步更新 |
+| `C3` | `creators-worker` | 40 | 32 | 8（边界保留） | 102 | `5b4bc3fd2d1b2e3d4a7829257992df3e7d4d2995` | `abc78f942f0ffacf7875881db771f5f8a14a0177` | 40 份 `creators/*.md`（15 双源、11 B 站账号+投稿、3 STAFF、2 名片、1 已注销双源、8 边界未决） |
+| `Batch_003` | `music-batch-1` | 102（50 实体） | 23 实体 | 27 实体 | 90 | `e5615ed1d7ecc7f20c9c9e791c1a4798ef2c535a` | `e0779ff226830057f90a16b4c72ab2b871feaea5` | 50 项非 M0 实体 / 102 份同步副本（4 双源、12 刷新、7 B 站单源、27 未决保留） |
+| `Batch_004` | `music-batch-2` | 93（48 实体） | 18 实体 | 30 实体 | 35 | `5f0b9996fb4c3755cefde03567c58bb90f3d7e44` | `fdaa10c070f0f738c9dccc41b0103b4d7bddd6fb` | 48 项非 M0 实体（跳过 2 项 M0；13 新核实、5 已升级保留、30 未决保留，跨 93 份副本） |
+| `E2-B` | `entities-events` | 47（更新 23） | 23 | 24（边界保留） | 33 | `62a453ab56cc897c7a3c67c1a9f7c3369c4f06b1` | `2a9f1b29eba10a15e8eb215301e724cd48b41ea1` | 25 `timeline` + 22 `merchandise`（Good Smile/Hpoi/B站/央媒等一手源，24 份边界保留） |
 
 详见 [`progress-ledger.json`](progress-ledger.json)。

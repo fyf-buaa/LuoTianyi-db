@@ -3,9 +3,9 @@
   "baseline_date": "2026-11-29",
   "baseline_commit": "f9a5a185",
   "totals": {
-    "batches_landed": 10,
-    "files_verified_or_checked": 541,
-    "source_entries_logged": 764
+    "batches_landed": 14,
+    "files_verified_or_checked": 823,
+    "source_entries_logged": 1024
   },
   "landed_batches": [
     {
@@ -269,6 +269,122 @@
       "artifacts": {
         "batch_log": "qa/audit-2026-12-04/batches/music-conflicts-MC-2.json",
         "source_log": "qa/audit-2026-12-04/sources/music-conflicts-MC-2.json"
+      }
+    },
+    {
+      "batch": "C3",
+      "worker": "creators-worker",
+      "verifier": "verifier-meta",
+      "worker_commit": "5b4bc3fd2d1b2e3d4a7829257992df3e7d4d2995",
+      "merge_commit": "abc78f942f0ffacf7875881db771f5f8a14a0177",
+      "landed_at": "2026-12-04T05:36:03+08:00",
+      "counts": {
+        "targets_checked": 40,
+        "verified": 32,
+        "updated": 40,
+        "retained_unresolved": 8,
+        "source_entries": 102,
+        "breakdown": {
+          "dual_source_vocadb_bili": 15,
+          "dual_source_bili_account_upload": 11,
+          "primary_staff_credit_videos": 3,
+          "dual_source_vocadb_account_no_video": 2,
+          "dual_source_deactivated_account": 1,
+          "unresolved_deactivated_upload_only": 1,
+          "unresolved_no_api_match": 7
+        }
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1888 exact bilibili homepage citations in 1882/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/creators-worker-C3.json",
+        "source_log": "qa/audit-2026-12-04/sources/creators-worker-C3.json"
+      }
+    },
+    {
+      "batch": "Batch_003",
+      "worker": "music-batch-1",
+      "verifier": "verifier-music",
+      "worker_commit": "e5615ed1d7ecc7f20c9c9e791c1a4798ef2c535a",
+      "merge_commit": "e0779ff226830057f90a16b4c72ab2b871feaea5",
+      "landed_at": "2026-12-04T05:36:57+08:00",
+      "counts": {
+        "entities_checked": 50,
+        "copies_updated": 102,
+        "verified_entities": 23,
+        "retained_unresolved_entities": 27,
+        "source_entries": 90,
+        "breakdown": {
+          "verified_dual_source": 4,
+          "verified_existing_refreshed": 12,
+          "verified_bilibili_single_source": 7,
+          "unresolved": 27
+        }
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1885 exact bilibili homepage citations in 1879/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/music-batch-1-Batch_003.json",
+        "source_log": "qa/audit-2026-12-04/sources/music-batch-1-Batch_003.json"
+      }
+    },
+    {
+      "batch": "Batch_004",
+      "worker": "music-batch-2",
+      "verifier": "verifier-music",
+      "worker_commit": "5f0b9996fb4c3755cefde03567c58bb90f3d7e44",
+      "merge_commit": "fdaa10c070f0f738c9dccc41b0103b4d7bddd6fb",
+      "landed_at": "2026-12-04T05:37:56+08:00",
+      "counts": {
+        "entities_checked": 48,
+        "m0_skipped": 2,
+        "copies_updated": 93,
+        "verified_or_preserved_entities": 18,
+        "retained_unresolved_entities": 30,
+        "source_entries": 35,
+        "breakdown": {
+          "upgraded_verified": 13,
+          "already_upgraded_preserved": 5,
+          "unresolved_documented": 30
+        }
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1879 exact bilibili homepage citations in 1873/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/music-batch-2-Batch_004.json",
+        "source_log": "qa/audit-2026-12-04/sources/music-batch-2-Batch_004.json"
+      }
+    },
+    {
+      "batch": "E2-B",
+      "worker": "entities-events",
+      "verifier": "verifier-meta",
+      "worker_commit": "62a453ab56cc897c7a3c67c1a9f7c3369c4f06b1",
+      "merge_commit": "2a9f1b29eba10a15e8eb215301e724cd48b41ea1",
+      "landed_at": "2026-12-04T05:38:49+08:00",
+      "counts": {
+        "targets_checked": 47,
+        "updated": 23,
+        "retained_unresolved": 24,
+        "source_entries": 33
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1879 exact bilibili homepage citations in 1873/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/entities-events-E2-B.json",
+        "source_log": "qa/audit-2026-12-04/sources/entities-events-E2-B.json"
       }
     }
   ]
