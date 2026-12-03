@@ -13,17 +13,20 @@
 | dizzylab当前数字版曲目数 | 12 |
 | VocaDB登记轨数 | 6 |
 | 参与演唱（VocaDB登记） | 赤羽、苍穹、Minus、Eleanor Forte、乐正龙牙 (淳)、乐正龙牙 (雅)、徵羽摩柯 |
-| 核验日期 | 2026-11-29 |
+| 核验日期 | 2026-12-04 |
 | 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
 
 此记录对应《Write You a Song》。VocaDB 登记的参与演唱声库/歌手包括赤羽、苍穹、Minus、Eleanor Forte、乐正龙牙 (淳)、乐正龙牙 (雅)、徵羽摩柯。发行日期和曲目按来源分别记录；平台上架日期、实体发行日期及不同版本的轨数不能混为同一口径。
 
+核验补充（2026-12-04）：VocaDB 登记的 6 轨为 6 首人声曲目，dizzylab 当前数字版 12 轨为 6 首人声曲目加 6 首伴奏/INST 轨；已核验 AllCPP 条目链接。
+
 ### 来源
 
 - [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/29435)
 - [primary：dizzylab 创作者/社团数字发行页](https://www.dizzylab.net/d/WriteYouaSong)
+- [primary：AllCPP 无差别同人站条目](https://www.allcpp.cn/d/250612.do)
 
 ### 曲目
 

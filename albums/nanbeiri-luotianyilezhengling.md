@@ -13,17 +13,21 @@
 | dizzylab当前数字版曲目数 | 15 |
 | VocaDB登记轨数 | 9 |
 | 参与演唱（VocaDB登记） | 洛天依AI、乐正绫AI、洛天依、乐正绫 |
-| 核验日期 | 2026-11-29 |
+| 核验日期 | 2026-12-04 |
 | 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
 
 此记录对应《南北日》。VocaDB 登记的参与演唱声库/歌手包括洛天依AI、乐正绫AI、洛天依、乐正绫。发行日期和曲目按来源分别记录；平台上架日期、实体发行日期及不同版本的轨数不能混为同一口径。
 
+核验补充（2026-12-04）：VocaDB 登记的 9 轨为 Intro、Outro 及 7 首人声轨，dizzylab 当前数字版 15 轨包含前述 9 轨及 6 首 `Inst` 伴奏轨；已补充核验 B站官方全曲试听 PV（BV1vNGBz2EUa，2025-05-02）及策划动态（2025-05-01），VocaDB `2025-05-17` 与 dizzylab `2025-05-05` 日期口径仍分列保留。
+
 ### 来源
 
 - [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/47520)
 - [primary：dizzylab 创作者/社团数字发行页](https://www.dizzylab.net/d/NBR-01/)
+- [primary：Bilibili 官方全曲试听 PV（BV1vNGBz2EUa，花间有鹿来）](https://www.bilibili.com/video/BV1vNGBz2EUa)
+- [primary：Bilibili 专辑策划动态（北山薇）](https://www.bilibili.com/opus/1061980824866390051)
 
 ### 曲目
 

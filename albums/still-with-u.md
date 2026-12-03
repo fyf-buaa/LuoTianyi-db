@@ -13,17 +13,21 @@
 | dizzylab当前数字版曲目数 | 13 |
 | VocaDB登记轨数 | 13 |
 | 参与演唱（VocaDB登记） | 初音ミク V4 (中文版)、初音ミク、初音ミク V4 (English) |
-| 核验日期 | 2026-11-29 |
+| 核验日期 | 2026-12-04 |
 | 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
 
 此记录对应《STILL WITH U》。VocaDB 登记的参与演唱声库/歌手包括初音ミク V4 (中文版)、初音ミク、初音ミク V4 (English)。发行日期和曲目按来源分别记录；平台上架日期、实体发行日期及不同版本的轨数不能混为同一口径。
 
+核验补充（2026-12-04）：已核验 B站官方试听视频（BV1tt411m7k6，恩雅NYA，2018-11-17 投稿，与 VocaDB 登记日期一致）及上海新创华官方授权页面；dizzylab 平台标注日期 `2018-12-15` 仍分列保留。
+
 ### 来源
 
 - [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/26374)
 - [primary：dizzylab 创作者/社团数字发行页](https://www.dizzylab.net/albums/d/MKYA-007/)
+- [primary：Bilibili 官方专辑试听（BV1tt411m7k6，恩雅NYA）](https://www.bilibili.com/video/BV1tt411m7k6)
+- [primary：上海新创华官方授权新闻页](https://www.scla.com.cn/Cn/Index/pageView/catid/18/id/303/ip/16.html)
 
 ### 曲目
 

@@ -13,17 +13,20 @@
 | Apple Music列示曲目数 | 3 |
 | VocaDB登记轨数 | 3 |
 | 参与演唱（VocaDB登记） | 乐正龙牙 (Unknown)、乐正龙牙AI |
-| 核验日期 | 2026-11-29 |
+| 核验日期 | 2026-12-04 |
 | 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 来源
 
 - [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/40159)
 - [commercial：Apple Music 中国区数字发行页](https://music.apple.com/cn/album/%E5%A6%82%E6%9C%A8%E8%98%87%E8%81%B2-single/1727308168)
+- [primary：Bilibili 乐正龙牙官方征集动态](https://t.bilibili.com/844481640902164609)
 
 ### 描述
 
 此记录对应《如木苏声》。VocaDB 登记的参与演唱声库/歌手包括乐正龙牙 (Unknown)、乐正龙牙AI。发行日期和曲目按来源分别记录；平台上架日期、实体发行日期及不同版本的轨数不能混为同一口径。
+
+核验补充（2026-12-04）：已核验 Apple Music 页面 `music:release_date`（`2024-01-22`）及 B站乐正龙牙官方征集动态（`844481640902164609`，2023-09-23 发布）；与 VocaDB 登记日期 `2024-01-28` 分列保留。
 
 ### 曲目
 
