@@ -1,0 +1,158 @@
+{
+  "batch_id": "E1-B",
+  "worker": "entities-core",
+  "generated_at": "2026-12-04T05:28:24+08:00",
+  "sources": [
+    {
+      "id": "vsinger_official",
+      "url": "https://vsinger.com/vsinger",
+      "checked_at": "2026-12-04T05:27:58+08:00",
+      "http_status": 200,
+      "raw_sha256": "efa9321f86c8a542fcda401454135e314244dde0a67eeaea157aae690f5573b3",
+      "extracted_fields": {
+        "title": "Vsinger 虚拟歌手官网 — 洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯、墨清弦"
+      }
+    },
+    {
+      "id": "huxiu_luotianyi",
+      "url": "https://m.huxiu.com/article/277286.html",
+      "checked_at": "2026-12-04T05:28:04+08:00",
+      "http_status": 200,
+      "raw_sha256": "a14649f51d62f47dd8dd5427bbb571475aad41a524a1c0c1a03010cc3a0db740",
+      "extracted_fields": {
+        "title": "创造洛天依-虎嗅网",
+        "has_slogan_huafeng": true
+      }
+    },
+    {
+      "id": "wikipedia_vsinger_extracts",
+      "url": "https://zh.wikipedia.org/w/api.php?action=query&titles=%E6%B4%9B%E5%A4%A9%E4%BE%9D%7C%E8%A8%80%E5%92%8C%7C%E4%B9%90%E6%AD%A3%E7%BB%AB%7C%E4%B9%90%E6%AD%A3%E9%BE%99%E7%89%99%7C%E5%BE%B5%E7%BE%BD%E6%91%A9%E6%9F%AF%7C%E5%A2%A8%E6%B8%85%E5%BC%A6&prop=extracts&exintro=1&explaintext=1&format=json",
+      "checked_at": "2026-12-04T05:28:06+08:00",
+      "http_status": 200,
+      "raw_sha256": "978cbfa6701f54b97de6087a0eea0106f46860f17b8dbb47add998bc964d6963",
+      "extracted_fields": {
+        "乐正绫": "乐正绫是上海禾念所有的虚构人物，围绕其一系列运行在歌声合成软件上的歌声库展开，作为Vsinger的一名虚拟歌手活跃，其配音是中国大陆歌手祈Inory，其造型设计是中国插画师ideolo。乐正绫是16岁的女高中生和吉他手。",
+        "乐正龙牙": "乐正龙牙是上海禾念制作的虚构人物，围绕其一系列运行于各歌声合成软件的歌声库展开，由中国插画师ideolo创作造型，由中国配音演员张杰配音。乐正龙牙最初作为洛天依的配角公布，在故事中是主唱天依所在乐队的鼓手，之后转为Vsinger的虚拟歌手开发。",
+        "洛天依": "洛天依是哔哩哔哩旗下虚拟歌手厂牌Vsinger的虚构人物，围绕其一系列运行于各歌声合成软件的歌声库展开，由中国插画师ideolo作造型设计，由中国配音演员山新錄製。天依是有着治愈歌声的少女歌手，灰髮绿瞳，年龄15岁，身高156cm。Vsinger通过三维计算机动画与合成语音呈现出舞台出镜的天依，有时由山新代替合成语音配",
+        "言和": "言和是哔哩哔哩旗下虚拟歌手厂牌Vsinger的虚构人物，围绕其一系列运行于各歌声合成软件的歌声库展开，由中国插画师MQ作造型设计，由中国籍日本配音员刘婧荦錄製。言和是名卷轴键盘手，白发青瞳的少女。言和是继洛天依之后第二位Vocaloid中文歌声角色。\n言和的音乐作品多数由爱好Vocaloid文化的内容创作者“P主”贡献"
+      }
+    },
+    {
+      "id": "vocadb_luo_tian_yi",
+      "url": "https://vocadb.net/api/artists/1778?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:28:08+08:00",
+      "http_status": 200,
+      "raw_sha256": "636eb3e96ddb4a630976b0751194ab2783d75099507d3db57abc8a301cdd6ac1",
+      "extracted_fields": {
+        "id": 1778,
+        "name": "洛天依",
+        "artistType": "Vocaloid",
+        "releaseDate": "2012-07-12T00:00:00Z"
+      }
+    },
+    {
+      "id": "vocadb_yan_he",
+      "url": "https://vocadb.net/api/artists/10025?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:28:09+08:00",
+      "http_status": 200,
+      "raw_sha256": "f844cba24554bf927be79664dac2b29ce3f5f06df4884666dd3736bae8491a0b",
+      "extracted_fields": {
+        "id": 10025,
+        "name": "言和",
+        "artistType": "Vocaloid",
+        "releaseDate": "2013-07-11T00:00:00Z"
+      }
+    },
+    {
+      "id": "vocadb_yue_zheng_ling",
+      "url": "https://vocadb.net/api/artists/23972?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:28:12+08:00",
+      "http_status": 200,
+      "raw_sha256": "e5f02c2eca31eac24157ffbacb29cf0db10c1b97d1387d04088def48f3c5cd05",
+      "extracted_fields": {
+        "id": 23972,
+        "name": "乐正绫",
+        "artistType": "Vocaloid",
+        "releaseDate": "2015-07-17T00:00:00Z"
+      }
+    },
+    {
+      "id": "vocadb_mo_qing_xian",
+      "url": "https://vocadb.net/api/artists/56345?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:28:14+08:00",
+      "http_status": 200,
+      "raw_sha256": "bac17cfe97068e49c102ffc36cd6c81f815e1ccef7eacc3d597d47ba42ee4949",
+      "extracted_fields": {
+        "id": 56345,
+        "name": "墨清弦",
+        "artistType": "Vocaloid",
+        "releaseDate": "2018-08-02T00:00:00Z"
+      }
+    },
+    {
+      "id": "vocadb_zheng_yu_mo_ke",
+      "url": "https://vocadb.net/api/artists/56346?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:28:16+08:00",
+      "http_status": 200,
+      "raw_sha256": "2037c30831cdf7dc97e51def2aa89229b967c02ff47317c5cfa8110f7c0b2f06",
+      "extracted_fields": {
+        "id": 56346,
+        "name": "徵羽摩柯",
+        "artistType": "Vocaloid",
+        "releaseDate": "2018-08-02T00:00:00Z"
+      }
+    },
+    {
+      "id": "vocadb_hai_yi",
+      "url": "https://vocadb.net/api/artists/74324?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:28:19+08:00",
+      "http_status": 200,
+      "raw_sha256": "f50586d29a7de016d54509a2669e2bc6432b2236456139f0e7c7acd411c0c0b9",
+      "extracted_fields": {
+        "id": 74324,
+        "name": "海伊",
+        "artistType": "SynthesizerV",
+        "releaseDate": "2019-09-06T00:00:00Z"
+      }
+    },
+    {
+      "id": "vocadb_shi_an",
+      "url": "https://vocadb.net/api/artists/71416?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:28:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "60d353570f603f932f02f2e598b54895205c4489c540fa0370c2b2e1e94600f5",
+      "extracted_fields": {
+        "id": 71416,
+        "name": "诗岸",
+        "artistType": "SynthesizerV",
+        "releaseDate": "2019-06-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "vocadb_xing_chen",
+      "url": "https://vocadb.net/api/artists/35966?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:28:23+08:00",
+      "http_status": 200,
+      "raw_sha256": "df7bd1377912061477d4d7b147111c812eab8d3227bca331912f754f69a24b96",
+      "extracted_fields": {
+        "id": 35966,
+        "name": "星尘",
+        "artistType": "Vocaloid",
+        "releaseDate": "2016-04-13T00:00:00Z"
+      }
+    },
+    {
+      "id": "vocadb_xin_hua_v",
+      "url": "https://vocadb.net/api/artists/30995?fields=WebLinks,Description,BaseVoicebank",
+      "checked_at": "2026-12-04T05:28:24+08:00",
+      "http_status": 200,
+      "raw_sha256": "ddc5637af700b54544db9d91bd1f0617eda1b3dd44db5b9b10839a48ec3ddd18",
+      "extracted_fields": {
+        "id": 30995,
+        "name": "心華",
+        "artistType": "Vocaloid",
+        "releaseDate": "2015-02-10T00:00:00Z"
+      }
+    }
+  ]
+}
