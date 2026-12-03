@@ -1,22 +1,23 @@
 # timeline:changan-endorsement
-## 洛天依代言长安汽车 (First Commercial Endorsement)（待核实线索）
+## 洛天依代言长安汽车 (First Commercial Endorsement)
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | 事件 | 洛天依代言长安汽车 |
-| 日期 | 待核实 |
+| 日期 | 2014-03（2014-03-27中新网报道新奔奔上市营销） |
 | 类别 | milestone |
 | 重要度 | 4 |
-| 核验状态 | unverified_timeline_claim |
+| 核验状态 | verified_timeline_claim |
 
 ### 描述
 
-本条为「洛天依代言长安汽车」的时间线待核线索。旧来源没有具体公告，无法确认原登记日期及资本/发行等核心细节；下方保存原文，不作为已确认年表事实。
+中国新闻网2014年3月27日报道及钛媒体行业回顾确认，长安汽车新奔奔上市期间邀请虚拟歌手洛天依担任品牌营销合作/形象代言人；具体签约及发布会精确日仍保留参考边界。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [press_report](https://www.chinanews.com.cn/auto/2014/03-27/5998877.shtml)
+- [press_report](https://www.tmtpost.com/7518658.html)
 
 ### 原导入线索（未核实）
 

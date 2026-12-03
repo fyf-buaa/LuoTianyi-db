@@ -1,22 +1,22 @@
 # timeline:henian-mbo
-## 上海禾念管理层收购脱离Bplats (Henian MBO)（待核实线索）
+## 上海禾念管理层收购脱离Bplats (Henian MBO)
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | 事件 | 上海禾念管理层收购脱离Bplats |
-| 日期 | 待核实 |
+| 日期 | 2013-07（脱离Bplats独立运营） |
 | 类别 | company_change |
 | 重要度 | 5 |
-| 核验状态 | unverified_timeline_claim |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条为「上海禾念管理层收购脱离Bplats」的时间线待核线索。旧来源没有具体公告，无法确认原登记日期及资本/发行等核心细节；下方保存原文，不作为已确认年表事实。
+36氪报道梳理了上海禾念脱离日本Bplats独立运营的发展脉络；精确股权交割日期（2013-07-01）仍待公司历史工商或官方公告进一步复核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [press_report](https://36kr.com/p/742704302296965)
 
 ### 原导入线索（未核实）
 

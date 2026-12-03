@@ -1,24 +1,25 @@
 # merchandise:luo-zhi-yan-yun
-## 官方画集《落纸烟云》（待核实线索）
+## 官方画集《落纸烟云》
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | art_book |
-| release_date | 待核实 |
-| description | 本条登记「官方画集《落纸烟云》」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 2022（2022年中旬可见开箱视频，官方预售公告日待核） |
+| description | bilibili站内开箱视频（BV17T411E7gH、BV1se4y1a7Sy）确认《落纸烟云》官方纪念美术集实物发行；精确预售日期与ISBN仍待官方商品页复核。 |
 | name | 官方画集《落纸烟云》 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | 上海禾念（待版权页复核） |
+| release_status | partially_verified |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条登记「官方画集《落纸烟云》」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+bilibili站内开箱视频（BV17T411E7gH、BV1se4y1a7Sy）确认《落纸烟云》官方纪念美术集实物发行；精确预售日期与ISBN仍待官方商品页复核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [unboxing_video](https://www.bilibili.com/video/BV17T411E7gH)
+- [unboxing_video](https://www.bilibili.com/video/BV1se4y1a7Sy)
 
 ### 原导入线索（未核实）
 

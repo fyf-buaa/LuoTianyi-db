@@ -1,24 +1,24 @@
 # merchandise:illustration-book-vol1
-## 《洛天依纪念插画集 Vol.1》（待核实线索）
+## 《洛天依纪念插画集 Vol.1》
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | art_book |
-| release_date | 待核实 |
-| description | 本条登记「《洛天依纪念插画集 Vol.1》」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 2026-03（图书目录记载，具体上架日待核） |
+| description | 图书目录页确认《洛天依纪念插画集 Vol.1》由电子工业出版社出版；原导入线索中的精确发售渠道独家性及ISBN仍待出版社版权页复核。 |
 | name | 《洛天依纪念插画集 Vol.1》 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | 电子工业出版社 |
+| release_status | partially_verified |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条登记「《洛天依纪念插画集 Vol.1》」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+图书目录页确认《洛天依纪念插画集 Vol.1》由电子工业出版社出版；原导入线索中的精确发售渠道独家性及ISBN仍待出版社版权页复核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [book_catalog](https://diary.schoolbus.jp/frelax/dml/410/LTY1133410d1.html)
 
 ### 原导入线索（未核实）
 

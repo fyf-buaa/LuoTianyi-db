@@ -1,24 +1,24 @@
 # merchandise:bijing-huating-dress
-## 洛天依 秘境花庭 礼服Ver. 1/7（待核实线索）
+## 洛天依 秘境花庭 礼服Ver. 1/7
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | scale_figure |
-| release_date | 待核实 |
-| description | 本条登记「洛天依 秘境花庭 礼服Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 2022-02（媒体资讯报道期，具体出货日待核） |
+| description | 动漫星空2022年2月资讯报道确认《洛天依 秘境花庭 礼服Ver.》手办及大红色礼服造型；具体出货日期与最终售价仍待官方商品页复核。 |
 | name | 洛天依 秘境花庭 礼服Ver. 1/7 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | 上海禾念（待原包装复核） |
+| release_status | partially_verified |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条登记「洛天依 秘境花庭 礼服Ver. 1/7」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+动漫星空2022年2月资讯报道确认《洛天依 秘境花庭 礼服Ver.》手办及大红色礼服造型；具体出货日期与最终售价仍待官方商品页复核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [press_report](https://acg.gamersky.com/otaku/zb/202202/1462734.shtml)
 
 ### 原导入线索（未核实）
 

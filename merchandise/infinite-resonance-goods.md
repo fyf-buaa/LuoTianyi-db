@@ -1,24 +1,24 @@
 # merchandise:infinite-resonance-goods
-## 无限共鸣 2024 演唱会周边（待核实线索）
+## 无限共鸣 2024 演唱会周边
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | concert_goods |
-| release_date | 待核实 |
-| description | 本条登记「无限共鸣 2024 演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 2024（官方商品页与联合企划报道确认） |
+| description | bilibili会员购商品页（itemsId=40398036）确认「无限共鸣」系列演唱会周边商品存在；原导入线索中“日场夜场两场售罄”等销售统计仍待官方战报复核。 |
 | name | 无限共鸣 2024 演唱会周边 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | 上海禾念 |
+| release_status | partially_verified |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条登记「无限共鸣 2024 演唱会周边」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+bilibili会员购商品页（itemsId=40398036）确认「无限共鸣」系列演唱会周边商品存在；原导入线索中“日场夜场两场售罄”等销售统计仍待官方战报复核。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [official_mall_page](https://mall.bilibili.com/detail.html?itemsId=40398036)
 
 ### 原导入线索（未核实）
 

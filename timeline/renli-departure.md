@@ -1,22 +1,23 @@
 # timeline:renli-departure
-## 禾念创始人任力离职 (Founder Departs)（待核实线索）
+## 禾念创始人任力离职 (Founder Departs)
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | 事件 | 禾念创始人任力离职 |
-| 日期 | 待核实 |
+| 日期 | 2015年初（媒体报道与专访提及2015年重组及曹璞接任） |
 | 类别 | company_change |
 | 重要度 | 4 |
-| 核验状态 | unverified_timeline_claim |
+| 核验状态 | partially_verified |
 
 ### 描述
 
-本条为「禾念创始人任力离职」的时间线待核线索。旧来源没有具体公告，无法确认原登记日期及资本/发行等核心细节；下方保存原文，不作为已确认年表事实。
+搜狐对天矢禾念董事长兼总经理曹璞的专访及创业邦报道记录了2015年上海禾念资本重组与管理层变更（曹璞接任运营、引入外部投资）；原导入线索中“2015-02-02”精确离职日仍待工商变更或官方声明核实。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [press_report](https://www.sohu.com/a/162746638_733605)
+- [press_report](https://m.cyzone.cn/article/174938)
 
 ### 原导入线索（未核实）
 

@@ -1,24 +1,24 @@
 # merchandise:shi-guang-figure
-## 洛天依 拾光ver. 1/6 手办（待核实线索）
+## 洛天依 拾光ver. 1/6 手办
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | scale_figure |
-| release_date | 待核实 |
-| description | 本条登记「洛天依 拾光ver. 1/6 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 2023-11 |
+| description | Good Smile Company官方经销商品页确认《BeBox Vsinger 洛天依 十周年記念 拾光ver.》为1/6比例涂装完成品，全高约310mm，含税售价33,300日元，2023年11月发售，制造商为BeBOX。 |
 | name | 洛天依 拾光ver. 1/6 手办 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | BeBOX |
+| release_status | released |
+| 核验状态 | verified_product |
 
 ### 描述
 
-本条登记「洛天依 拾光ver. 1/6 手办」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+Good Smile Company官方经销商品页确认《BeBox Vsinger 洛天依 十周年記念 拾光ver.》为1/6比例涂装完成品，全高约310mm，含税售价33,300日元，2023年11月发售，制造商为BeBOX。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [official_distributor_page](https://www.goodsmile.info/ja/product/13659/BeBox+Vsinger+%E6%B4%9B%E5%A4%A9%E4%BE%9D+%E5%8D%81%E5%91%A8%E5%B9%B4%E7%B4%80%E5%BF%B5+%E6%8B%BE%E5%85%89ver.html)
 
 ### 原导入线索（未核实）
 

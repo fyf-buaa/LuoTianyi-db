@@ -1,24 +1,24 @@
 # merchandise:bocom-credit-card
-## 交通银行×洛天依联名信用卡（待核实线索）
+## 交通银行×洛天依联名信用卡
 
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | type | card |
-| release_date | 待核实 |
-| description | 本条登记「交通银行×洛天依联名信用卡」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。 |
+| release_date | 2022-07（2022-07-18报道焕新上线） |
+| description | 2022年7月18日信用卡资讯报道确认交通银行洛天依主题信用卡焕新上线，包含十周年纪念版、虎虎生V卡、知交逍遥卡三款新卡面；具体发卡细则以交通银行官方为准。 |
 | name | 交通银行×洛天依联名信用卡 |
-| manufacturer | 待核实 |
-| release_status | unverified_product |
-| 核验状态 | unverified_product |
+| manufacturer | 交通银行 |
+| release_status | released |
+| 核验状态 | verified_product |
 
 ### 描述
 
-本条登记「交通银行×洛天依联名信用卡」的商品线索，尚未取得制造商或发行方的准确商品页。发售/出货时间、制造商、规格、价格及限量数均待核实；下方原导入内容不代表当前售价或已交付状态。
+2022年7月18日信用卡资讯报道确认交通银行洛天依主题信用卡焕新上线，包含十周年纪念版、虎虎生V卡、知交逍遥卡三款新卡面；具体发卡细则以交通银行官方为准。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [press_report](http://www.hsxyk.com/xk/15291.html)
 
 ### 原导入线索（未核实）
 
