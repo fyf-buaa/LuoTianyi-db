@@ -1,5 +1,5 @@
 # fanwork:nan-bei-xun-guang
-## 南北寻光（待核实线索）
+## 南北寻光
 
 ### 基本信息
 | 字段 | 值 |
@@ -7,23 +7,24 @@
 | work_type | music_album |
 | title | 南北寻光 |
 | language | zh |
-| url |  |
-| rating | 待核实 |
-| status | 待核实 |
+| url | https://vocadb.net/Al/14994 |
+| rating | G |
+| status | completed |
 | author_id | creator:unknown |
-| is_canon_compliant | 待核实 |
+| is_canon_compliant | loose |
 | platform | bilibili |
-| summary | 本条保存「南北寻光」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
-| publish_date | 待核实 |
-| 核验状态 | unverified_source_or_edition |
+| summary | VocaDB区分原版《南北寻光》（Al/14994，2015-08-15，小野道等，洛天依/乐正绫）与《南北寻光（最终版）》（Al/22683，2017-03-20）。本条暂保留两版并存边界，不互相混用日期与曲目。 |
+| publish_date | 2015-08-15（原版VocaDB登记）；2017-03-20（最终版VocaDB登记） |
+| 核验状态 | community_database_only |
 
 ### 描述
 
-本条保存「南北寻光」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+VocaDB区分原版《南北寻光》（Al/14994，2015-08-15，小野道等，洛天依/乐正绫）与《南北寻光（最终版）》（Al/22683，2017-03-20）。本条暂保留两版并存边界，不互相混用日期与曲目。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [vocadb_original](https://vocadb.net/Al/14994)
+- [vocadb_final_edition](https://vocadb.net/Al/22683)
 
 ### 原导入线索（未核实）
 

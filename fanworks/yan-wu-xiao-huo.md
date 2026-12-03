@@ -1,5 +1,5 @@
 # fanwork:yan-wu-xiao-huo
-## NOISE心噪音（待核实线索）
+## NOISE心噪音
 
 ### 基本信息
 | 字段 | 值 |
@@ -7,23 +7,23 @@
 | work_type | music_album |
 | title | NOISE心噪音 |
 | language | zh |
-| url |  |
-| rating | 待核实 |
-| status | 待核实 |
+| url | https://vocadb.net/Al/28325 |
+| rating | G |
+| status | completed |
 | author_id | creator:unknown |
-| is_canon_compliant | 待核实 |
+| is_canon_compliant | loose |
 | platform | bilibili |
-| summary | 本条保存「NOISE心噪音」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。 |
-| publish_date | 待核实 |
-| 核验状态 | unverified_source_or_edition |
+| summary | VocaDB专辑条目（Al/28325）确认《NoISE》（心噪音）于2020年发行，制作人包括boyuan、良良子p、Chaiko等，虚拟歌手包含赤羽、洛天依 V4 (凝)、乐正绫、言和、海伊；原发行方公告尚待补充。 |
+| publish_date | 2020（VocaDB登记） |
+| 核验状态 | community_database_only |
 
 ### 描述
 
-本条保存「NOISE心噪音」的作品或本地库存线索，尚无法唯一确认版本、发布日期、作者及具体收录内容。当前环境不能访问原E盘副本，且原B站首页链接不是作品来源。下方原文及目录信息仅供后续追溯，不作为公开发行或内容完整性的证明。
+VocaDB专辑条目（Al/28325）确认《NoISE》（心噪音）于2020年发行，制作人包括boyuan、良良子p、Chaiko等，虚拟歌手包含赤羽、洛天依 V4 (凝)、乐正绫、言和、海伊；原发行方公告尚待补充。
 
 ### 来源
 
-- [unverified_import_homepage_not_evidence](https://www.bilibili.com/)
+- [vocadb](https://vocadb.net/Al/28325)
 
 ### 原导入线索（未核实）
 
