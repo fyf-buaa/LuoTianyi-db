@@ -1,8 +1,6 @@
 # music:baifenbaiqingtianxinvzi
 ## 百分百晴天系女子
 
-> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
-
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -18,26 +16,52 @@
 | 作曲 |  |
 | 编曲 |  |
 | 调教 |  |
-| 视频ID |  |
-| 播放量 |  |
-
-### 演唱者
-- **luo-tian-yi** (中文名: 洛天依): Chinese VOCALOID virtual singer developed by Shanghai Wangcheng, using VOCALOID 4 engine, known for her cute high-pitched voice and is one of the most popular Chinese virtual singers.
-- **yan-he** (中文名: 言和): Chinese female VOCALOID virtual singer developed by Shanghai Wangcheng, using VOCALOID 3 engine, known for her slightly rough and mature voice tone.
-
-### 创作团队
-- **P主/作者**: 烂兔子 - 暂无资料
-- **作词**: 暂无资料
-- **作曲**: 暂无资料
-- **编曲**: 暂无资料
-
-### 歌曲背景
-《百分百晴天系女子》是一首VOCALOID合唱作品，标题暗示了一位阳光开朗的女性角色，音乐风格轻快活泼。
+| 视频ID | BV1mE411h75a |
+| 播放量 | 9763 |
+| B站投稿日期 | 2019-11-02 |
+| VocaDB | https://vocadb.net/S/259754 |
+| 播放量查询时间 | 2026-12-04T05:24:19+08:00 |
+| 核验状态 | 作品及指定投稿对应关系已核对；演唱全阵容与主辅分工未逐项确认；其他字段见核验说明 |
 
 ### 歌曲背景
 
-《百分百晴天系女子》是由lantuzi创作由洛天依、言和演唱的vocaloid风格音乐作品。
+本条对应 VocaDB 收录的《百分百晴天系女子》（烂兔子P feat. 洛天依, 言和）。指定 B站投稿视频标题为“【中文】《天气之子》百分百晴天系女子【洛天依言和】【印象曲】【新海诚】”，投稿者为“烂兔子P”（UID 78859），B站投稿日期为 2019-11-02（北京时间）。
+
+### 核验说明
+
+核验截止日期：2026-12-04。作品与指定投稿的对应关系以题名、创作者和投稿信息交叉核对，匹配级别：高。B站投稿日期仅指该视频，不自动等于原曲最早发行日。表内未单独引证字段仍保留原始收录值，待逐项核实。演唱全阵容、主辅分工及角色/声库版本未逐项确认。原导入独特信息已在下方作为未核历史线索保留。
+
+### 原投稿署名与版本信息（来源限定）
+
+以下信息据[本条指定投稿说明](https://www.bilibili.com/video/BV1mE411h75a/)记录，仅表示投稿者的署名或版本说明；主唱与辅助人声按来源原有措辞区分，不据此宣称演唱全阵容已穷尽。
+
+- 来源署名：投稿说明未单列作词/作曲/编曲/调教STAFF；标题注明【洛天依言和】
+
+### 原导入线索（未逐项核实）
+
+以下逐段保留本库原导入资料，仅供检索与追溯；未逐项核实，可能混有其他演唱版本、错误日期、错误链接、歌词转录或主观解读。它们不属于上述指定投稿已核对的事实。人物/作者通用模板简介未作为歌曲事实恢复。
+
+> 原段落：创作团队
+>
+> - **P主/作者**: 烂兔子 - 暂无资料
+> - **作词**: 暂无资料
+> - **作曲**: 暂无资料
+> - **编曲**: 暂无资料
+
+> 原段落：歌曲背景
+>
+> 《百分百晴天系女子》是一首VOCALOID合唱作品，标题暗示了一位阳光开朗的女性角色，音乐风格轻快活泼。
+
+> 原段落：歌曲背景
+>
+> 《百分百晴天系女子》是由lantuzi创作由洛天依、言和演唱的vocaloid风格音乐作品。
+
+> 原段落：来源
+>
+> - [bilibili](https://www.bilibili.com/)
 
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili 原投稿](https://www.bilibili.com/video/BV1mE411h75a/)
+- [VocaDB 作品记录](https://vocadb.net/S/259754)
+- [bilibili 元数据](https://api.bilibili.com/x/web-interface/view?bvid=BV1mE411h75a)
