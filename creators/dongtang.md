@@ -5,14 +5,24 @@
 | 字段 | 值 |
 |------|----|
 | 昵称 | 董糖 |
-| 角色 | 待核实（不能仅凭导入名判定为P主） |
-| 核验日期 | 2026-11-29 |
-| 核验状态 | 身份与署名待核实 |
+| 角色 | 词曲/编曲/调校创作者（VocaDB登记Producer；原投稿STAFF显式署名词/曲/编/调） |
+| B站 | https://space.bilibili.com/486591452 |
+| VocaDB身份分类 | Producer |
+| 核验日期 | 2026-12-04 |
+| 核验状态 | 已核实（双源交叉确认） |
 
 ### 描述
 
-未完成身份核实的创作者/署名候选记录。当前缺少能将本条目与具体原投稿、个人主页及作品职责可靠关联的证据；原先依据昵称推测创作风格、性格、擅长题材或圈内地位的描述已撤下。
+VocaDB 将本记录对应的创作者登记为“董糖”（分类：Producer）。其登记的 B站账号（UID 486591452，当前昵称“董糖_”）与下列原投稿视频的 UP 主账号一致，完成双源身份交叉确认。具体创作分工以各作品原投稿 STAFF 署名为准，不仅凭投稿者身份推定其独自承担全部词曲编调职责。
 
 ### 来源
 
-- 当前无已核实的具体身份来源。旧 B站首页链接不能支持该身份，已移除。
+- [database：VocaDB 创作者条目](https://vocadb.net/Ar/76299)
+- [database：VocaDB 创作者条目](https://vocadb.net/Ar/101564)
+- [primary：【洛天依原创曲】出入禁止](https://www.bilibili.com/video/BV1PV411B7Lu/)
+- [primary：【洛天依原创曲】演算机](https://www.bilibili.com/video/BV1gw411d7Br/)
+
+### 可核实的发布记录
+
+- [【洛天依原创曲】出入禁止](https://www.bilibili.com/video/BV1PV411B7Lu/)
+- [【洛天依原创曲】演算机](https://www.bilibili.com/video/BV1gw411d7Br/)

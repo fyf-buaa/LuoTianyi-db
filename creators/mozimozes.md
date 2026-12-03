@@ -5,15 +5,21 @@
 | 字段 | 值 |
 |------|----|
 | 昵称 | 墨梓_Mozes |
-| 角色 | 音乐创作者（VocaDB登记，待原投稿署名复核） |
+| 角色 | 音乐创作者（VocaDB登记Producer，具体分工以各作品STAFF署名为准） |
+| B站 | https://space.bilibili.com/239794323 |
 | VocaDB身份分类 | Producer |
-| 核验日期 | 2026-11-29 |
-| 核验状态 | 部分核实，仍有履历待补 |
+| 核验日期 | 2026-12-04 |
+| 核验状态 | 已核实（双源交叉确认） |
 
 ### 描述
 
-VocaDB 中可用别名及本库已有作品题名关联到的候选身份为“墨梓”，登记分类为Producer。目前未取得可交叉确认该账号与具体职责的原投稿证据，不能将其一概称为作词、作曲、编曲全能的P主。
+VocaDB 将本记录对应的创作者登记为“墨梓_Mozes”（分类：Producer）。其登记的 B站账号（UID 239794323，当前昵称“墨梓_Mozes”）与下列原投稿视频的 UP 主账号一致，完成双源身份交叉确认。具体创作分工以各作品原投稿 STAFF 署名为准，不仅凭投稿者身份推定其独自承担全部词曲编调职责。
 
 ### 来源
 
 - [database：VocaDB 创作者条目](https://vocadb.net/Ar/75294)
+- [primary：【洛天依V5Nature原创曲】海潮【VOCALOID本家】](https://www.bilibili.com/video/BV1Xi4y1C7Qk/)
+
+### 可核实的发布记录
+
+- [【洛天依V5Nature原创曲】海潮【VOCALOID本家】](https://www.bilibili.com/video/BV1Xi4y1C7Qk/)
