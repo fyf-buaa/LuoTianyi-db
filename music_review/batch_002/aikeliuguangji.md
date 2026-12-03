@@ -54,6 +54,10 @@
 
 - 所引 [BV1vK4y1K7Rw](https://www.bilibili.com/video/BV1vK4y1K7Rw/) 的实际视频标题为“【洛天依/海伊】《流光记》（cover.银临）”，投稿者“泠小桑er”，投稿日期 2021-04-13。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：B站视频API、VocaDB Song API 及本地索引、公开网页检索）：现有视频ID BV1vK4y1K7Rw 指向《【洛天依/海伊】《流光记》（cover.银临）》（UP主：泠小桑er），非本条 creator:baitangzhengyilingmofaxizhengyiling《【艾可】流光记》。 待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)

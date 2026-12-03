@@ -20,6 +20,8 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| VocaDB | https://vocadb.net/S/160213 |
+| 核验状态 | VocaDB 作品记录已核对；B站具体视频ID与投稿日期尚未核实 |
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): 中国首个VOCALOID虚拟歌手，2012年上海禾念推出，V4引擎，柔和甜美。
@@ -36,6 +38,10 @@
 ### 歌曲背景
 
 《After School》是由音乐人UtaeP创作并由洛天依演唱的VOCALOID流行风格原创音乐作品。UtaeP是中文VOCALOID圈的原创音乐人，《After School》以"放学后"为意象主题，展现了洛天依的青春气息。
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查：已核对 [VocaDB S/160213](https://vocadb.net/S/160213)（《After School》，Producer: Utae，收录 SoundCloud PV；网传 B站首发日期 2014-03-14）。B站具体 BV/av 号尚未核实，保留原链接占位；待核实字段：视频ID、B站投稿日期、播放量、演唱声库版本。
 
 ### 来源
 

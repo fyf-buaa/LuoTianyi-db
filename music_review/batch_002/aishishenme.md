@@ -41,6 +41,10 @@
 
 - 所引 [BV13B14B3EWg](https://www.bilibili.com/video/BV13B14B3EWg/) 的实际视频标题为“爱是什么”，投稿者“嘻嘻mnn”，投稿日期 2025-11-05。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：B站视频API、VocaDB Song API 及本地索引、公开网页检索）：现有视频ID BV13B14B3EWg 指向无关视频《爱是什么》（UP主：嘻嘻mnn），与本条 creator:lvyegesongzhe 不符。 待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)

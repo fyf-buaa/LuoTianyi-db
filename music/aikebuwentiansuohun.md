@@ -49,6 +49,10 @@
 
 - 所引 [BV1bf4y1z7Zp](https://www.bilibili.com/video/BV1bf4y1z7Zp/) 的实际视频标题为“【整活合调组】SVxV八歌姬合唱《不问天》”，投稿者“MzMyLhz”，投稿日期 2021-02-14。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：B站视频API、VocaDB Song API 及本地索引、公开网页检索）：现有视频ID BV1bf4y1z7Zp 指向《【整活合调组】SVxV八歌姬合唱《不问天》》（UP主：MzMyLhz），非本条 creator:taoli《【艾可】不问天_缩混》。 待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)

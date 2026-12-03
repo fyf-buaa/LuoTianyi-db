@@ -37,6 +37,10 @@
 
 《爱有多简单》是P主teac（本名"缇克"，七彩虹P）作曲、王伊贝作词的洛天依vocaloid中文原创歌曲，是teac"七彩虹"系列九首作品中的OVA/番外曲，于2016-01-12投稿至bilibili。teac本人同时担任该曲的视频/PV/曲绘等多职。原文件标注的P主ID为"kelejun"，与"teac"拼音并不相符，疑似原数据库P主归属误标；萌娘百科Teac词条及VCPedia Template:Teac均将该曲归属为teac作品。该歌曲原bilibili视频疑似已被作者删除，公开渠道暂无法获取具体BV/AV号及完整歌词；编曲、调教、混音等staff信息在萌娘百科与VCPedia中亦未明确列出。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)

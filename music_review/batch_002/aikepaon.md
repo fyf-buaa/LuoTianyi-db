@@ -49,6 +49,10 @@
 
 - 所引 [BV1qs411U7y3](https://www.bilibili.com/video/BV1qs411U7y3/) 的实际视频标题为“【洛天依原创曲】PAON【PV付】”，投稿者“JUSF周存”，投稿日期 2015-06-18。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：B站视频API、VocaDB Song API 及本地索引、公开网页检索）：现有视频ID BV1qs411U7y3 指向 JUSF周存原曲《【洛天依原创曲】PAON【PV付】》，非本条 creator:taoli《【艾可】PAON》翻调。 待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/video/BV1qs411U7y3/)
