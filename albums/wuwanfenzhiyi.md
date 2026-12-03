@@ -13,17 +13,21 @@
 | dizzylab当前数字版曲目数 | 6 |
 | VocaDB登记轨数 | 6 |
 | 参与演唱（VocaDB登记） | 洛天依AI、乐正绫AI、言和AI、乐正龙牙AI |
-| 核验日期 | 2026-11-29 |
+| 核验日期 | 2026-12-04 |
 | 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
 
 此记录对应《五万分之一》。VocaDB 登记的参与演唱声库/歌手包括洛天依AI、乐正绫AI、言和AI、乐正龙牙AI。发行日期和曲目按来源分别记录；平台上架日期、实体发行日期及不同版本的轨数不能混为同一口径。
 
+核验补充（2026-12-04）：已核验 B站官方动态（opus/919781604552867880，K-1647_七点半，2024-04-13 发布）及 AllCPP 条目链接；VocaDB `2024-04-04` 与 dizzylab `2024-05-01` 日期口径仍分列保留。
+
 ### 来源
 
 - [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/41761)
 - [primary：dizzylab 创作者/社团数字发行页](https://www.dizzylab.net/d/one-50000th/)
+- [primary：Bilibili 官方动态（K-1647_七点半）](https://www.bilibili.com/opus/919781604552867880)
+- [primary：AllCPP 无差别同人站条目](https://www.allcpp.cn/d/669982.do)
 
 ### 曲目
 

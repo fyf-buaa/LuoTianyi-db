@@ -13,17 +13,20 @@
 | dizzylab当前数字版曲目数 | 16 |
 | VocaDB登记轨数 | 未收录完整曲目 |
 | 参与演唱（VocaDB登记） | 诗岸、星尘Infinity、永夜Minus、洛天依AI |
-| 核验日期 | 2026-11-29 |
+| 核验日期 | 2026-12-04 |
 | 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
 
 此记录对应《像素荒原》。VocaDB 登记的参与演唱声库/歌手包括诗岸、星尘Infinity、永夜Minus、洛天依AI。发行日期和曲目按来源分别记录；平台上架日期、实体发行日期及不同版本的轨数不能混为同一口径。
 
+核验补充（2026-12-04）：已核验 B站官方专辑试听 PV（BV12Vbxz6EKH，UP主 46_P，2025-08-16 投稿），简介明确记载“包含9首曲子，2025年9月10日正式发售”，与 dizzylab 数字版第 1–9 轨一致；数字版第 10–16 轨为 7 首 `-inst-` 伴奏轨，VocaDB 条目当前暂未录入曲目（0 轨）。
+
 ### 来源
 
 - [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/56108)
 - [primary：dizzylab 创作者/社团数字发行页](https://www.dizzylab.net/d/PixelWasteland/)
+- [primary：Bilibili 官方专辑试听 PV（BV12Vbxz6EKH，46_P）](https://www.bilibili.com/video/BV12Vbxz6EKH)
 
 ### 曲目
 

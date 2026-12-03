@@ -13,17 +13,20 @@
 | dizzylab当前数字版曲目数 | 12 |
 | VocaDB登记轨数 | 12 |
 | 参与演唱（VocaDB登记） | 乐正绫、乐正绫 V5 (Unknown)、乐正绫AI |
-| 核验日期 | 2026-11-29 |
+| 核验日期 | 2026-12-04 |
 | 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
 
 此记录对应《TraveLing》。VocaDB 登记的参与演唱声库/歌手包括乐正绫、乐正绫 V5 (Unknown)、乐正绫AI。发行日期和曲目按来源分别记录；平台上架日期、实体发行日期及不同版本的轨数不能混为同一口径。
 
+核验补充（2026-12-04）：已核验 B站官方预约动态（opus/1028942123949359105，雨巷独酌Rainfall，2025-02-01 发布）；VocaDB `2025-04` 与 dizzylab `2025-02-03` 日期口径仍分列保留。
+
 ### 来源
 
 - [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/45271)
 - [primary：dizzylab 创作者/社团数字发行页](https://www.dizzylab.net/d/TraveLing/)
+- [primary：Bilibili 官方预约动态（雨巷独酌Rainfall）](https://www.bilibili.com/opus/1028942123949359105)
 
 ### 曲目
 

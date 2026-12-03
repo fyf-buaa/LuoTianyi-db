@@ -13,7 +13,7 @@
 | dizzylab当前数字版曲目数 | 8 |
 | VocaDB登记轨数 | 8 |
 | 参与演唱（VocaDB登记） | 永夜Minus、牧心 AI 2、海伊 AI、星尘Infinity |
-| 核验日期 | 2026-11-29 |
+| 核验日期 | 2026-12-04 |
 | 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
@@ -24,6 +24,7 @@
 
 - [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/51268)
 - [primary：dizzylab 创作者/社团数字发行页](https://www.dizzylab.net/d/ZRJ3443/)
+- [primary：AllCPP 无差别同人站条目](https://www.allcpp.cn/d/1420128.do)
 
 ### 曲目
 

@@ -13,7 +13,7 @@
 | dizzylab当前数字版曲目数 | 6 |
 | VocaDB登记轨数 | 6 |
 | 参与演唱（VocaDB登记） | 洛天依AI、乐正绫AI |
-| 核验日期 | 2026-11-29 |
+| 核验日期 | 2026-12-04 |
 | 核验状态 | 部分核实，未确认字段见审计台账 |
 
 ### 描述
@@ -24,6 +24,7 @@
 
 - [database：VocaDB 专辑条目及曲目表](https://vocadb.net/Al/43504)
 - [primary：dizzylab 创作者/社团数字发行页](https://www.dizzylab.net/d/MGWR-01/)
+- [primary：AllCPP 无差别同人站条目](https://www.allcpp.cn/d/968581.do)
 
 ### 曲目
 
