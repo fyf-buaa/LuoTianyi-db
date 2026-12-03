@@ -1,0 +1,124 @@
+{
+  "batch_id": "E1-A",
+  "worker": "entities-core",
+  "completed_at": "2026-12-04T05:20:45+08:00",
+  "sources_file": "qa/audit-2026-12-04/sources/entities-core-E1-A.json",
+  "total_files": 23,
+  "results": [
+    {
+      "path": "core/luo-tian-yi.md",
+      "status": "cross_checked_with_documented_date_nodes",
+      "notes": "Added Yamaha VOCALOID official announcement (vocaloid.com/news/news_003, 2023-04-26 download launch); preserved domestic pre-order (2022-10-14) vs encyclopedia release (2023-02-11) boundary."
+    },
+    {
+      "path": "members/cang-qiong.md",
+      "status": "cross_checked_with_vocadb",
+      "notes": "Cross-checked with VocaDB 73875; documented 2019-06-28 vs 2019-07-09 release date distinction."
+    },
+    {
+      "path": "members/chi-yu.md",
+      "status": "cross_checked_with_vocadb_and_bilibili",
+      "notes": "Cross-checked with VocaDB 72386 and official Bilibili teaser av48874091 (2019-04-10)."
+    },
+    {
+      "path": "members/hai-yi.md",
+      "status": "cross_checked_with_vocadb",
+      "notes": "Cross-checked with VocaDB 74324; documented 2019-08-22 vs 2019-09-06 release date distinction."
+    },
+    {
+      "path": "members/shi-an.md",
+      "status": "cross_checked_with_vocadb_bilibili_youtube",
+      "notes": "Cross-checked with VocaDB 71416, Bilibili teaser av51838924, and official 星尘Stardust YouTube demo 1ab8U6_qtPQ confirming 诗岸Clay SynthV AI 2."
+    },
+    {
+      "path": "members/xing-chen.md",
+      "status": "cross_checked_with_vocadb_and_youtube",
+      "notes": "Cross-checked with VocaDB 35966 and official 星尘Stardust YouTube channel."
+    },
+    {
+      "path": "members/xin-hua.md",
+      "status": "cross_checked_with_gynoid_and_vocadb",
+      "notes": "Cross-checked with gynoid.co.jp/news/view/56/ and VocaDB 30995 / 196828."
+    },
+    {
+      "path": "members/miku.md",
+      "status": "cross_checked_with_piapro_sonicwire_vocadb",
+      "notes": "Cross-checked with piapro.net/pages/character, sonicwire Super Pack, and VocaDB 1."
+    },
+    {
+      "path": "media/netease.md",
+      "status": "resolved_verified_api",
+      "notes": "Verified 洛天依Official (ID 906118, musicSize 4919, albumSize 957) via NetEase artist API."
+    },
+    {
+      "path": "media/netease-luotianyi.md",
+      "status": "resolved_verified_api",
+      "notes": "Verified 洛天依 (ID 59655434, musicSize 10906, albumSize 361) via NetEase artist API."
+    },
+    {
+      "path": "media/qq-music.md",
+      "status": "resolved_verified_ssr",
+      "notes": "Verified singer_mid 003ktdcg3E4kaG (singer_id 61386, name 洛天依) via QQ Music SSR window.__INITIAL_DATA__."
+    },
+    {
+      "path": "media/qq-luotianyi.md",
+      "status": "unverified_identity_boundary_preserved",
+      "notes": "002fM1tb1rVj1p still returns generic shell page without singer data; cross-referenced 003ktdcg3E4kaG."
+    },
+    {
+      "path": "media/niconico.md",
+      "status": "verified_profile_title",
+      "notes": "Updated URL to www.nicovideo.jp/user/92180435 (HTTP 200 title 洛天依 - Luo Tianyi - ニコニコ); cross-referenced VocaDB 1778."
+    },
+    {
+      "path": "media/twitter-jp.md",
+      "status": "verified_profile_title",
+      "notes": "HTTP 200 title 洛天依（ルォ・テンイ） (@LTYjp) / X; cross-referenced VocaDB 1778."
+    },
+    {
+      "path": "media/twitter-luotianyi.md",
+      "status": "verified_profile_title_duplicate_retained",
+      "notes": "HTTP 200 title verified; duplicate of media/twitter-jp.md retained for downstream merge decision."
+    },
+    {
+      "path": "media/youtube.md",
+      "status": "verified_profile_title",
+      "notes": "HTTP 200 og:title 洛天依 - Luo Tianyi verified."
+    },
+    {
+      "path": "media/youtube-vsinger.md",
+      "status": "verified_profile_title",
+      "notes": "HTTP 200 og:title Vsinger Official (Vsinger_Official) verified."
+    },
+    {
+      "path": "media/weibo-luotianyi.md",
+      "status": "outbound_link_only_login_gate",
+      "notes": "Direct fetch hits Sina Visitor System; outbound link cross-referenced with vsinger.com/vsinger and VocaDB 1778."
+    },
+    {
+      "path": "media/weibo-vsinger-luotianyi.md",
+      "status": "outbound_link_only_login_gate_duplicate",
+      "notes": "Duplicate of media/weibo-luotianyi.md; Sina Visitor System gate."
+    },
+    {
+      "path": "media/weibo-vsinger.md",
+      "status": "outbound_link_only_login_gate",
+      "notes": "Direct fetch hits Sina Visitor System; outbound link cross-referenced with vsinger.com/vsinger."
+    },
+    {
+      "path": "media/douyin.md",
+      "status": "outbound_link_only_js_shell",
+      "notes": "Direct fetch returns JS/login shell without public profile metadata."
+    },
+    {
+      "path": "media/douyin-luotianyi.md",
+      "status": "outbound_link_only_js_shell_duplicate",
+      "notes": "Duplicate of media/douyin.md; JS/login shell."
+    },
+    {
+      "path": "media/facebook.md",
+      "status": "outbound_link_only_login_shell",
+      "notes": "Direct fetch returns login/JS shell; outbound link cross-referenced with VocaDB 1778."
+    }
+  ]
+}
