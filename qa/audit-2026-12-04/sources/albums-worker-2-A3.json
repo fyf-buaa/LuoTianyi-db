@@ -1,0 +1,565 @@
+{
+  "batch_id": "A3",
+  "worker": "albums-worker-2",
+  "generated_at": "2026-12-03T22:03:28.245926+00:00",
+  "total_http_200_entries": 29,
+  "sources": [
+    {
+      "path": "albums/talang-wangchuanfenghualuxilieerzhuansv-chiyuhaiyishiancangqiong.md",
+      "url": "https://vocadb.net/api/albums/30524?fields=Names,Tracks,Artists,WebLinks",
+      "kind": "vocadb_album",
+      "checked_at": "2026-12-03T22:02:52.611754+00:00",
+      "http_status": 200,
+      "raw_sha256": "6c6f001d05fa15682312e5aada100ace17dfa3baff7c3114799f46ae36adfdba",
+      "extracted_fields": {
+        "id": 30524,
+        "name": "踏浪",
+        "discType": "Compilation",
+        "releaseDate": {
+          "isEmpty": false,
+          "month": 9,
+          "year": 2021
+        },
+        "tracks_count": 10,
+        "tracks": [
+          "天下局",
+          "青鸟衔风",
+          "木兰行",
+          "好字唯之",
+          "不可道",
+          "是非",
+          "谓剑",
+          "千秋梦",
+          "易安难安",
+          "水叙湖风"
+        ],
+        "artistString": "Various artists"
+      }
+    },
+    {
+      "path": "albums/taoyuanfeimengshengyu.md",
+      "url": "https://api.bgm.tv/v0/subjects/552713",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T22:02:53.850923+00:00",
+      "http_status": 200,
+      "raw_sha256": "c53f5e846c3555ecb6b9e2c167755adcb035f40a41c9b9883a4b5a2ab4511a7e",
+      "extracted_fields": {
+        "id": 552713,
+        "name": "桃源非梦~声语~",
+        "name_cn": "桃源非梦~声语~",
+        "date": "2024-02-24",
+        "total_episodes": 6
+      }
+    },
+    {
+      "path": "albums/taoyuanfeimengshengyu.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=552713&limit=100",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T22:02:55.669162+00:00",
+      "http_status": 200,
+      "raw_sha256": "273ce7a94b624e729c152999850f2fdc4c5e371a78f03b02fca7a7492468b5bf",
+      "extracted_fields": {
+        "tracks_count": 6,
+        "tracks": [
+          "非梦",
+          "想象夏季清风",
+          "春兰秋菊的交替",
+          "AVALON | EDEN",
+          "The USS Laffey",
+          "Hush little Hornet"
+        ]
+      }
+    },
+    {
+      "path": "albums/thenocturne-xingchenchiyuyongye.md",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=247142600",
+      "kind": "bili_video",
+      "checked_at": "2026-12-03T22:02:55.777256+00:00",
+      "http_status": 200,
+      "raw_sha256": "b6fa51fd3b2c439672ef40a8633cdb4fd67bccd66b5d32cdde859fda4e62d37e",
+      "extracted_fields": {
+        "bvid": "BV1Ev411a7ex",
+        "aid": 247142600,
+        "title": "【专辑试听】THE NOCTURNE【Ft.星尘/Minus/赤羽】",
+        "owner": "SAKUYAH",
+        "uid": 605840,
+        "pubdate_utc": "2021-03-16",
+        "pages": 1
+      }
+    },
+    {
+      "path": "albums/tiangongjiuwen.md",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=28159873",
+      "kind": "bili_video",
+      "checked_at": "2026-12-03T22:02:55.869313+00:00",
+      "http_status": 200,
+      "raw_sha256": "f530be8d0ae3505752f0f2ee4a28e0f72d387b626a7f99e5d010306a833fff52",
+      "extracted_fields": {
+        "bvid": "BV13s411w79d",
+        "aid": 28159873,
+        "title": "洛天依 乐正绫 原创古风音乐专辑【天宫九问】宣传PV 阳C音乐 首发Hi-Res DSD",
+        "owner": "账号已注销",
+        "uid": 355181783,
+        "pubdate_utc": "2018-07-31",
+        "pages": 1
+      }
+    },
+    {
+      "path": "albums/twilights-ep.md",
+      "url": "https://www.dizzylab.net/d/TwilightsEP/",
+      "kind": "dizzylab",
+      "checked_at": "2026-12-03T22:02:59.004368+00:00",
+      "http_status": 200,
+      "raw_sha256": "318e988516f28184492a2739efbfec90f6f01e48d170efabb62610fbd972f8b1",
+      "extracted_fields": {
+        "title": "Twilights EP - dizzylab",
+        "dates_found": [
+          "2026年3月8"
+        ],
+        "tracks_sample": [
+          "试听 2. 向无归岸 Towards Lost Shore - ZClear 九岁不行 一盒肥皂泡_ 落晖 牧心 (04:09)",
+          "试听 3. 海与光的破晓​​ Tide Dawn - ZClear 单身汪先生 北境秋风 星尘 海伊 (04:08)",
+          "试听 4. 海与光的黄昏 Tide Dusk - ZClear 陌地枯生 John_Em Eid_Shaklebolt 星尘 海伊 (04:01)",
+          "试听 5. 夜光灯 Twilights - ZClear 九岁不行 Zero 北境秋风 不伊子 苍穹 洛天依 (04:32)"
+        ]
+      }
+    },
+    {
+      "path": "albums/weiyi.md",
+      "url": "https://api.bgm.tv/v0/subjects/299242",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T22:03:00.608561+00:00",
+      "http_status": 200,
+      "raw_sha256": "527e673cf05f175ba02b2d7e432e66017e73b77e81fecfd70129e2a19d3a5694",
+      "extracted_fields": {
+        "id": 299242,
+        "name": "唯Yi",
+        "name_cn": "唯Yi",
+        "date": "2019-04-30",
+        "total_episodes": 9
+      }
+    },
+    {
+      "path": "albums/weiyi.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=299242&limit=100",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T22:03:02.198486+00:00",
+      "http_status": 200,
+      "raw_sha256": "83ed496ec5dfb498092a1d9f4d8ac5db60cd57f4cbc1ddf02ab98ef085ba36e6",
+      "extracted_fields": {
+        "tracks_count": 9,
+        "tracks": [
+          "乖张",
+          "黑蜜子",
+          "失重银河",
+          "小孩她知道",
+          "心空",
+          "Lannie",
+          "HOME",
+          "Rainy Bunny",
+          "无重力银河（bonus track）"
+        ]
+      }
+    },
+    {
+      "path": "albums/wutongyuyinhua.md",
+      "url": "https://www.dizzylab.net/d/MF-V-01/",
+      "kind": "dizzylab",
+      "checked_at": "2026-12-03T22:03:05.106645+00:00",
+      "http_status": 200,
+      "raw_sha256": "18d2f77fe6e6bb2974595bcf7c7e2b51ebdef38331db26c3f5d6cab779170fd5",
+      "extracted_fields": {
+        "title": "梧桐与银桦 - dizzylab",
+        "dates_found": [
+          "2023.7.10",
+          "2023年10月6"
+        ],
+        "tracks_sample": [
+          "试听 2. 梧桐与银桦（伴奏） - Reguluz (04:39)"
+        ]
+      }
+    },
+    {
+      "path": "albums/xiamoqingchun-solpie.md",
+      "url": "https://api.bgm.tv/v0/subjects/91184",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T22:03:06.402786+00:00",
+      "http_status": 200,
+      "raw_sha256": "031b797b7231ac90dcbeec2fbe91e953a96896c7e9026829c22adba2de29bd28",
+      "extracted_fields": {
+        "id": 91184,
+        "name": "夏末青春",
+        "name_cn": "夏末青春",
+        "date": "2010-08-07",
+        "total_episodes": 11
+      }
+    },
+    {
+      "path": "albums/xiamoqingchun-solpie.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=91184&limit=100",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T22:03:07.793369+00:00",
+      "http_status": 200,
+      "raw_sha256": "f8dea575224c8c4d631ac09fccb8618d13aef1f2bf770c7ecf1734a0e051e70d",
+      "extracted_fields": {
+        "tracks_count": 11,
+        "tracks": [
+          "夏末青春",
+          "晓秋月明",
+          "月·西江",
+          "尧山神庙",
+          "一月的秘密",
+          "夏米娜风",
+          "茉莉纱雨",
+          "这年夏天",
+          "拥抱的距离",
+          "First Xmas",
+          "无题春风·二月花"
+        ]
+      }
+    },
+    {
+      "path": "albums/xiariyingshierzhicaijiaoban.md",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16MKTzQEEM",
+      "kind": "bili_video",
+      "checked_at": "2026-12-03T22:03:07.882897+00:00",
+      "http_status": 200,
+      "raw_sha256": "273896e08389877a4bafc1d794a87dcc956cbf2a8244ae318535b5f165d46625",
+      "extracted_fields": {
+        "bvid": "BV16MKTzQEEM",
+        "aid": 114716663876115,
+        "title": "【言和同人原创专辑】夏日应时而至【言和十二周年】【言和同好会】",
+        "owner": "言和同好会",
+        "uid": 21764538,
+        "pubdate_utc": "2025-06-21",
+        "pages": 1
+      }
+    },
+    {
+      "path": "albums/xichunqu.md",
+      "url": "https://zh.moegirl.org.cn/%E6%83%9C%E6%98%A5%E5%8E%BB",
+      "kind": "moegirl",
+      "checked_at": "2026-12-03T22:03:08.549621+00:00",
+      "http_status": 200,
+      "raw_sha256": "4c200390cb3f927739fe8890622b41bc5d1fcd83692f5a92166475fd4b4fce6c",
+      "extracted_fields": {
+        "title": "惜春去 - 萌娘百科 万物皆可萌的百科全书"
+      }
+    },
+    {
+      "path": "albums/xinfengzhibei.md",
+      "url": "https://api.bgm.tv/v0/subjects/701660",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T22:03:09.818842+00:00",
+      "http_status": 200,
+      "raw_sha256": "0d687ca90c48348220ac2a6cca52dfbaeb065cc941252a1b30b5921f81dc77d4",
+      "extracted_fields": {
+        "id": 701660,
+        "name": "信风至北",
+        "name_cn": "",
+        "date": "2026-08-25",
+        "total_episodes": 4
+      }
+    },
+    {
+      "path": "albums/xinfengzhibei.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=701660&limit=100",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T22:03:11.204264+00:00",
+      "http_status": 200,
+      "raw_sha256": "39ab0eb7f8b860af425f2bbcc3387f0cf4e9ccf26fecafe0438f1d168845711d",
+      "extracted_fields": {
+        "tracks_count": 4,
+        "tracks": [
+          "信风至北",
+          "长情",
+          "挚爱",
+          "遥远的续想"
+        ]
+      }
+    },
+    {
+      "path": "albums/xinfengzhibei.md",
+      "url": "https://www.dizzylab.net/d/QKXFZB1007/",
+      "kind": "dizzylab",
+      "checked_at": "2026-12-03T22:03:13.904958+00:00",
+      "http_status": 200,
+      "raw_sha256": "485a7d5fca5f62a899ab2f79b4161d975e451ae18e8521a3a5d022e415e6912a",
+      "extracted_fields": {
+        "title": "信风至北 - dizzylab",
+        "dates_found": [
+          "2025年8月26"
+        ],
+        "tracks_sample": [
+          "试听 2. 长情 - Bung Kon (03:55)",
+          "试听 3. 挚爱 - Licis (04:02)",
+          "试听 4. 遥远的续想 - Licis (03:22)"
+        ]
+      }
+    },
+    {
+      "path": "albums/xinglin-xingsha.md",
+      "url": "https://vocadb.net/api/albums/27154?fields=Names,Tracks,Artists,WebLinks",
+      "kind": "vocadb_album",
+      "checked_at": "2026-12-03T22:03:16.843018+00:00",
+      "http_status": 200,
+      "raw_sha256": "eda6294d14d8b05fbffd3e362389492a6038c4fdd048c1db1203e9b2a3f222aa",
+      "extracted_fields": {
+        "id": 27154,
+        "name": "星临",
+        "discType": "Album",
+        "releaseDate": {
+          "isEmpty": false,
+          "month": 10,
+          "year": 2018
+        },
+        "tracks_count": 12,
+        "tracks": [
+          "星临",
+          "星存Ⅱ✡Heart In The STAR",
+          "星存Ⅱ✡STAR In My Heart",
+          "星语✡whisper of the star",
+          "雪色无题诗",
+          "狐行",
+          "醉江天",
+          "厌世者与赞美诗",
+          "醉·遗梦十年",
+          "小熊座α与梦境",
+          "海城绘本",
+          "星存Ⅲ Star in out Hearts"
+        ],
+        "artistString": "Various artists"
+      }
+    },
+    {
+      "path": "albums/xinglin-xingsha.md",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=32802101",
+      "kind": "bili_video",
+      "checked_at": "2026-12-03T22:03:16.953339+00:00",
+      "http_status": 200,
+      "raw_sha256": "91df4768a9e7ead19474e98e7d100ef56f88f4c1820c4d2a690c26b1595fb4d2",
+      "extracted_fields": {
+        "bvid": "BV1WW411m7VY",
+        "aid": 32802101,
+        "title": "【星砂中心原创专辑】✡星临✡全曲试听PV",
+        "owner": "海月零",
+        "uid": 5436976,
+        "pubdate_utc": "2018-10-01",
+        "pages": 1
+      }
+    },
+    {
+      "path": "albums/xuanxie-catharsis-chuyinweilai.md",
+      "url": "https://api.bgm.tv/v0/subjects/552729",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T22:03:18.331503+00:00",
+      "http_status": 200,
+      "raw_sha256": "11378d138239fc69d2f182a07436c40baeb3dc5cc306ab1b5999f949393dce93",
+      "extracted_fields": {
+        "id": 552729,
+        "name": "宣泄 Catharsis",
+        "name_cn": "宣泄 Catharsis",
+        "date": "2023-09-29",
+        "total_episodes": 7
+      }
+    },
+    {
+      "path": "albums/xuanxie-catharsis-chuyinweilai.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=552729&limit=100",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T22:03:19.827050+00:00",
+      "http_status": 200,
+      "raw_sha256": "2b97d28c43127bc1c536e252ec896ffd2fdfada8831619bc9259dffad98b4093",
+      "extracted_fields": {
+        "tracks_count": 7,
+        "tracks": [
+          "粉色傍晚",
+          "是否",
+          "情绪让我崩溃",
+          "雪夜",
+          "盗月",
+          "缺氧",
+          "芳香四溢"
+        ]
+      }
+    },
+    {
+      "path": "albums/yanqingbufencongbzhanbayinpin-luotianyiyanheshianyongye.md",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qw4m1C7c4",
+      "kind": "bili_video",
+      "checked_at": "2026-12-03T22:03:19.931811+00:00",
+      "http_status": 200,
+      "raw_sha256": "4d52b26ed3ce96bd0895f0fd52438e32dfd74bb86a2efb9a6bcf153d51f3192e",
+      "extracted_fields": {
+        "bvid": "BV1qw4m1C7c4",
+        "aid": 1103990415,
+        "title": "【虚拟歌姬实体专辑】《言青》试听PV：高中社团作品",
+        "owner": "账号已注销",
+        "uid": 488262252,
+        "pubdate_utc": "2024-05-01",
+        "pages": 1
+      }
+    },
+    {
+      "path": "albums/yilai.md",
+      "url": "https://api.bgm.tv/v0/subjects/326097",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T22:03:21.200305+00:00",
+      "http_status": 200,
+      "raw_sha256": "a750523ec6ae2390528c34ba6a87b2aee7dacbe23c8dcc8917afc3daddb67bd5",
+      "extracted_fields": {
+        "id": 326097,
+        "name": "依·睐",
+        "name_cn": "依·睐",
+        "date": "2020-11-06",
+        "total_episodes": 9
+      }
+    },
+    {
+      "path": "albums/yilai.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=326097&limit=100",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T22:03:22.553479+00:00",
+      "http_status": 200,
+      "raw_sha256": "fd35df70698e26f0680e8f52601a630b832bfb09b29a42ac5fe86c04c6d1872c",
+      "extracted_fields": {
+        "tracks_count": 9,
+        "tracks": [
+          "毕业前限定一日",
+          "今天也很抱歉拒绝了你",
+          "在某一个隆冬决定与世界决别",
+          "别再走了",
+          "起床气中！勿打扰嗷！",
+          "毕业前限定一日REMIX",
+          "最堪消磨寂寞人",
+          "圣院离莺",
+          "安全岛"
+        ]
+      }
+    },
+    {
+      "path": "albums/yiluxiangsui-luotianyilezhenglingyanhe.md",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bG411a7Sh",
+      "kind": "bili_video",
+      "checked_at": "2026-12-03T22:03:22.643976+00:00",
+      "http_status": 200,
+      "raw_sha256": "f5fced38d9ea28ab781f90aadf68835374609e453e36913c69614356ca8ea082",
+      "extracted_fields": {
+        "bvid": "BV1bG411a7Sh",
+        "aid": 409778013,
+        "title": "【洛天依/言和/乐正绫 原创作品集】《依路相随》宣发试听PV",
+        "owner": "不羁阁Club",
+        "uid": 346344929,
+        "pubdate_utc": "2023-12-22",
+        "pages": 1
+      }
+    },
+    {
+      "path": "albums/yisehemingchromatic-harmony.md",
+      "url": "https://api.bgm.tv/v0/subjects/566815",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T22:03:23.860575+00:00",
+      "http_status": 200,
+      "raw_sha256": "308b084b2ae3e27fb8e8d2a9d95925d4435d1a0f62f680a8e6c4b899804f711a",
+      "extracted_fields": {
+        "id": 566815,
+        "name": "异色合鸣Chromatic Harmony",
+        "name_cn": "异色合鸣",
+        "date": "2025-05-03",
+        "total_episodes": 24
+      }
+    },
+    {
+      "path": "albums/yisehemingchromatic-harmony.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=566815&limit=100",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T22:03:25.475799+00:00",
+      "http_status": 200,
+      "raw_sha256": "6ac6ca21b059a0ef9e52f09d926f373ff52002b4a0159fa6bad075eb2acb6fd4",
+      "extracted_fields": {
+        "tracks_count": 24,
+        "tracks": [
+          "赏味期限",
+          "杯中我",
+          "窗框",
+          "残翅蝶",
+          "终将追上一等月",
+          "天方月谭",
+          "Яebirth",
+          "欢灯结彩",
+          "午夜，酒，你",
+          "熔火 赤羽Ver.",
+          "熔火 戚染Ver.",
+          "双环螺纹",
+          "暖梦花园",
+          "滴答滴答",
+          "今日回响",
+          "剥壳",
+          "败给时间的夜",
+          "wall",
+          "红句号",
+          "静默期",
+          "溺剑",
+          "仲夏解离",
+          "Star of Bethlehem 冷冬星",
+          "倾杯一梦"
+        ]
+      }
+    },
+    {
+      "path": "albums/yiyanfantexi.md",
+      "url": "https://api.bgm.tv/v0/subjects/604031",
+      "kind": "bgm_subject",
+      "checked_at": "2026-12-03T22:03:26.711369+00:00",
+      "http_status": 200,
+      "raw_sha256": "8152858c4df0171374c84cc1236f723e409b2eb95554f7ece804b4a1fcdcf38f",
+      "extracted_fields": {
+        "id": 604031,
+        "name": "依盐范特西",
+        "name_cn": "",
+        "date": "2025-09-19",
+        "total_episodes": 10
+      }
+    },
+    {
+      "path": "albums/yiyanfantexi.md",
+      "url": "https://api.bgm.tv/v0/episodes?subject_id=604031&limit=100",
+      "kind": "bgm_episodes",
+      "checked_at": "2026-12-03T22:03:28.125564+00:00",
+      "http_status": 200,
+      "raw_sha256": "ae81f735d6f47ce4278eca1a9b8c515c973200de4d301ccf3b825ac491381cdf",
+      "extracted_fields": {
+        "tracks_count": 10,
+        "tracks": [
+          "丹青",
+          "代表爱消灭你",
+          "11月19日",
+          "出鞘",
+          "血统",
+          "三言二语难说请的我",
+          "等君一万年",
+          "Number Seven",
+          "那些我所熟悉的伤疤",
+          "The Outro"
+        ]
+      }
+    },
+    {
+      "path": "albums/yuzhongchezhan-luotianyi.md",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Vg4y1c7T4",
+      "kind": "bili_video",
+      "checked_at": "2026-12-03T22:03:28.241903+00:00",
+      "http_status": 200,
+      "raw_sha256": "e1a7901e3bb16ab41eb38c22b2eb80d25d0d01db64271c57d12327c4c86568e1",
+      "extracted_fields": {
+        "bvid": "BV1Vg4y1c7T4",
+        "aid": 826409079,
+        "title": "【洛天依AI原创】雨中车站 Pt.1（个人专辑）",
+        "owner": "米梅林",
+        "uid": 3494350111640313,
+        "pubdate_utc": "2023-05-24",
+        "pages": 6
+      }
+    }
+  ]
+}
