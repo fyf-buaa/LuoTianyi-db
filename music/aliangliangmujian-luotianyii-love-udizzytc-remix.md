@@ -37,6 +37,10 @@
 
 《阿良良木健-【洛天依】I LOVE U（Dizzy.TC3 remix）》是由dizzytc3创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)

@@ -37,6 +37,10 @@
 
 《爱如阳光》是由P主KunKi114514（UID 163104011）创作的洛天依VOCALOID中文原创歌曲。KunKi114514是中文VOCALOID社区的活跃制作人，曾担任殿堂曲《你看 世界好美》洛天依/言和/乐正绫/星尘版的策划，并与希弥留留梓联合主办2026年"天津·中文VoCaloid同人Only01依洛听澜"展会。KunKi114514的已知作品包括《你在我眼中绽放》《红烛泪》《Tell Your World》洛天依翻调等。然而，《爱如阳光》这首歌曲未收录于VCPedia、萌娘百科或MidiShow等中文VOCALOID数据库，bilibili亦无法搜索到该P主的同名作品，因此具体的作词、作曲、编曲、调教、发行日期及歌词信息暂不可考。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)

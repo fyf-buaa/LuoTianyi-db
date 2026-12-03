@@ -37,6 +37,10 @@
 
 《爱未盛开》是由P主yongyuanhuanying（永远幻影）创作的洛天依VOCALOID中文原创歌曲，风格标注为"非主流风"，于2022年5月28日投稿至bilibili。歌曲时长3:38，标题"爱未盛开"意指"爱尚未绽放就已枯萎"，契合"非主流"风格中常见的内敛、忧郁基调。注：原文件中的"yongyuanhuanying"拼音对应创作者/UP主名为"永远幻影"（Forever Phantom），与"永远欢迎"为不同汉字但拼音相同。本歌曲未收录于萌娘百科或VCPedia等中文VOCALOID数据库，因此暂无公开的作词、作曲、编曲、调教等详细staff信息。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)
