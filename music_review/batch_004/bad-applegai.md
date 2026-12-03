@@ -1,8 +1,6 @@
 # music:bad-applegai
 ## Bad Apple！！（改）
 
-> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
-
 ### 基本信息
 | 字段 | 值 |
 |------|----|
@@ -20,24 +18,31 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 未检索到可交叉确认的B站具体投稿或VocaDB条目；核心字段待核实 |
 
-### 演唱者
-- **luo-tian-yi** (中文名: 洛天依): Chinese VOCALOID virtual singer developed by Shanghai Wangcheng, using VOCALOID 4 engine, known for her cute high-pitched voice and is one of the most popular Chinese virtual singers.
-- **yue-zheng-ling** (中文名: 乐正绫): Chinese VOCALOID virtual singer developed by Shanghai Wangcheng, using VOCALOID 4 engine, has a lively and energetic voice style.
+### 核验说明
 
-### 创作团队
-- **P主/作者**: 王曦临 - 暂无资料
-- **作词**: 暂无资料
-- **作曲**: 暂无资料
-- **编曲**: 暂无资料
+核验截止日期：2026-12-04。本轮已检索 VocaDB 曲目库及公开检索接口，未找到可与本条目曲名及P主交叉确认的 B站具体投稿或 VocaDB 记录（未检索到匹配不代表作品不存在）。仍待核实字段：视频ID、B站投稿日期、发行日期、VocaDB、演唱全阵容、作词/作曲/编曲/调教。原导入信息已在下方保留，未作事实升级，亦未替换未核实主页链接。
 
-### 歌曲背景
-《Bad Apple！！（改）》是基于《Bad Apple》改编的VOCALOID合唱作品，"改"表明这是原版的改编版本，保留了原曲的经典元素并进行了重新诠释。
+### 原导入线索（未逐项核实）
 
-### 歌曲背景
+以下逐段保留本库原导入资料，仅供检索与追溯；未逐项核实，可能混有其他演唱版本、错误日期、错误链接、歌词转录或主观解读。它们不属于上述指定投稿已核对的事实。人物/作者通用模板简介未作为歌曲事实恢复。
 
-《Bad Apple！！（改）》是由wangxilin创作由洛天依、乐正绫演唱的vocaloid风格音乐作品。
+> 原段落：创作团队
+>
+> - **P主/作者**: 王曦临 - 暂无资料
+> - **作词**: 暂无资料
+> - **作曲**: 暂无资料
+> - **编曲**: 暂无资料
+
+> 原段落：歌曲背景
+>
+> 《Bad Apple！！（改）》是基于《Bad Apple》改编的VOCALOID合唱作品，"改"表明这是原版的改编版本，保留了原曲的经典元素并进行了重新诠释。
+
+> 原段落：歌曲背景
+>
+> 《Bad Apple！！（改）》是由wangxilin创作由洛天依、乐正绫演唱的vocaloid风格音乐作品。
 
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [bilibili](https://www.bilibili.com/)（原导入主页链接，尚未核实到具体投稿URL）
