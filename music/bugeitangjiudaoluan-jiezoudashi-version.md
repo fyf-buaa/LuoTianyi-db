@@ -40,5 +40,9 @@
 
 - 所引 [BV1vs411s7rN](https://www.bilibili.com/video/BV1vs411s7rN/) 的实际视频标题为“【洛天依万圣节原创/PV付】不给糖就捣乱【iKz】”，投稿者“iKz_茶壶”，投稿日期 2016-10-29。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：B站视频API、VocaDB Song API 及本地索引）：原表所引 BV1vs411s7rN 为本家原曲投稿《【洛天依万圣节原创/PV付】不给糖就捣乱【iKz】》（UP主：iKz_茶壶）；“节奏大师 Version”游戏/流媒体版本尚未单独核实，暂保留待核。
+
 ### 来源
 - [bilibili](https://www.bilibili.com/video/BV1vs411s7rN/)
