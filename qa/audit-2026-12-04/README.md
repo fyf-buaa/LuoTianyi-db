@@ -31,5 +31,7 @@
 | `E2-B` | `entities-events` | 47（更新 23） | 23 | 24（边界保留） | 33 | `62a453ab56cc897c7a3c67c1a9f7c3369c4f06b1` | `2a9f1b29eba10a15e8eb215301e724cd48b41ea1` | 25 `timeline` + 22 `merchandise`（Good Smile/Hpoi/B站/央媒等一手源，24 份边界保留） |
 | `A2` | `albums-worker` | 39（修改 37） | 10 | 29（边界保留） | 21 | `8e2227816dd61a569eb910c19f11f2b6a46b7c86` | `b307082d10bfdaaee8423bb32fcd624081db6a1b` | 39 份未确认 `albums/*.md`（升级 10 份经 VocaDB/Bangumi/B站/萌百核实，保留 29 份未确认边界） |
 | `E2-C` | `entities-events` | 28（更新 5） | 5 | 23（边界保留） | 16 | `c65ee262a18af496cdda8990f8a8b1c900316b9a` | `71566ca81938eb0d6214b45c49d6b82493233fa8` | 28 份 `fanworks/*.md`（完成 `entities-events` 范围；5 份 VocaDB 专辑升级，23 份保留本地盘/已核边界） |
+| `C4` | `creators-worker` | 40 | 34 | 6（边界保留） | 103 | `959f72f98568ac7dc066331c7e3225c4b651a882` | `d7204e881a1967752a42044d95d6e7719f2d54d9` | 40 份 `creators/*.md`（15 双源、12 B 站账号+投稿、4 名片、2 STAFF、1 已注销双源、6 边界未决） |
+| `Batch_006` | `music-batch-2` | 102（48 实体） | 24 实体 | 24 实体 | 39 | `f271cefe7b7a9c9b6ef895962d9770989292c4e1` | `945e1d551c6d37fe058b1a4d0731ba294c8e2e62` | 48 项非 M0 实体（跳过 2 项 M0；16 新核实、8 已升级保留、24 未决保留，跨 102 份副本） |
 
 详见 [`progress-ledger.json`](progress-ledger.json)。
