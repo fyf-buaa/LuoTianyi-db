@@ -20,6 +20,7 @@
 | 调教 |  |
 | 视频ID | BV1Eb411s78d |
 | 播放量 | 4416 |
+| 核验状态 | 所引投稿及VocaDB条目创作者为豆腐P，与表内P主引用存在归属冲突，待核实 |
 
 ### 演唱者
 - **xing-chen** (中文名: 星尘): 2015年由Quadimension与上海禾念合作推出的中文VOCALOID虚拟歌手，使用VOCALOID4引擎，以沉稳成熟的青年男性声线著称。
@@ -38,6 +39,9 @@
 
 - 所引 [BV1Eb411s78d](https://www.bilibili.com/video/BV1Eb411s78d/) 的实际视频标题为“【洛天依心华星尘原创】魔法趴体【豆腐P】”，投稿者“豆腐P”，投稿日期 2019-04-01。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
-### 来源
+### 来源核查记录（2026-12-04）
 
-- [bilibili](https://www.bilibili.com/video/BV1Eb411s78d/)
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip` 及公开网页检索）：实时核验所引 [BV1Eb411s78d](https://www.bilibili.com/video/BV1Eb411s78d/)（标题“【洛天依心华星尘原创】魔法趴体【豆腐P】”，投稿者：豆腐P［UID 404701］，投稿日期 2019-04-01，实时播放量 4461；简介“演唱：碧月修花的洛天依 & 心华 & 星尘 / 音乐 & 其他：豆腐P”），并匹配本地 VocaDB 快照 `S/232769`（豆腐P feat. 洛天依, 星尘, 心華）；但原表 `P主` 字段记为 `creator:zhihuixiebaledehuapianp`（只会写芭乐的滑片P，UID 454277925，疑因历史 slug 迁移碰撞所致），存在创作者实体归属冲突，暂不直接升级或覆写创作者引用。待核实字段：P主创作者归属、STAFF细分署名及演唱声库版本。
+
+### 来源
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/video/BV1Eb411s78d/)

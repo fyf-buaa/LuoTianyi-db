@@ -20,6 +20,7 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 未检索到与原表P主匹配的B站投稿或VocaDB条目；核心字段待核实 |
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
@@ -30,6 +31,9 @@
 ### 歌曲背景
 《觅香》是由yugulubaijiyu创作、洛天依演唱的VOCALOID中文原创作品，首发于bilibili平台。歌曲以"觅香"为主题，旋律风格为流行曲风。
 
-### 来源
+### 来源核查记录（2026-12-04）
 
-- [bilibili](https://www.bilibili.com/)
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip` 及公开网页检索）：检索到同名翻调稿件 `BV1NW411n7q6`（标题“【洛天依】觅香（cover.粟先达）”，UP主：饭多多鸭，调教：幻都，投稿日期 2018-02-07），经实时接口核验与本条原表 `P主` `creator:yugulubaijiyu`（魚咕噜（摆寄魚），UID 123133）无署名关联，不予混入；暂未检出魚咕噜名下《觅香》的 B站具体投稿或 VocaDB 记录。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
+### 来源
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
