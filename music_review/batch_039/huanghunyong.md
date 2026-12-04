@@ -34,5 +34,9 @@
 ### 歌曲背景
 《黄昏咏》是由zhihuixiebaledehuapianp创作、洛天依演唱的VOCALOID中文原创曲，以黄昏为背景进行咏叹。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：B站 API、VocaDB Song API 及本地索引）：检索到 VocaDB S/91340（《黄昏咏》，野良犬P / 猫尾++），关联 B站旧投稿 av2551734 当前已失效（code 62002），且 VocaDB 标注演唱为猫尾++，与本条原收录演唱（core:luo-tian-yi）及P主别名待核实。 待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [other](https://www.bilibili.com/)
