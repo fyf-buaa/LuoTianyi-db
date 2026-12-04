@@ -30,5 +30,9 @@
 ### 歌曲背景
 《气球》是由conglaimeiyouzhongguojiangdesheep创作、洛天依演唱的VOCALOID中文原创曲，投稿至bilibili平台。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：检索 2026-11-29 本地 VocaDB 快照仅见林震Linz、ilem版《气球》（`S/857467`，已对应同批 `music:qiqiu-2`）及 Cos_Xita 诗岸版《气球》（`S/1028072`，BV1VZ4y1o7Zm），暂未检索到表内 `creator:conglaimeiyouzhongguojiangdesheep`（从来没有中过奖的Sheep，UID 8851565）发布的洛天依《气球》对应 B站 BV 号。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)

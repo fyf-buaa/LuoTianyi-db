@@ -32,6 +32,10 @@
 ### 歌曲背景
 《秋江枫月夜》是由青天纤云创作的国风电子系列原创曲，本版本为7.0团圆版，由A186p使用ACE Studio引擎调教，由洛天依AI和乐正绫AI演唱。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：检索青天纤云关联《秋江枫月夜》公开系列版本可见 2022-02-20 VOCALOID版（BV1oY411V7wr）及 2022-05-08 洛天依AI乐正绫V5殿堂版（BV1HA4y1S7jL，已对应同批条目），但暂未在 B站公开视频接口或 2026-11-29 本地 VocaDB 快照中确认 2023-01-13“7.0-团圆版（ACE Studio Cover）”的有效 BV 号。待核实字段：视频ID、B站投稿日期、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

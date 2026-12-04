@@ -1,0 +1,639 @@
+{
+  "worker": "music-r6-2",
+  "batch": "Batch_046",
+  "generated_at": "2026-12-04T15:49:00+08:00",
+  "http_200_count": 35,
+  "vocadb_live_note": "Live VocaDB API request timed out / restricted under Cloudflare protection; per anti-bot rule no challenge bypass was attempted, and local 2026-11-29 snapshot qa/audit-2026-11-29/music-vocadb-catalog.zip was used for VocaDB cross-referencing.",
+  "sources": [
+    {
+      "entity": "music:qingdeng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PW411h7yU",
+      "checked_at": "2026-12-04T15:04:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "5b71d10ee77ffaa46c2ad8738f18657c5e4493cbf8b3343f726c79da037a189d",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1PW411h7yU",
+        "aid": 17070150,
+        "title": "【音阙诗听】【洛天依】青灯",
+        "owner": "音阙诗听",
+        "owner_mid": 55775966,
+        "pubdate": "2017-12-08",
+        "view": 44967
+      }
+    },
+    {
+      "entity": "music:qingdianxinhuitongelectric-ver-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nq4y1S7s3",
+      "checked_at": "2026-12-04T15:03:55+08:00",
+      "http_status": 200,
+      "raw_sha256": "8b42152afd2661811792d37b20472c3ca6fcd0d81cd5d0f4c206e1b05c06cbd4",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1nq4y1S7s3",
+        "aid": 589849008,
+        "title": "【洛天依原创】轻点，心会痛(electric ver.)——就在我心中轻轻走过",
+        "owner": "枫音Atsuko",
+        "owner_mid": 8824322,
+        "pubdate": "2021-08-15",
+        "view": 39571
+      }
+    },
+    {
+      "entity": "music:qingdianxinhuitongelectric-ver",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV177411f72Q",
+      "checked_at": "2026-12-04T15:04:04+08:00",
+      "http_status": 200,
+      "raw_sha256": "c2a7f17779095fca48afcd187b8066d954cafe991e88b7888bd78173026c9053",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV177411f72Q",
+        "aid": 96567067,
+        "title": "【洛天依】轻点，心会痛【原创曲】",
+        "owner": "小熠不是小姨",
+        "owner_mid": 22873623,
+        "pubdate": "2020-03-22",
+        "view": 94481
+      }
+    },
+    {
+      "entity": "music:qingganwangyanwutaiju-featluotianyi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LQ4y1c7sJ",
+      "checked_at": "2026-12-04T15:04:04+08:00",
+      "http_status": 200,
+      "raw_sha256": "b8a13c40533b80642737baa2704fde764a7c2087e5b94fd86d85a794413b0210",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1LQ4y1c7sJ",
+        "aid": 709179804,
+        "title": "【洛天依原创】情感妄言：舞台剧 - QGRay",
+        "owner": "奇怪雷子QGRay",
+        "owner_mid": 393416910,
+        "pubdate": "2024-01-26",
+        "view": 87715
+      }
+    },
+    {
+      "entity": "music:qinghuawu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jp4y1c7qC",
+      "checked_at": "2026-12-04T15:03:56+08:00",
+      "http_status": 200,
+      "raw_sha256": "6067855ba8fece3183a276f7784a98e0c232ccc5d8b9ba8c12a70358ca9b42cb",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1jp4y1c7qC",
+        "aid": 959110049,
+        "title": "【洛天依乐正绫言和原创】氰化物【BoyuanP&雾谷久城&秘芒】【个人五专MINDSET收录曲】",
+        "owner": "BoyuanP_Official",
+        "owner_mid": 23634400,
+        "pubdate": "2023-10-01",
+        "view": 5008
+      }
+    },
+    {
+      "entity": "music:qingjizhuwo",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nx411J7St",
+      "checked_at": "2026-12-04T15:03:56+08:00",
+      "http_status": 200,
+      "raw_sha256": "c2244afbf35f4e907e2bb600ea24fdc841f7e9c29d9318cc39a06cc504a1cfcb",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1nx411J7St",
+        "aid": 13495944,
+        "title": "【洛天依虐心情歌原创】请记住我【PV付】",
+        "owner": "言爷",
+        "owner_mid": 359806,
+        "pubdate": "2017-08-18",
+        "view": 1661
+      }
+    },
+    {
+      "entity": "music:qingkong-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fx411K7Pq",
+      "checked_at": "2026-12-04T15:03:56+08:00",
+      "http_status": 200,
+      "raw_sha256": "3305332e2d70c31f1208aa656491a1962f145765b704a5f2b6d0a4c390a5ebfa",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Fx411K7Pq",
+        "aid": 1413463,
+        "title": "【洛天依&言和 翻唱】晴空【WL】",
+        "owner": "微凉浩浩",
+        "owner_mid": 1484350,
+        "pubdate": "2014-08-14",
+        "view": 2044
+      }
+    },
+    {
+      "entity": "music:qinglouhua",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XX5tzDEwE",
+      "checked_at": "2026-12-04T15:03:56+08:00",
+      "http_status": 200,
+      "raw_sha256": "130b1bb91405fae86b6ce75e77400ebd331bb93b1f126fd3a770b3d4d413184d",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1XX5tzDEwE",
+        "aid": 114366288500273,
+        "title": "青楼花 洛天依、言和原创曲",
+        "owner": "沙雕少年可乐君",
+        "owner_mid": 526568,
+        "pubdate": "2025-04-20",
+        "view": 1859
+      }
+    },
+    {
+      "entity": "music:qinglouzhige",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CK4y117rH",
+      "checked_at": "2026-12-04T15:03:57+08:00",
+      "http_status": 200,
+      "raw_sha256": "49cc45690993d8a97171bcb05c6f8f15c5cb8f6bac1aba9ed1ab1d9be5275a9b",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1CK4y117rH",
+        "aid": 881945974,
+        "title": "青楼之歌 洛天依原创",
+        "owner": "沙雕少年可乐君",
+        "owner_mid": 526568,
+        "pubdate": "2024-01-29",
+        "view": 445
+      }
+    },
+    {
+      "entity": "music:qingmingwenyu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Zy4y1M7xS",
+      "checked_at": "2026-12-04T15:03:57+08:00",
+      "http_status": 200,
+      "raw_sha256": "3468c9a2f36fc6fb140ff5f3eb8808366cb8b876925e88b67a808b46d2a8b443",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Zy4y1M7xS",
+        "aid": 803987665,
+        "title": "【洛天依原创古风曲】《清明闻语》那些未说完的话，是否成为了，清明时分的雨",
+        "owner": "盏月陆离",
+        "owner_mid": 6399110,
+        "pubdate": "2021-07-03",
+        "view": 4120
+      }
+    },
+    {
+      "entity": "music:qingniao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QXHrzCEyc",
+      "checked_at": "2026-12-04T15:03:57+08:00",
+      "http_status": 200,
+      "raw_sha256": "7ecc347739769403e9c08f2aeb5815b72bf5e0611f8efe54133c2ffddda7e31b",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1QXHrzCEyc",
+        "aid": 115190519564316,
+        "title": "【洛天依原创】青鸟",
+        "owner": "sea_snow",
+        "owner_mid": 1829969437,
+        "pubdate": "2025-09-12",
+        "view": 8894
+      }
+    },
+    {
+      "entity": "music:qingniaoxianfeng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fJ411r7rT",
+      "checked_at": "2026-12-04T15:03:57+08:00",
+      "http_status": 200,
+      "raw_sha256": "4749f829b9a9565aaf16b3f8578fbba1e99934405bd2534478ed7f0cdeac444c",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1fJ411r7rT",
+        "aid": 79278416,
+        "title": "【洛天依&乐正绫】青鸟衔风【VOCALOID COVER】",
+        "owner": "星葵",
+        "owner_mid": 8192640,
+        "pubdate": "2019-12-15",
+        "view": 90811
+      }
+    },
+    {
+      "entity": "music:qingniliuxia",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV13k4y1n7bd",
+      "checked_at": "2026-12-04T15:03:57+08:00",
+      "http_status": 200,
+      "raw_sha256": "234b89ad7e97efb5f5f00f296f1d820b8677127d068d357631eebf87b2989bad",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV13k4y1n7bd",
+        "aid": 740553201,
+        "title": "【洛天依原创】请你留下",
+        "owner": "Dizzy_TC3",
+        "owner_mid": 74429723,
+        "pubdate": "2023-04-29",
+        "view": 589342
+      }
+    },
+    {
+      "entity": "music:qingrenjieyirifenshoushilu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16n4y1d7Pn",
+      "checked_at": "2026-12-04T15:03:58+08:00",
+      "http_status": 200,
+      "raw_sha256": "45b129db7675d346a07f6b100da80c139e24c0b1cf1f95715f684388de24f379",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV16n4y1d7Pn",
+        "aid": 1054892627,
+        "title": "【洛天依·言和原创】情人节一日分手实录",
+        "owner": "Licis",
+        "owner_mid": 49409848,
+        "pubdate": "2024-05-20",
+        "view": 52979
+      }
+    },
+    {
+      "entity": "music:qingruoyuyan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV19W411v7HN",
+      "checked_at": "2026-12-04T15:03:58+08:00",
+      "http_status": 200,
+      "raw_sha256": "0c9c1807cce1c0ac42854170950095defc6e5ef30506fef6dc84655cfc2998ae",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV19W411v7HN",
+        "aid": 18530828,
+        "title": "【洛天依乐正绫中国风原创】情若余言",
+        "owner": "樱花吹雪丶",
+        "owner_mid": 5296500,
+        "pubdate": "2018-01-20",
+        "view": 10455
+      }
+    },
+    {
+      "entity": "music:qingsedeyu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rJ411R7xQ",
+      "checked_at": "2026-12-04T15:03:58+08:00",
+      "http_status": 200,
+      "raw_sha256": "c9d459cea7a23e9bf7961a937fc44ada9877e403199a002d3e6702f6c7c86a0f",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1rJ411R7xQ",
+        "aid": 77038127,
+        "title": "【原创/洛天依】青色的雨",
+        "owner": "某三省",
+        "owner_mid": 4772751,
+        "pubdate": "2019-11-26",
+        "view": 2793
+      }
+    },
+    {
+      "entity": "music:qingshang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bK411F7ZV",
+      "checked_at": "2026-12-04T15:03:59+08:00",
+      "http_status": 200,
+      "raw_sha256": "635c66c6af1b819bd9681b7ca0be5e6b0b962e01cce9baf1e3171a535125d386",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1bK411F7ZV",
+        "aid": 502589654,
+        "title": "【洛天依原创】《情商》【表情包PV付】【PoKeR】",
+        "owner": "PoKeR_扑克",
+        "owner_mid": 312381,
+        "pubdate": "2021-04-10",
+        "view": 40062
+      }
+    },
+    {
+      "entity": "music:qingsuxiaoxingyunsynthv-cover",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV17R4y1475g",
+      "checked_at": "2026-12-04T15:03:59+08:00",
+      "http_status": 200,
+      "raw_sha256": "8bc2d47d28bed1c9eac4c065bb55082c8a4da87ffd2f6db574d99ea8dd10d85d",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV17R4y1475g",
+        "aid": 337006209,
+        "title": "【青溯】小幸运【AtonyP】",
+        "owner": "AtonyP",
+        "owner_mid": 20881153,
+        "pubdate": "2021-12-03",
+        "view": 6904
+      }
+    },
+    {
+      "entity": "music:qingtangliufang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1w4411w7B2",
+      "checked_at": "2026-12-04T15:03:59+08:00",
+      "http_status": 200,
+      "raw_sha256": "5739eac869d9d0fbd8f67accbe9797d79bdca1aa953f9a8fe1f394af3ff4c851",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1w4411w7B2",
+        "aid": 58101532,
+        "title": "【洛天依乐正绫原创】清塘流芳（原创PV付）【南风度清漪，蓦然小飞虹。余荫留桂堂，一字定华章！】",
+        "owner": "四维空间中的二维生物",
+        "owner_mid": 52549638,
+        "pubdate": "2019-07-12",
+        "view": 59228
+      }
+    },
+    {
+      "entity": "music:qingtian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1H84y1z7gs",
+      "checked_at": "2026-12-04T15:03:59+08:00",
+      "http_status": 200,
+      "raw_sha256": "6ac05524070208de35b989931aa58b8ec1d6f6f8008ea82a4e1cf0e4c884e037",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1H84y1z7gs",
+        "aid": 604109483,
+        "title": "【洛天依AI】晴天",
+        "owner": "账号已注销",
+        "owner_mid": 1966117409,
+        "pubdate": "2022-10-16",
+        "view": 75304
+      }
+    },
+    {
+      "entity": "music:qingtianyanshiyu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1k3411C72T",
+      "checked_at": "2026-12-04T15:03:59+08:00",
+      "http_status": 200,
+      "raw_sha256": "8ff2caa63ef72cf03f648b2a320b6ac5d33bb429aa863a0317d8293938b78199",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1k3411C72T",
+        "aid": 421131494,
+        "title": "晴 天 掩 饰 雨",
+        "owner": "生愿还恋",
+        "owner_mid": 161895056,
+        "pubdate": "2021-10-23",
+        "view": 209441
+      }
+    },
+    {
+      "entity": "music:qingwen",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wZh1zFEkw",
+      "checked_at": "2026-12-04T15:04:00+08:00",
+      "http_status": 200,
+      "raw_sha256": "0fc1413771fb33d00bb7a25671c1aa9577e7c359a5cb1dc457f043bd705cd4ce",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1wZh1zFEkw",
+        "aid": 115105274535887,
+        "title": "【洛天依原创】请问？",
+        "owner": "的确如此如确的",
+        "owner_mid": 628417991,
+        "pubdate": "2025-08-28",
+        "view": 126468
+      }
+    },
+    {
+      "entity": "music:qingwenyouneizangma",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gocve1E3h",
+      "checked_at": "2026-12-04T15:04:00+08:00",
+      "http_status": 200,
+      "raw_sha256": "179e3d3fc89549d7304ef64244e07228acf45b39df4ad36f9eb09b08188a0042",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1gocve1E3h",
+        "aid": 113829753194895,
+        "title": "请问有内脏吗 中文填词（内臓ありますか）【洛天依V4】【ピノキオピー】",
+        "owner": "没有花香的HANA",
+        "owner_mid": 73783743,
+        "pubdate": "2025-01-17",
+        "view": 357675
+      }
+    },
+    {
+      "entity": "music:qingxuweixiangying",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1d464Y6Egy",
+      "checked_at": "2026-12-04T15:04:00+08:00",
+      "http_status": 200,
+      "raw_sha256": "73e88a24e738eb5b8689d31936027ac7085d7b4add52af9a239992b5037e61a2",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1d464Y6Egy",
+        "aid": 113733351248740,
+        "title": "【洛天依原创曲】情绪.exe（未响应）",
+        "owner": "夜踊_Yoodori",
+        "owner_mid": 3546778028738864,
+        "pubdate": "2024-12-29",
+        "view": 273512
+      }
+    },
+    {
+      "entity": "music:qingyouduzhong",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fd4y1Z7T8",
+      "checked_at": "2026-12-04T15:04:00+08:00",
+      "http_status": 200,
+      "raw_sha256": "49bd885737085f0104e72c4887a759995945fb0962d07a382c4d5e308d89e836",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Fd4y1Z7T8",
+        "aid": 387142632,
+        "title": "【洛天依AI原创】我对天依《情有独钟》💖",
+        "owner": "WOVOP",
+        "owner_mid": 33910972,
+        "pubdate": "2022-08-21",
+        "view": 155507
+      }
+    },
+    {
+      "entity": "music:qingyuan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M54y157cD",
+      "checked_at": "2026-12-04T15:04:01+08:00",
+      "http_status": 200,
+      "raw_sha256": "80746e2ca87b9afe871fa9f6c4178cc8496cf390790b1759350c6b4937d4e2ed",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1M54y157cD",
+        "aid": 845888800,
+        "title": "【洛天依原创】青玉案",
+        "owner": "洛天依相关收集站",
+        "owner_mid": 34727551,
+        "pubdate": "2021-06-01",
+        "view": 117205
+      }
+    },
+    {
+      "entity": "music:qingyuefuxiao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YW411z71B",
+      "checked_at": "2026-12-04T15:04:01+08:00",
+      "http_status": 200,
+      "raw_sha256": "20ede9a656b1286864ad94b25df76b578dd54b6375704d730bfa1cc19fc63b77",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1YW411z71B",
+        "aid": 32323878,
+        "title": "【洛天依原创】晴月拂晓【中秋贺曲·2018HB2.月饼】",
+        "owner": "肯德龟",
+        "owner_mid": 27810217,
+        "pubdate": "2018-09-24",
+        "view": 13496
+      }
+    },
+    {
+      "entity": "music:qingyufanxing",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1j54y1Y7cf",
+      "checked_at": "2026-12-04T15:04:01+08:00",
+      "http_status": 200,
+      "raw_sha256": "2370827d9e5c0ed9bbc829e0114a0517506df3664de4a66b575138d7a5c2fe88",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1j54y1Y7cf",
+        "aid": 844184872,
+        "title": "【洛天依原创】轻语繁星",
+        "owner": "暮色_P",
+        "owner_mid": 2839281,
+        "pubdate": "2021-02-17",
+        "view": 14289
+      }
+    },
+    {
+      "entity": "music:qiqiu-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qZ5SzoE9j",
+      "checked_at": "2026-12-04T15:04:01+08:00",
+      "http_status": 200,
+      "raw_sha256": "00d50202d1289334e532215057b97885ce6229df00681a8cd920d39633c3077d",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1qZ5SzoE9j",
+        "aid": 114380297472347,
+        "title": "【洛天依】气球",
+        "owner": "林震Linz",
+        "owner_mid": 3493264550267512,
+        "pubdate": "2025-04-27",
+        "view": 293136
+      }
+    },
+    {
+      "entity": "music:qishiergusinian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P64y1z7a7",
+      "checked_at": "2026-12-04T15:04:02+08:00",
+      "http_status": 200,
+      "raw_sha256": "c902754a7e0cb8dd8079a76c9aa64b606c03445cf25cc441f32fbba772230887",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1P64y1z7a7",
+        "aid": 759681724,
+        "title": "【洛天依原创】七十二股思念 [行路回望·01]",
+        "owner": "四海Foresea",
+        "owner_mid": 26496068,
+        "pubdate": "2021-08-08",
+        "view": 1899
+      }
+    },
+    {
+      "entity": "music:qitian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cs41187Vx",
+      "checked_at": "2026-12-04T15:04:02+08:00",
+      "http_status": 200,
+      "raw_sha256": "7a16681769e64aa0de84375ec1e8790f042ab3c63667a1707d50d03d3f182ddb",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1cs41187Vx",
+        "aid": 8254956,
+        "title": "【洛天依】齐天（猴末贺岁曲）",
+        "owner": "迁梦狸",
+        "owner_mid": 10248182,
+        "pubdate": "2017-01-27",
+        "view": 1697396
+      }
+    },
+    {
+      "entity": "music:qiujiangfengyueyediantangbanluotianyiailezhenglingvguimianp",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HA4y1S7jL",
+      "checked_at": "2026-12-04T15:04:02+08:00",
+      "http_status": 200,
+      "raw_sha256": "dfed1dc15e961c620b6ca995d56b55de90468e3a9c196d2a50ad7433af9488e3",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1HA4y1S7jL",
+        "aid": 896378216,
+        "title": "【洛天依AI乐正绫V5原创】秋江枫月夜【原创曲PV付】【洛天依V4rap】",
+        "owner": "鬼面P",
+        "owner_mid": 12355462,
+        "pubdate": "2022-05-08",
+        "view": 230232
+      }
+    },
+    {
+      "entity": "music:qiujinglanyequ",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hj411M79a",
+      "checked_at": "2026-12-04T15:04:02+08:00",
+      "http_status": 200,
+      "raw_sha256": "8c660542a6f3ebbc3382c8ebc6f73d74db9df78672db6ff78aa9b1d4594e5e2c",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1hj411M79a",
+        "aid": 436411780,
+        "title": "【洛天依乐正绫原创】《秋鶄岚夜曲》“晓钟折桂香满袖，岚夜鶄鸣晚来秋。”【国风电子/原创曲PV付】",
+        "owner": "青天纤云-TsingClouds",
+        "owner_mid": 85722894,
+        "pubdate": "2023-02-06",
+        "view": 123741
+      }
+    },
+    {
+      "entity": "music:qiujinglanyequvocaloidtbs-of-tranquil-autumn-night",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV17zYWegEZg",
+      "checked_at": "2026-12-04T15:04:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "7ccae53a41f09bff1d41ee49fbae74e845a0848953136d06b0137b7c36e002c0",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV17zYWegEZg",
+        "aid": 112925209529141,
+        "title": "【洛天依乐正绫V5】秋鶄岚夜曲｜“晓钟折桂香满袖，岚夜鶄鸣晚来秋。”【补档】【VOCALOID Cover】",
+        "owner": "东方青梦-TsingClouds",
+        "owner_mid": 290762500,
+        "pubdate": "2024-08-08",
+        "view": 4083
+      }
+    },
+    {
+      "entity": "music:qiulong",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mx411L7te",
+      "checked_at": "2026-12-04T15:04:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "e55bff3d48d9db6e8c2f75fef6831f3d38ef1d2ecc6b5228b680e1725e0ff261",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1mx411L7te",
+        "aid": 16467524,
+        "title": "【洛天依原创】囚笼——献给所有被逼婚的人们（PV付）",
+        "owner": "黒白君",
+        "owner_mid": 3250055,
+        "pubdate": "2017-11-19",
+        "view": 831708
+      }
+    }
+  ]
+}
