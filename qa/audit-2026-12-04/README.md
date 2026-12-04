@@ -102,5 +102,6 @@
 | `Batch_070` | `music-r9-4` | 94（47 实体） | 33 实体 | 14 实体 | 139 | `85550ce82dc414a5921da96b15cdfa755bb638e8` | `64cc5419dadb26194a54af785db45ab870c21873` | 47 项非 M0 实体（跳过 3 项 M0；10 刷新、2 升级现有BV、8 新核实、13 网易云单源、14 未决保留，跨 94 份副本） |
 | `Batch_071` | `music-r10-1` | 106（50 实体） | 42 实体 | 8 实体 | 196 | `f228d8b2aef14f70e940c38db35e2631771a57bc` | `f907065e5d72d79c10027e01b856ca6b47906047` | 50 项非 M0 实体（跳过 0 项 M0；10 刷新、5 升级现有BV、9 新核实、1 VocaDB+网易云、17 网易云单源、8 未决保留，跨 106 份副本） |
 | `Batch_072` | `music-r10-2` | 102（48 实体） | 35 实体 | 13 实体 | 169 | `0330e7198726b7cb2c8131e6d133da7fce9fdbae` | `e63ef0f6ab15d2e85c8685cfd115aa09ff71f17d` | 48 项非 M0 实体（跳过 2 项 M0：`music:xinrenyuchuanshuo`、`music:xiong-meikongjishizhengyi`；8 刷新、4 升级现有BV、6 新核实、17 网易云单源、13 未决保留，跨 102 份副本） |
+| `Batch_074` | `music-r10-4` | 99（50 实体） | 36 实体 | 14 实体 | 152 | `08adbab94c61b1294ddb0628e4bc4822dcfd5d48` | `b2e8c0226ac40714b8b7a98e8cee299511e46a86` | 50 项非 M0 实体（跳过 0 项 M0；6 刷新、3 升级现有BV、9 新核实、18 网易云单源、14 未决保留，跨 99 份副本） |
 
 详见 [`progress-ledger.json`](progress-ledger.json)。
