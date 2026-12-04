@@ -30,5 +30,10 @@
 ### 歌曲背景
 《你的笑意》是神兔小P于2018年8月19日投稿至bilibili的洛天依VOCALOID中文原创曲。歌曲以"你的笑意"为主题，旋律轻快温馨，展现了洛天依温柔可爱的声线特点，是神兔小P的代表作品之一。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：暂未检索到 神兔小P（`creator:shentuxiaop`） 名下《你的笑意》的可确认 B站具体 BV 号或 VocaDB 对应条目。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名及演唱声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

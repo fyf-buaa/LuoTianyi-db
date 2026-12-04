@@ -30,5 +30,10 @@
 ### 歌曲背景
 《孽海记（洛天依）（翻自 黄诗扶）》是由Regretful Love使用洛天依VOCALOID声库翻调的歌曲作品，翻唱自黄诗扶演唱的原创歌曲《孽海记》，投稿至bilibili。歌曲以古风、民谣风格为主。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：暂未检索到 Regretful Love（`creator:regretful-love`） 名下《孽海记（洛天依）（翻自 黄诗扶）》的可确认 B站具体 BV 号或 VocaDB 对应条目。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名及演唱声库版本。
+
 ### 来源
-- [other](https://www.bilibili.com/)
+
+- [other（原导入未核实链接）](https://www.bilibili.com/)

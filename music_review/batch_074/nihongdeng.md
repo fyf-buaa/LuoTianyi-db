@@ -30,6 +30,10 @@
 ### 歌曲背景
 《霓虹灯》是由zhihuixiebaledehuapianp创作、洛天依演唱的VOCALOID中文原创曲，以流行风格为主，投稿至bilibili平台。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：创作者 B站投稿列表、实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：核查只会写芭乐的滑片P（Slider_滑片P，UID 454277925）及历史关联账号投稿列表与本地 VocaDB 快照，暂未发现其名下洛天依曲目《霓虹灯》的可确认 B站具体 BV 号或 VocaDB 对应条目（本地 VocaDB 快照同名曲 S/682274 为忘记了P创作的 `BV1j94y147Mx`，创作者不同，不予混入）。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
