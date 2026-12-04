@@ -21,6 +21,7 @@
 | 视频ID |  |
 | 播放量 |  |
 | 视频ID (BV号) |  |
+| 核验状态 | 公开二创记录显示伊水_Uryan参与版为心华亚种“心明”演唱且B站原投稿未检出；暂保留待核 |
 
 ### 歌曲背景
 
@@ -40,6 +41,10 @@
 
 该曲为Ed Sheeran热门单曲《Shape of You》的洛天依VOCALOID中文翻唱版本。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、网易云音乐公开单曲/专辑接口、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照（`qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受 Cloudflare 限制，严格遵守反爬准则未尝试绕过））：检索实时 Bilibili 接口、网易云音乐“伊水_Uryan”（artist_id=12338402）曲目表、2026-11-29 本地 VocaDB 快照及公开网页资料：公开资料显示伊水_Uryan（PV/混音）与 FFF-Kun（调校）合作发布的《Shape of You》翻唱版实际使用心华衍生亚种“心明”演唱而非原导入正文所称洛天依，且当前未检出在架 B站原投稿 `BV` 号，故暂保留待核。待核实字段：演唱者、视频ID、B站投稿日期、发行日期及STAFF主源。
+
 ### 来源
 
-- [bilibili搜索 - Shape of You 洛天依 cover](https://search.bilibili.com/all?keyword=Shape%20of%20You%20洛天依%20cover)
+- [bilibili搜索 - Shape of You 洛天依 cover（原导入未核实检索入口）](https://search.bilibili.com/all?keyword=Shape%20of%20You%20洛天依%20cover)
