@@ -25,6 +25,10 @@
 
 《精神洁癖》是由bushanyancidelin创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB 本地索引 `music-vocadb-catalog.zip`、VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号，原导入来源线索保持不变（不新增未验证的 B站主页链接）。本地 VocaDB 索引存在同题名候选（`S/619017`：不善言辞的磷 feat. 嗒啦啦, 洛天依AI，登记日期 2023-02-12），因尚未确认对应 B站 BV 号且实况 API 返回 403，暂未写入主表。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)
