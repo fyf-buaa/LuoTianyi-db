@@ -20,6 +20,7 @@
 | 调教 | こいずみ桃黎 |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 与本库已核条目 music:shianmengdusuohun（《【诗岸】猛毒_缩混》）疑似同曲工程原档分拆；暂未确认独立公开发布源，保留待核 |
 
 ### 歌曲背景
 
@@ -37,6 +38,11 @@
 
 《猛毒》（ベノム）原曲为かいりきベア创作的VOCALOID歌曲。本作为诗岸翻调的原版版本。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过］及公开网页检索）：创作者桃黎（こいずみ桃黎）在网易云音乐仅公开发行唯一一首诗岸翻调版《猛毒（翻自 初音ミク）》（`id=1838855039`，2021-04-21），已归入本库 `music:shianmengdusuohun`（《【诗岸】猛毒_缩混》）；本条标题后缀 `_原` 疑似未缩混干声/工程原档导入产生的同源派生条目，检索 2026-11-29 本地 VocaDB 快照、网易云音乐及公开网页均未见独立的“原版”公开发行单曲或 BV 号，为避免将同一公开音源重复绑定两条实体，暂保留待核。待核实字段：是否存在独立公开投稿及与 `music:shianmengdusuohun` 的去重关系。
+
 ### 来源
 
-- [bilibili搜索 - 诗岸 猛毒 桃黎](https://search.bilibili.com/all?keyword=诗岸%20猛毒%20桃黎)
+- [bilibili搜索 - 诗岸 猛毒 桃黎（原导入未核实检索链接）](https://search.bilibili.com/all?keyword=诗岸%20猛毒%20桃黎)
+- [网易云音乐同曲缩混正式版边界参考（归属 music:shianmengdusuohun）](https://music.163.com/#/song?id=1838855039)
