@@ -1,0 +1,636 @@
+{
+  "worker": "music-r3-3",
+  "batch": "Batch_020",
+  "generated_at": "2026-12-04T10:20:11+08:00",
+  "http_200_count": 37,
+  "sources": [
+    {
+      "entity": "music:haojiuhaojiu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV14oyUYNEoT",
+      "checked_at": "2026-12-04T10:14:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "b124be9a8f72a8d2618f1dcd293d1c443bd268420673176ca88722324640efc9",
+      "extracted": {
+        "bvid": "BV14oyUYNEoT",
+        "title": "【洛天依原创】好久好久",
+        "owner": "冰泮-Y",
+        "pubdate": "2024-10-25",
+        "view": 9556
+      }
+    },
+    {
+      "entity": "music:haojiuhaojiu",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/693684?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:14:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "7be300098632d22e06437261c1684f30dbebc41e6e0eb0e14affde1bc567dfd9",
+      "extracted": {
+        "id": 693684,
+        "name": "好久好久",
+        "publishDate": "2024-10-25T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "冰泮",
+          "言温"
+        ]
+      }
+    },
+    {
+      "entity": "music:haoqiutu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sx41187Pf",
+      "checked_at": "2026-12-04T10:14:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "1231548c5b37bd9e521c617866c7053c8d1cd83f779cf380a1b1fe641f7e6cef",
+      "extracted": {
+        "bvid": "BV1sx41187Pf",
+        "title": "【洛天依原创曲】111号囚徒【原创PV付】【to.S.P】",
+        "owner": "从来没有中过奖的Sheep",
+        "pubdate": "2017-08-28",
+        "view": 9922
+      }
+    },
+    {
+      "entity": "music:haoqiutu",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/193291?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:14:46+08:00",
+      "http_status": 200,
+      "raw_sha256": "2913ae100e978684dbf4b7ab45cfe7a70017c72302425c395ae31865e315423b",
+      "extracted": {
+        "id": 193291,
+        "name": "111号囚徒",
+        "publishDate": "2017-08-28T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "薬屋",
+          "Sheep"
+        ]
+      }
+    },
+    {
+      "entity": "music:haowuzhengzhuangdehuanzhe-jinrensheng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rG4y1p7Bf",
+      "checked_at": "2026-12-04T10:14:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "e7be73121cc8bad0e02f3602942cdb9bc67320ae1f6e52ccd484f91a05ee695a",
+      "extracted": {
+        "bvid": "BV1rG4y1p7Bf",
+        "title": "洛天依原创『毫无症状的患者』\"我本能忍受黑暗，如果不曾见光明在云端恣意变幻\"",
+        "owner": "VD不溶也不燃",
+        "pubdate": "2022-10-15",
+        "view": 48170
+      }
+    },
+    {
+      "entity": "music:haowuzhengzhuangdehuanzhe",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rG4y1p7Bf",
+      "checked_at": "2026-12-04T10:14:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "a151e8598bacd1738e30927663e00de20da731ce7816f7014372655d3b1598c2",
+      "extracted": {
+        "bvid": "BV1rG4y1p7Bf",
+        "title": "洛天依原创『毫无症状的患者』\"我本能忍受黑暗，如果不曾见光明在云端恣意变幻\"",
+        "owner": "VD不溶也不燃",
+        "pubdate": "2022-10-15",
+        "view": 48170
+      }
+    },
+    {
+      "entity": "music:haoxiangdashenggaosuni",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fb41117Lu",
+      "checked_at": "2026-12-04T10:14:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "b8cb7aa32fb16a1a1ee5d92451ccaeb8fee3a45047fef97c2619df3e7df0f02e",
+      "extracted": {
+        "bvid": "BV1fb41117Lu",
+        "title": "【洛天依&乐正绫原创】好想大声告诉你【原创PV付/南北组】（重投）",
+        "owner": "吃瓜王萌零",
+        "pubdate": "2019-02-19",
+        "view": 16023
+      }
+    },
+    {
+      "entity": "music:haoxiangxiezheshougechanggeinitingzhongzhiban",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1as411V7sA",
+      "checked_at": "2026-12-04T10:14:49+08:00",
+      "http_status": 200,
+      "raw_sha256": "629badc6c14a12a2ac6cc51b0a182b7933a221c2378e01ed854443f48ca20b08",
+      "extracted": {
+        "bvid": "BV1as411V7sA",
+        "title": "【洛天依原创】好想写这首歌唱给你听【旧曲重制】【莫与人辩】",
+        "owner": "莫与人辩",
+        "pubdate": "2018-07-06",
+        "view": 5191
+      }
+    },
+    {
+      "entity": "music:hazefeatxingchen",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV154411Q7LN",
+      "checked_at": "2026-12-04T10:14:49+08:00",
+      "http_status": 200,
+      "raw_sha256": "8118e390d9dfa561af3069c28685798031b8762f8e95437c2bc1057c148b635c",
+      "extracted": {
+        "bvid": "BV154411Q7LN",
+        "title": "《星尘三周年诞生祭》Haze 【雾霾系列曲】（pv付）",
+        "owner": "路卡同学",
+        "pubdate": "2019-08-12",
+        "view": 21292
+      }
+    },
+    {
+      "entity": "music:hear-me",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Hb411y7oa",
+      "checked_at": "2026-12-04T10:14:49+08:00",
+      "http_status": 200,
+      "raw_sha256": "e3d7a6d36a2acf928f0e11081a44e71fdf437be450eea0d80b1f3ba8a913d9f8",
+      "extracted": {
+        "bvid": "BV1Hb411y7oa",
+        "title": "【五色战队】Hear me！【洛天依/乐正绫/徵羽摩柯/墨清弦/乐正龙牙】【人形兎】",
+        "owner": "苏逸_Suyi",
+        "pubdate": "2019-02-03",
+        "view": 1012520
+      }
+    },
+    {
+      "entity": "music:hear-me",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/224774?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:15:02+08:00",
+      "http_status": 200,
+      "raw_sha256": "1f8cb4bfd99ca45aa632bfd8954123de7604ab1f250fda03d46544a78095ad92",
+      "extracted": {
+        "id": 224774,
+        "name": "Hear me！",
+        "publishDate": "2019-02-03T00:00:00Z",
+        "artists": [
+          "苏逸_Suyi",
+          "洛天依 V4 (萌)",
+          "乐正绫",
+          "徵羽摩柯",
+          "墨清弦",
+          "乐正龙牙 (淳)",
+          "和田野",
+          "动点P",
+          "花花花要好好学习",
+          "OQQ君",
+          "Creuzer",
+          "偶尤大肥羊",
+          "Kin_en",
+          "绛舞乱丸",
+          "郑射虎"
+        ]
+      }
+    },
+    {
+      "entity": "music:heianlikaizhiqianvcbenjia",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jz4y1D7qj",
+      "checked_at": "2026-12-04T10:15:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "0fcb4bd9c76a775fad5b515bb1212f766b8834c5a6b1f6b33b00b0419cd1ce35",
+      "extracted": {
+        "bvid": "BV1jz4y1D7qj",
+        "title": "【洛天依 x 乐正绫｜原创曲 PV付】《黑暗离开之前》“守着火光舞蹈在星海，亦让星海入我怀”",
+        "owner": "逸然_太白",
+        "pubdate": "2020-07-16",
+        "view": 49878
+      }
+    },
+    {
+      "entity": "music:heianzhongdeyanhuo",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qx411r7eN",
+      "checked_at": "2026-12-04T10:15:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "a9a3682450d47459d10692d7afe005da492e597c031bf1590236e09d7dc9cb30",
+      "extracted": {
+        "bvid": "BV1Qx411r7eN",
+        "title": "【洛天依乐正绫言和原创】黑暗中的烟火【Vsinger创作赛】",
+        "owner": "阿原Adam",
+        "pubdate": "2017-03-21",
+        "view": 18640
+      }
+    },
+    {
+      "entity": "music:heianzhongdeyanhuo",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/152205?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:15:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "1db314fed1390c2a9de98262a31e542209909fa8114146db26b430020a3d17df",
+      "extracted": {
+        "id": 152205,
+        "name": "黑暗中的烟火",
+        "publishDate": "2017-03-21T00:00:00Z",
+        "artists": [
+          "阿原Adam",
+          "洛天依",
+          "乐正绫",
+          "言和",
+          "LSun",
+          "黑方Serge",
+          "子鸦",
+          "乔克力"
+        ]
+      }
+    },
+    {
+      "entity": "music:heifengli-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18W411F7fe",
+      "checked_at": "2026-12-04T10:15:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "b99dbb5e3e06d5cddba3b10b5a2f769176dcecf7e6ccb8a9a2a4f4575a10d142",
+      "extracted": {
+        "bvid": "BV18W411F7fe",
+        "title": "【首發】黑凤梨 - 洛天依【Z新豪】",
+        "owner": "Z新豪",
+        "pubdate": "2018-06-15",
+        "view": 6612057
+      }
+    },
+    {
+      "entity": "music:heifengli-2",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/196282?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:15:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "ae3c127d4dea284487f2fabd409b35ded38d896d65a3989f3b53ebf43bf2db93",
+      "extracted": {
+        "id": 196282,
+        "name": "黑凤梨",
+        "publishDate": "2018-06-15T00:00:00Z",
+        "artists": [
+          "Z新豪",
+          "洛天依",
+          "LS",
+          "诗驯",
+          "塚本故"
+        ]
+      }
+    },
+    {
+      "entity": "music:heihuazhige",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f3411V7EZ",
+      "checked_at": "2026-12-04T10:15:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "ec0fa57174291fbd076589b5cf7535c683c73eb9c6e9804bae30723ec1cb071b",
+      "extracted": {
+        "bvid": "BV1f3411V7EZ",
+        "title": "【洛天依言和原创曲】黑化之歌",
+        "owner": "沙雕少年可乐君",
+        "pubdate": "2022-03-01",
+        "view": 4425
+      }
+    },
+    {
+      "entity": "music:heiniao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ju411S7ed",
+      "checked_at": "2026-12-04T10:15:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "ce5259b4aabc372fc13b4af222b85e4f76f088a59497faf6796a78e4def2f1e6",
+      "extracted": {
+        "bvid": "BV1Ju411S7ed",
+        "title": "【洛天依·乐正绫原创曲】黑鸟【动画PV付】",
+        "owner": "阿良良木健",
+        "pubdate": "2021-12-25",
+        "view": 366346
+      }
+    },
+    {
+      "entity": "music:heiniao",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/400936?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:15:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "846cee27b8966b64623f83a691b3f76ce721d1ff8014a74c1531854e8130a221",
+      "extracted": {
+        "id": 400936,
+        "name": "黑鸟",
+        "publishDate": "2021-12-25T00:00:00Z",
+        "artists": [
+          "阿良良木健",
+          "十宫米泽尔",
+          "祈",
+          "乐正绫 V5 (Unknown)",
+          "洛天依 V4 (凝)"
+        ]
+      }
+    },
+    {
+      "entity": "music:heisedemeng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xy4y1Y797",
+      "checked_at": "2026-12-04T10:15:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "22723e36add1491e43a09f53a5c6d2cd066a42e35cbbbc4c0412ba4ad96d2d9b",
+      "extracted": {
+        "bvid": "BV1xy4y1Y797",
+        "title": "【洛天依原创】黑色的梦【歌姬新春纪单品】【手书PV付】新星社",
+        "owner": "新星社",
+        "pubdate": "2021-02-15",
+        "view": 26418
+      }
+    },
+    {
+      "entity": "music:hello-how-are-you",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Hs411D7V2",
+      "checked_at": "2026-12-04T10:15:36+08:00",
+      "http_status": 200,
+      "raw_sha256": "7a44d5d081181d74411264c9923c712707094502f798e7cbff537e98235457cc",
+      "extracted": {
+        "bvid": "BV1Hs411D7V2",
+        "title": "【洛天依·中文翻唱】Hello / How are you",
+        "owner": "微凉浩浩",
+        "pubdate": "2015-04-18",
+        "view": 23494
+      }
+    },
+    {
+      "entity": "music:hellobyedayspianover-luotianyi-lezhengling",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ks411Q7Sp",
+      "checked_at": "2026-12-04T10:15:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "0921e288aeded7522a70b0c0289666e1896ec011d3c6c6645b2882d56cffb4af",
+      "extracted": {
+        "bvid": "BV1Ks411Q7Sp",
+        "title": "【洛天依原创/钢琴ver.】hello&bye，days【PV付/COP】",
+        "owner": "saiqomo",
+        "pubdate": "2016-02-29",
+        "view": 13554
+      }
+    },
+    {
+      "entity": "music:henjiuyiqian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16c41137ou",
+      "checked_at": "2026-12-04T10:15:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "7bf0e95682e38e0a83fc71e6b8f6ca4741092b158ca2dfaaa422141c596a672a",
+      "extracted": {
+        "bvid": "BV16c41137ou",
+        "title": "❀洛天依AI❀ 献给2023毕业季的歌《很久以前》",
+        "owner": "黑羽小夜",
+        "pubdate": "2023-06-08",
+        "view": 18235
+      }
+    },
+    {
+      "entity": "music:henjiuyiqian",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/760204?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:15:53+08:00",
+      "http_status": 200,
+      "raw_sha256": "83f0ed053fe2a0a2498ee524386f084da20999590a8b26e6b6676bcf1f3e8db8",
+      "extracted": {
+        "id": 760204,
+        "name": "很久以前",
+        "publishDate": "2023-06-08T00:00:00Z",
+        "artists": [
+          "黑羽小夜",
+          "洛天依AI",
+          "寂静的初雪",
+          "顾言郡",
+          "落书",
+          "一树羊羊streep"
+        ]
+      }
+    },
+    {
+      "entity": "music:herizhongdaosulanqiao-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QW411Z7Hb",
+      "checked_at": "2026-12-04T10:15:54+08:00",
+      "http_status": 200,
+      "raw_sha256": "c54a30d0c4a30f638ab81493526e84595917f41260e5ab6eb103a8851ae70a95",
+      "extracted": {
+        "bvid": "BV1QW411Z7Hb",
+        "title": "【洛天依_whisper（不） ft.言和】何日重到苏澜桥（Uryan）",
+        "owner": "伊水_Uryan",
+        "pubdate": "2018-09-06",
+        "view": 5508
+      }
+    },
+    {
+      "entity": "music:herizhongdaosulanqiao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QW411Z7Hb",
+      "checked_at": "2026-12-04T10:15:54+08:00",
+      "http_status": 200,
+      "raw_sha256": "c54a30d0c4a30f638ab81493526e84595917f41260e5ab6eb103a8851ae70a95",
+      "extracted": {
+        "bvid": "BV1QW411Z7Hb",
+        "title": "【洛天依_whisper（不） ft.言和】何日重到苏澜桥（Uryan）",
+        "owner": "伊水_Uryan",
+        "pubdate": "2018-09-06",
+        "view": 5508
+      }
+    },
+    {
+      "entity": "music:hezhongren",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iP4y1M7g9",
+      "checked_at": "2026-12-04T10:15:55+08:00",
+      "http_status": 200,
+      "raw_sha256": "e24db3c936080b4f63f2e23b4018e971f64f03efe4f5744b1c0002484ec60983",
+      "extracted": {
+        "bvid": "BV1iP4y1M7g9",
+        "title": "【洛天依原创】盒中人 - 何时才能看到外面的世界？",
+        "owner": "DeRos刘师宇",
+        "pubdate": "2022-03-11",
+        "view": 43933
+      }
+    },
+    {
+      "entity": "music:hezhongren",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/722945?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:16:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "cdee76090ac945ed253540eacb081f1da76b04c1061dfdc73b3453eacb402323",
+      "extracted": {
+        "id": 722945,
+        "name": "盒中人",
+        "publishDate": "2022-03-11T00:00:00Z",
+        "artists": [
+          "DeRos刘师宇",
+          "洛天依",
+          "okimon"
+        ]
+      }
+    },
+    {
+      "entity": "music:himawari",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M4411B7fG",
+      "checked_at": "2026-12-04T10:16:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "29a573e4dbec21e2fbe367ba627e2d4e446f7183ea4cfb53b8141ec4d21c1ffd",
+      "extracted": {
+        "bvid": "BV1M4411B7fG",
+        "title": "【洛天依原创】Himawari【Kevinz/坐标/海纳/流绪】",
+        "owner": "-Kevinz-",
+        "pubdate": "2019-08-30",
+        "view": 161418
+      }
+    },
+    {
+      "entity": "music:himawari",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/251526?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:16:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "bc3c78dbfb30eac9c5cca8dec9064bb87f5a66560ee5aefbc5fa41886c3e745c",
+      "extracted": {
+        "id": 251526,
+        "name": "Himawari",
+        "publishDate": "2019-08-30T00:00:00Z",
+        "artists": [
+          "Kevinz",
+          "洛天依",
+          "流绪绪绪",
+          "海纳",
+          "坐标P"
+        ]
+      }
+    },
+    {
+      "entity": "music:hongdenglong",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gg411y7bu",
+      "checked_at": "2026-12-04T10:16:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "655adb062d35f0e15cab4e42f6f2de0287b4929482e9bc85a0b7b6b2586627e1",
+      "extracted": {
+        "bvid": "BV1gg411y7bu",
+        "title": "【洛天依AI原创曲】红灯笼【无名社&小桦啊小桦】",
+        "owner": "无名社",
+        "pubdate": "2022-08-06",
+        "view": 176410
+      }
+    },
+    {
+      "entity": "music:heyijiedongweiyoubaofu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=38417612",
+      "checked_at": "2026-12-04T10:17:07+08:00",
+      "http_status": 200,
+      "raw_sha256": "6b78d1614bc18844384ad12f3b3b997d46b21d5ebf7bc6bcefdcc1e28aa4a2d8",
+      "extracted": {
+        "bvid": "BV1ot411e7oV",
+        "aid": "38417612",
+        "title": "【洛天依原创】何以解冻唯有暴富【表情包pv付】『兔子娃娃』",
+        "owner": "账号已注销11604",
+        "pubdate": "2018-12-18",
+        "view": 2310
+      }
+    },
+    {
+      "entity": "music:heifengliluotianyiai",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=426574524",
+      "checked_at": "2026-12-04T10:17:07+08:00",
+      "http_status": 200,
+      "raw_sha256": "25a72c73f63edaf09f3c676c4f1cfb8643a85ff0914c8b196a286b22545b9718",
+      "extracted": {
+        "bvid": "BV1i3411A7Df",
+        "aid": "426574524",
+        "title": "洛天依AI-黑鳳梨/風情萬種 我該如何忘記儂（抒情版feat.乐正绫）",
+        "owner": "星葵",
+        "pubdate": "2022-05-14",
+        "view": 348407
+      }
+    },
+    {
+      "entity": "music:haomafanciwei",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=115547337465307",
+      "checked_at": "2026-12-04T10:17:07+08:00",
+      "http_status": 200,
+      "raw_sha256": "3351eb9859443b1214615f2e2dc03ab0235f3431dff8ed9fbf3fb92f34475d3c",
+      "extracted": {
+        "bvid": "BV1PnCTBNEFM",
+        "aid": "115547337465307",
+        "title": "【初投稿】【洛天依原创】“再说一遍，再也不相见”",
+        "owner": "冬瓜Key_P",
+        "pubdate": "2025-11-14",
+        "view": 112743
+      }
+    },
+    {
+      "entity": "music:haoxiangdashenggaosuni",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/172241?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:18:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "4bf31efa14a5fbb8454be58f8e30a09f32dccf891582d3ff32cb1c47ebba4eff",
+      "extracted": {
+        "id": 172241,
+        "name": "好想大声告诉你",
+        "publishDate": "2017-10-20T00:00:00Z",
+        "artists": [
+          "萌零",
+          "乐正绫",
+          "洛天依",
+          "西凉若若",
+          "Ansa",
+          "胥门瞳梓"
+        ]
+      }
+    },
+    {
+      "entity": "music:heifengliluotianyiai",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/406782?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:18:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "c75f4e11cc5b1658d499e4b5e3f9477c5a403ec7018d88ce88c4d362f24c6283",
+      "extracted": {
+        "id": 406782,
+        "name": "黑凤梨(抒情版)",
+        "publishDate": "2022-05-14T00:00:00Z",
+        "artists": [
+          "星葵",
+          "洛天依AI",
+          "鲜洋芋土豆马铃薯",
+          "綄风",
+          "乐正绫 V5 (幽)"
+        ]
+      }
+    },
+    {
+      "entity": "music:heianlikaizhiqianvcbenjia",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/763443?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T10:19:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "ab378b916be2bc410eba697be0beb8e7588619dd2157ad3de6eba085856cc41e",
+      "extracted": {
+        "id": 763443,
+        "name": "黑暗离开之前",
+        "publishDate": "2020-07-16T00:00:00Z",
+        "artists": [
+          "逸然_太白",
+          "洛天依",
+          "乐正绫",
+          "啊鲤",
+          "山与荷",
+          "白衣菌"
+        ]
+      }
+    }
+  ]
+}

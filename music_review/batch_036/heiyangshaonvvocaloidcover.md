@@ -34,6 +34,10 @@
 ### 歌曲背景
 《黑羊少女【VOCALOIDCOVER】》是由huaqilinnaihanasaki-rinna使用洛天依声库翻调的VOCALOID翻唱作品，原曲为霾AXIS系列中的《黑羊少女》，由雨狸作词、依溪禾作曲编曲、OQQ调教，原唱为言和。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原有链接及历史字段保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)

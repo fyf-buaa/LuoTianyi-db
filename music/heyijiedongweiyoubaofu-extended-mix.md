@@ -30,6 +30,10 @@
 ### 歌曲背景
 《何以解冻唯有暴富 (Extended Mix)》是由totoozhanghaoyizhuxiao创作、洛天依演唱的VOCALOID中文原创曲。歌曲以流行风格演绎，主题围绕"解冻"与"暴富"的幽默对比，Extended Mix版本在原曲基础上进行了加长编排。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原有链接及历史字段保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [other](https://www.bilibili.com/)
