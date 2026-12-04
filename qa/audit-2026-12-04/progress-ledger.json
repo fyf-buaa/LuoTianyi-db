@@ -3,9 +3,9 @@
   "baseline_date": "2026-11-29",
   "baseline_commit": "f9a5a185",
   "totals": {
-    "batches_landed": 36,
-    "files_verified_or_checked": 2616,
-    "source_entries_logged": 2253
+    "batches_landed": 37,
+    "files_verified_or_checked": 2698,
+    "source_entries_logged": 2290
   },
   "landed_batches": [
     {
@@ -1054,6 +1054,37 @@
       "artifacts": {
         "batch_log": "qa/audit-2026-12-04/batches/music-r3-2-Batch_021.json",
         "source_log": "qa/audit-2026-12-04/sources/music-r3-2-Batch_021.json"
+      }
+    },
+    {
+      "batch": "Batch_020",
+      "worker": "music-r3-3",
+      "verifier": "verifier-music",
+      "worker_commit": "0aa874de4d5f5709f772aea727ef01ca6ac10114",
+      "merge_commit": "db542dd65acd20b0bb04b793686c513504607e63",
+      "landed_at": "2026-12-04T10:23:59+08:00",
+      "counts": {
+        "entities_checked": 49,
+        "m0_skipped": 1,
+        "copies_updated": 82,
+        "verified_entities": 25,
+        "retained_unresolved_entities": 24,
+        "source_entries": 37,
+        "breakdown": {
+          "verified_bilibili_and_vocadb": 3,
+          "verified_existing_refreshed": 9,
+          "verified_bilibili_only": 13,
+          "unresolved": 24
+        }
+      },
+      "checks": {
+        "sync_public_indexes": "differences=[] (exit 0)",
+        "pytest_qa_tests": "36 passed",
+        "check_bare_urls": "1807 exact bilibili homepage citations in 1801/4326 files (exit 0)"
+      },
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/music-r3-3-Batch_020.json",
+        "source_log": "qa/audit-2026-12-04/sources/music-r3-3-Batch_020.json"
       }
     }
   ]
