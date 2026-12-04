@@ -31,6 +31,10 @@
 ### 歌曲背景
 《亲爱的孩子啊》是由zhihuixiebaledehuapianp（野良犬P）创作、洛天依和乐正绫演唱的VOCALOID风格音乐作品，为合唱版本。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：野良犬P创作的乐正绫AI、洛天依AI合唱曲《亲爱的孩子啊》原投稿 `BV1cP4y1C7MQ` 经实时接口查询返回 `code=62012`（仅UP主自己可见），而现存 2023 ACE Studio 补档 `BV1MgKBzQEsF` 已归属同批 `music:qinaidehaizia-ace-studio`；暂未发现其他独立可公开访问的合唱版本 BV 号或本地 VocaDB 快照记录。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：独立版本视频ID（或与 `music:qinaidehaizia-ace-studio` 的去重关系）、原始发行日期、STAFF分项署名及P主历史归并解绑。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)

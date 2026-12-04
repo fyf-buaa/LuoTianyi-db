@@ -30,6 +30,10 @@
 ### 歌曲背景
 《奇幻摇篮曲-—洛天依版本》是由lvyegesongzhe创作、洛天依演唱的VOCALOID中文原创曲。歌曲以摇篮曲为基调，融入了奇幻色彩的元素，营造出温馨而梦幻的听觉体验。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：暂未检索到 绿叶歌颂者（`creator:lvyegesongzhe`） 名下《奇幻摇篮曲-—洛天依版本》的可确认 B站具体 BV 号或 VocaDB 对应条目。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)

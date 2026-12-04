@@ -30,6 +30,10 @@
 ### 歌曲背景
 《奇幻旅行beat》是由qiguaileizi创作、洛天依演唱的VOCALOID中文原创曲。歌曲以旅行为主题，节奏轻快，充满了奇幻色彩与探索未知的冒险精神。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：奇怪雷子（奇怪雷子QGRay，UID 393416910）名下洛天依正曲《奇妙旅行》对应 `BV1A4411r7uY`（已归属 `music:qimiaolvxing`），但暂未检索到名为《奇幻旅行beat》的独立 B站具体 BV 号或 VocaDB 条目。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、是否为伴奏/流媒体单轨条目、B站投稿日期、发行日期及STAFF署名。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)

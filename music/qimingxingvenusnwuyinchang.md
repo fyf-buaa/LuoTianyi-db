@@ -30,6 +30,10 @@
 ### 歌曲背景
 《启明星Venusn（无吟唱）》是由shuangningyue创作、洛天依演唱的VOCALOID中文原创曲的伴奏版本。Venusn即金星（Venus）的变体，与启明星（黎明时的金星）相呼应。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：创作者 B站投稿列表、实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：核查霜凝玥（UID 290808040）B站公开投稿列表，仅见星尘Minus主唱正曲《【Minus原创曲】启明星Venusn【五维介质2023同人贺岁纪单品】》（`BV1LM411B7FS`），未见洛天依演唱或单独“无吟唱”版本的 B站 BV 号及本地 VocaDB 条目。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、实际演唱角色与伴奏/版本属性、B站投稿日期、发行日期及STAFF署名。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)

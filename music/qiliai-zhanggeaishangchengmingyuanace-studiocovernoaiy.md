@@ -30,6 +30,10 @@
 ### 歌曲背景
 《上城名媛》是由huaqilinnaihanasaki-rinna使用ACE Studio引擎制作的AI声库Cover作品，采用起礼AI和长歌AI声库演绎。歌曲以上城名媛的生活为主题，风格时尚流行。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：原曲《上城名媛》本家为乐正绫原创曲（VocaDB S/124423，`BV1ks411q7pc`）；本条题名标明“【起礼AI-长歌AI】上城名媛【ACE StudioCOVER】【noaiy】”，不仅暂未检索到花绮凛奈Rinna（UID 482592218）名下该翻调稿的可公开访问 B站 BV 号，且原导入表格 `演唱` 字段标为 `core:luo-tian-yi` 与题名所示歌手（起礼AI、长歌AI）存在冲突。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、实际演唱角色核实、B站投稿日期、发行日期及STAFF署名。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)
