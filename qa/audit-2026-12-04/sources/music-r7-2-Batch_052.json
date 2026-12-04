@@ -1,0 +1,1479 @@
+{
+  "worker": "music-r7-2",
+  "batch": "Batch_052",
+  "generated_at": "2026-12-04T18:13:31+08:00",
+  "http_200_count": 69,
+  "vocadb_live_note": "Live vocadb.net returns HTTP 403 Cloudflare anti-bot challenge; per anti-bot rule zero bypass attempts were made, and 2026-11-29 local snapshot qa/audit-2026-11-29/music-vocadb-catalog.zip was used for VocaDB cross-checks (not logged as live HTTP 200 fetches).",
+  "sources": [
+    {
+      "entity_id": "music:shenmixianshengfanzi-geyuqing",
+      "entity": "music:shenmixianshengfanzi-geyuqing",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=550557625&ids=%5B550557625%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:21+08:00",
+      "checked_at": "2026-12-04T17:58:21+08:00",
+      "raw_sha256": "c8b75f4c375f40cfff444c72659e79012ac5ff18ac8ae6fee8cd1ba3ad95d3fa",
+      "summary": "NetEase song detail API (id=550557625): 神秘先生（翻自 葛雨晴） by 神兔小P, 洛天依 (2018-04-05)",
+      "extracted": {
+        "code": 200,
+        "song_id": 550557625,
+        "name": "神秘先生（翻自 葛雨晴）",
+        "artists": [
+          "神兔小P",
+          "洛天依"
+        ],
+        "album_name": "神秘先生",
+        "publish_date": "2018-04-05"
+      }
+    },
+    {
+      "entity_id": "music:shenmixianshengfanzi-geyuqing",
+      "entity": "music:shenmixianshengfanzi-geyuqing",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=550557625&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:21+08:00",
+      "checked_at": "2026-12-04T17:58:21+08:00",
+      "raw_sha256": "2bf2dcb372686ba8a5acd021745d5082a1c59123dcd8fed8c42f547650bafdc3",
+      "summary": "NetEase lyric API (id=550557625): [00:00.000] 作词 : 葛雨晴; [00:01.000] 作曲 : 葛雨晴; [00:18.780]词不达意你不要嘲笑（不要嘲笑）",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.000] 作词 : 葛雨晴",
+          "[00:01.000] 作曲 : 葛雨晴",
+          "[00:18.780]词不达意你不要嘲笑（不要嘲笑）"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shennvpiguan",
+      "entity": "music:shennvpiguan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kS4y1T7kK",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:27+08:00",
+      "checked_at": "2026-12-04T17:54:27+08:00",
+      "raw_sha256": "1cf5712808d5442a2160d907aadb11da563a74e208d8692aa082e6819d8385cf",
+      "summary": "Bilibili view API (bvid=BV1kS4y1T7kK): code=0 《原神》剧情PV-「神女劈观」",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1kS4y1T7kK",
+        "aid": 680467799,
+        "title": "《原神》剧情PV-「神女劈观」",
+        "owner": "原神",
+        "owner_mid": 401742377,
+        "pubdate": "2022-01-06",
+        "view": 38218445
+      }
+    },
+    {
+      "entity_id": "music:shenpanyouxi",
+      "entity": "music:shenpanyouxi",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2665908252&ids=%5B2665908252%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:21+08:00",
+      "checked_at": "2026-12-04T17:58:21+08:00",
+      "raw_sha256": "770fdba48a67db9592bb9928d9813ee8d4e13c0ec1d5b5cfa3b09d6cf13ab92c",
+      "summary": "NetEase song detail API (id=2665908252): 审判游戏 by 花水r, 洛天依 (2021-08-18)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2665908252,
+        "name": "审判游戏",
+        "artists": [
+          "花水r",
+          "洛天依"
+        ],
+        "album_name": "UP",
+        "publish_date": "2021-08-18"
+      }
+    },
+    {
+      "entity_id": "music:shenpanyouxi",
+      "entity": "music:shenpanyouxi",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2665908252&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:21+08:00",
+      "checked_at": "2026-12-04T17:58:21+08:00",
+      "raw_sha256": "d6f1e62ceda95fdcf2fd2376ebd004692621005e4fea3d65137cd0a50552e104",
+      "summary": "NetEase lyric API (id=2665908252): [00:00.000] 作词 : 花水r; [00:01.000] 作曲 : 花水r; [00:02.000] 编曲 : 花水r",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.000] 作词 : 花水r",
+          "[00:01.000] 作曲 : 花水r",
+          "[00:02.000] 编曲 : 花水r"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shenshi",
+      "entity": "music:shenshi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vipnzZEBD",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:31+08:00",
+      "checked_at": "2026-12-04T17:54:31+08:00",
+      "raw_sha256": "5e62eca52d0b378dc8b422d1af2ff810d41b7cca37eac831b72b611f81276ecf",
+      "summary": "Bilibili view API (bvid=BV1vipnzZEBD): code=0 【洛天依】《申时》（ACE Cover）",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1vipnzZEBD",
+        "aid": 115198237083792,
+        "title": "【洛天依】《申时》（ACE Cover）",
+        "owner": "KunKi114514",
+        "owner_mid": 163104011,
+        "pubdate": "2025-09-14",
+        "view": 24080
+      }
+    },
+    {
+      "entity_id": "music:shenshidemeiguihua",
+      "entity": "music:shenshidemeiguihua",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=504524269&ids=%5B504524269%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:22+08:00",
+      "checked_at": "2026-12-04T17:58:22+08:00",
+      "raw_sha256": "85aa1bcadd02b42492b6f7c981d96fa485c5259cce2f79adfd9c312f8d9335e9",
+      "summary": "NetEase song detail API (id=504524269): 绅士的玫瑰花-洛天依 by 杏仁, 洛天依, 肄竹 (2017-09-07)",
+      "extracted": {
+        "code": 200,
+        "song_id": 504524269,
+        "name": "绅士的玫瑰花-洛天依",
+        "artists": [
+          "杏仁",
+          "洛天依",
+          "肄竹"
+        ],
+        "album_name": "薏仁 projectⅠ",
+        "publish_date": "2017-09-07"
+      }
+    },
+    {
+      "entity_id": "music:shenshidemeiguihua",
+      "entity": "music:shenshidemeiguihua",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=504524269&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:22+08:00",
+      "checked_at": "2026-12-04T17:58:22+08:00",
+      "raw_sha256": "3056e405813df790d6b9528a10d79e0cee554b10e0861ed12e0240baf98f5111",
+      "summary": "NetEase lyric API (id=504524269): [00:00.00] 作词 : 肄竹; [00:01.00] 作曲 : 肄竹; [00:05.95]作词/作曲/调校：肄竹",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.00] 作词 : 肄竹",
+          "[00:01.00] 作曲 : 肄竹",
+          "[00:05.95]作词/作曲/调校：肄竹",
+          "[00:10.11]编曲/混音：杏仁"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shenshuo",
+      "entity": "music:shenshuo",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gz4y1k7Zw",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:26+08:00",
+      "checked_at": "2026-12-04T17:54:26+08:00",
+      "raw_sha256": "a145176b534ea083aeeaffa700cf8d00cfc752bad0c67ad160b5f7ec42892baa",
+      "summary": "Bilibili view API (bvid=BV1gz4y1k7Zw): code=0 【洛天依原创/黑童话】神说（活人冢系列04）",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1gz4y1k7Zw",
+        "aid": 585398425,
+        "title": "【洛天依原创/黑童话】神说（活人冢系列04）",
+        "owner": "著小生zoki",
+        "owner_mid": 173583326,
+        "pubdate": "2020-11-27",
+        "view": 127783
+      }
+    },
+    {
+      "entity_id": "music:shenshuo",
+      "entity": "music:shenshuo",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1804819176&ids=%5B1804819176%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:22+08:00",
+      "checked_at": "2026-12-04T17:58:22+08:00",
+      "raw_sha256": "f3dc6e2f35a00038f2b9988a531899271e4d2f519f456ff15f708ebd698af089",
+      "summary": "NetEase song detail API (id=1804819176): 神说 by 著小生zoki, 洛天依Official (2020-12-16)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1804819176,
+        "name": "神说",
+        "artists": [
+          "著小生zoki",
+          "洛天依Official"
+        ],
+        "album_name": "神说",
+        "publish_date": "2020-12-16"
+      }
+    },
+    {
+      "entity_id": "music:shenshuo",
+      "entity": "music:shenshuo",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1804819176&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:22+08:00",
+      "checked_at": "2026-12-04T17:58:22+08:00",
+      "raw_sha256": "8673ebf5323079ef3d73fdf97e1f3aa2c5c87fc147a452f6ba642a2b8b303879",
+      "summary": "NetEase lyric API (id=1804819176): [00:00.000] 作词 : 著小生zoki; [00:01.000] 作曲 : 著小生zoki; [00:04.820]编曲：叶健",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.000] 作词 : 著小生zoki",
+          "[00:01.000] 作曲 : 著小生zoki",
+          "[00:04.820]编曲：叶健",
+          "[00:05.760]调教/后期：Cotton"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shentijinqianmiwang",
+      "entity": "music:shentijinqianmiwang",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1475397605&ids=%5B1475397605%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:22+08:00",
+      "checked_at": "2026-12-04T17:58:22+08:00",
+      "raw_sha256": "8d8b57218417b23d8555691e486b85ee9936f28f75d3afb96e5347c013158a95",
+      "summary": "NetEase song detail API (id=1475397605): 身体＆金钱＆迷惘 by 槃清 (2020-08-31)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1475397605,
+        "name": "身体＆金钱＆迷惘",
+        "artists": [
+          "槃清"
+        ],
+        "album_name": "身体＆金钱＆迷惘",
+        "publish_date": "2020-08-31"
+      }
+    },
+    {
+      "entity_id": "music:shenxingzaowu",
+      "entity": "music:shenxingzaowu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dHrhYWE48",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:24+08:00",
+      "checked_at": "2026-12-04T17:54:24+08:00",
+      "raw_sha256": "eba82da7200f4f7e28f4dde069e84a53894c0b277af7b33d369a11e68daf938a",
+      "summary": "Bilibili view API (bvid=BV1dHrhYWE48): code=0 【洛天依原创】神行造物·新年快乐",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1dHrhYWE48",
+        "aid": 113791568187546,
+        "title": "【洛天依原创】神行造物·新年快乐",
+        "owner": "秦欲坠",
+        "owner_mid": 1476499175,
+        "pubdate": "2025-01-18",
+        "view": 10909
+      }
+    },
+    {
+      "entity_id": "music:shenxingzaowu",
+      "entity": "music:shenxingzaowu",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2667278376&ids=%5B2667278376%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:23+08:00",
+      "checked_at": "2026-12-04T17:58:23+08:00",
+      "raw_sha256": "641af612e4cd3df5dec6a5f4b6d908ff3bad18d282def9e05715e0f1056d7f4c",
+      "summary": "NetEase song detail API (id=2667278376): 神行造物 by 洛天依, 莫米兔, 4st, 云谧 (2024-10-19)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2667278376,
+        "name": "神行造物",
+        "artists": [
+          "洛天依",
+          "莫米兔",
+          "4st",
+          "云谧"
+        ],
+        "album_name": "「元素狂热」企划",
+        "publish_date": "2024-10-19"
+      }
+    },
+    {
+      "entity_id": "music:shenyeazhai",
+      "entity": "music:shenyeazhai",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ps4y1674J",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:29+08:00",
+      "checked_at": "2026-12-04T17:54:29+08:00",
+      "raw_sha256": "f67410a57befb2ad42e49ba49539bf1e014c6f149233c357a177247c228f58ff",
+      "summary": "Bilibili view API (bvid=BV1ps4y1674J): code=0 洛天依原创 深夜阿宅",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1ps4y1674J",
+        "aid": 998059228,
+        "title": "洛天依原创 深夜阿宅",
+        "owner": "Linchew",
+        "owner_mid": 171388993,
+        "pubdate": "2023-07-04",
+        "view": 11155
+      }
+    },
+    {
+      "entity_id": "music:shenyeazhai",
+      "entity": "music:shenyeazhai",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2061235919&ids=%5B2061235919%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:23+08:00",
+      "checked_at": "2026-12-04T17:58:23+08:00",
+      "raw_sha256": "6cb92670dd9bed24827971a93005ab31eac4bbed7de8fde3209ff9838ad64fdb",
+      "summary": "NetEase song detail API (id=2061235919): 深夜阿宅 by Linchew (2023-07-05)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2061235919,
+        "name": "深夜阿宅",
+        "artists": [
+          "Linchew"
+        ],
+        "album_name": "深夜阿宅",
+        "publish_date": "2023-07-05"
+      }
+    },
+    {
+      "entity_id": "music:shenyeazhai",
+      "entity": "music:shenyeazhai",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2061235919&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:23+08:00",
+      "checked_at": "2026-12-04T17:58:23+08:00",
+      "raw_sha256": "c96cd41ef888530929308147b05b7a12b5fde73026510f5edf2b9d26ab155307",
+      "summary": "NetEase lyric API (id=2061235919): [00:00.000] 作词 : Linchew; [00:01.000] 作曲 : Linchew; [00:02.000] 编曲 : Linchew",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.000] 作词 : Linchew",
+          "[00:01.000] 作曲 : Linchew",
+          "[00:02.000] 编曲 : Linchew"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shenyedianduyangwangxingkong",
+      "entity": "music:shenyedianduyangwangxingkong",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fm4y177sx",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T18:04:54+08:00",
+      "checked_at": "2026-12-04T18:04:54+08:00",
+      "raw_sha256": "ac5611a15ca196c266fca3ba46ba11e885db18354209a67541766cf3350618be",
+      "summary": "Bilibili view API (bvid=BV1fm4y177sx): code=0 【洛天依AI原创】深夜12点45°仰望星空",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1fm4y177sx",
+        "aid": 700762030,
+        "title": "【洛天依AI原创】深夜12点45°仰望星空",
+        "owner": "李子プラーム",
+        "owner_mid": 473158348,
+        "pubdate": "2023-07-12",
+        "view": 828
+      }
+    },
+    {
+      "entity_id": "music:shenyedianduyangwangxingkong",
+      "entity": "music:shenyedianduyangwangxingkong",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2064642286&ids=%5B2064642286%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:23+08:00",
+      "checked_at": "2026-12-04T17:58:23+08:00",
+      "raw_sha256": "d773e2832779bb432b90ce4ac8eb1a30b8e4c510c5d20d126fa931ceca560a14",
+      "summary": "NetEase song detail API (id=2064642286): 深夜12点45度仰望星空 by 李子, 洛天依 (2023-07-17)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2064642286,
+        "name": "深夜12点45度仰望星空",
+        "artists": [
+          "李子",
+          "洛天依"
+        ],
+        "album_name": "深夜12点45度仰望星空",
+        "publish_date": "2023-07-17"
+      }
+    },
+    {
+      "entity_id": "music:shenyedianduyangwangxingkong",
+      "entity": "music:shenyedianduyangwangxingkong",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2064642286&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:24+08:00",
+      "checked_at": "2026-12-04T17:58:24+08:00",
+      "raw_sha256": "939eb1fbfa4c9d1440f4033c7eb20f8f34f172a07febff0df71ca8c6b3597522",
+      "summary": "NetEase lyric API (id=2064642286): [00:00.00] 作词 : 李子; [00:00.00] 作曲 : 李子; [00:00.00] 编曲 : 李子",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.00] 作词 : 李子",
+          "[00:00.00] 作曲 : 李子",
+          "[00:00.00] 编曲 : 李子"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shenyemobingqi",
+      "entity": "music:shenyemobingqi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jt42157Mp",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:20+08:00",
+      "checked_at": "2026-12-04T17:54:20+08:00",
+      "raw_sha256": "d9ff35501617372ad2acef328c8044a93eeeb44476ad02ddb25f2034fd5a3c67",
+      "summary": "Bilibili view API (bvid=BV1Jt42157Mp): code=0 【洛天依原创】深夜末冰期",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Jt42157Mp",
+        "aid": 1801942473,
+        "title": "【洛天依原创】深夜末冰期",
+        "owner": "曙曙曙曙光P",
+        "owner_mid": 170580639,
+        "pubdate": "2024-03-15",
+        "view": 40781
+      }
+    },
+    {
+      "entity_id": "music:shenyemobingqi",
+      "entity": "music:shenyemobingqi",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2139784666&ids=%5B2139784666%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:24+08:00",
+      "checked_at": "2026-12-04T17:58:24+08:00",
+      "raw_sha256": "ec615acb9faa212e17fffdd3cc63cb13a5a6ffc78f5366882f10c52b92b526c6",
+      "summary": "NetEase song detail API (id=2139784666): 深夜末冰期 by 洛天依, 曙光 (2024-03-27)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2139784666,
+        "name": "深夜末冰期",
+        "artists": [
+          "洛天依",
+          "曙光"
+        ],
+        "album_name": "深夜末冰期",
+        "publish_date": "2024-03-27"
+      }
+    },
+    {
+      "entity_id": "music:shenyeshiren",
+      "entity": "music:shenyeshiren",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16s411Y7Si",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:17+08:00",
+      "checked_at": "2026-12-04T17:54:17+08:00",
+      "raw_sha256": "6b173af6fd44498ccc2ee2fbc0e79e52d689ad2510e3e69c7a6a35d6025694f2",
+      "summary": "Bilibili view API (bvid=BV16s411Y7Si): code=0 洛天依，言和原创《深夜诗人》",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV16s411Y7Si",
+        "aid": 7400996,
+        "title": "洛天依，言和原创《深夜诗人》",
+        "owner": "ilem",
+        "owner_mid": 3379951,
+        "pubdate": "2016-12-05",
+        "view": 6744264
+      }
+    },
+    {
+      "entity_id": "music:shenyeshiren",
+      "entity": "music:shenyeshiren",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=477936261&ids=%5B477936261%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:24+08:00",
+      "checked_at": "2026-12-04T17:58:24+08:00",
+      "raw_sha256": "5fa3b4e48308849b5e662b1cc6011689b256329ee7709ca272e5ccee64c8758b",
+      "summary": "NetEase song detail API (id=477936261): 深夜诗人 by 洛天依Official, 言和, ilem (2014-01-01)",
+      "extracted": {
+        "code": 200,
+        "song_id": 477936261,
+        "name": "深夜诗人",
+        "artists": [
+          "洛天依Official",
+          "言和",
+          "ilem"
+        ],
+        "album_name": "深夜诗人",
+        "publish_date": "2014-01-01"
+      }
+    },
+    {
+      "entity_id": "music:shenyeshiren",
+      "entity": "music:shenyeshiren",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=477936261&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:24+08:00",
+      "checked_at": "2026-12-04T17:58:24+08:00",
+      "raw_sha256": "f1df55a149b58c5039e959470b4b701fbee334cb36ec35a6d7b6de9e66661208",
+      "summary": "NetEase lyric API (id=477936261): [00:00.00] 作词 : ilem; [00:01.00] 作曲 : ilem; [00:02.00] 编曲 : ilem",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.00] 作词 : ilem",
+          "[00:01.00] 作曲 : ilem",
+          "[00:02.00] 编曲 : ilem",
+          "[00:35.85]会唱的一起唱不会唱就和我啦啦啦啦啦"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shenyuanlidejiushu",
+      "entity": "music:shenyuanlidejiushu",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2097469162&ids=%5B2097469162%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:25+08:00",
+      "checked_at": "2026-12-04T17:58:25+08:00",
+      "raw_sha256": "2e6507d5b9e8391a03f1c5bf758166c3f5ef140b9131b641ab031b85f257dc26",
+      "summary": "NetEase song detail API (id=2097469162): 深渊里的救赎 by 绿叶歌颂者, 若溪（虚拟歌手）, 麦麦Minus10（虚拟歌手） (2023-11-07)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2097469162,
+        "name": "深渊里的救赎",
+        "artists": [
+          "绿叶歌颂者",
+          "若溪（虚拟歌手）",
+          "麦麦Minus10（虚拟歌手）"
+        ],
+        "album_name": "深渊里的救赎",
+        "publish_date": "2023-11-07"
+      }
+    },
+    {
+      "entity_id": "music:shenyuanlidejiushu",
+      "entity": "music:shenyuanlidejiushu",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2097469162&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:25+08:00",
+      "checked_at": "2026-12-04T17:58:25+08:00",
+      "raw_sha256": "7da07f8893d133949ae2514eaad3ebd2fa50188f97e9b9c78cdf8571a737e7b2",
+      "summary": "NetEase lyric API (id=2097469162): [00:00.000] 作词 : 木鱼丸子; [00:00.780] 作曲 : 绿叶歌颂者; [00:01.560] 编曲 : 绿叶歌颂者/天音",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.000] 作词 : 木鱼丸子",
+          "[00:00.780] 作曲 : 绿叶歌颂者",
+          "[00:01.560] 编曲 : 绿叶歌颂者/天音"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shianchubenjiameimuyixi",
+      "entity": "music:shianchubenjiameimuyixi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sh4y1w7Mu",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:57:07+08:00",
+      "checked_at": "2026-12-04T17:57:07+08:00",
+      "raw_sha256": "e566a226e08fa30d570276f2300a0fc9389a0f368c077020b1c8cabb505c0fc7",
+      "summary": "Bilibili view API (bvid=BV1sh4y1w7Mu): code=0 【诗岸原创曲】眉目依稀【初本家】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1sh4y1w7Mu",
+        "aid": 616763410,
+        "title": "【诗岸原创曲】眉目依稀【初本家】",
+        "owner": "由潸",
+        "owner_mid": 233663767,
+        "pubdate": "2023-08-05",
+        "view": 3244
+      }
+    },
+    {
+      "entity_id": "music:shianchubenjiameimuyixi",
+      "entity": "music:shianchubenjiameimuyixi",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2070636127&ids=%5B2070636127%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:25+08:00",
+      "checked_at": "2026-12-04T17:58:25+08:00",
+      "raw_sha256": "db0000b09ca4ffaf1abbd993ac69dab694723bba830a0d134b55208a23b44c19",
+      "summary": "NetEase song detail API (id=2070636127): 【诗岸初本家】眉目依稀 by 由潸 (2023-08-05)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2070636127,
+        "name": "【诗岸初本家】眉目依稀",
+        "artists": [
+          "由潸"
+        ],
+        "album_name": "【诗岸初本家】眉目依稀",
+        "publish_date": "2023-08-05"
+      }
+    },
+    {
+      "entity_id": "music:shianchubenjiameimuyixi",
+      "entity": "music:shianchubenjiameimuyixi",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2070636127&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:25+08:00",
+      "checked_at": "2026-12-04T17:58:25+08:00",
+      "raw_sha256": "de0e4ed2a16d3ff88ec4a1e49b3ff598548a3e7ad0393f116edeb5d61526c821",
+      "summary": "NetEase lyric API (id=2070636127): [00:00.000] 作词 : 由潸; [00:04.680]词策由潸; [00:04.920]曲编 fx",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.000] 作词 : 由潸",
+          "[00:04.680]词策由潸",
+          "[00:04.920]曲编 fx",
+          "[00:05.190]混音 Coni_硬币",
+          "[00:10.800]调 StevenTham",
+          "[00:18.730]曲绘望之",
+          "[00:20.000]PV332"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shianchulianrijisuohun",
+      "entity": "music:shianchulianrijisuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2026122293&ids=%5B2026122293%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:26+08:00",
+      "checked_at": "2026-12-04T17:58:26+08:00",
+      "raw_sha256": "eb47a8e3ee5c5d1bd03c140442199d3791d979f1b100e12aeb13ca93824ff8ea",
+      "summary": "NetEase song detail API (id=2026122293): 初恋日记 by こいずみ桃黎, 诗岸 (2023-02-28)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2026122293,
+        "name": "初恋日记",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】初恋日记",
+        "publish_date": "2023-02-28"
+      }
+    },
+    {
+      "entity_id": "music:shiandaitiwosuohun",
+      "entity": "music:shiandaitiwosuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2055617425&ids=%5B2055617425%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:26+08:00",
+      "checked_at": "2026-12-04T17:58:26+08:00",
+      "raw_sha256": "6ff68bc3ac7263c92919a73d291ef1e267cdbcd274ad216587da341108e21720",
+      "summary": "NetEase song detail API (id=2055617425): 代替我 by こいずみ桃黎, 诗岸 (2023-06-14)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2055617425,
+        "name": "代替我",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】代替我",
+        "publish_date": "2023-06-14"
+      }
+    },
+    {
+      "entity_id": "music:shiandisanliediyusuohun",
+      "entity": "music:shiandisanliediyusuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1822845103&ids=%5B1822845103%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:26+08:00",
+      "checked_at": "2026-12-04T17:58:26+08:00",
+      "raw_sha256": "fefa6394058ffdf5c0dc7cc7e2d7243119b0b29dac506ab27e2ee566a811147b",
+      "summary": "NetEase song detail API (id=1822845103): 第三列地狱【洛天依原创】 by こいずみ桃黎, 又池 (2021-02-27)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1822845103,
+        "name": "第三列地狱【洛天依原创】",
+        "artists": [
+          "こいずみ桃黎",
+          "又池"
+        ],
+        "album_name": "【九生相系列NO.3】第三列地狱【洛天依/青衣Seikuro】",
+        "publish_date": "2021-02-27"
+      }
+    },
+    {
+      "entity_id": "music:shiandongjingtaidixiong",
+      "entity": "music:shiandongjingtaidixiong",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1500492334&ids=%5B1500492334%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:27+08:00",
+      "checked_at": "2026-12-04T17:58:27+08:00",
+      "raw_sha256": "13f2324a0363cc05d4fe53d71867d574cee4fb163dc0149650b74e67da97c243",
+      "summary": "NetEase song detail API (id=1500492334): 東京テディベア/东京泰迪熊 by こいずみ桃黎, 诗岸 (2020-01-14)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1500492334,
+        "name": "東京テディベア/东京泰迪熊",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "桃黎的翻调",
+        "publish_date": "2020-01-14"
+      }
+    },
+    {
+      "entity_id": "music:shianduimamabaomixiaomiezhengjushaonvchunjiesuohun",
+      "entity": "music:shianduimamabaomixiaomiezhengjushaonvchunjiesuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1973406563&ids=%5B1973406563%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:27+08:00",
+      "checked_at": "2026-12-04T17:58:27+08:00",
+      "raw_sha256": "3b400648b1f60d24c5e50b716c0a590076ca86801998b9b4ff11eaebe7a5a722",
+      "summary": "NetEase song detail API (id=1973406563): 消灭证据，少女纯洁（Virgin birth） by こいずみ桃黎, 诗岸 (2022-08-18)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1973406563,
+        "name": "消灭证据，少女纯洁（Virgin birth）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】消灭证据，少女纯洁【对妈妈保密】",
+        "publish_date": "2022-08-18"
+      }
+    },
+    {
+      "entity_id": "music:shianenvy-babysuohun",
+      "entity": "music:shianenvy-babysuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1822482642&ids=%5B1822482642%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:27+08:00",
+      "checked_at": "2026-12-04T17:58:27+08:00",
+      "raw_sha256": "bd2dda44eb5003e8ff44ccec1eeeba6cb027dce355d75ba82004a7a25cb16c24",
+      "summary": "NetEase song detail API (id=1822482642): エンヴィーベイビー / envy baby（翻自 GUMI） by こいずみ桃黎, 诗岸 (2021-02-23)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1822482642,
+        "name": "エンヴィーベイビー / envy baby（翻自 GUMI）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】envy baby",
+        "publish_date": "2021-02-23"
+      }
+    },
+    {
+      "entity_id": "music:shianexpressuohun",
+      "entity": "music:shianexpressuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1830258582&ids=%5B1830258582%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:28+08:00",
+      "checked_at": "2026-12-04T17:58:28+08:00",
+      "raw_sha256": "7187bffa84eb40e7bce1ba86f3f23c19e97528c32988737ea04a17c837f5b12c",
+      "summary": "NetEase song detail API (id=1830258582): EXpres by こいずみ桃黎, 诗岸 (2021-03-17)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1830258582,
+        "name": "EXpres",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】expres",
+        "publish_date": "2021-03-17"
+      }
+    },
+    {
+      "entity_id": "music:shianfanchangnaishui",
+      "entity": "music:shianfanchangnaishui",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1434554285&ids=%5B1434554285%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:25+08:00",
+      "checked_at": "2026-12-04T17:58:25+08:00",
+      "raw_sha256": "3ea2e12a63eafbe3a7bed074fa605fd558209f0e3ea749cb54ba410ba630e47b",
+      "summary": "NetEase song detail API (id=1434554285): 【诗岸】奶水 by 不安琪 (2020-02-11)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1434554285,
+        "name": "【诗岸】奶水",
+        "artists": [
+          "不安琪"
+        ],
+        "album_name": "只是一把钥匙的翻调合集",
+        "publish_date": "2020-02-11"
+      }
+    },
+    {
+      "entity_id": "music:shianfanchangnaishui",
+      "entity": "music:shianfanchangnaishui",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1434554285&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:25+08:00",
+      "checked_at": "2026-12-04T17:58:25+08:00",
+      "raw_sha256": "d339dd752f86a33caaa79c75074b30583a5da6d335859130dfd7e1edad57269a",
+      "summary": "NetEase lyric API (id=1434554285): [00:00.000] 作词 : momocashew; [00:01.000] 作曲 : momocashew/Yamato Kasai; [00:07.488]词：momocashew",
+      "extracted": {
+        "credit_lines": [
+          "[00:00.000] 作词 : momocashew",
+          "[00:01.000] 作曲 : momocashew/Yamato Kasai",
+          "[00:07.488]词：momocashew",
+          "[00:07.989]曲：momocashew/Yamato Kasai",
+          "[00:08.241]翻唱：诗岸（SynthV）",
+          "[00:08.741]调教：只是一把钥匙p"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:shianfanlunwuyongsuohun",
+      "entity": "music:shianfanlunwuyongsuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1814851470&ids=%5B1814851470%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:28+08:00",
+      "checked_at": "2026-12-04T17:58:28+08:00",
+      "raw_sha256": "205d095c294546d83e0fe13a6a725b84c3f4fc0001dbcc11358bf9147d9b4184",
+      "summary": "NetEase song detail API (id=1814851470): 反论无用 by こいずみ桃黎, 诗岸 (2021-01-25)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1814851470,
+        "name": "反论无用",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】反论无用",
+        "publish_date": "2021-01-25"
+      }
+    },
+    {
+      "entity_id": "music:shianfeibenyisuohun",
+      "entity": "music:shianfeibenyisuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1877777142&ids=%5B1877777142%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:28+08:00",
+      "checked_at": "2026-12-04T17:58:28+08:00",
+      "raw_sha256": "2aa42071459f57251772a3652aa81951fd7e133ee21427a301e5f152c97dbd62",
+      "summary": "NetEase song detail API (id=1877777142): 非本意 by こいずみ桃黎, 诗岸 (2021-09-13)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1877777142,
+        "name": "非本意",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】非本意",
+        "publish_date": "2021-09-13"
+      }
+    },
+    {
+      "entity_id": "music:shianfeigongkaisuohun",
+      "entity": "music:shianfeigongkaisuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1928124237&ids=%5B1928124237%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:28+08:00",
+      "checked_at": "2026-12-04T17:58:28+08:00",
+      "raw_sha256": "cf93459625fa7500adcc2c0d26c60eaa2bfe3a279be3ccef1f6a51e4f31556a7",
+      "summary": "NetEase song detail API (id=1928124237): 非公开 by こいずみ桃黎, 诗岸 (2022-03-14)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1928124237,
+        "name": "非公开",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】非公开",
+        "publish_date": "2022-03-14"
+      }
+    },
+    {
+      "entity_id": "music:shianfeitongxinsuohun",
+      "entity": "music:shianfeitongxinsuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1883952351&ids=%5B1883952351%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:28+08:00",
+      "checked_at": "2026-12-04T17:58:28+08:00",
+      "raw_sha256": "a13331a30ee261104875b2f9eabeed2aaa3811de53c2abf0fd36112abb3287a5",
+      "summary": "NetEase song detail API (id=1883952351): 非同心 by こいずみ桃黎, 诗岸 (2021-10-04)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1883952351,
+        "name": "非同心",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】非同心",
+        "publish_date": "2021-10-04"
+      }
+    },
+    {
+      "entity_id": "music:shianfeiwanmeisuohun",
+      "entity": "music:shianfeiwanmeisuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1820354124&ids=%5B1820354124%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:29+08:00",
+      "checked_at": "2026-12-04T17:58:29+08:00",
+      "raw_sha256": "adc245049e8baf4f6e04824d112c2d1a61fbb41750c51514cd910bb6891cd79e",
+      "summary": "NetEase song detail API (id=1820354124): 非完美（翻自 洛天依） by こいずみ桃黎, 诗岸 (2021-02-14)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1820354124,
+        "name": "非完美（翻自 洛天依）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】非完美",
+        "publish_date": "2021-02-14"
+      }
+    },
+    {
+      "entity_id": "music:shianfeizhenshisuohun",
+      "entity": "music:shianfeizhenshisuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1821450209&ids=%5B1821450209%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:29+08:00",
+      "checked_at": "2026-12-04T17:58:29+08:00",
+      "raw_sha256": "7e9f84f36ca9716ccf5ed8b8598c3f2da2489856e098ac2e4b41b8a63f44ffa9",
+      "summary": "NetEase song detail API (id=1821450209): 非真实（翻自 洛天依） by こいずみ桃黎, 诗岸 (2021-02-19)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1821450209,
+        "name": "非真实（翻自 洛天依）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】非真实",
+        "publish_date": "2021-02-19"
+      }
+    },
+    {
+      "entity_id": "music:shianfengmirijisuohun",
+      "entity": "music:shianfengmirijisuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2679230799&ids=%5B2679230799%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:29+08:00",
+      "checked_at": "2026-12-04T17:58:29+08:00",
+      "raw_sha256": "2ab5447a0b18b10ff0731e2c83b0ea1aa1fa8346128e8940b8d19b4bea5bc6ce",
+      "summary": "NetEase song detail API (id=2679230799): 蜂蜜日记 by こいずみ桃黎, 诗岸 (2025-02-27)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2679230799,
+        "name": "蜂蜜日记",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸/音街una】蜂蜜日记",
+        "publish_date": "2025-02-27"
+      }
+    },
+    {
+      "entity_id": "music:shiankatasuohun",
+      "entity": "music:shiankatasuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1950111701&ids=%5B1950111701%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:29+08:00",
+      "checked_at": "2026-12-04T17:58:29+08:00",
+      "raw_sha256": "a22cd12ab72b82d4e1bd442138888229cd29c6fd793dc523eef179f4dc69e593",
+      "summary": "NetEase song detail API (id=1950111701): KATA by こいずみ桃黎, 诗岸 (2022-05-23)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1950111701,
+        "name": "KATA",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】KATA",
+        "publish_date": "2022-05-23"
+      }
+    },
+    {
+      "entity_id": "music:shiankill-my-name",
+      "entity": "music:shiankill-my-name",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CS4y1D7Sf",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T18:04:55+08:00",
+      "checked_at": "2026-12-04T18:04:55+08:00",
+      "raw_sha256": "9a5586d15a68c27e2a6f312f59065414d58917c63d312e0bc3417fa21def316c",
+      "summary": "Bilibili view API (bvid=BV1CS4y1D7Sf): code=0 【诗岸】kill my 系列",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1CS4y1D7Sf",
+        "aid": 722216914,
+        "title": "【诗岸】kill my 系列",
+        "owner": "こいずみ桃黎",
+        "owner_mid": 26216524,
+        "pubdate": "2021-12-06",
+        "view": 755
+      }
+    },
+    {
+      "entity_id": "music:shiankill-my-name",
+      "entity": "music:shiankill-my-name",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1805236369&ids=%5B1805236369%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:30+08:00",
+      "checked_at": "2026-12-04T17:58:30+08:00",
+      "raw_sha256": "f2b9f43b3787c6421094b918a7ba5d7e36939734f0cbfcbb639bc9c8f809030f",
+      "summary": "NetEase song detail API (id=1805236369): kill my name by こいずみ桃黎, 诗岸 (2020-12-18)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1805236369,
+        "name": "kill my name",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】KILL MY NAME",
+        "publish_date": "2020-12-18"
+      }
+    },
+    {
+      "entity_id": "music:shiankitsune-no-madosuohun",
+      "entity": "music:shiankitsune-no-madosuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1920427798&ids=%5B1920427798%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:30+08:00",
+      "checked_at": "2026-12-04T17:58:30+08:00",
+      "raw_sha256": "35b8e03bfdea1c4a0bba07d8eb71378c96f259c390d7a9d8c638b3af88bb0e09",
+      "summary": "NetEase song detail API (id=1920427798): キツネノマド(Queen Fox) by こいずみ桃黎, 诗岸, 铃爱莉 (2022-02-14)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1920427798,
+        "name": "キツネノマド(Queen Fox)",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸",
+          "铃爱莉"
+        ],
+        "album_name": "【诗岸·铃爱莉】キツネノマド(Queen Fox)",
+        "publish_date": "2022-02-14"
+      }
+    },
+    {
+      "entity_id": "music:shiankuaimiananmianshenghuosuohun",
+      "entity": "music:shiankuaimiananmianshenghuosuohun",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EK4y1W7E2",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:19+08:00",
+      "checked_at": "2026-12-04T17:54:19+08:00",
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view API (bvid=BV1EK4y1W7E2): code=62002 unavailable",
+      "extracted": {
+        "code": 62002
+      }
+    },
+    {
+      "entity_id": "music:shiankuaimiananmianshenghuosuohun",
+      "entity": "music:shiankuaimiananmianshenghuosuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1811029808&ids=%5B1811029808%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:30+08:00",
+      "checked_at": "2026-12-04T17:58:30+08:00",
+      "raw_sha256": "e07a5f173874fcc019d8ce773da24701a0c941eab41f95a8d14eb8d10fe66b67",
+      "summary": "NetEase song detail API (id=1811029808): 快眠！安眠！スヤリスト生活（翻自 水瀬いのり） by こいずみ桃黎, 诗岸 (2021-01-19)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1811029808,
+        "name": "快眠！安眠！スヤリスト生活（翻自 水瀬いのり）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】快眠！安眠！スヤリスト生活【在魔王城说晚安op】",
+        "publish_date": "2021-01-19"
+      }
+    },
+    {
+      "entity_id": "music:shianliurizhishisuohun",
+      "entity": "music:shianliurizhishisuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1820042510&ids=%5B1820042510%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:30+08:00",
+      "checked_at": "2026-12-04T17:58:30+08:00",
+      "raw_sha256": "d970a16fb2242307b44219961ce1a7e683159ed2867ab63dcfc9a31c506c96c3",
+      "summary": "NetEase song detail API (id=1820042510): 六日之失（翻自 洛天依） by こいずみ桃黎, 诗岸 (2021-02-22)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1820042510,
+        "name": "六日之失（翻自 洛天依）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】六日之失",
+        "publish_date": "2021-02-22"
+      }
+    },
+    {
+      "entity_id": "music:shianlvshukuangresuohun",
+      "entity": "music:shianlvshukuangresuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1859730609&ids=%5B1859730609%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:31+08:00",
+      "checked_at": "2026-12-04T17:58:31+08:00",
+      "raw_sha256": "3741c61f1ffd2bbd29d1a0902053e5398fef196078595987e1e700387720621c",
+      "summary": "NetEase song detail API (id=1859730609): 旅鼠狂热 / レミングミング（翻自 v flower） by こいずみ桃黎 (2021-07-08)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1859730609,
+        "name": "旅鼠狂热 / レミングミング（翻自 v flower）",
+        "artists": [
+          "こいずみ桃黎"
+        ],
+        "album_name": "【诗岸】旅鼠狂热",
+        "publish_date": "2021-07-08"
+      }
+    },
+    {
+      "entity_id": "music:shianmaibafenzhiyisuohun",
+      "entity": "music:shianmaibafenzhiyisuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2026129263&ids=%5B2026129263%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:31+08:00",
+      "checked_at": "2026-12-04T17:58:31+08:00",
+      "raw_sha256": "69383824439ff85caa0d21d7f3cb5ed9d0b79b23af5123d162646ae5e3e5554f",
+      "summary": "NetEase song detail API (id=2026129263): 八分之一 by こいずみ桃黎, 诗岸 (2023-02-28)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2026129263,
+        "name": "八分之一",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸·mai】八分之一",
+        "publish_date": "2023-02-28"
+      }
+    },
+    {
+      "entity_id": "music:shianmaimakeupsuohun",
+      "entity": "music:shianmaimakeupsuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2049067377&ids=%5B2049067377%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:31+08:00",
+      "checked_at": "2026-12-04T17:58:31+08:00",
+      "raw_sha256": "dda4c091e283b1820c77bea949102aff648012a137e305083cd643d68f62a26c",
+      "summary": "NetEase song detail API (id=2049067377): Makeup by こいずみ桃黎, 诗岸 (2023-05-20)",
+      "extracted": {
+        "code": 200,
+        "song_id": 2049067377,
+        "name": "Makeup",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸·mai】makeup",
+        "publish_date": "2023-05-20"
+      }
+    },
+    {
+      "entity_id": "music:shianmangsuohun",
+      "entity": "music:shianmangsuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1490038052&ids=%5B1490038052%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:31+08:00",
+      "checked_at": "2026-12-04T17:58:31+08:00",
+      "raw_sha256": "69ed1da07d029366663ff7a4098ff804cfa055e27a2b753aa4329cec45d7a5e5",
+      "summary": "NetEase song detail API (id=1490038052): 盲 by こいずみ桃黎, 诗岸 (2020-10-26)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1490038052,
+        "name": "盲",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】盲",
+        "publish_date": "2020-10-26"
+      }
+    },
+    {
+      "entity_id": "music:shianmengdusuohun",
+      "entity": "music:shianmengdusuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1838855039&ids=%5B1838855039%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:32+08:00",
+      "checked_at": "2026-12-04T17:58:32+08:00",
+      "raw_sha256": "1d21d5c2ffb0f99568a9053919a803e141bfdc7382d5e222e8a603216467f8aa",
+      "summary": "NetEase song detail API (id=1838855039): 猛毒（翻自 初音ミク） by こいずみ桃黎, 诗岸 (2021-04-21)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1838855039,
+        "name": "猛毒（翻自 初音ミク）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】猛毒",
+        "publish_date": "2021-04-21"
+      }
+    },
+    {
+      "entity_id": "music:shianmengduyuan",
+      "entity": "music:shianmengduyuan",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1838855039&ids=%5B1838855039%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:32+08:00",
+      "checked_at": "2026-12-04T17:58:32+08:00",
+      "raw_sha256": "1d21d5c2ffb0f99568a9053919a803e141bfdc7382d5e222e8a603216467f8aa",
+      "summary": "NetEase song detail API (id=1838855039): 猛毒（翻自 初音ミク） by こいずみ桃黎, 诗岸 (2021-04-21)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1838855039,
+        "name": "猛毒（翻自 初音ミク）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】猛毒",
+        "publish_date": "2021-04-21"
+      }
+    },
+    {
+      "entity_id": "music:shianmercisuohun",
+      "entity": "music:shianmercisuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1820042862&ids=%5B1820042862%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:32+08:00",
+      "checked_at": "2026-12-04T17:58:32+08:00",
+      "raw_sha256": "94e9aa985c5d87fab2fa47b8a0931a23545dbc1463b52c490d4a9859d6b47e8d",
+      "summary": "NetEase song detail API (id=1820042862): MERCI/メルシー（翻自 v flower） by こいずみ桃黎, 诗岸 (2021-02-14)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1820042862,
+        "name": "MERCI/メルシー（翻自 v flower）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】Merci",
+        "publish_date": "2021-02-14"
+      }
+    },
+    {
+      "entity_id": "music:shianmermaid-girlsuohun",
+      "entity": "music:shianmermaid-girlsuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1469108159&ids=%5B1469108159%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:32+08:00",
+      "checked_at": "2026-12-04T17:58:32+08:00",
+      "raw_sha256": "7ca083b6a1f554dfee184d51322355913370731d043a5b195e890848b418e369",
+      "summary": "NetEase song detail API (id=1469108159): Mermaid girl by こいずみ桃黎, 诗岸 (2020-08-07)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1469108159,
+        "name": "Mermaid girl",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】mermaid girl",
+        "publish_date": "2020-08-07"
+      }
+    },
+    {
+      "entity_id": "music:shianmonvzhilvsuohun",
+      "entity": "music:shianmonvzhilvsuohun",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16v411x7WW",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:17+08:00",
+      "checked_at": "2026-12-04T17:54:17+08:00",
+      "raw_sha256": "c04e6561f1ed4517938611f6be2964bc262bb165729d2a94cac6393f89ede746",
+      "summary": "Bilibili view API (bvid=BV16v411x7WW): code=0 【2021诗岸诞生日】【五维介质·诗岸】リテラチュア【魔女之旅op】【SynthV R1 COVER】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV16v411x7WW",
+        "aid": 246072330,
+        "title": "【2021诗岸诞生日】【五维介质·诗岸】リテラチュア【魔女之旅op】【SynthV R1 COVER】",
+        "owner": "こいずみ桃黎",
+        "owner_mid": 26216524,
+        "pubdate": "2021-01-19",
+        "view": 386
+      }
+    },
+    {
+      "entity_id": "music:shianmonvzhilvsuohun",
+      "entity": "music:shianmonvzhilvsuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1811030288&ids=%5B1811030288%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:32+08:00",
+      "checked_at": "2026-12-04T17:58:32+08:00",
+      "raw_sha256": "6dd84dcbd39c618d82244726201607a5cda45bd9819e58556e5b1ffbd66ceca0",
+      "summary": "NetEase song detail API (id=1811030288): リテラチュア（翻自 上田麗奈） by こいずみ桃黎, 诗岸 (2021-01-10)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1811030288,
+        "name": "リテラチュア（翻自 上田麗奈）",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】リテラチュア",
+        "publish_date": "2021-01-10"
+      }
+    },
+    {
+      "entity_id": "music:shianmuouyudiesuohun",
+      "entity": "music:shianmuouyudiesuohun",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vy4y1v7n7",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:54:31+08:00",
+      "checked_at": "2026-12-04T17:54:31+08:00",
+      "raw_sha256": "37d813592d8faaabb060204f8be5eb0f780ce6c57a6dbaa222299c96836b3a15",
+      "summary": "Bilibili view API (bvid=BV1vy4y1v7n7): code=0 【2021诗岸诞生日】【五维介质·诗岸】木偶与蝶【SynthV R1 COVER】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1vy4y1v7n7",
+        "aid": 801094938,
+        "title": "【2021诗岸诞生日】【五维介质·诗岸】木偶与蝶【SynthV R1 COVER】",
+        "owner": "こいずみ桃黎",
+        "owner_mid": 26216524,
+        "pubdate": "2021-01-19",
+        "view": 574
+      }
+    },
+    {
+      "entity_id": "music:shianmuouyudiesuohun",
+      "entity": "music:shianmuouyudiesuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1811023647&ids=%5B1811023647%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:33+08:00",
+      "checked_at": "2026-12-04T17:58:33+08:00",
+      "raw_sha256": "1ded432e135f78b84f59080442099222b61abebd8f9b8db37096763fd637617b",
+      "summary": "NetEase song detail API (id=1811023647): 木偶与蝶 by こいずみ桃黎, 诗岸 (2021-01-19)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1811023647,
+        "name": "木偶与蝶",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸/海伊】木偶与蝶",
+        "publish_date": "2021-01-19"
+      }
+    },
+    {
+      "entity_id": "music:shianniansuohun",
+      "entity": "music:shianniansuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1832309583&ids=%5B1832309583%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:33+08:00",
+      "checked_at": "2026-12-04T17:58:33+08:00",
+      "raw_sha256": "b2689e57f999251f1193981d3cca43b26711be2e50fa874bd53e10a543b3ad40",
+      "summary": "NetEase song detail API (id=1832309583): 念 by こいずみ桃黎, 诗岸, 小春六花 (2021-03-25)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1832309583,
+        "name": "念",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸",
+          "小春六花"
+        ],
+        "album_name": "【诗岸·六花】念",
+        "publish_date": "2021-03-25"
+      }
+    },
+    {
+      "entity_id": "music:shianshibaizuoshaonv",
+      "entity": "music:shianshibaizuoshaonv",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1804412451&ids=%5B1804412451%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:33+08:00",
+      "checked_at": "2026-12-04T17:58:33+08:00",
+      "raw_sha256": "eecfc827500e435bc671d456409ceef976acb7d52877018798cf386a971ff7f3",
+      "summary": "NetEase song detail API (id=1804412451): 失敗作少女 by こいずみ桃黎, 诗岸 (2020-12-14)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1804412451,
+        "name": "失敗作少女",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "【诗岸】失败作少女",
+        "publish_date": "2020-12-14"
+      }
+    },
+    {
+      "entity_id": "music:shianshiyihaokuangnuzhesuohun",
+      "entity": "music:shianshiyihaokuangnuzhesuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1828114572&ids=%5B1828114572%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:33+08:00",
+      "checked_at": "2026-12-04T17:58:33+08:00",
+      "raw_sha256": "c9707234f1e97ad6ac6ff09ae8cf6970790f0c9a00f49c463ee48f555691ec40",
+      "summary": "NetEase song detail API (id=1828114572): 十一号狂怒者 by こいずみ桃黎, 诗岸 (2020-01-14)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1828114572,
+        "name": "十一号狂怒者",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "桃黎的翻调",
+        "publish_date": "2020-01-14"
+      }
+    },
+    {
+      "entity_id": "music:shianshuixuhufengsuohun",
+      "entity": "music:shianshuixuhufengsuohun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1484021464&ids=%5B1484021464%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T17:58:34+08:00",
+      "checked_at": "2026-12-04T17:58:34+08:00",
+      "raw_sha256": "eb1ec1820df60acc7f90b040d65e314c6ffbdf36e51592a77367656e90801737",
+      "summary": "NetEase song detail API (id=1484021464): 水叙湖风 by こいずみ桃黎, 诗岸 (2020-01-14)",
+      "extracted": {
+        "code": 200,
+        "song_id": 1484021464,
+        "name": "水叙湖风",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸"
+        ],
+        "album_name": "桃黎的翻调",
+        "publish_date": "2020-01-14"
+      }
+    }
+  ]
+}
