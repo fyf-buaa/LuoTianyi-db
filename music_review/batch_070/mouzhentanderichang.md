@@ -25,6 +25,10 @@
 
 《某侦探的日常》是由hefengsmiley创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：检索和风smiley（UID 475341412）关联作品时仅见相近侦探题材条目线索 BV1Wi4y1M7H6（《反社会的侦查者日常》，实时 Bilibili `view` 接口返回稿件不可见/已失效，且题名与《某侦探的日常》不一致），2026-11-29 本地 VocaDB 快照亦无对应记录，暂无法确认版本对应关系。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

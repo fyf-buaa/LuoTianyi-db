@@ -36,8 +36,12 @@
 
 - 所引 [BV1ei421S7Q3](https://www.bilibili.com/video/BV1ei421S7Q3/) 的实际视频标题为“【洛天依·言和】那个夏日已然饱和（中文填词/手书）”，投稿者“-野青-”，投稿日期 2024-05-31。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：核查原条目所引 [BV1ei421S7Q3](https://www.bilibili.com/video/BV1ei421S7Q3/)（实时 Bilibili `view` 接口 HTTP 200：标题“【洛天依·言和】那个夏日已然饱和（中文填词/手书）”，投稿者“-野青-” UID 2104520656，投稿日期 2024-05-31，播放量 20942），其简介与联合投稿 STAFF 明确标注“中文填词/调校/策划：@-野青-、扒谱：SuShi@Baenini_226、混音：云卷Xena@菠萝憨八嘎、手书：Rayov@Rayov”，全程未见表内 `P主` 字段 `creator:yugulubaijiyu`（魚咕噜/摆寄魚）署名。因创作者身份归属存在直接冲突，暂不将该投稿直接认证为 `creator:yugulubaijiyu` 作品；原链接按待核候选保留。待核实字段：P主创作者归属冲突（creator:yugulubaijiyu 与 -野青-）、STAFF署名、合成引擎与声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/video/BV1ei421S7Q3/)
+- [bilibili（原导入候选链接，与表内P主归属冲突待核）](https://www.bilibili.com/video/BV1ei421S7Q3/)
 - [言和官方角色/账号资料](https://vsinger.com/vsinger)
 - [言和官方角色/账号资料](https://vsinger.com/api/vsinger)
 - [言和官方角色/账号资料](https://api.bilibili.com/x/web-interface/card?mid=406948276)
