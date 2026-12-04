@@ -30,5 +30,9 @@
 ### 歌曲背景
 《落兮》是由乌鸦Producer创作、洛天依演唱的VOCALOID中文原创古风曲，PV重制版于2019年2月10日投稿至bilibili。该曲在bilibili累计播放量超过1200次。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、公开网页检索、本地 2026-11-29 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：检索到与正文描述及日期一致的 [BV1Pb411S7PZ](https://www.bilibili.com/video/BV1Pb411S7PZ/)（标题“[洛天依原创古风曲]落兮PV重制版”，投稿者“乌鸦Producer”，投稿日期 2019-02-10，播放量 1271；对应本地 VocaDB `S/295328`），但与原表 `P主` 字段 `creator:wangxilin`（王曦临）存在创作者身份冲突，暂不直接覆写创作者引用。待核实字段：创作者归属、正式视频ID、STAFF署名及演唱声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

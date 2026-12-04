@@ -31,5 +31,9 @@
 ### 歌曲背景
 《落樱（VC本家）》是由yugulubaijiyu创作、洛天依和初音未来演唱的VOCALOID中文原创曲，投稿至bilibili平台。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、公开网页检索、本地 2026-11-29 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：本地 VocaDB 快照中洛天依与初音未来合唱《落樱》条目为 `S/862891`（逸然_太白、MACHWOLF，`BV1qt4y1C7JJ`），与原表 `P主` 字段 `creator:yugulubaijiyu`（魚咕噜/摆寄魚）不一致，暂未检索到魚咕噜名下可确认的同名投稿，原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：创作者归属、视频ID、B站投稿日期、发行日期及STAFF署名。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
