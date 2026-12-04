@@ -31,5 +31,9 @@
 ### 歌曲背景
 《【洛天依V4萌 · 凝】To B Continued【AtonyP】》是由AtonyP调教的VOCALOID翻唱作品，翻自米库喵P创作的B站十周年应援曲《To B Continued》。AtonyP使用洛天依V4萌·凝声库进行调教，并feat. Eleanor Forte。视频于2019年6月28日投稿至bilibili。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili API、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到 AtonyP（UID 20881153）名下《【洛天依V4萌 · 凝】To B Continued【AtonyP】（翻自 米库喵P）》的可确认 B站具体 BV 号或 VocaDB 对应条目。原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期核实、播放量、STAFF署名、演唱声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

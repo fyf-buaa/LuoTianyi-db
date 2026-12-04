@@ -30,6 +30,10 @@
 ### 歌曲背景
 《【洛天依V4凝】淋雨一直走（Cover 张韶涵）》是由tayunshe创作、洛天依演唱的VOCALOID翻唱作品，翻唱自张韶涵的经典励志歌曲《淋雨一直走》。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili API、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到踏云社（UID 538927043）名下《【洛天依V4凝】淋雨一直走（Cover 张韶涵）》的可确认 B站具体 BV 号或 VocaDB 对应条目（已排除 FFF君 S/181882 及 Kaleidoscope39 BV11X4y1o7Mo 等非踏云社版本）。原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)

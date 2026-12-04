@@ -30,6 +30,10 @@
 ### 歌曲背景
 《【洛天依V4萌 · 凝】饮湖上初晴后雨【VOCALOID COVER】》是由AtonyP创作、洛天依演唱的VOCALOID翻唱作品，翻唱自云の泣演唱的同名歌曲。原词取自苏轼的经典诗作，描写西湖晴雨皆宜的美丽景色。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili API、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：公开检索仅见西瓜视频等外部转载线索提及 AtonyP 洛天依翻调《饮湖上初晴后雨》，暂未确认其 B站原投稿具体 BV 号或 VocaDB 对应条目。原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)
