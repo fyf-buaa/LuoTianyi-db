@@ -1,0 +1,3627 @@
+{
+  "worker": "music-r10-1",
+  "batch": "Batch_071",
+  "generated_at": "2026-12-05T03:03:06+08:00",
+  "http_200_count": 196,
+  "vocadb_live_note": "Live vocadb.net returns HTTP 403 Cloudflare challenges; per anti-bot rule no challenge solving or bypass was attempted, and local 2026-11-29 snapshot qa/audit-2026-11-29/music-vocadb-catalog.zip was used for VocaDB cross-checks (not logged as live HTTP 200).",
+  "sources": [
+    {
+      "entity_id": "music:xingfubeishanglun",
+      "entity": "music:xingfubeishanglun",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1doguzhEA3",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:16+08:00",
+      "checked_at": "2026-12-04T21:02:16+08:00",
+      "raw_sha256": "a69e8fb1ced8a18ed936d670e8183761eec6b5fe327e17cf475afdb75622d52a",
+      "summary": "Bilibili view API: BV1doguzhEA3 '幸福悲伤论 / 洛天依原创' by 米梅林 (2025-07-18, view=25419)",
+      "extracted": {
+        "bvid": "BV1doguzhEA3",
+        "aid": 114871718906698,
+        "title": "幸福悲伤论 / 洛天依原创",
+        "owner": "米梅林",
+        "pubdate": "2025-07-18",
+        "view": 25419
+      }
+    },
+    {
+      "entity_id": "music:xingfubeishanglun",
+      "entity": "music:xingfubeishanglun",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202726880243%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:32+08:00",
+      "checked_at": "2026-12-04T21:02:32+08:00",
+      "raw_sha256": "8228ddb8d5e79c64f6a3eda3a5d4bdc020a7e057ce0be50686d62f2279ac62d5",
+      "summary": "NetEase v3 song detail: id=2726880243 '幸福悲伤论' by ['洛天依', '米梅林'] (2025-07-18)",
+      "extracted": {
+        "song_id": 2726880243,
+        "name": "幸福悲伤论",
+        "artists": [
+          "洛天依",
+          "米梅林"
+        ],
+        "album": "幸福悲伤论",
+        "publish_date": "2025-07-18"
+      }
+    },
+    {
+      "entity_id": "music:xingfubeishanglun",
+      "entity": "music:xingfubeishanglun",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2726880243&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:33+08:00",
+      "checked_at": "2026-12-04T21:02:33+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2726880243 credits=[]",
+      "extracted": {
+        "song_id": 2726880243,
+        "credits": []
+      }
+    },
+    {
+      "entity_id": "music:xingfubeishanglun",
+      "entity": "music:xingfubeishanglun",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/278610623",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:33+08:00",
+      "checked_at": "2026-12-04T21:02:33+08:00",
+      "raw_sha256": "bc980d311279c69d8e5658459a2403a666d759c9051d59eb1b2123b9ac687412",
+      "summary": "NetEase album v1 API: id=278610623 '幸福悲伤论'",
+      "extracted": {
+        "album_id": 278610623,
+        "name": "幸福悲伤论"
+      }
+    },
+    {
+      "entity_id": "music:xingfujianglin",
+      "entity": "music:xingfujianglin",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%20504566569%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:34+08:00",
+      "checked_at": "2026-12-04T21:02:34+08:00",
+      "raw_sha256": "00689feef9ef1fb0f603453e26d5757da3b6e34e1be69906cc89c0fb8614a954",
+      "summary": "NetEase v3 song detail: id=504566569 '幸福降临-洛天依（Cover 明坂聡美）' by ['杏仁', '洛天依', '肄竹'] (2017-09-07)",
+      "extracted": {
+        "song_id": 504566569,
+        "name": "幸福降临-洛天依（Cover 明坂聡美）",
+        "artists": [
+          "杏仁",
+          "洛天依",
+          "肄竹"
+        ],
+        "album": "填词翻唱集 I",
+        "publish_date": "2017-09-07"
+      }
+    },
+    {
+      "entity_id": "music:xingfujianglin",
+      "entity": "music:xingfujianglin",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=504566569&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:34+08:00",
+      "checked_at": "2026-12-04T21:02:34+08:00",
+      "raw_sha256": "02c62c4ee38fcfe8d3582e7f82520ff08abf7b7836bff2e4078df50a35e71688",
+      "summary": "NetEase song lyric API: id=504566569 credits=['[00:00.00] 作词 : 肄竹', '[00:00.55] 作曲 : samfree', '[00:07.52]填词/调校：肄竹']",
+      "extracted": {
+        "song_id": 504566569,
+        "credits": [
+          "[00:00.00] 作词 : 肄竹",
+          "[00:00.55] 作曲 : samfree",
+          "[00:07.52]填词/调校：肄竹"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingfujianglin",
+      "entity": "music:xingfujianglin",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/36157126",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:34+08:00",
+      "checked_at": "2026-12-04T21:02:34+08:00",
+      "raw_sha256": "4095c56811f72219d0782d3f95e377e8387de30394c01362e382f03388495a07",
+      "summary": "NetEase album v1 API: id=36157126 '填词翻唱集 I'",
+      "extracted": {
+        "album_id": 36157126,
+        "name": "填词翻唱集 I"
+      }
+    },
+    {
+      "entity_id": "music:xingfupingguotang",
+      "entity": "music:xingfupingguotang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1d5411a7TT",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:14:33+08:00",
+      "checked_at": "2026-12-04T21:14:33+08:00",
+      "raw_sha256": "7625589c359fc1afed0a4531040d22d19ebeec342ce74e771ca4a31e3d169509",
+      "summary": "Bilibili view API: BV1d5411a7TT '【洛天依原创曲】幸福苹果糖【Wonderland Fantasia】【PoKeR x Furless】' by PoKeR_扑克 (2020-08-07, view=514314)",
+      "extracted": {
+        "bvid": "BV1d5411a7TT",
+        "aid": 456650038,
+        "title": "【洛天依原创曲】幸福苹果糖【Wonderland Fantasia】【PoKeR x Furless】",
+        "owner": "PoKeR_扑克",
+        "pubdate": "2020-08-07",
+        "view": 514314
+      }
+    },
+    {
+      "entity_id": "music:xingfupingguotang",
+      "entity": "music:xingfupingguotang",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201469534007%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:37+08:00",
+      "checked_at": "2026-12-04T21:02:37+08:00",
+      "raw_sha256": "25e8b7ba411ef08ab00593d1000d19bdb5771399dea707d7b04e5f09f14f8789",
+      "summary": "NetEase v3 song detail: id=1469534007 '幸福苹果糖' by ['PoKeR', '洛天依'] (2020-08-09)",
+      "extracted": {
+        "song_id": 1469534007,
+        "name": "幸福苹果糖",
+        "artists": [
+          "PoKeR",
+          "洛天依"
+        ],
+        "album": "幸福苹果糖",
+        "publish_date": "2020-08-09"
+      }
+    },
+    {
+      "entity_id": "music:xingfupingguotang",
+      "entity": "music:xingfupingguotang",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1469534007&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:37+08:00",
+      "checked_at": "2026-12-04T21:02:37+08:00",
+      "raw_sha256": "55790b4638778010f0d61c1e0dd338accfc6c5dc256b2580601e2958d682709e",
+      "summary": "NetEase song lyric API: id=1469534007 credits=['[00:00.000] 作词 : Furless', '[00:01.000] 作曲 : PoKeR']",
+      "extracted": {
+        "song_id": 1469534007,
+        "credits": [
+          "[00:00.000] 作词 : Furless",
+          "[00:01.000] 作曲 : PoKeR"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingfupingguotang",
+      "entity": "music:xingfupingguotang",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/93656995",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:38+08:00",
+      "checked_at": "2026-12-04T21:02:38+08:00",
+      "raw_sha256": "88d277fd8e99e9cdaea30804939544bf43b4c989cecc48e57262dfe0d8f70818",
+      "summary": "NetEase album v1 API: id=93656995 '幸福苹果糖'",
+      "extracted": {
+        "album_id": 93656995,
+        "name": "幸福苹果糖"
+      }
+    },
+    {
+      "entity_id": "music:xingfuxinniang",
+      "entity": "music:xingfuxinniang",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201362482397%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:39+08:00",
+      "checked_at": "2026-12-04T21:02:39+08:00",
+      "raw_sha256": "d619165618789ba04d7b70a0811946c71c5fb8a62ec0b3891e3c626411ca623c",
+      "summary": "NetEase v3 song detail: id=1362482397 '幸福新娘' by ['神兔小P'] (2019-05-01)",
+      "extracted": {
+        "song_id": 1362482397,
+        "name": "幸福新娘",
+        "artists": [
+          "神兔小P"
+        ],
+        "album": "幸福喜娘",
+        "publish_date": "2019-05-01"
+      }
+    },
+    {
+      "entity_id": "music:xingfuxinniang",
+      "entity": "music:xingfuxinniang",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1362482397&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:39+08:00",
+      "checked_at": "2026-12-04T21:02:39+08:00",
+      "raw_sha256": "bfe33d3a19429f99b9b3e30ac448ee733aafdb2a7b6cae0ee7f3a8a775fa4b4c",
+      "summary": "NetEase song lyric API: id=1362482397 credits=['[00:00.000] 作词 : s/神兔小P', '[00:01.000] 作曲 : 神兔小P']",
+      "extracted": {
+        "song_id": 1362482397,
+        "credits": [
+          "[00:00.000] 作词 : s/神兔小P",
+          "[00:01.000] 作曲 : 神兔小P"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingfuxinniang",
+      "entity": "music:xingfuxinniang",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/78543067",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:39+08:00",
+      "checked_at": "2026-12-04T21:02:39+08:00",
+      "raw_sha256": "1e8efaa697beb8450a5b38c1c46a5675f603e778ab551984e13f6023819d850e",
+      "summary": "NetEase album v1 API: id=78543067 '幸福喜娘'",
+      "extracted": {
+        "album_id": 78543067,
+        "name": "幸福喜娘"
+      }
+    },
+    {
+      "entity_id": "music:xingfuxinniang",
+      "entity": "music:xingfuxinniang",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201404797732%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:40+08:00",
+      "checked_at": "2026-12-04T21:02:40+08:00",
+      "raw_sha256": "c8f56bd0b181c9cf63a6ed73bb0c7838d210abaf48dbc09f4719bffd68213e4b",
+      "summary": "NetEase v3 song detail: id=1404797732 '幸福新娘' by ['洛天依Official'] (2019-01-01)",
+      "extracted": {
+        "song_id": 1404797732,
+        "name": "幸福新娘",
+        "artists": [
+          "洛天依Official"
+        ],
+        "album": "Vsinger作品集-5",
+        "publish_date": "2019-01-01"
+      }
+    },
+    {
+      "entity_id": "music:xingfuxinniang",
+      "entity": "music:xingfuxinniang",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1404797732&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:40+08:00",
+      "checked_at": "2026-12-04T21:02:40+08:00",
+      "raw_sha256": "7d54f46c430d784127ac8ee7c6ad25dc5225c94433c1d74cfa85157f73fac4a5",
+      "summary": "NetEase song lyric API: id=1404797732 credits=[]",
+      "extracted": {
+        "song_id": 1404797732,
+        "credits": []
+      }
+    },
+    {
+      "entity_id": "music:xingfuxinniang",
+      "entity": "music:xingfuxinniang",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/83524402",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:41+08:00",
+      "checked_at": "2026-12-04T21:02:41+08:00",
+      "raw_sha256": "7ce9e9b0efa1af923cb64c1f41167095a594f8193f2fc51f1145005e35a746a1",
+      "summary": "NetEase album v1 API: id=83524402 'Vsinger作品集-5'",
+      "extracted": {
+        "album_id": 83524402,
+        "name": "Vsinger作品集-5"
+      }
+    },
+    {
+      "entity_id": "music:xingguangjiyiyuni",
+      "entity": "music:xingguangjiyiyuni",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202659483008%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:43+08:00",
+      "checked_at": "2026-12-04T21:02:43+08:00",
+      "raw_sha256": "a0c35f473ce02c405b7748815e6e1931b321b201b731be88ab74336a6c607db3",
+      "summary": "NetEase v3 song detail: id=2659483008 '星光记忆与你' by ['菁芜音阙', '洛天依'] (2024-12-24)",
+      "extracted": {
+        "song_id": 2659483008,
+        "name": "星光记忆与你",
+        "artists": [
+          "菁芜音阙",
+          "洛天依"
+        ],
+        "album": "星光记忆与你——《绝对演绎》三周年原创同人曲",
+        "publish_date": "2024-12-24"
+      }
+    },
+    {
+      "entity_id": "music:xingguangjiyiyuni",
+      "entity": "music:xingguangjiyiyuni",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2659483008&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:43+08:00",
+      "checked_at": "2026-12-04T21:02:43+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2659483008 credits=[]",
+      "extracted": {
+        "song_id": 2659483008,
+        "credits": []
+      }
+    },
+    {
+      "entity_id": "music:xingguangjiyiyuni",
+      "entity": "music:xingguangjiyiyuni",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/257680019",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:43+08:00",
+      "checked_at": "2026-12-04T21:02:43+08:00",
+      "raw_sha256": "9dd9e2c45b26b67649c084cb8d8d33f0ee04d7f1317074f6818f62f76f6113b6",
+      "summary": "NetEase album v1 API: id=257680019 '星光记忆与你——《绝对演绎》三周年原创同人曲'",
+      "extracted": {
+        "album_id": 257680019,
+        "name": "星光记忆与你——《绝对演绎》三周年原创同人曲"
+      }
+    },
+    {
+      "entity_id": "music:xingguangjiyiyuni",
+      "entity": "music:xingguangjiyiyuni",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202659480471%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:43+08:00",
+      "checked_at": "2026-12-04T21:02:43+08:00",
+      "raw_sha256": "64ac78e54c8b4397518c005ccd041bbe154f7d00b2193df84464d194d985589b",
+      "summary": "NetEase v3 song detail: id=2659480471 '星光记忆与你 伴奏' by ['菁芜音阙', '洛天依'] (2024-12-24)",
+      "extracted": {
+        "song_id": 2659480471,
+        "name": "星光记忆与你 伴奏",
+        "artists": [
+          "菁芜音阙",
+          "洛天依"
+        ],
+        "album": "星光记忆与你——《绝对演绎》三周年原创同人曲",
+        "publish_date": "2024-12-24"
+      }
+    },
+    {
+      "entity_id": "music:xingguangjiyiyuni",
+      "entity": "music:xingguangjiyiyuni",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2659480471&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:44+08:00",
+      "checked_at": "2026-12-04T21:02:44+08:00",
+      "raw_sha256": "6e1f29981404263ee4f513cd788eb061f9ba2c702a3cbaeb39a98c256fbae0a2",
+      "summary": "NetEase song lyric API: id=2659480471 credits=['[00:00.000] 作词 : 菁芜音阙', '[00:01.000] 作曲 : 菁芜音阙', '[00:02.000] 编曲 : 菁芜音阙']",
+      "extracted": {
+        "song_id": 2659480471,
+        "credits": [
+          "[00:00.000] 作词 : 菁芜音阙",
+          "[00:01.000] 作曲 : 菁芜音阙",
+          "[00:02.000] 编曲 : 菁芜音阙"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingguangjiyiyuni",
+      "entity": "music:xingguangjiyiyuni",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/257680019",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:43+08:00",
+      "checked_at": "2026-12-04T21:02:43+08:00",
+      "raw_sha256": "9dd9e2c45b26b67649c084cb8d8d33f0ee04d7f1317074f6818f62f76f6113b6",
+      "summary": "NetEase album v1 API: id=257680019 '星光记忆与你——《绝对演绎》三周年原创同人曲'",
+      "extracted": {
+        "album_id": 257680019,
+        "name": "星光记忆与你——《绝对演绎》三周年原创同人曲"
+      }
+    },
+    {
+      "entity_id": "music:xingguangyunuanyang",
+      "entity": "music:xingguangyunuanyang",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202618331722%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:09:16+08:00",
+      "checked_at": "2026-12-04T21:09:16+08:00",
+      "raw_sha256": "825e0c1ed1f5db05055f0463c584bed1228d156d5b3845a62c436adc720167ad",
+      "summary": "NetEase v3 song detail: id=2618331722 '星光与暖阳' by ['vc咖啡'] (2024-08-17)",
+      "extracted": {
+        "song_id": 2618331722,
+        "name": "星光与暖阳",
+        "artists": [
+          "vc咖啡"
+        ],
+        "album": "星光与暖阳",
+        "publish_date": "2024-08-17"
+      }
+    },
+    {
+      "entity_id": "music:xingguangyunuanyang",
+      "entity": "music:xingguangyunuanyang",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2618331722&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:09:16+08:00",
+      "checked_at": "2026-12-04T21:09:16+08:00",
+      "raw_sha256": "6fb9163f49315a6d6cb6a11eda14bd9b5acfd8ba67fef1da30ca24d1a5700624",
+      "summary": "NetEase song lyric API: id=2618331722 credits=['[00:00.000] 作词 : vc咖啡', '[00:01.000] 作曲 : vc咖啡', '[00:02.000] 编曲 : vc咖啡']",
+      "extracted": {
+        "song_id": 2618331722,
+        "credits": [
+          "[00:00.000] 作词 : vc咖啡",
+          "[00:01.000] 作曲 : vc咖啡",
+          "[00:02.000] 编曲 : vc咖啡"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingguangyunuanyang",
+      "entity": "music:xingguangyunuanyang",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/245336404",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:09:16+08:00",
+      "checked_at": "2026-12-04T21:09:16+08:00",
+      "raw_sha256": "261e8cebe0bfe3fec356575057cca75b59f79da64d009b71edbe75a90e441daa",
+      "summary": "NetEase album v1 API: id=245336404 '星光与暖阳'",
+      "extracted": {
+        "album_id": 245336404,
+        "name": "星光与暖阳"
+      }
+    },
+    {
+      "entity_id": "music:xingguilvren",
+      "entity": "music:xingguilvren",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L24y1B7tp",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:14:33+08:00",
+      "checked_at": "2026-12-04T21:14:33+08:00",
+      "raw_sha256": "a851939f385d9707950775288850eebe08801f8de1d7dfdf4fdbc32038903a48",
+      "summary": "Bilibili view API: BV1L24y1B7tp '【洛天依】星轨旅人【原创曲PV付】' by 珞一总是不高兴 (2023-02-04, view=75972)",
+      "extracted": {
+        "bvid": "BV1L24y1B7tp",
+        "aid": 693702291,
+        "title": "【洛天依】星轨旅人【原创曲PV付】",
+        "owner": "珞一总是不高兴",
+        "pubdate": "2023-02-04",
+        "view": 75972
+      }
+    },
+    {
+      "entity_id": "music:xingguilvren",
+      "entity": "music:xingguilvren",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202067369097%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:46+08:00",
+      "checked_at": "2026-12-04T21:02:46+08:00",
+      "raw_sha256": "3944ecfa7f01c18109c2f18db575519d7652cd7cb4212b4769730d1e39a1a712",
+      "summary": "NetEase v3 song detail: id=2067369097 '星轨旅人' by ['珞一不高兴', '半只金蓝', '周小蚕', '洛天依'] (2023-07-26)",
+      "extracted": {
+        "song_id": 2067369097,
+        "name": "星轨旅人",
+        "artists": [
+          "珞一不高兴",
+          "半只金蓝",
+          "周小蚕",
+          "洛天依"
+        ],
+        "album": "星轨旅人",
+        "publish_date": "2023-07-26"
+      }
+    },
+    {
+      "entity_id": "music:xingguilvren",
+      "entity": "music:xingguilvren",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2067369097&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:46+08:00",
+      "checked_at": "2026-12-04T21:02:46+08:00",
+      "raw_sha256": "8e7030446c66593a788cfb7b1f262b6729189b42f97db2e53773247f413e9f35",
+      "summary": "NetEase song lyric API: id=2067369097 credits=['[00:00.00] 作词 : 珞一不高兴', '[00:02.62]作曲：半只金蓝', '[00:07.22]作词：珞一不高兴', '[00:12.47]调校：周小蚕']",
+      "extracted": {
+        "song_id": 2067369097,
+        "credits": [
+          "[00:00.00] 作词 : 珞一不高兴",
+          "[00:02.62]作曲：半只金蓝",
+          "[00:07.22]作词：珞一不高兴",
+          "[00:12.47]调校：周小蚕",
+          "[00:16.41]混音：橘子",
+          "[00:19.69]曲绘：白"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingguilvren",
+      "entity": "music:xingguilvren",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/170429076",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:46+08:00",
+      "checked_at": "2026-12-04T21:02:46+08:00",
+      "raw_sha256": "d3db8463f8abf7bc2e6263c10ef9b4a7519727b7f2a038b455998b4399545526",
+      "summary": "NetEase album v1 API: id=170429076 '星轨旅人'",
+      "extracted": {
+        "album_id": 170429076,
+        "name": "星轨旅人"
+      }
+    },
+    {
+      "entity_id": "music:xinghaibian-2",
+      "entity": "music:xinghaibian-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18s411H7AQ",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:20+08:00",
+      "checked_at": "2026-12-04T21:02:20+08:00",
+      "raw_sha256": "5689f68d48de5c592ba40d5d5c1c6d77cbcb0f98b299d40387ef6258c468f4b2",
+      "summary": "Bilibili view API: BV18s411H7AQ '[2018洛天依庆生会] 星海彼岸 [原创PV付]' by 泠森rinmori (2018-07-12, view=14449)",
+      "extracted": {
+        "bvid": "BV18s411H7AQ",
+        "aid": 26679655,
+        "title": "[2018洛天依庆生会] 星海彼岸 [原创PV付]",
+        "owner": "泠森rinmori",
+        "pubdate": "2018-07-12",
+        "view": 14449
+      }
+    },
+    {
+      "entity_id": "music:xinghaibian-2",
+      "entity": "music:xinghaibian-2",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%20864542380%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:49+08:00",
+      "checked_at": "2026-12-04T21:02:49+08:00",
+      "raw_sha256": "31dfa4fd7d4edba1ee507861479b26603bbab86fd2718a46001db63f30191cd1",
+      "summary": "NetEase v3 song detail: id=864542380 '星海彼岸' by ['洛天依Official'] (2018-07-12)",
+      "extracted": {
+        "song_id": 864542380,
+        "name": "星海彼岸",
+        "artists": [
+          "洛天依Official"
+        ],
+        "album": "星海彼岸",
+        "publish_date": "2018-07-12"
+      }
+    },
+    {
+      "entity_id": "music:xinghaibian-2",
+      "entity": "music:xinghaibian-2",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=864542380&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:49+08:00",
+      "checked_at": "2026-12-04T21:02:49+08:00",
+      "raw_sha256": "397db1c149b11bbf09110fc220c16c4218d4ecfc26da83ab5c66121e3ba759ea",
+      "summary": "NetEase song lyric API: id=864542380 credits=['[00:00.00] 作词 : 泠森rinsen', '[00:01.00] 作曲 : BoyuanP/空野リンジ']",
+      "extracted": {
+        "song_id": 864542380,
+        "credits": [
+          "[00:00.00] 作词 : 泠森rinsen",
+          "[00:01.00] 作曲 : BoyuanP/空野リンジ"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinghaibian-2",
+      "entity": "music:xinghaibian-2",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/71715526",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:48+08:00",
+      "checked_at": "2026-12-04T21:02:48+08:00",
+      "raw_sha256": "458f100b682601fd9692c172e360887779b89fb2e4a664d05d27133bc05eeb59",
+      "summary": "NetEase album v1 API: id=71715526 '星海彼岸'",
+      "extracted": {
+        "album_id": 71715526,
+        "name": "星海彼岸"
+      }
+    },
+    {
+      "entity_id": "music:xinghaibian-2",
+      "entity": "music:xinghaibian-2",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201356822482%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:48+08:00",
+      "checked_at": "2026-12-04T21:02:48+08:00",
+      "raw_sha256": "ca30d9bc975d45072d5478a2ac836447fd09e84f8b9cdec7aa0b78451f3b1756",
+      "summary": "NetEase v3 song detail: id=1356822482 '星海彼岸 (星尘 Ver.)' by ['空野リンジ', '星尘', 'BoyuanP'] (2018-07-12)",
+      "extracted": {
+        "song_id": 1356822482,
+        "name": "星海彼岸 (星尘 Ver.)",
+        "artists": [
+          "空野リンジ",
+          "星尘",
+          "BoyuanP"
+        ],
+        "album": "星海彼岸",
+        "publish_date": "2018-07-12"
+      }
+    },
+    {
+      "entity_id": "music:xinghaibian-2",
+      "entity": "music:xinghaibian-2",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1356822482&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:48+08:00",
+      "checked_at": "2026-12-04T21:02:48+08:00",
+      "raw_sha256": "fb0a1593d411ee3b3d89a2e1de2691e756ef98dc4c0c83a1675aea22902d6c79",
+      "summary": "NetEase song lyric API: id=1356822482 credits=['[00:00.00] 作词 : 泠森rinsen', '[00:01.00] 作曲 : BoyuanP/空野リンジ']",
+      "extracted": {
+        "song_id": 1356822482,
+        "credits": [
+          "[00:00.00] 作词 : 泠森rinsen",
+          "[00:01.00] 作曲 : BoyuanP/空野リンジ"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinghaibian-2",
+      "entity": "music:xinghaibian-2",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/71715526",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:48+08:00",
+      "checked_at": "2026-12-04T21:02:48+08:00",
+      "raw_sha256": "458f100b682601fd9692c172e360887779b89fb2e4a664d05d27133bc05eeb59",
+      "summary": "NetEase album v1 API: id=71715526 '星海彼岸'",
+      "extracted": {
+        "album_id": 71715526,
+        "name": "星海彼岸"
+      }
+    },
+    {
+      "entity_id": "music:xinghaiyanqishui",
+      "entity": "music:xinghaiyanqishui",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gq4y1w72w",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:21+08:00",
+      "checked_at": "2026-12-04T21:02:21+08:00",
+      "raw_sha256": "76d988c574397c5a70025297725b51b254fcb180b02b9688e38e19dac9d367bc",
+      "summary": "Bilibili view API: BV1gq4y1w72w '【洛天依原创】星海盐汽水【HB to 凌忍】[觅光笃行·01]' by 四海Foresea (2022-01-31, view=3464)",
+      "extracted": {
+        "bvid": "BV1gq4y1w72w",
+        "aid": 550958935,
+        "title": "【洛天依原创】星海盐汽水【HB to 凌忍】[觅光笃行·01]",
+        "owner": "四海Foresea",
+        "pubdate": "2022-01-31",
+        "view": 3464
+      }
+    },
+    {
+      "entity_id": "music:xinghanyin",
+      "entity": "music:xinghanyin",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1G44UzVEhL",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:14:33+08:00",
+      "checked_at": "2026-12-04T21:14:33+08:00",
+      "raw_sha256": "f402b1fa008c5ab7a30b8a4ebe4f1515195e1b6760f1589dbbe6130b599ba1e1",
+      "summary": "Bilibili view API: BV1G44UzVEhL '【洛天依原创】星汉吟' by 漂流小岛_ (2025-10-15, view=17344)",
+      "extracted": {
+        "bvid": "BV1G44UzVEhL",
+        "aid": 115367586301128,
+        "title": "【洛天依原创】星汉吟",
+        "owner": "漂流小岛_",
+        "pubdate": "2025-10-15",
+        "view": 17344
+      }
+    },
+    {
+      "entity_id": "music:xinghanyin",
+      "entity": "music:xinghanyin",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202754826734%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:53+08:00",
+      "checked_at": "2026-12-04T21:02:53+08:00",
+      "raw_sha256": "26111cd54c181f1b8c4bf25df7e2d43be6a0d3f9a8a2865c528fbb191e9b7b9d",
+      "summary": "NetEase v3 song detail: id=2754826734 '星汉吟' by ['LucidZhou', '洛天依', '漂流小岛', 'Indicia Music'] (2025-10-15)",
+      "extracted": {
+        "song_id": 2754826734,
+        "name": "星汉吟",
+        "artists": [
+          "LucidZhou",
+          "洛天依",
+          "漂流小岛",
+          "Indicia Music"
+        ],
+        "album": "星汉吟",
+        "publish_date": "2025-10-15"
+      }
+    },
+    {
+      "entity_id": "music:xinghanyin",
+      "entity": "music:xinghanyin",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2754826734&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:53+08:00",
+      "checked_at": "2026-12-04T21:02:53+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2754826734 credits=[]",
+      "extracted": {
+        "song_id": 2754826734,
+        "credits": []
+      }
+    },
+    {
+      "entity_id": "music:xinghanyin",
+      "entity": "music:xinghanyin",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/288195215",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:54+08:00",
+      "checked_at": "2026-12-04T21:02:54+08:00",
+      "raw_sha256": "c4a8ddc328b774003cde57f918442fb0c44565d3f67d06b8ded64283b7759a0b",
+      "summary": "NetEase album v1 API: id=288195215 '星汉吟'",
+      "extracted": {
+        "album_id": 288195215,
+        "name": "星汉吟"
+      }
+    },
+    {
+      "entity_id": "music:xingheshiwan",
+      "entity": "music:xingheshiwan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EZ4y1x7e1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:24+08:00",
+      "checked_at": "2026-12-04T21:02:24+08:00",
+      "raw_sha256": "0a78d7439de8a4a53e645f4c167c52e7b3dd3d5f8ce905955352b290340096af",
+      "summary": "Bilibili view API: BV1EZ4y1x7e1 '★洛天依原创曲—星河诗湾【初灵社】' by 初灵社 (2020-04-07, view=14472)",
+      "extracted": {
+        "bvid": "BV1EZ4y1x7e1",
+        "aid": 370240557,
+        "title": "★洛天依原创曲—星河诗湾【初灵社】",
+        "owner": "初灵社",
+        "pubdate": "2020-04-07",
+        "view": 14472
+      }
+    },
+    {
+      "entity_id": "music:xinghezhilu",
+      "entity": "music:xinghezhilu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ds411a7Ao",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:25+08:00",
+      "checked_at": "2026-12-04T21:02:25+08:00",
+      "raw_sha256": "ea5d4aa486b374e4e50e235776a53e222943cf9ed2e629b796aff8b950752668",
+      "summary": "Bilibili view API: BV1Ds411a7Ao '【星、言、洛】星核之路（《山》、《带上她的眼睛》）' by 失量中子弹 (2016-12-30, view=8713)",
+      "extracted": {
+        "bvid": "BV1Ds411a7Ao",
+        "aid": 7761658,
+        "title": "【星、言、洛】星核之路（《山》、《带上她的眼睛》）",
+        "owner": "失量中子弹",
+        "pubdate": "2016-12-30",
+        "view": 8713
+      }
+    },
+    {
+      "entity_id": "music:xinghezhilu",
+      "entity": "music:xinghezhilu",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201320167068%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:57+08:00",
+      "checked_at": "2026-12-04T21:02:57+08:00",
+      "raw_sha256": "34a5fab1fca065b287cec970910d5d6e7e2aa45514693c10e4f020b46c7ff5dc",
+      "summary": "NetEase v3 song detail: id=1320167068 '星核之路（《山》、《带上她的眼睛》同人曲）（翻自 Coeur de Pirate）' by ['失量中子弹', '星尘', '言和', '洛天依'] (2018-10-24)",
+      "extracted": {
+        "song_id": 1320167068,
+        "name": "星核之路（《山》、《带上她的眼睛》同人曲）（翻自 Coeur de Pirate）",
+        "artists": [
+          "失量中子弹",
+          "星尘",
+          "言和",
+          "洛天依"
+        ],
+        "album": "孤心之弦作品集",
+        "publish_date": "2018-10-24"
+      }
+    },
+    {
+      "entity_id": "music:xinghezhilu",
+      "entity": "music:xinghezhilu",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1320167068&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:57+08:00",
+      "checked_at": "2026-12-04T21:02:57+08:00",
+      "raw_sha256": "a94b43df976089263abd87aa2fab0fe93f4ea5350a82a679052ade26e7bbef62",
+      "summary": "NetEase song lyric API: id=1320167068 credits=['[00:00.00] 作词 : 无', '[00:00.08] 作曲 : 无', '[00:01.41]作曲：Coeur de Pirate', '[00:03.29]填词：失量中子弹']",
+      "extracted": {
+        "song_id": 1320167068,
+        "credits": [
+          "[00:00.00] 作词 : 无",
+          "[00:00.08] 作曲 : 无",
+          "[00:01.41]作曲：Coeur de Pirate",
+          "[00:03.29]填词：失量中子弹",
+          "[00:04.92]演唱：星尘、言和、洛天依",
+          "[00:06.26]伴奏：Leave Your Castle"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinghezhilu",
+      "entity": "music:xinghezhilu",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/74036222",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:58+08:00",
+      "checked_at": "2026-12-04T21:02:58+08:00",
+      "raw_sha256": "eaae1d6d649ba9e32cb25cf630863e3a15c061cba9b58266256fa744f0596746",
+      "summary": "NetEase album v1 API: id=74036222 '孤心之弦作品集'",
+      "extracted": {
+        "album_id": 74036222,
+        "name": "孤心之弦作品集"
+      }
+    },
+    {
+      "entity_id": "music:xinghui-long-ver",
+      "entity": "music:xinghui-long-ver",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202078275084%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:00+08:00",
+      "checked_at": "2026-12-04T21:03:00+08:00",
+      "raw_sha256": "cca9f4dc19b89282c40803f7b2b795f3cc82f70c5e3a59d5208bce54f7d2f7c2",
+      "summary": "NetEase v3 song detail: id=2078275084 '行くあてもなく回る (Long ver.)' by ['おばけP', 'DIG8 Records'] (2023-09-23)",
+      "extracted": {
+        "song_id": 2078275084,
+        "name": "行くあてもなく回る (Long ver.)",
+        "artists": [
+          "おばけP",
+          "DIG8 Records"
+        ],
+        "album": "第３回8小節アワード・コンピレーション!! (音声合成ソフト部門)",
+        "publish_date": "2023-09-23"
+      }
+    },
+    {
+      "entity_id": "music:xinghui-long-ver",
+      "entity": "music:xinghui-long-ver",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2078275084&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:00+08:00",
+      "checked_at": "2026-12-04T21:03:00+08:00",
+      "raw_sha256": "c2dda232ee3aba8a2b0e33e29c8924b6c07a9d42c53b3e31fb7e9df3c1610d98",
+      "summary": "NetEase song lyric API: id=2078275084 credits=[]",
+      "extracted": {
+        "song_id": 2078275084,
+        "credits": []
+      }
+    },
+    {
+      "entity_id": "music:xinghui-long-ver",
+      "entity": "music:xinghui-long-ver",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/173732234",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:00+08:00",
+      "checked_at": "2026-12-04T21:03:00+08:00",
+      "raw_sha256": "52a330a265efd50d407eae3a7a578aeafef90178a4da8566d6972013c63dc692",
+      "summary": "NetEase album v1 API: id=173732234 '第３回8小節アワード・コンピレーション!! (音声合成ソフト部門)'",
+      "extracted": {
+        "album_id": 173732234,
+        "name": "第３回8小節アワード・コンピレーション!! (音声合成ソフト部門)"
+      }
+    },
+    {
+      "entity_id": "music:xingkong-2",
+      "entity": "music:xingkong-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1us411H7HS",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:14:34+08:00",
+      "checked_at": "2026-12-04T21:14:34+08:00",
+      "raw_sha256": "e55714daf01f9e39e3468f720ede7477c6f54d2cbe3250fee2801ce8b2ff7520",
+      "summary": "Bilibili view API: BV1us411H7HS '【洛天依原创曲】星空【天依6周年生日快乐~】【无名社】' by 无名社 (2018-07-11, view=98100)",
+      "extracted": {
+        "bvid": "BV1us411H7HS",
+        "aid": 26615333,
+        "title": "【洛天依原创曲】星空【天依6周年生日快乐~】【无名社】",
+        "owner": "无名社",
+        "pubdate": "2018-07-11",
+        "view": 98100
+      }
+    },
+    {
+      "entity_id": "music:xingkong",
+      "entity": "music:xingkong",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202092062296%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:04+08:00",
+      "checked_at": "2026-12-04T21:03:04+08:00",
+      "raw_sha256": "a9f6b6b4fb1498e3fa71ed4e5e91d3706cc9dda3aa66c656f40edacd3de8aef7",
+      "summary": "NetEase v3 song detail: id=2092062296 '星空' by ['绿叶歌颂者', '何畅（虚拟歌手）'] (2023-11-21)",
+      "extracted": {
+        "song_id": 2092062296,
+        "name": "星空",
+        "artists": [
+          "绿叶歌颂者",
+          "何畅（虚拟歌手）"
+        ],
+        "album": "雪山之恋",
+        "publish_date": "2023-11-21"
+      }
+    },
+    {
+      "entity_id": "music:xingkong",
+      "entity": "music:xingkong",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2092062296&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:04+08:00",
+      "checked_at": "2026-12-04T21:03:04+08:00",
+      "raw_sha256": "2bc7dd71b816b7567424e215e137a1da6dfb3efdc03a5ed777f0aa171fd8ce0e",
+      "summary": "NetEase song lyric API: id=2092062296 credits=['[00:00.000] 作词 : 绿叶歌颂者/天音', '[00:01.000] 作曲 : 绿叶歌颂者/天音', '[00:02.000] 编曲 : 绿叶歌颂者/天音']",
+      "extracted": {
+        "song_id": 2092062296,
+        "credits": [
+          "[00:00.000] 作词 : 绿叶歌颂者/天音",
+          "[00:01.000] 作曲 : 绿叶歌颂者/天音",
+          "[00:02.000] 编曲 : 绿叶歌颂者/天音"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingkong",
+      "entity": "music:xingkong",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/179417825",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:05+08:00",
+      "checked_at": "2026-12-04T21:03:05+08:00",
+      "raw_sha256": "fff312626b79c16c016dd83cb520f15f6547b9b035ccda88c9bf32606ca73c66",
+      "summary": "NetEase album v1 API: id=179417825 '雪山之恋'",
+      "extracted": {
+        "album_id": 179417825,
+        "name": "雪山之恋"
+      }
+    },
+    {
+      "entity_id": "music:xingkongliulangzhe",
+      "entity": "music:xingkongliulangzhe",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%20526315001%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:06+08:00",
+      "checked_at": "2026-12-04T21:03:06+08:00",
+      "raw_sha256": "2b5d697778e8c8aa5b3c9574361480c340461033e03b906183e37cd475aa7677",
+      "summary": "NetEase v3 song detail: id=526315001 '星空流浪者' by ['无刃妖影', '洛天依'] (2017-12-26)",
+      "extracted": {
+        "song_id": 526315001,
+        "name": "星空流浪者",
+        "artists": [
+          "无刃妖影",
+          "洛天依"
+        ],
+        "album": "《星空流浪者》",
+        "publish_date": "2017-12-26"
+      }
+    },
+    {
+      "entity_id": "music:xingkongliulangzhe",
+      "entity": "music:xingkongliulangzhe",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=526315001&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:07+08:00",
+      "checked_at": "2026-12-04T21:03:07+08:00",
+      "raw_sha256": "4c3e2ed4320aee7c85508aa2f25cc69d07ad64648cd6bb951543be2cbcb57bc7",
+      "summary": "NetEase song lyric API: id=526315001 credits=['[00:06.14]词：无刃妖影', '[00:12.24]曲：无刃妖影', '[00:18.54]编曲：无刃妖影', '[00:24.57]调校：无刃妖影']",
+      "extracted": {
+        "song_id": 526315001,
+        "credits": [
+          "[00:06.14]词：无刃妖影",
+          "[00:12.24]曲：无刃妖影",
+          "[00:18.54]编曲：无刃妖影",
+          "[00:24.57]调校：无刃妖影",
+          "[00:27.68]缩混：无刃妖影"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingkongliulangzhe",
+      "entity": "music:xingkongliulangzhe",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/37061019",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:07+08:00",
+      "checked_at": "2026-12-04T21:03:07+08:00",
+      "raw_sha256": "6878b882cd394895e7c8d6324b3f6fd89eda3a578911e62f42965b79ce1d6a27",
+      "summary": "NetEase album v1 API: id=37061019 '《星空流浪者》'",
+      "extracted": {
+        "album_id": 37061019,
+        "name": "《星空流浪者》"
+      }
+    },
+    {
+      "entity_id": "music:xingkongliulangzhe",
+      "entity": "music:xingkongliulangzhe",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201404798456%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:07+08:00",
+      "checked_at": "2026-12-04T21:03:07+08:00",
+      "raw_sha256": "54e3914dd4b89879e54a1be3daa336a0a1cc0a14d2e168a7b44344e0305f9ac6",
+      "summary": "NetEase v3 song detail: id=1404798456 '星空流浪者' by ['洛天依Official'] (2019-01-01)",
+      "extracted": {
+        "song_id": 1404798456,
+        "name": "星空流浪者",
+        "artists": [
+          "洛天依Official"
+        ],
+        "album": "Vsinger作品集-6",
+        "publish_date": "2019-01-01"
+      }
+    },
+    {
+      "entity_id": "music:xingkongliulangzhe",
+      "entity": "music:xingkongliulangzhe",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1404798456&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:07+08:00",
+      "checked_at": "2026-12-04T21:03:07+08:00",
+      "raw_sha256": "cbfd81c1d3b710ec862789d3defe577be604a15cba0fc34e12f154bc6edf4db3",
+      "summary": "NetEase song lyric API: id=1404798456 credits=['[00:00.00] 作词 : 无刃妖影', '[00:01.00] 作曲 : 无刃妖影', '[00:18.54]编曲：无刃妖影', '[00:24.57]调校：无刃妖影']",
+      "extracted": {
+        "song_id": 1404798456,
+        "credits": [
+          "[00:00.00] 作词 : 无刃妖影",
+          "[00:01.00] 作曲 : 无刃妖影",
+          "[00:18.54]编曲：无刃妖影",
+          "[00:24.57]调校：无刃妖影",
+          "[00:27.68]缩混：无刃妖影"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingkongliulangzhe",
+      "entity": "music:xingkongliulangzhe",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/83523481",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:08+08:00",
+      "checked_at": "2026-12-04T21:03:08+08:00",
+      "raw_sha256": "97b3e1d615f8f78940f9e5343142227bc7e78ee307896c4af728184efa61a7c7",
+      "summary": "NetEase album v1 API: id=83523481 'Vsinger作品集-6'",
+      "extracted": {
+        "album_id": 83523481,
+        "name": "Vsinger作品集-6"
+      }
+    },
+    {
+      "entity_id": "music:xingkongyushuisexing",
+      "entity": "music:xingkongyushuisexing",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CJ4m157Hx",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:30+08:00",
+      "checked_at": "2026-12-04T21:02:30+08:00",
+      "raw_sha256": "03a28ff6fdcb15532465d635589f1f2b0345a3c4c46a070f7382161b87627895",
+      "summary": "Bilibili view API: BV1CJ4m157Hx '【洛天依原创曲】星空与水色星【AfterLight余晖/随笔系列】【一图流PV】' by AfterLight余晖 (2024-04-02, view=4354)",
+      "extracted": {
+        "bvid": "BV1CJ4m157Hx",
+        "aid": 1252686776,
+        "title": "【洛天依原创曲】星空与水色星【AfterLight余晖/随笔系列】【一图流PV】",
+        "owner": "AfterLight余晖",
+        "pubdate": "2024-04-02",
+        "view": 4354
+      }
+    },
+    {
+      "entity_id": "music:xingkongyushuisexing",
+      "entity": "music:xingkongyushuisexing",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202144253588%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:09+08:00",
+      "checked_at": "2026-12-04T21:03:09+08:00",
+      "raw_sha256": "936a4dbe9ccc586b195a62515acaf05916aa3e506cc7e08bb8786d7b936e0bbc",
+      "summary": "NetEase v3 song detail: id=2144253588 '星空与水色星' by ['洛天依', 'AfterLight余晖'] (2024-04-10)",
+      "extracted": {
+        "song_id": 2144253588,
+        "name": "星空与水色星",
+        "artists": [
+          "洛天依",
+          "AfterLight余晖"
+        ],
+        "album": "随笔",
+        "publish_date": "2024-04-10"
+      }
+    },
+    {
+      "entity_id": "music:xingkongyushuisexing",
+      "entity": "music:xingkongyushuisexing",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2144253588&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:10+08:00",
+      "checked_at": "2026-12-04T21:03:10+08:00",
+      "raw_sha256": "b21e35a0b7e1e257914d41d1223cf83cb51fcea89324c6dc5f3a4d71ffd55d59",
+      "summary": "NetEase song lyric API: id=2144253588 credits=['[00:00.000] 作词 : AfterLight余晖', '[00:01.000] 作曲 : AfterLight余晖', '[00:02.000] 编曲 : AfterLight余晖']",
+      "extracted": {
+        "song_id": 2144253588,
+        "credits": [
+          "[00:00.000] 作词 : AfterLight余晖",
+          "[00:01.000] 作曲 : AfterLight余晖",
+          "[00:02.000] 编曲 : AfterLight余晖"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingkongyushuisexing",
+      "entity": "music:xingkongyushuisexing",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/191649696",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:10+08:00",
+      "checked_at": "2026-12-04T21:03:10+08:00",
+      "raw_sha256": "f2caff51bb44e556c0d83bd7eb03a27add096016741c14660ba1738ed68e33c9",
+      "summary": "NetEase album v1 API: id=191649696 '随笔'",
+      "extracted": {
+        "album_id": 191649696,
+        "name": "随笔"
+      }
+    },
+    {
+      "entity_id": "music:xinglvrenjian",
+      "entity": "music:xinglvrenjian",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202621672264%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:12+08:00",
+      "checked_at": "2026-12-04T21:03:12+08:00",
+      "raw_sha256": "da1cdfd9fbb08c1a184296758d1473c9873944d0e42bf253f373a55c89403308",
+      "summary": "NetEase v3 song detail: id=2621672264 '【洛天依】行旅人间【feat. 诗岸】' by ['清风疾行_'] (2024-08-28)",
+      "extracted": {
+        "song_id": 2621672264,
+        "name": "【洛天依】行旅人间【feat. 诗岸】",
+        "artists": [
+          "清风疾行_"
+        ],
+        "album": "行旅人间",
+        "publish_date": "2024-08-28"
+      }
+    },
+    {
+      "entity_id": "music:xinglvrenjian",
+      "entity": "music:xinglvrenjian",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2621672264&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:13+08:00",
+      "checked_at": "2026-12-04T21:03:13+08:00",
+      "raw_sha256": "8ea85bb1a5018da41d49d91db2b9654810c5511084d1521079bff60e7e08d74e",
+      "summary": "NetEase song lyric API: id=2621672264 credits=['[00:00.000] 作词 : MiDiCat', '[00:00.000] 作曲 : 清风疾行_', '[00:00.000] 编曲 : 清风疾行_', '[00:00.000]词/调：MDCat不是母带猫']",
+      "extracted": {
+        "song_id": 2621672264,
+        "credits": [
+          "[00:00.000] 作词 : MiDiCat",
+          "[00:00.000] 作曲 : 清风疾行_",
+          "[00:00.000] 编曲 : 清风疾行_",
+          "[00:00.000]词/调：MDCat不是母带猫",
+          "[00:01.564]曲：清风疾行"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinglvrenjian",
+      "entity": "music:xinglvrenjian",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/246192659",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:13+08:00",
+      "checked_at": "2026-12-04T21:03:13+08:00",
+      "raw_sha256": "ddf46accb0c327a6234c1d3752e8a897198c6d01a01f111087d475d9de538b28",
+      "summary": "NetEase album v1 API: id=246192659 '行旅人间'",
+      "extracted": {
+        "album_id": 246192659,
+        "name": "行旅人间"
+      }
+    },
+    {
+      "entity_id": "music:xingmangyongji",
+      "entity": "music:xingmangyongji",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201883360010%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:16+08:00",
+      "checked_at": "2026-12-04T21:03:16+08:00",
+      "raw_sha256": "11921e1f2216317f9de7b55a9385f21b92f6bf0f7305728407579c091c9d1817",
+      "summary": "NetEase v3 song detail: id=1883360010 '星芒永继' by ['こいずみ桃黎', '又池', 'Leoaries'] (2021-10-02)",
+      "extracted": {
+        "song_id": 1883360010,
+        "name": "星芒永继",
+        "artists": [
+          "こいずみ桃黎",
+          "又池",
+          "Leoaries"
+        ],
+        "album": "星芒永继（“启于星火”二首NO.1）——记希腊三贤（苏格拉底/柏拉图/亚里士多德）",
+        "publish_date": "2021-10-02"
+      }
+    },
+    {
+      "entity_id": "music:xingmangyongji",
+      "entity": "music:xingmangyongji",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1883360010&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:16+08:00",
+      "checked_at": "2026-12-04T21:03:16+08:00",
+      "raw_sha256": "cf5ae2a189dff9cb9f71b2a6f5060965c016c0cf7be20ab4b195ebff7cfd63e1",
+      "summary": "NetEase song lyric API: id=1883360010 credits=['[00:00.000] 作词 : 辞鱼锦', '[00:00.485] 作曲 : 辞鱼锦', '[00:00.970] 编曲 : 辞鱼锦', '[00:01.455]策/词/作编曲：辞Jinse']",
+      "extracted": {
+        "song_id": 1883360010,
+        "credits": [
+          "[00:00.000] 作词 : 辞鱼锦",
+          "[00:00.485] 作曲 : 辞鱼锦",
+          "[00:00.970] 编曲 : 辞鱼锦",
+          "[00:01.455]策/词/作编曲：辞Jinse",
+          "[00:03.210]监制/歌封：溪如雪",
+          "[00:04.950]母带：Leoaries"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingmangyongji",
+      "entity": "music:xingmangyongji",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/134132710",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:15+08:00",
+      "checked_at": "2026-12-04T21:03:15+08:00",
+      "raw_sha256": "b14a9f45cc7ecbf955ed2d2bebe3b053c93ec3308af15409939a54fd69c35f65",
+      "summary": "NetEase album v1 API: id=134132710 '星芒永继（“启于星火”二首NO.1）——记希腊三贤（苏格拉底/柏拉图/亚里士多德）'",
+      "extracted": {
+        "album_id": 134132710,
+        "name": "星芒永继（“启于星火”二首NO.1）——记希腊三贤（苏格拉底/柏拉图/亚里士多德）"
+      }
+    },
+    {
+      "entity_id": "music:xingmangyongji",
+      "entity": "music:xingmangyongji",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201883363935%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:15+08:00",
+      "checked_at": "2026-12-04T21:03:15+08:00",
+      "raw_sha256": "44088efd9a83ee351463c17f13c1ebe97f86345f89a0a98733dbb4904868fb75",
+      "summary": "NetEase v3 song detail: id=1883363935 '星芒永继 伴奏' by ['辞鱼锦', '诗岸', 'こいずみ桃黎', 'Leoaries', '拉拉姆', '洛天依', '诗岸', '苍穹'] (2021-10-02)",
+      "extracted": {
+        "song_id": 1883363935,
+        "name": "星芒永继 伴奏",
+        "artists": [
+          "辞鱼锦",
+          "诗岸",
+          "こいずみ桃黎",
+          "Leoaries",
+          "拉拉姆",
+          "洛天依",
+          "诗岸",
+          "苍穹"
+        ],
+        "album": "星芒永继（“启于星火”二首NO.1）——记希腊三贤（苏格拉底/柏拉图/亚里士多德）",
+        "publish_date": "2021-10-02"
+      }
+    },
+    {
+      "entity_id": "music:xingmangyongji",
+      "entity": "music:xingmangyongji",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1883363935&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:15+08:00",
+      "checked_at": "2026-12-04T21:03:15+08:00",
+      "raw_sha256": "3378370cd9ada8fd401a91af01af6df6bdd173142c40fc72a26676101aadc0e1",
+      "summary": "NetEase song lyric API: id=1883363935 credits=['[00:00.000] 作词 : 辞鱼锦', '[00:00.727] 作曲 : 辞鱼锦', '[00:01.455]策/词/作编曲：辞Jinse', '[00:03.210]监制/歌封：溪如雪']",
+      "extracted": {
+        "song_id": 1883363935,
+        "credits": [
+          "[00:00.000] 作词 : 辞鱼锦",
+          "[00:00.727] 作曲 : 辞鱼锦",
+          "[00:01.455]策/词/作编曲：辞Jinse",
+          "[00:03.210]监制/歌封：溪如雪",
+          "[00:04.950]母带：Leoaries",
+          "[00:09.700]曲绘："
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingmangyongji",
+      "entity": "music:xingmangyongji",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/134132710",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:15+08:00",
+      "checked_at": "2026-12-04T21:03:15+08:00",
+      "raw_sha256": "b14a9f45cc7ecbf955ed2d2bebe3b053c93ec3308af15409939a54fd69c35f65",
+      "summary": "NetEase album v1 API: id=134132710 '星芒永继（“启于星火”二首NO.1）——记希腊三贤（苏格拉底/柏拉图/亚里士多德）'",
+      "extracted": {
+        "album_id": 134132710,
+        "name": "星芒永继（“启于星火”二首NO.1）——记希腊三贤（苏格拉底/柏拉图/亚里士多德）"
+      }
+    },
+    {
+      "entity_id": "music:xingmianmengguicanopy-of-star",
+      "entity": "music:xingmianmengguicanopy-of-star",
+      "kind": "bilibili_view_reference",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV15A4y1D7cX",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:05:48+08:00",
+      "checked_at": "2026-12-04T21:05:48+08:00",
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view API (bvid=BV15A4y1D7cX): code=62002 bvid=None title=None",
+      "extracted": {
+        "code": 62002,
+        "bvid": null,
+        "title": null
+      }
+    },
+    {
+      "entity_id": "music:xingmianmengguicanopy-of-star",
+      "entity": "music:xingmianmengguicanopy-of-star",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202109394334%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:17+08:00",
+      "checked_at": "2026-12-04T21:03:17+08:00",
+      "raw_sha256": "01ccca292cd559c3404f49c5e84c147ad5cf7aeffc94f188a093852596283893",
+      "summary": "NetEase v3 song detail: id=2109394334 '星冕梦归Canopy Of Star.2020' by ['青天纤云·纳兰清婧', '洛天依'] (2023-12-17)",
+      "extracted": {
+        "song_id": 2109394334,
+        "name": "星冕梦归Canopy Of Star.2020",
+        "artists": [
+          "青天纤云·纳兰清婧",
+          "洛天依"
+        ],
+        "album": "【洛天依】星冕梦归2020【极限高音摇滚】",
+        "publish_date": "2023-12-17"
+      }
+    },
+    {
+      "entity_id": "music:xingmianmengguicanopy-of-star",
+      "entity": "music:xingmianmengguicanopy-of-star",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2109394334&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:17+08:00",
+      "checked_at": "2026-12-04T21:03:17+08:00",
+      "raw_sha256": "5b4cba8d39d3e81f41ad6694a3712c19e78752ef5046a6cf2c13469e671d2856",
+      "summary": "NetEase song lyric API: id=2109394334 credits=['[00:00.000] 作词 : 青天纤云·纳兰清婧', '[00:01.000] 作曲 : 篝火人', '[00:08.591]策划作词：青天纤云·纳兰清婧（2020）', '[00:10.457]作编曲混：篝火人Campfire\\xa0Man（2020）']",
+      "extracted": {
+        "song_id": 2109394334,
+        "credits": [
+          "[00:00.000] 作词 : 青天纤云·纳兰清婧",
+          "[00:01.000] 作曲 : 篝火人",
+          "[00:08.591]策划作词：青天纤云·纳兰清婧（2020）",
+          "[00:10.457]作编曲混：篝火人Campfire Man（2020）",
+          "[00:17.545]调教：诺裔垸noaiy（2023）",
+          "[00:19.412]演唱：洛天依"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingmianmengguicanopy-of-star",
+      "entity": "music:xingmianmengguicanopy-of-star",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/181289990",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:18+08:00",
+      "checked_at": "2026-12-04T21:03:18+08:00",
+      "raw_sha256": "003727ac8ae13a8c64bd8ec90302226637bcdc0c9e98130a7f723770d31f65b6",
+      "summary": "NetEase album v1 API: id=181289990 '【洛天依】星冕梦归2020【极限高音摇滚】'",
+      "extracted": {
+        "album_id": 181289990,
+        "name": "【洛天依】星冕梦归2020【极限高音摇滚】"
+      }
+    },
+    {
+      "entity_id": "music:xingming",
+      "entity": "music:xingming",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CF411Q7rM",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:32+08:00",
+      "checked_at": "2026-12-04T21:02:32+08:00",
+      "raw_sha256": "aaad289bad36a5c7916f7d6aa7967b7a8d579fae23c54d69da26cde47f09fb08",
+      "summary": "Bilibili view API: BV1CF411Q7rM '【洛天依/乐正绫原创】星明【JUSF周存719投稿11周年贺曲】' by 虚拟烤箱整活组 (2023-07-19, view=20424)",
+      "extracted": {
+        "bvid": "BV1CF411Q7rM",
+        "aid": 273574155,
+        "title": "【洛天依/乐正绫原创】星明【JUSF周存719投稿11周年贺曲】",
+        "owner": "虚拟烤箱整活组",
+        "pubdate": "2023-07-19",
+        "view": 20424
+      }
+    },
+    {
+      "entity_id": "music:xingming",
+      "entity": "music:xingming",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202065488282%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:19+08:00",
+      "checked_at": "2026-12-04T21:03:19+08:00",
+      "raw_sha256": "e0472eb3a4db31848257979401625bbb2c0eefab8851a6be813b665b9a6c3722",
+      "summary": "NetEase v3 song detail: id=2065488282 '星明' by ['辞鱼锦', '洛天依', '乐正绫', 'こいずみ桃黎', '懿辰'] (2023-07-20)",
+      "extracted": {
+        "song_id": 2065488282,
+        "name": "星明",
+        "artists": [
+          "辞鱼锦",
+          "洛天依",
+          "乐正绫",
+          "こいずみ桃黎",
+          "懿辰"
+        ],
+        "album": "星明【JUSF周存投稿十一周年】",
+        "publish_date": "2023-07-20"
+      }
+    },
+    {
+      "entity_id": "music:xingming",
+      "entity": "music:xingming",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2065488282&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:20+08:00",
+      "checked_at": "2026-12-04T21:03:20+08:00",
+      "raw_sha256": "68d6590b101f770223ceab0f343f53ee04af9d38a18329645f6962d0097a3e15",
+      "summary": "NetEase song lyric API: id=2065488282 credits=['[00:00.000] 编曲 : 辞鱼锦', '[00:00.665]策/曲：l笭', '[00:01.637]编：辞Jinse', '[00:03.061]词：鸦羽']",
+      "extracted": {
+        "song_id": 2065488282,
+        "credits": [
+          "[00:00.000] 编曲 : 辞鱼锦",
+          "[00:00.665]策/曲：l笭",
+          "[00:01.637]编：辞Jinse",
+          "[00:03.061]词：鸦羽",
+          "[00:04.605]调：唐刀（洛）桃黎 （绫）",
+          "[00:06.010]混：Chasel懿辰"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingming",
+      "entity": "music:xingming",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/169852834",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:20+08:00",
+      "checked_at": "2026-12-04T21:03:20+08:00",
+      "raw_sha256": "6cce7417415b48276e4ded6be4929e9cdff27caee7e85ee16b1fea1d1cdcfa35",
+      "summary": "NetEase album v1 API: id=169852834 '星明【JUSF周存投稿十一周年】'",
+      "extracted": {
+        "album_id": 169852834,
+        "name": "星明【JUSF周存投稿十一周年】"
+      }
+    },
+    {
+      "entity_id": "music:xingqisi",
+      "entity": "music:xingqisi",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202745104031%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:22+08:00",
+      "checked_at": "2026-12-04T21:03:22+08:00",
+      "raw_sha256": "60fde7f211c5081e7895cca5230638ee77da524737e2ee07d328103c2eb61cb9",
+      "summary": "NetEase v3 song detail: id=2745104031 '星期四' by ['FNS', '洛天依'] (2025-09-10)",
+      "extracted": {
+        "song_id": 2745104031,
+        "name": "星期四",
+        "artists": [
+          "FNS",
+          "洛天依"
+        ],
+        "album": "星期四",
+        "publish_date": "2025-09-10"
+      }
+    },
+    {
+      "entity_id": "music:xingqisi",
+      "entity": "music:xingqisi",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2745104031&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:22+08:00",
+      "checked_at": "2026-12-04T21:03:22+08:00",
+      "raw_sha256": "83465d33b75d36149aa9ae7e5c4463c37dabc19edcec7b05af1db381e563ebd8",
+      "summary": "NetEase song lyric API: id=2745104031 credits=['[00:00.000] 作词 : FNS', '[00:01.000] 作曲 : FNS', '[00:02.000] 编曲 : FNS']",
+      "extracted": {
+        "song_id": 2745104031,
+        "credits": [
+          "[00:00.000] 作词 : FNS",
+          "[00:01.000] 作曲 : FNS",
+          "[00:02.000] 编曲 : FNS"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingqisi",
+      "entity": "music:xingqisi",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/284607477",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:22+08:00",
+      "checked_at": "2026-12-04T21:03:22+08:00",
+      "raw_sha256": "53c62510c935aa192c4c6178c38049762fd04ed7edc23751475498e9775858c3",
+      "summary": "NetEase album v1 API: id=284607477 '星期四'",
+      "extracted": {
+        "album_id": 284607477,
+        "name": "星期四"
+      }
+    },
+    {
+      "entity_id": "music:xingshoufenghu",
+      "entity": "music:xingshoufenghu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kb41177Cr",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:34+08:00",
+      "checked_at": "2026-12-04T21:02:34+08:00",
+      "raw_sha256": "c91603fab9c266a96ab1987f55da88d63f1a0d00e4dcf73daebccd28bb9d9f2a",
+      "summary": "Bilibili view API: BV1kb41177Cr '【洛天依乐正绫】星守风护【阴阳师双龙组同人曲】' by 阿原Adam (2019-03-23, view=16877)",
+      "extracted": {
+        "bvid": "BV1kb41177Cr",
+        "aid": 47090435,
+        "title": "【洛天依乐正绫】星守风护【阴阳师双龙组同人曲】",
+        "owner": "阿原Adam",
+        "pubdate": "2019-03-23",
+        "view": 16877
+      }
+    },
+    {
+      "entity_id": "music:xingshoufenghu",
+      "entity": "music:xingshoufenghu",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201353739059%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:25+08:00",
+      "checked_at": "2026-12-04T21:03:25+08:00",
+      "raw_sha256": "0d5a72ded111b9b8e282024a2a3d89e8c8200b0ce3b4e55fc2276325c6084e21",
+      "summary": "NetEase v3 song detail: id=1353739059 '星守风护' by ['洛天依Official', '乐正绫'] (2019-03-23)",
+      "extracted": {
+        "song_id": 1353739059,
+        "name": "星守风护",
+        "artists": [
+          "洛天依Official",
+          "乐正绫"
+        ],
+        "album": "星守风护",
+        "publish_date": "2019-03-23"
+      }
+    },
+    {
+      "entity_id": "music:xingshoufenghu",
+      "entity": "music:xingshoufenghu",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1353739059&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:26+08:00",
+      "checked_at": "2026-12-04T21:03:26+08:00",
+      "raw_sha256": "fe237d94e4400985c64259e8d2fa24ad09f57c9a50702381283964b01d91af25",
+      "summary": "NetEase song lyric API: id=1353739059 credits=['[00:00.00] 作词 : 池忘川', '[00:01.00] 作曲 : 阿原Adam']",
+      "extracted": {
+        "song_id": 1353739059,
+        "credits": [
+          "[00:00.00] 作词 : 池忘川",
+          "[00:01.00] 作曲 : 阿原Adam"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingshoufenghu",
+      "entity": "music:xingshoufenghu",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/75616485",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:25+08:00",
+      "checked_at": "2026-12-04T21:03:25+08:00",
+      "raw_sha256": "e98805849aff520b3fa45f91c1375dfc2480aaf049e7b97bd3d19072ab04f746",
+      "summary": "NetEase album v1 API: id=75616485 '星守风护'",
+      "extracted": {
+        "album_id": 75616485,
+        "name": "星守风护"
+      }
+    },
+    {
+      "entity_id": "music:xingshoufenghu",
+      "entity": "music:xingshoufenghu",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201353736623%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:25+08:00",
+      "checked_at": "2026-12-04T21:03:25+08:00",
+      "raw_sha256": "053f47723557b7df13a19572d1111608c56d3d5f1a823b60845364f633007d62",
+      "summary": "NetEase v3 song detail: id=1353736623 '星守风护 伴奏' by ['阿原Adam'] (2019-03-23)",
+      "extracted": {
+        "song_id": 1353736623,
+        "name": "星守风护 伴奏",
+        "artists": [
+          "阿原Adam"
+        ],
+        "album": "星守风护",
+        "publish_date": "2019-03-23"
+      }
+    },
+    {
+      "entity_id": "music:xingshoufenghu",
+      "entity": "music:xingshoufenghu",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1353736623&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:25+08:00",
+      "checked_at": "2026-12-04T21:03:25+08:00",
+      "raw_sha256": "8788a9b0244bc5664f7e787fb8de681525c6679ccf2362ae974843747f8da43f",
+      "summary": "NetEase song lyric API: id=1353736623 credits=['[00:00.00] 作词 : 无', '[00:01.00] 作曲 : 阿原Adam']",
+      "extracted": {
+        "song_id": 1353736623,
+        "credits": [
+          "[00:00.00] 作词 : 无",
+          "[00:01.00] 作曲 : 阿原Adam"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingshoufenghu",
+      "entity": "music:xingshoufenghu",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/75616485",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:25+08:00",
+      "checked_at": "2026-12-04T21:03:25+08:00",
+      "raw_sha256": "e98805849aff520b3fa45f91c1375dfc2480aaf049e7b97bd3d19072ab04f746",
+      "summary": "NetEase album v1 API: id=75616485 '星守风护'",
+      "extracted": {
+        "album_id": 75616485,
+        "name": "星守风护"
+      }
+    },
+    {
+      "entity_id": "music:xingweitianxiake",
+      "entity": "music:xingweitianxiake",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201375277348%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:28+08:00",
+      "checked_at": "2026-12-04T21:03:28+08:00",
+      "raw_sha256": "62946c6c1e2184136130f52e9c63ccfe7c09266287bdc120ef4e8cc51da8fdfb",
+      "summary": "NetEase v3 song detail: id=1375277348 '幸为天下客' by ['RAiNSE雨观', '洛天依'] (2019-07-01)",
+      "extracted": {
+        "song_id": 1375277348,
+        "name": "幸为天下客",
+        "artists": [
+          "RAiNSE雨观",
+          "洛天依"
+        ],
+        "album": "幸为天下客 洛天依Ver.",
+        "publish_date": "2019-07-01"
+      }
+    },
+    {
+      "entity_id": "music:xingweitianxiake",
+      "entity": "music:xingweitianxiake",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1375277348&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:29+08:00",
+      "checked_at": "2026-12-04T21:03:29+08:00",
+      "raw_sha256": "840fb2d408c64578c06d585244194f689319df2fba98742f1878be501e4c9ee0",
+      "summary": "NetEase song lyric API: id=1375277348 credits=['[00:01.039]策划：花君', '[00:01.585]作词：迟意', '[00:02.624]作曲/和声编写：雨观', '[00:03.152]编曲：赵云']",
+      "extracted": {
+        "song_id": 1375277348,
+        "credits": [
+          "[00:01.039]策划：花君",
+          "[00:01.585]作词：迟意",
+          "[00:02.624]作曲/和声编写：雨观",
+          "[00:03.152]编曲：赵云",
+          "[00:04.223]调校/后期：雨观",
+          "[00:04.775]美工：子夜&小十二&偃川"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingweitianxiake",
+      "entity": "music:xingweitianxiake",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/80103881",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:29+08:00",
+      "checked_at": "2026-12-04T21:03:29+08:00",
+      "raw_sha256": "65c5a203ad0b350724d645d5afddfd000acd06dbdd8037f3771e38b34810de82",
+      "summary": "NetEase album v1 API: id=80103881 '幸为天下客 洛天依Ver.'",
+      "extracted": {
+        "album_id": 80103881,
+        "name": "幸为天下客 洛天依Ver."
+      }
+    },
+    {
+      "entity_id": "music:xingxiesuipian",
+      "entity": "music:xingxiesuipian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Xs411o7Uk",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:14:34+08:00",
+      "checked_at": "2026-12-04T21:14:34+08:00",
+      "raw_sha256": "ca47d44eae6598a61ec886e5eab902cad84bffc1e91e44480de710c3d5d2abf3",
+      "summary": "Bilibili view API: BV1Xs411o7Uk '【花之祭P feat.言和 洛天依】Trémail Cpt.1 星屑碎片' by 花之祭P (2014-01-17, view=212188)",
+      "extracted": {
+        "bvid": "BV1Xs411o7Uk",
+        "aid": 915144,
+        "title": "【花之祭P feat.言和 洛天依】Trémail Cpt.1 星屑碎片",
+        "owner": "花之祭P",
+        "pubdate": "2014-01-17",
+        "view": 212188
+      }
+    },
+    {
+      "entity_id": "music:xingxiesuipian",
+      "entity": "music:xingxiesuipian",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%2031563604%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:30+08:00",
+      "checked_at": "2026-12-04T21:03:30+08:00",
+      "raw_sha256": "9b600830089dad3fcdaaca47aad63060e3d84852c726b5bebfc005e577847d55",
+      "summary": "NetEase v3 song detail: id=31563604 '~Trémail~星屑碎片' by ['花之祭P', '洛天依Official', '言和'] (2013-11-29)",
+      "extracted": {
+        "song_id": 31563604,
+        "name": "~Trémail~星屑碎片",
+        "artists": [
+          "花之祭P",
+          "洛天依Official",
+          "言和"
+        ],
+        "album": "百鬼绘卷",
+        "publish_date": "2013-11-29"
+      }
+    },
+    {
+      "entity_id": "music:xingxiesuipian",
+      "entity": "music:xingxiesuipian",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=31563604&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:30+08:00",
+      "checked_at": "2026-12-04T21:03:30+08:00",
+      "raw_sha256": "ca883c640af5253197284f600b3371a885c5cda6a4b1e9905cfb9322035ef4bc",
+      "summary": "NetEase song lyric API: id=31563604 credits=[]",
+      "extracted": {
+        "song_id": 31563604,
+        "credits": []
+      }
+    },
+    {
+      "entity_id": "music:xingxiesuipian",
+      "entity": "music:xingxiesuipian",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/3127098",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:30+08:00",
+      "checked_at": "2026-12-04T21:03:30+08:00",
+      "raw_sha256": "97f0489721136d2bccb35601f2934987754b17eeb541eea8decb0edc2a860bc7",
+      "summary": "NetEase album v1 API: id=3127098 '百鬼绘卷'",
+      "extracted": {
+        "album_id": 3127098,
+        "name": "百鬼绘卷"
+      }
+    },
+    {
+      "entity_id": "music:xingxiesuipian",
+      "entity": "music:xingxiesuipian",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%20472261485%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:32+08:00",
+      "checked_at": "2026-12-04T21:03:32+08:00",
+      "raw_sha256": "53254a8b6a84cff540ab48efe4bed7a532fa565a3d847010c29d603f2ae7437d",
+      "summary": "NetEase v3 song detail: id=472261485 '013 星屑碎片 言和&洛天依' by ['花之祭P'] (2017-03-03)",
+      "extracted": {
+        "song_id": 472261485,
+        "name": "013 星屑碎片 言和&洛天依",
+        "artists": [
+          "花之祭P"
+        ],
+        "album": "全部作品",
+        "publish_date": "2017-03-03"
+      }
+    },
+    {
+      "entity_id": "music:xingxiesuipian",
+      "entity": "music:xingxiesuipian",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=472261485&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:32+08:00",
+      "checked_at": "2026-12-04T21:03:32+08:00",
+      "raw_sha256": "e61fefc50acf49a239074ded087b4d20e399c44bc77a19921fe1165246df1474",
+      "summary": "NetEase song lyric API: id=472261485 credits=['[00:00.00] 作词 : 沈病娇', '[00:01.00] 作曲 : 花之祭P', '[00:03.05]作曲 : 花之祭P', '[00:05.11]作词 : 沈病娇']",
+      "extracted": {
+        "song_id": 472261485,
+        "credits": [
+          "[00:00.00] 作词 : 沈病娇",
+          "[00:01.00] 作曲 : 花之祭P",
+          "[00:03.05]作曲 : 花之祭P",
+          "[00:05.11]作词 : 沈病娇"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingxiesuipian",
+      "entity": "music:xingxiesuipian",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/35230843",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:31+08:00",
+      "checked_at": "2026-12-04T21:03:31+08:00",
+      "raw_sha256": "41ce83ceedec635220e74066436030117b5fa5f597aa97714a224e3e6e83d96e",
+      "summary": "NetEase album v1 API: id=35230843 '全部作品'",
+      "extracted": {
+        "album_id": 35230843,
+        "name": "全部作品"
+      }
+    },
+    {
+      "entity_id": "music:xingxing",
+      "entity": "music:xingxing",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202052893007%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:08:34+08:00",
+      "checked_at": "2026-12-04T21:08:34+08:00",
+      "raw_sha256": "9c43174f03a983b69f7d1705bf38c542e0dd2d46fc5979b8c64fa08ed5d5a33e",
+      "summary": "NetEase v3 song detail: id=2052893007 '星星' by ['飞不快的MIG25', '洛天依'] (2023-06-04)",
+      "extracted": {
+        "song_id": 2052893007,
+        "name": "星星",
+        "artists": [
+          "飞不快的MIG25",
+          "洛天依"
+        ],
+        "album": "2023上部分作品集合",
+        "publish_date": "2023-06-04"
+      }
+    },
+    {
+      "entity_id": "music:xingxing",
+      "entity": "music:xingxing",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2052893007&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:08:34+08:00",
+      "checked_at": "2026-12-04T21:08:34+08:00",
+      "raw_sha256": "5cc47fe0089f6d8a098a102d84c7a7a9ed1a87d79b29ebaf7b79fb4d16e7dbe3",
+      "summary": "NetEase song lyric API: id=2052893007 credits=[]",
+      "extracted": {
+        "song_id": 2052893007,
+        "credits": []
+      }
+    },
+    {
+      "entity_id": "music:xingxing",
+      "entity": "music:xingxing",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/166970079",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:08:34+08:00",
+      "checked_at": "2026-12-04T21:08:34+08:00",
+      "raw_sha256": "367e24cec04cce4c9799e60346b267ad345295addb84908f66780b7559f7f15b",
+      "summary": "NetEase album v1 API: id=166970079 '2023上部分作品集合'",
+      "extracted": {
+        "album_id": 166970079,
+        "name": "2023上部分作品集合"
+      }
+    },
+    {
+      "entity_id": "music:xingxingba",
+      "entity": "music:xingxingba",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202132028695%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:37+08:00",
+      "checked_at": "2026-12-04T21:03:37+08:00",
+      "raw_sha256": "998df3de6c8424bc91248ba34198daa86fb83565eecec3591d2d90e4e5bd56ed",
+      "summary": "NetEase v3 song detail: id=2132028695 '醒醒吧' by ['绿叶歌颂者', '崔璨（虚拟歌手）'] (2024-03-03)",
+      "extracted": {
+        "song_id": 2132028695,
+        "name": "醒醒吧",
+        "artists": [
+          "绿叶歌颂者",
+          "崔璨（虚拟歌手）"
+        ],
+        "album": "醒醒吧",
+        "publish_date": "2024-03-03"
+      }
+    },
+    {
+      "entity_id": "music:xingxingba",
+      "entity": "music:xingxingba",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2132028695&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:37+08:00",
+      "checked_at": "2026-12-04T21:03:37+08:00",
+      "raw_sha256": "d3ce390b1e60f81b7225691dd2659cef1d27cdd5e904a841b50329ab9b3946b0",
+      "summary": "NetEase song lyric API: id=2132028695 credits=['[00:00.000] 作词 : 乜爿', '[00:01.000] 作曲 : 绿叶歌颂者', '[00:02.000] 编曲 : 绿叶歌颂者']",
+      "extracted": {
+        "song_id": 2132028695,
+        "credits": [
+          "[00:00.000] 作词 : 乜爿",
+          "[00:01.000] 作曲 : 绿叶歌颂者",
+          "[00:02.000] 编曲 : 绿叶歌颂者"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingxingba",
+      "entity": "music:xingxingba",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/187764233",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:37+08:00",
+      "checked_at": "2026-12-04T21:03:37+08:00",
+      "raw_sha256": "82713c4a9b6ecf31ba4edf8491af8737098fa8898783acf65b4cac40532b0983",
+      "summary": "NetEase album v1 API: id=187764233 '醒醒吧'",
+      "extracted": {
+        "album_id": 187764233,
+        "name": "醒醒吧"
+      }
+    },
+    {
+      "entity_id": "music:xingxingyujita",
+      "entity": "music:xingxingyujita",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201404991004%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:38+08:00",
+      "checked_at": "2026-12-04T21:03:38+08:00",
+      "raw_sha256": "7e7a0fa6947eab297b80bb9db15665ff5148f50f368468091568ea00a85156c9",
+      "summary": "NetEase v3 song detail: id=1404991004 '星星与吉他' by ['WOVOP', '洛天依'] (2019-11-08)",
+      "extracted": {
+        "song_id": 1404991004,
+        "name": "星星与吉他",
+        "artists": [
+          "WOVOP",
+          "洛天依"
+        ],
+        "album": "1.0",
+        "publish_date": "2019-11-08"
+      }
+    },
+    {
+      "entity_id": "music:xingxingyujita",
+      "entity": "music:xingxingyujita",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1404991004&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:39+08:00",
+      "checked_at": "2026-12-04T21:03:39+08:00",
+      "raw_sha256": "bf704dd070de89d818fb66ff34542d2ee5e4acc657dca5342cc80511917564fd",
+      "summary": "NetEase song lyric API: id=1404991004 credits=['[00:00.000] 作词 : WOVOP', '[00:01.000] 作曲 : WOVOP', '[00:02.113]编曲：WOVO', '[00:21.863]人声：洛天依']",
+      "extracted": {
+        "song_id": 1404991004,
+        "credits": [
+          "[00:00.000] 作词 : WOVOP",
+          "[00:01.000] 作曲 : WOVOP",
+          "[00:02.113]编曲：WOVO",
+          "[00:21.863]人声：洛天依"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingxingyujita",
+      "entity": "music:xingxingyujita",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/82888374",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:39+08:00",
+      "checked_at": "2026-12-04T21:03:39+08:00",
+      "raw_sha256": "1f253054b683796127c2099a0738d8eacba254c58339f6c5104653c59ab7a38e",
+      "summary": "NetEase album v1 API: id=82888374 '1.0'",
+      "extracted": {
+        "album_id": 82888374,
+        "name": "1.0"
+      }
+    },
+    {
+      "entity_id": "music:xingxingzhannuanyangnizaiwoxinshang",
+      "entity": "music:xingxingzhannuanyangnizaiwoxinshang",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%20502489013%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:40+08:00",
+      "checked_at": "2026-12-04T21:03:40+08:00",
+      "raw_sha256": "980fda551535fb3d961a24de896382bea14ff9eb91a0b1139299ca5091be1dfe",
+      "summary": "NetEase v3 song detail: id=502489013 '星星沾暖阳，你在我心上' by ['MoreanP', '洛天依Official'] (2017-08-28)",
+      "extracted": {
+        "song_id": 502489013,
+        "name": "星星沾暖阳，你在我心上",
+        "artists": [
+          "MoreanP",
+          "洛天依Official"
+        ],
+        "album": "星星沾暖阳，你在我心上",
+        "publish_date": "2017-08-28"
+      }
+    },
+    {
+      "entity_id": "music:xingxingzhannuanyangnizaiwoxinshang",
+      "entity": "music:xingxingzhannuanyangnizaiwoxinshang",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=502489013&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:40+08:00",
+      "checked_at": "2026-12-04T21:03:40+08:00",
+      "raw_sha256": "38a47b013886d3b4ceac68c194cdc37fa824a3333384b91d1b64f1d67bdc4217",
+      "summary": "NetEase song lyric API: id=502489013 credits=['[00:00.00] 作词 : 柚木暖', '[00:00.15] 作曲 : 陌然']",
+      "extracted": {
+        "song_id": 502489013,
+        "credits": [
+          "[00:00.00] 作词 : 柚木暖",
+          "[00:00.15] 作曲 : 陌然"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingxingzhannuanyangnizaiwoxinshang",
+      "entity": "music:xingxingzhannuanyangnizaiwoxinshang",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/36067809",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:41+08:00",
+      "checked_at": "2026-12-04T21:03:41+08:00",
+      "raw_sha256": "6954649cb0ea48cd83e90ae4a2f307a8afe9556d01546e9afcb17fb337a40de4",
+      "summary": "NetEase album v1 API: id=36067809 '星星沾暖阳，你在我心上'",
+      "extracted": {
+        "album_id": 36067809,
+        "name": "星星沾暖阳，你在我心上"
+      }
+    },
+    {
+      "entity_id": "music:xingye",
+      "entity": "music:xingye",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202652383198%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:42+08:00",
+      "checked_at": "2026-12-04T21:03:42+08:00",
+      "raw_sha256": "74d2167ef693e7d95ac1a7f677bcc316ce4dfd8b656abd9d7feb05315d61c66c",
+      "summary": "NetEase v3 song detail: id=2652383198 '星夜' by ['Linchew', '洛天依'] (2024-10-06)",
+      "extracted": {
+        "song_id": 2652383198,
+        "name": "星夜",
+        "artists": [
+          "Linchew",
+          "洛天依"
+        ],
+        "album": "柚子",
+        "publish_date": "2024-10-06"
+      }
+    },
+    {
+      "entity_id": "music:xingye",
+      "entity": "music:xingye",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2652383198&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:42+08:00",
+      "checked_at": "2026-12-04T21:03:42+08:00",
+      "raw_sha256": "1706f6a015bbf0526bca5c35c72806496e5de27f77ad9637ada7c5fc799e91b4",
+      "summary": "NetEase song lyric API: id=2652383198 credits=['[00:00.00] 作词 : Linchew', '[00:01.00] 作曲 : Linchew', '[00:02.00] 编曲 : Linchew']",
+      "extracted": {
+        "song_id": 2652383198,
+        "credits": [
+          "[00:00.00] 作词 : Linchew",
+          "[00:01.00] 作曲 : Linchew",
+          "[00:02.00] 编曲 : Linchew"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingye",
+      "entity": "music:xingye",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/249881517",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:43+08:00",
+      "checked_at": "2026-12-04T21:03:43+08:00",
+      "raw_sha256": "c595e004181ad4e1d55d46134760a2c7a954e3255ba0739ffcf9c7cefe1b4e87",
+      "summary": "NetEase album v1 API: id=249881517 '柚子'",
+      "extracted": {
+        "album_id": 249881517,
+        "name": "柚子"
+      }
+    },
+    {
+      "entity_id": "music:xingyezhishi-poetry-of-starry-night",
+      "entity": "music:xingyezhishi-poetry-of-starry-night",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV12z421f7jV",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:15:12+08:00",
+      "checked_at": "2026-12-04T21:15:12+08:00",
+      "raw_sha256": "e9f8f63bc268ce9b9641de36d027ca143126fa5312c310890c1def590d6f1161",
+      "summary": "Bilibili view API: BV12z421f7jV '【洛天依乐正绫原创】星夜之诗POETRY OF STARRY NIGHT【詩話I/原创曲PV付】' by 青天纤云-TsingClouds (2024-03-16, view=75736)",
+      "extracted": {
+        "bvid": "BV12z421f7jV",
+        "aid": 1351895090,
+        "title": "【洛天依乐正绫原创】星夜之诗POETRY OF STARRY NIGHT【詩話I/原创曲PV付】",
+        "owner": "青天纤云-TsingClouds",
+        "pubdate": "2024-03-16",
+        "view": 75736
+      }
+    },
+    {
+      "entity_id": "music:xingyezhishi-poetry-of-starry-night",
+      "entity": "music:xingyezhishi-poetry-of-starry-night",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202125907442%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:45+08:00",
+      "checked_at": "2026-12-04T21:03:45+08:00",
+      "raw_sha256": "65529d79b1d742ecc52e10bec28d86ed83f07a575106335fa2175a4adeeeeb9c",
+      "summary": "NetEase v3 song detail: id=2125907442 '星夜之诗-POETRY OF STARRY NIGHT' by ['青天纤云·纳兰清婧', '洛天依', '乐正绫', '砖厂浪人', '鬼面P', '莫逆'] (2024-02-12)",
+      "extracted": {
+        "song_id": 2125907442,
+        "name": "星夜之诗-POETRY OF STARRY NIGHT",
+        "artists": [
+          "青天纤云·纳兰清婧",
+          "洛天依",
+          "乐正绫",
+          "砖厂浪人",
+          "鬼面P",
+          "莫逆"
+        ],
+        "album": "【洛天依乐正绫原创】星夜之诗-POETRY OF STARRY NIGHT【詩話I·開幕曲】",
+        "publish_date": "2024-02-12"
+      }
+    },
+    {
+      "entity_id": "music:xingyezhishi-poetry-of-starry-night",
+      "entity": "music:xingyezhishi-poetry-of-starry-night",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2125907442&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:45+08:00",
+      "checked_at": "2026-12-04T21:03:45+08:00",
+      "raw_sha256": "569084c7f160f2e7c690f4e9c64ee0f49864d8623eac9ab8655626bd7291697a",
+      "summary": "NetEase song lyric API: id=2125907442 credits=['[00:00.000] 作词 : 青天纤云·纳兰清婧', '[00:00.000] 编曲 : 砖厂浪人', '[00:17.854]策划作词：青天纤云·纳兰清婧', '[00:19.052]作编曲：砖厂浪人']",
+      "extracted": {
+        "song_id": 2125907442,
+        "credits": [
+          "[00:00.000] 作词 : 青天纤云·纳兰清婧",
+          "[00:00.000] 编曲 : 砖厂浪人",
+          "[00:17.854]策划作词：青天纤云·纳兰清婧",
+          "[00:19.052]作编曲：砖厂浪人",
+          "[00:20.808]调教：鬼面P",
+          "[00:22.508]混音：莫逆iMoNe"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingyezhishi-poetry-of-starry-night",
+      "entity": "music:xingyezhishi-poetry-of-starry-night",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/185655761",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:46+08:00",
+      "checked_at": "2026-12-04T21:03:46+08:00",
+      "raw_sha256": "039b043decc7b83c0db3777f2316065c07eb0692172efa57466334e709d93a20",
+      "summary": "NetEase album v1 API: id=185655761 '【洛天依乐正绫原创】星夜之诗-POETRY OF STARRY NIGHT【詩話I·開幕曲】'",
+      "extracted": {
+        "album_id": 185655761,
+        "name": "【洛天依乐正绫原创】星夜之诗-POETRY OF STARRY NIGHT【詩話I·開幕曲】"
+      }
+    },
+    {
+      "entity_id": "music:xingyueshouhu",
+      "entity": "music:xingyueshouhu",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201819423405%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:47+08:00",
+      "checked_at": "2026-12-04T21:03:47+08:00",
+      "raw_sha256": "f82c3a9789432f2ca6eb092df164b25370f252a3a9529e2e9b5959a9b2e4ff14",
+      "summary": "NetEase v3 song detail: id=1819423405 '星月守护' by ['J.G.E.陈乔伊', '洛天依Official'] (2021-02-10)",
+      "extracted": {
+        "song_id": 1819423405,
+        "name": "星月守护",
+        "artists": [
+          "J.G.E.陈乔伊",
+          "洛天依Official"
+        ],
+        "album": "星月守护",
+        "publish_date": "2021-02-10"
+      }
+    },
+    {
+      "entity_id": "music:xingyueshouhu",
+      "entity": "music:xingyueshouhu",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1819423405&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:48+08:00",
+      "checked_at": "2026-12-04T21:03:48+08:00",
+      "raw_sha256": "8bc43166a280db1248a54c507b1e8c3d775505d9314b6f3534087155e598b41d",
+      "summary": "NetEase song lyric API: id=1819423405 credits=['[00:00.000] 作词 : J.G.E.陈乔伊', '[00:01.000] 作曲 : J.G.E.陈乔伊']",
+      "extracted": {
+        "song_id": 1819423405,
+        "credits": [
+          "[00:00.000] 作词 : J.G.E.陈乔伊",
+          "[00:01.000] 作曲 : J.G.E.陈乔伊"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingyueshouhu",
+      "entity": "music:xingyueshouhu",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/122830259",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:48+08:00",
+      "checked_at": "2026-12-04T21:03:48+08:00",
+      "raw_sha256": "c2d51660afd7141b625cdfddc4dd2b6f4ce4573293357eb0e436377766b2aeec",
+      "summary": "NetEase album v1 API: id=122830259 '星月守护'",
+      "extracted": {
+        "album_id": 122830259,
+        "name": "星月守护"
+      }
+    },
+    {
+      "entity_id": "music:xingyumengdeshipian",
+      "entity": "music:xingyumengdeshipian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gWmFY5E5z",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:41+08:00",
+      "checked_at": "2026-12-04T21:02:41+08:00",
+      "raw_sha256": "3cf41ec4861c16ee91d68522369d272bbd58da70e6cec9545ae2f0d5102de918",
+      "summary": "Bilibili view API: BV1gWmFY5E5z '【洛天依原创】《星与梦的诗篇》——“予平凡中循星追梦的你”' by 洛风明 (2024-10-16, view=133377)",
+      "extracted": {
+        "bvid": "BV1gWmFY5E5z",
+        "aid": 113312176082433,
+        "title": "【洛天依原创】《星与梦的诗篇》——“予平凡中循星追梦的你”",
+        "owner": "洛风明",
+        "pubdate": "2024-10-16",
+        "view": 133377
+      }
+    },
+    {
+      "entity_id": "music:xingyumengdeshipian",
+      "entity": "music:xingyumengdeshipian",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202128131593%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:50+08:00",
+      "checked_at": "2026-12-04T21:03:50+08:00",
+      "raw_sha256": "64efc7b3aa70fc8e9db062a5054fae91de10f4677f9b1d048ddf130ff6802617",
+      "summary": "NetEase v3 song detail: id=2128131593 '星与梦的诗篇' by ['洛天依', 'WOVOP', '洛雨辰P', '洛风明'] (2024-02-20)",
+      "extracted": {
+        "song_id": 2128131593,
+        "name": "星与梦的诗篇",
+        "artists": [
+          "洛天依",
+          "WOVOP",
+          "洛雨辰P",
+          "洛风明"
+        ],
+        "album": "星与梦的诗篇",
+        "publish_date": "2024-02-20"
+      }
+    },
+    {
+      "entity_id": "music:xingyumengdeshipian",
+      "entity": "music:xingyumengdeshipian",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2128131593&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:50+08:00",
+      "checked_at": "2026-12-04T21:03:50+08:00",
+      "raw_sha256": "332d71cadc6dd202b1b1daaaac137f158d25df80050968f0322fea8a3a5bb26b",
+      "summary": "NetEase song lyric API: id=2128131593 credits=['[00:00.000] 作词 : 洛风明', '[00:00.000] 作曲 : WOVOP', '[00:00.000]策划：洛风明 是古池耶', '[00:00.022]演唱：洛天依ACE']",
+      "extracted": {
+        "song_id": 2128131593,
+        "credits": [
+          "[00:00.000] 作词 : 洛风明",
+          "[00:00.000] 作曲 : WOVOP",
+          "[00:00.000]策划：洛风明 是古池耶",
+          "[00:00.022]演唱：洛天依ACE",
+          "[00:00.123]词作：洛风明",
+          "[00:00.259]作曲：WOVOP"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingyumengdeshipian",
+      "entity": "music:xingyumengdeshipian",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/186381940",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:50+08:00",
+      "checked_at": "2026-12-04T21:03:50+08:00",
+      "raw_sha256": "767e53a3ec77c562637c9e89bdcbca5b70e715c47874b3a84b8e788fe6c60690",
+      "summary": "NetEase album v1 API: id=186381940 '星与梦的诗篇'",
+      "extracted": {
+        "album_id": 186381940,
+        "name": "星与梦的诗篇"
+      }
+    },
+    {
+      "entity_id": "music:xingzhiguiji",
+      "entity": "music:xingzhiguiji",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1os41197YY",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:42+08:00",
+      "checked_at": "2026-12-04T21:02:42+08:00",
+      "raw_sha256": "4c090f60a9e93cc4307883b8f79ecdc6bc0c79b53f09e14921ad3423c6070a0e",
+      "summary": "Bilibili view API: BV1os41197YY '【洛天依原创曲】星之轨迹【萌零】' by 吃瓜王萌零 (2015-12-26, view=4285)",
+      "extracted": {
+        "bvid": "BV1os41197YY",
+        "aid": 3453031,
+        "title": "【洛天依原创曲】星之轨迹【萌零】",
+        "owner": "吃瓜王萌零",
+        "pubdate": "2015-12-26",
+        "view": 4285
+      }
+    },
+    {
+      "entity_id": "music:xingzhiguiji",
+      "entity": "music:xingzhiguiji",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%20517321026%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:56+08:00",
+      "checked_at": "2026-12-04T21:03:56+08:00",
+      "raw_sha256": "309d1dcbd3d4705d62252fdb3aca7198eb9eca1c9e2fa3f73d96f8cdce3ce693",
+      "summary": "NetEase v3 song detail: id=517321026 '星之轨迹' by ['洛天依Official', 'Moezero'] (2017-11-05)",
+      "extracted": {
+        "song_id": 517321026,
+        "name": "星之轨迹",
+        "artists": [
+          "洛天依Official",
+          "Moezero"
+        ],
+        "album": "星之轨迹",
+        "publish_date": "2017-11-05"
+      }
+    },
+    {
+      "entity_id": "music:xingzhiguiji",
+      "entity": "music:xingzhiguiji",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=517321026&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:57+08:00",
+      "checked_at": "2026-12-04T21:03:57+08:00",
+      "raw_sha256": "bc49540e6dbafda8814c42e641921a370c76a89fc1e7fcc8b493eddf94ef421e",
+      "summary": "NetEase song lyric API: id=517321026 credits=['[00:00.00] 作词 : 萌零', '[00:00.00] 作曲 : 萌零', '[00:00.01]编：萌零']",
+      "extracted": {
+        "song_id": 517321026,
+        "credits": [
+          "[00:00.00] 作词 : 萌零",
+          "[00:00.00] 作曲 : 萌零",
+          "[00:00.01]编：萌零"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingzhiguiji",
+      "entity": "music:xingzhiguiji",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/36731552",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:57+08:00",
+      "checked_at": "2026-12-04T21:03:57+08:00",
+      "raw_sha256": "57bf6ddb99ca17b116a3a137d2c8e478b7b8c9e32a9ac9ffa43c8c49f71830ac",
+      "summary": "NetEase album v1 API: id=36731552 '星之轨迹'",
+      "extracted": {
+        "album_id": 36731552,
+        "name": "星之轨迹"
+      }
+    },
+    {
+      "entity_id": "music:xingzhiguiji",
+      "entity": "music:xingzhiguiji",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201404798445%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:57+08:00",
+      "checked_at": "2026-12-04T21:03:57+08:00",
+      "raw_sha256": "7a896f24894b317ae0f6eb175a13aeda8dd97d84fd090212997f70ee99d73124",
+      "summary": "NetEase v3 song detail: id=1404798445 '星之轨迹' by ['洛天依Official'] (2019-01-01)",
+      "extracted": {
+        "song_id": 1404798445,
+        "name": "星之轨迹",
+        "artists": [
+          "洛天依Official"
+        ],
+        "album": "Vsinger作品集-6",
+        "publish_date": "2019-01-01"
+      }
+    },
+    {
+      "entity_id": "music:xingzhiguiji",
+      "entity": "music:xingzhiguiji",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1404798445&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:58+08:00",
+      "checked_at": "2026-12-04T21:03:58+08:00",
+      "raw_sha256": "b2b0447f5666ac8b27e2a6df65d16c0d9de1a82d76b2231f714afd8edf52e30a",
+      "summary": "NetEase song lyric API: id=1404798445 credits=['[00:00.000] 作词 : 萌零', '[00:00.015] 作曲 : 萌零', '[00:00.277]编：萌零']",
+      "extracted": {
+        "song_id": 1404798445,
+        "credits": [
+          "[00:00.000] 作词 : 萌零",
+          "[00:00.015] 作曲 : 萌零",
+          "[00:00.277]编：萌零"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingzhiguiji",
+      "entity": "music:xingzhiguiji",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/83523481",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:08+08:00",
+      "checked_at": "2026-12-04T21:03:08+08:00",
+      "raw_sha256": "97b3e1d615f8f78940f9e5343142227bc7e78ee307896c4af728184efa61a7c7",
+      "summary": "NetEase album v1 API: id=83523481 'Vsinger作品集-6'",
+      "extracted": {
+        "album_id": 83523481,
+        "name": "Vsinger作品集-6"
+      }
+    },
+    {
+      "entity_id": "music:xingzhiyu-featluotianyi",
+      "entity": "music:xingzhiyu-featluotianyi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV12g411Z7XK",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:14:34+08:00",
+      "checked_at": "2026-12-04T21:14:34+08:00",
+      "raw_sha256": "8af07a98f4c62502b1972717b3023f6d4123b79295b747e2e9a0f797d8a7645f",
+      "summary": "Bilibili view API: BV12g411Z7XK '【洛天依原创】星之雨 | QGRay' by 奇怪雷子QGRay (2022-07-22, view=17032)",
+      "extracted": {
+        "bvid": "BV12g411Z7XK",
+        "aid": 513713043,
+        "title": "【洛天依原创】星之雨 | QGRay",
+        "owner": "奇怪雷子QGRay",
+        "pubdate": "2022-07-22",
+        "view": 17032
+      }
+    },
+    {
+      "entity_id": "music:xingzhiyu-featluotianyi",
+      "entity": "music:xingzhiyu-featluotianyi",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201965939435%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:59+08:00",
+      "checked_at": "2026-12-04T21:03:59+08:00",
+      "raw_sha256": "05491f7171b4d4ffe5ebb6ab897512d62d0af35d8ba804edad440eeb2ac67091",
+      "summary": "NetEase v3 song detail: id=1965939435 '星之雨 feat.洛天依' by ['QGRay', '洛天依'] (2022-07-15)",
+      "extracted": {
+        "song_id": 1965939435,
+        "name": "星之雨 feat.洛天依",
+        "artists": [
+          "QGRay",
+          "洛天依"
+        ],
+        "album": "弑神者 EP",
+        "publish_date": "2022-07-15"
+      }
+    },
+    {
+      "entity_id": "music:xingzhiyu-featluotianyi",
+      "entity": "music:xingzhiyu-featluotianyi",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1965939435&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:59+08:00",
+      "checked_at": "2026-12-04T21:03:59+08:00",
+      "raw_sha256": "3a17b966f6ece0160377e225517729e619e77a9e944337be5fbfe98246a95749",
+      "summary": "NetEase song lyric API: id=1965939435 credits=['[00:00.000] 作词 : QGRay', '[00:01.000] 作曲 : QGRay', '[00:02.000] 编曲 : QGRay']",
+      "extracted": {
+        "song_id": 1965939435,
+        "credits": [
+          "[00:00.000] 作词 : QGRay",
+          "[00:01.000] 作曲 : QGRay",
+          "[00:02.000] 编曲 : QGRay"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xingzhiyu-featluotianyi",
+      "entity": "music:xingzhiyu-featluotianyi",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/148174114",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:03:59+08:00",
+      "checked_at": "2026-12-04T21:03:59+08:00",
+      "raw_sha256": "04e36475160dce2f8dee860d4da03ffc1bb11bc92f28a56adc28dad111333095",
+      "summary": "NetEase album v1 API: id=148174114 '弑神者 EP'",
+      "extracted": {
+        "album_id": 148174114,
+        "name": "弑神者 EP"
+      }
+    },
+    {
+      "entity_id": "music:xinhaota",
+      "entity": "music:xinhaota",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rE411u7fr",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:44+08:00",
+      "checked_at": "2026-12-04T21:02:44+08:00",
+      "raw_sha256": "938e6c0e842642ab2adfa5372d4e3d19f904304e202f7e243c6408306cdd4c65",
+      "summary": "Bilibili view API: BV1rE411u7fr '【洛天依原创】信号塔【QGRay】' by 奇怪雷子QGRay (2020-03-08, view=36176)",
+      "extracted": {
+        "bvid": "BV1rE411u7fr",
+        "aid": 94398177,
+        "title": "【洛天依原创】信号塔【QGRay】",
+        "owner": "奇怪雷子QGRay",
+        "pubdate": "2020-03-08",
+        "view": 36176
+      }
+    },
+    {
+      "entity_id": "music:xinhaota",
+      "entity": "music:xinhaota",
+      "kind": "bilibili_view_reference",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ad4y1V7KD",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:44+08:00",
+      "checked_at": "2026-12-04T21:02:44+08:00",
+      "raw_sha256": "24eab962df6d8ca7646c8dc040df14432b541e2f5cc9bf07682063f6fb92aa29",
+      "summary": "Bilibili view API (bvid=BV1Ad4y1V7KD): code=0 bvid=BV1Ad4y1V7KD title='【洛天依原创】信号塔（人声本家）QGRay'",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ad4y1V7KD",
+        "title": "【洛天依原创】信号塔（人声本家）QGRay"
+      }
+    },
+    {
+      "entity_id": "music:xinhaota",
+      "entity": "music:xinhaota",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201428953065%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:01+08:00",
+      "checked_at": "2026-12-04T21:04:01+08:00",
+      "raw_sha256": "a55620084b194c809cd89663dd0ad84766265ca027f2c9d3dd11396351f10ba9",
+      "summary": "NetEase v3 song detail: id=1428953065 '信号塔' by ['QGRay', '洛天依'] (2020-02-19)",
+      "extracted": {
+        "song_id": 1428953065,
+        "name": "信号塔",
+        "artists": [
+          "QGRay",
+          "洛天依"
+        ],
+        "album": "彩色轨迹",
+        "publish_date": "2020-02-19"
+      }
+    },
+    {
+      "entity_id": "music:xinhaota",
+      "entity": "music:xinhaota",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1428953065&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:01+08:00",
+      "checked_at": "2026-12-04T21:04:01+08:00",
+      "raw_sha256": "6cf6c0d0848322caad2b3e31c871eea8501337d3df6aa3bfe69f682c0a1f2898",
+      "summary": "NetEase song lyric API: id=1428953065 credits=['[00:00.000] 作词 : QGRay', '[00:01.000] 作曲 : QGRay', '[00:02.000] 编曲 : QGRay', '[00:07.338]编曲/母带/调教：QGRay']",
+      "extracted": {
+        "song_id": 1428953065,
+        "credits": [
+          "[00:00.000] 作词 : QGRay",
+          "[00:01.000] 作曲 : QGRay",
+          "[00:02.000] 编曲 : QGRay",
+          "[00:07.338]编曲/母带/调教：QGRay"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinhaota",
+      "entity": "music:xinhaota",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/85839716",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:02+08:00",
+      "checked_at": "2026-12-04T21:04:02+08:00",
+      "raw_sha256": "5b49001f7f086ca37774d3921ec0aa60aaebdaf1f1aac2b4f4c11511d5a614a0",
+      "summary": "NetEase album v1 API: id=85839716 '彩色轨迹'",
+      "extracted": {
+        "album_id": 85839716,
+        "name": "彩色轨迹"
+      }
+    },
+    {
+      "entity_id": "music:xinhaota",
+      "entity": "music:xinhaota",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201978626252%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:07:13+08:00",
+      "checked_at": "2026-12-04T21:07:13+08:00",
+      "raw_sha256": "7ece8415cc4a849ff36bda90940b30d3238aff42f7b9d0603d1cb49a2bb9c93e",
+      "summary": "NetEase v3 song detail: id=1978626252 '信号塔 feat.神川奈落' by ['QGRay', 'K1oyez'] (2020-02-19)",
+      "extracted": {
+        "song_id": 1978626252,
+        "name": "信号塔 feat.神川奈落",
+        "artists": [
+          "QGRay",
+          "K1oyez"
+        ],
+        "album": "彩色轨迹",
+        "publish_date": "2020-02-19"
+      }
+    },
+    {
+      "entity_id": "music:xinhaota",
+      "entity": "music:xinhaota",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1978626252&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:07:13+08:00",
+      "checked_at": "2026-12-04T21:07:13+08:00",
+      "raw_sha256": "95df5b258fe8a78aec979563214fc588190a90e36281600ed096be456ecc43e2",
+      "summary": "NetEase song lyric API: id=1978626252 credits=['[00:00.000] 作词 : QGRay', '[00:01.000] 作曲 : QGRay', '[00:02.000] 编曲 : QGRay']",
+      "extracted": {
+        "song_id": 1978626252,
+        "credits": [
+          "[00:00.000] 作词 : QGRay",
+          "[00:01.000] 作曲 : QGRay",
+          "[00:02.000] 编曲 : QGRay"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinhaota",
+      "entity": "music:xinhaota",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/85839716",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:07:13+08:00",
+      "checked_at": "2026-12-04T21:07:13+08:00",
+      "raw_sha256": "0c102ac05bbcfdce382b507f82cbd8026d3aa4bb27bce12b9265116765279c3d",
+      "summary": "NetEase album v1 API: id=85839716 '彩色轨迹'",
+      "extracted": {
+        "album_id": 85839716,
+        "name": "彩色轨迹"
+      }
+    },
+    {
+      "entity_id": "music:xinhu",
+      "entity": "music:xinhu",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202665076620%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:03+08:00",
+      "checked_at": "2026-12-04T21:04:03+08:00",
+      "raw_sha256": "cb94168323a69bfea62950ec9562b485f5ff6245bc68f5d9910fa60d7e2bfbb3",
+      "summary": "NetEase v3 song detail: id=2665076620 '心湖' by ['洛天依', '绿叶歌颂者'] (2025-01-11)",
+      "extracted": {
+        "song_id": 2665076620,
+        "name": "心湖",
+        "artists": [
+          "洛天依",
+          "绿叶歌颂者"
+        ],
+        "album": "心湖",
+        "publish_date": "2025-01-11"
+      }
+    },
+    {
+      "entity_id": "music:xinhu",
+      "entity": "music:xinhu",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2665076620&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:04+08:00",
+      "checked_at": "2026-12-04T21:04:04+08:00",
+      "raw_sha256": "75818e5646ecb0228d396da7155543ac36bd8028f746ccd4c3a8fe6174eaba75",
+      "summary": "NetEase song lyric API: id=2665076620 credits=['[00:00.000] 作词 : 苏云七幻呀', '[00:01.000] 作曲 : 绿叶歌颂者', '[00:02.000] 编曲 : 绿叶歌颂者/天音']",
+      "extracted": {
+        "song_id": 2665076620,
+        "credits": [
+          "[00:00.000] 作词 : 苏云七幻呀",
+          "[00:01.000] 作曲 : 绿叶歌颂者",
+          "[00:02.000] 编曲 : 绿叶歌颂者/天音"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinhu",
+      "entity": "music:xinhu",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/259222089",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:04+08:00",
+      "checked_at": "2026-12-04T21:04:04+08:00",
+      "raw_sha256": "ce5666f3056f974ad688ce69488c57da33bf13a85a9253bccd5500bcc1bafd3a",
+      "summary": "NetEase album v1 API: id=259222089 '心湖'",
+      "extracted": {
+        "album_id": 259222089,
+        "name": "心湖"
+      }
+    },
+    {
+      "entity_id": "music:xinhua-featluotianyimengzhongdehunlizhongwentiancierchongchanger",
+      "entity": "music:xinhua-featluotianyimengzhongdehunlizhongwentiancierchongchanger",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV13s411276M",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:46+08:00",
+      "checked_at": "2026-12-04T21:02:46+08:00",
+      "raw_sha256": "adb68d1816b1f65487bbd096d1ec559e7dd580ac0b7a362edb05dfdb0bbe693e",
+      "summary": "Bilibili view API: BV13s411276M '【心华 feat.洛天依】梦中的婚礼（中文填词）二重唱！（二图流）' by 一只活蹦乱跳的咖啡 (2015-10-02, view=2681)",
+      "extracted": {
+        "bvid": "BV13s411276M",
+        "aid": 2992169,
+        "title": "【心华 feat.洛天依】梦中的婚礼（中文填词）二重唱！（二图流）",
+        "owner": "一只活蹦乱跳的咖啡",
+        "pubdate": "2015-10-02",
+        "view": 2681
+      }
+    },
+    {
+      "entity_id": "music:xinhuachenaifanzi-jiajia",
+      "entity": "music:xinhuachenaifanzi-jiajia",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1F4411J7CF",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:47+08:00",
+      "checked_at": "2026-12-04T21:02:47+08:00",
+      "raw_sha256": "e2693aa30b1e0e6346ddbd56bb9cc2df875348e26054cc5874c938ae060ebc1b",
+      "summary": "Bilibili view API: BV1F4411J7CF '【心华翻唱】尘埃【HB to Creuzer】【坐标P】' by 坐标P (2019-05-18, view=59154)",
+      "extracted": {
+        "bvid": "BV1F4411J7CF",
+        "aid": 52497351,
+        "title": "【心华翻唱】尘埃【HB to Creuzer】【坐标P】",
+        "owner": "坐标P",
+        "pubdate": "2019-05-18",
+        "view": 59154
+      }
+    },
+    {
+      "entity_id": "music:xinhuachenaifanzi-jiajia",
+      "entity": "music:xinhuachenaifanzi-jiajia",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201368098404%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:09+08:00",
+      "checked_at": "2026-12-04T21:04:09+08:00",
+      "raw_sha256": "efebff8f67527c15401a1b8a1f749f03947d733c0285a450bc2807a32a67ed71",
+      "summary": "NetEase v3 song detail: id=1368098404 '【心华】尘埃（翻自 家家）' by ['踏云社', '坐标P'] (2017-12-02)",
+      "extracted": {
+        "song_id": 1368098404,
+        "name": "【心华】尘埃（翻自 家家）",
+        "artists": [
+          "踏云社",
+          "坐标P"
+        ],
+        "album": "坐标P的翻调作品",
+        "publish_date": "2017-12-02"
+      }
+    },
+    {
+      "entity_id": "music:xinhuachenaifanzi-jiajia",
+      "entity": "music:xinhuachenaifanzi-jiajia",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1368098404&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:09+08:00",
+      "checked_at": "2026-12-04T21:04:09+08:00",
+      "raw_sha256": "a1ef181e1216a27d171e57523f51e5d25fc8b97d0e39e41845a5f3ec39238ef3",
+      "summary": "NetEase song lyric API: id=1368098404 credits=['[00:00.00] 作词 : 木兰号AKA陈韦伶', '[00:01.00] 作曲 : 木兰号AKA陈韦伶']",
+      "extracted": {
+        "song_id": 1368098404,
+        "credits": [
+          "[00:00.00] 作词 : 木兰号AKA陈韦伶",
+          "[00:01.00] 作曲 : 木兰号AKA陈韦伶"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinhuachenaifanzi-jiajia",
+      "entity": "music:xinhuachenaifanzi-jiajia",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/36888058",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:09+08:00",
+      "checked_at": "2026-12-04T21:04:09+08:00",
+      "raw_sha256": "f6c761685ce0c806af6bf61580606d2653908ed2c973b3e6070f46c36327a283",
+      "summary": "NetEase album v1 API: id=36888058 '坐标P的翻调作品'",
+      "extracted": {
+        "album_id": 36888058,
+        "name": "坐标P的翻调作品"
+      }
+    },
+    {
+      "entity_id": "music:xinhuaxluotianyinishuotingshuonimenyaozuoyigekuailederenhaiyueli",
+      "entity": "music:xinhuaxluotianyinishuotingshuonimenyaozuoyigekuailederenhaiyueli",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zx411t7VR",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:49+08:00",
+      "checked_at": "2026-12-04T21:02:49+08:00",
+      "raw_sha256": "5beaab70c6e74c6c1dc4e9bcbf1e9a594ffb7266ac38d237ada181d5166dda2a",
+      "summary": "Bilibili view API: BV1zx411t7VR '【小旭PRO×洛天依×心华】《你说》 听说你们要做一个快乐的人~' by 小旭PRO (2017-09-01, view=27880)",
+      "extracted": {
+        "bvid": "BV1zx411t7VR",
+        "aid": 14029980,
+        "title": "【小旭PRO×洛天依×心华】《你说》 听说你们要做一个快乐的人~",
+        "owner": "小旭PRO",
+        "pubdate": "2017-09-01",
+        "view": 27880
+      }
+    },
+    {
+      "entity_id": "music:xinhuaxluotianyinishuotingshuonimenyaozuoyigekuailederenhaiyueli",
+      "entity": "music:xinhuaxluotianyinishuotingshuonimenyaozuoyigekuailederenhaiyueli",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%20503470089%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:13+08:00",
+      "checked_at": "2026-12-04T21:04:13+08:00",
+      "raw_sha256": "d19959beb62146725c727e7d1df695373ad2a737fa1697186efbf60b85c7e0f3",
+      "summary": "NetEase v3 song detail: id=503470089 '心华x洛天依 - 《你说》 - 听说你们要做一个快乐的人~' by ['海月零', '心华', '洛天依Official'] (2017-09-02)",
+      "extracted": {
+        "song_id": 503470089,
+        "name": "心华x洛天依 - 《你说》 - 听说你们要做一个快乐的人~",
+        "artists": [
+          "海月零",
+          "心华",
+          "洛天依Official"
+        ],
+        "album": "你说",
+        "publish_date": "2017-09-02"
+      }
+    },
+    {
+      "entity_id": "music:xinhuaxluotianyinishuotingshuonimenyaozuoyigekuailederenhaiyueli",
+      "entity": "music:xinhuaxluotianyinishuotingshuonimenyaozuoyigekuailederenhaiyueli",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=503470089&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:13+08:00",
+      "checked_at": "2026-12-04T21:04:13+08:00",
+      "raw_sha256": "78822aeb904cb84ce3fb49a51d31f5a30e74694128d456fefaa00398ae78ea97",
+      "summary": "NetEase song lyric API: id=503470089 credits=['[00:00.00] 作词 : 瞳荧', '[00:01.00] 作曲 : 泠泠', '[00:02.03]策划：瞳荧【小旭ＰＲＯ】', '[00:06.01]编曲：诗人']",
+      "extracted": {
+        "song_id": 503470089,
+        "credits": [
+          "[00:00.00] 作词 : 瞳荧",
+          "[00:01.00] 作曲 : 泠泠",
+          "[00:02.03]策划：瞳荧【小旭ＰＲＯ】",
+          "[00:06.01]编曲：诗人",
+          "[00:08.02]调校：谬论Ｐ【弧光工作室】",
+          "[00:10.00]混缩：连城"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinhuaxluotianyinishuotingshuonimenyaozuoyigekuailederenhaiyueli",
+      "entity": "music:xinhuaxluotianyinishuotingshuonimenyaozuoyigekuailederenhaiyueli",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/36112139",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:13+08:00",
+      "checked_at": "2026-12-04T21:04:13+08:00",
+      "raw_sha256": "27b2fd60e50acbf2dc85f515650798bd1cfd92bcc4991eab6c581d625a92c2a1",
+      "summary": "NetEase album v1 API: id=36112139 '你说'",
+      "extracted": {
+        "album_id": 36112139,
+        "name": "你说"
+      }
+    },
+    {
+      "entity_id": "music:xinhuo-2",
+      "entity": "music:xinhuo-2",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202163268984%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:15+08:00",
+      "checked_at": "2026-12-04T21:04:15+08:00",
+      "raw_sha256": "d0d9b5f803c5215e2e2f672c71b82492c406dd91dd33e59a105a9349009391ec",
+      "summary": "NetEase v3 song detail: id=2163268984 '薪火' by ['洛天依Official', '乐正绫', '鸾音鹤信'] (2024-06-04)",
+      "extracted": {
+        "song_id": 2163268984,
+        "name": "薪火",
+        "artists": [
+          "洛天依Official",
+          "乐正绫",
+          "鸾音鹤信"
+        ],
+        "album": "薪火",
+        "publish_date": "2024-06-04"
+      }
+    },
+    {
+      "entity_id": "music:xinhuo-2",
+      "entity": "music:xinhuo-2",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2163268984&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:15+08:00",
+      "checked_at": "2026-12-04T21:04:15+08:00",
+      "raw_sha256": "2955e545336d38bb564ebcc0f880b794f3500d2d63518d633ab6e1f30a85f799",
+      "summary": "NetEase song lyric API: id=2163268984 credits=['[00:00.000] 作词 : 风清/鸾音鹤信', '[00:00.355] 作曲 : 十枭/鸾音鹤信', '[00:00.711]监制：高翔', '[00:01.685]混音工程师：Asean_Nitways@鸾音鹤信']",
+      "extracted": {
+        "song_id": 2163268984,
+        "credits": [
+          "[00:00.000] 作词 : 风清/鸾音鹤信",
+          "[00:00.355] 作曲 : 十枭/鸾音鹤信",
+          "[00:00.711]监制：高翔",
+          "[00:01.685]混音工程师：Asean_Nitways@鸾音鹤信",
+          "[00:02.037]母带工程师：Asean_Nitways@鸾音鹤信",
+          "[00:02.414]项目策划：西来/卖男孩的蘑菇蘑菇"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinhuo-2",
+      "entity": "music:xinhuo-2",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/198366067",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:16+08:00",
+      "checked_at": "2026-12-04T21:04:16+08:00",
+      "raw_sha256": "622759ec891fe76b63c170f12d0e7c1751b19188bf39934300610840aed07740",
+      "summary": "NetEase album v1 API: id=198366067 '薪火'",
+      "extracted": {
+        "album_id": 198366067,
+        "name": "薪火"
+      }
+    },
+    {
+      "entity_id": "music:xinhuo-2",
+      "entity": "music:xinhuo-2",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202163266582%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:16+08:00",
+      "checked_at": "2026-12-04T21:04:16+08:00",
+      "raw_sha256": "d602f91e3aabad9e2f09a6c205e6d7d6a215d4e9eb89c808e71d832e232bfe68",
+      "summary": "NetEase v3 song detail: id=2163266582 '薪火' by ['林修修', '鸾音鹤信'] (2024-06-04)",
+      "extracted": {
+        "song_id": 2163266582,
+        "name": "薪火",
+        "artists": [
+          "林修修",
+          "鸾音鹤信"
+        ],
+        "album": "薪火",
+        "publish_date": "2024-06-04"
+      }
+    },
+    {
+      "entity_id": "music:xinhuo-2",
+      "entity": "music:xinhuo-2",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2163266582&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:16+08:00",
+      "checked_at": "2026-12-04T21:04:16+08:00",
+      "raw_sha256": "3853146498c437a1f30a10ef2869845b974cb926d956cc9a15d8c401af73e3a2",
+      "summary": "NetEase song lyric API: id=2163266582 credits=['[00:00.000] 作词 : 风清/鸾音鹤信', '[00:01.000] 作曲 : 十枭/鸾音鹤信', '[00:02.422]编曲：明子Jack@鸾音鹤信', '[00:03.283]制作人：高翔']",
+      "extracted": {
+        "song_id": 2163266582,
+        "credits": [
+          "[00:00.000] 作词 : 风清/鸾音鹤信",
+          "[00:01.000] 作曲 : 十枭/鸾音鹤信",
+          "[00:02.422]编曲：明子Jack@鸾音鹤信",
+          "[00:03.283]制作人：高翔",
+          "[00:03.927]监制：高翔",
+          "[00:05.221]混音工程师：Asean_Nitways@鸾音鹤信"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinhuo-2",
+      "entity": "music:xinhuo-2",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/198367029",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:16+08:00",
+      "checked_at": "2026-12-04T21:04:16+08:00",
+      "raw_sha256": "3b223f0b649e1f10f9a08d2c5440f191f4dfc3fccb0b17197e10b1988908ac87",
+      "summary": "NetEase album v1 API: id=198367029 '薪火'",
+      "extracted": {
+        "album_id": 198367029,
+        "name": "薪火"
+      }
+    },
+    {
+      "entity_id": "music:xinhuo",
+      "entity": "music:xinhuo",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202163266545%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:14+08:00",
+      "checked_at": "2026-12-04T21:04:14+08:00",
+      "raw_sha256": "3a3a5c44972934117d3e47590bf9d4fc5ac708178973efd51874e22e0274c2d2",
+      "summary": "NetEase v3 song detail: id=2163266545 '薪火' by ['洛天依Official', '林修修', '鸾音鹤信'] (2024-06-04)",
+      "extracted": {
+        "song_id": 2163266545,
+        "name": "薪火",
+        "artists": [
+          "洛天依Official",
+          "林修修",
+          "鸾音鹤信"
+        ],
+        "album": "薪火",
+        "publish_date": "2024-06-04"
+      }
+    },
+    {
+      "entity_id": "music:xinhuo",
+      "entity": "music:xinhuo",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2163266545&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:15+08:00",
+      "checked_at": "2026-12-04T21:04:15+08:00",
+      "raw_sha256": "c318fe3ec60cbdb783d18b29aa709c588631f701a14d10cba6bb8207b50a6a90",
+      "summary": "NetEase song lyric API: id=2163266545 credits=['[00:00.000] 作词 : 风清/鸾音鹤信', '[00:00.405] 作曲 : 十枭/鸾音鹤信', '[00:00.811]监制：高翔', '[00:01.785]混音工程师：Asean_Nitways@鸾音鹤信']",
+      "extracted": {
+        "song_id": 2163266545,
+        "credits": [
+          "[00:00.000] 作词 : 风清/鸾音鹤信",
+          "[00:00.405] 作曲 : 十枭/鸾音鹤信",
+          "[00:00.811]监制：高翔",
+          "[00:01.785]混音工程师：Asean_Nitways@鸾音鹤信",
+          "[00:02.137]母带工程师：Asean_Nitways@鸾音鹤信",
+          "[00:02.514]项目策划：西来/卖男孩的蘑菇蘑菇"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinhuo",
+      "entity": "music:xinhuo",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/198366112",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:15+08:00",
+      "checked_at": "2026-12-04T21:04:15+08:00",
+      "raw_sha256": "7836e25949c98c583c6004220d6976f3ee1b703ee9e9e849b784449a1be0672c",
+      "summary": "NetEase album v1 API: id=198366112 '薪火'",
+      "extracted": {
+        "album_id": 198366112,
+        "name": "薪火"
+      }
+    },
+    {
+      "entity_id": "music:xinji",
+      "entity": "music:xinji",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201810367168%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:18+08:00",
+      "checked_at": "2026-12-04T21:04:18+08:00",
+      "raw_sha256": "c23b323fda7f6a7237d00e7255300b3744f545024dc6ca17abf3cd4865010921",
+      "summary": "NetEase v3 song detail: id=1810367168 '心疾' by ['卅九', '洛天依Official'] (2020-09-05)",
+      "extracted": {
+        "song_id": 1810367168,
+        "name": "心疾",
+        "artists": [
+          "卅九",
+          "洛天依Official"
+        ],
+        "album": "心疾",
+        "publish_date": "2020-09-05"
+      }
+    },
+    {
+      "entity_id": "music:xinji",
+      "entity": "music:xinji",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1810367168&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:18+08:00",
+      "checked_at": "2026-12-04T21:04:18+08:00",
+      "raw_sha256": "7b474be587f003f790bbd8496607850922b4f5aa1306d33c9cf765b817b114ab",
+      "summary": "NetEase song lyric API: id=1810367168 credits=['[00:00.000] 作词 : 卅九/Pelokio', '[00:00.396] 作曲 : 卅九']",
+      "extracted": {
+        "song_id": 1810367168,
+        "credits": [
+          "[00:00.000] 作词 : 卅九/Pelokio",
+          "[00:00.396] 作曲 : 卅九"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinji",
+      "entity": "music:xinji",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/121139834",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:18+08:00",
+      "checked_at": "2026-12-04T21:04:18+08:00",
+      "raw_sha256": "65acbd9867451bf077adc3a2f0ff2648e2f37357d74036ac5feaebd749904c01",
+      "summary": "NetEase album v1 API: id=121139834 '心疾'",
+      "extracted": {
+        "album_id": 121139834,
+        "name": "心疾"
+      }
+    },
+    {
+      "entity_id": "music:xinjianwenjianjia",
+      "entity": "music:xinjianwenjianjia",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dg41167Fd",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:14:34+08:00",
+      "checked_at": "2026-12-04T21:14:34+08:00",
+      "raw_sha256": "2415f91c97db1ff21c0eeb6172b903942dd027647a981dde8a19f6c3655356fe",
+      "summary": "Bilibili view API: BV1dg41167Fd '【洛天依V4原创曲】新建文件夹【槃清】' by P不月水蒼Q (2022-08-20, view=1954)",
+      "extracted": {
+        "bvid": "BV1dg41167Fd",
+        "aid": 514650461,
+        "title": "【洛天依V4原创曲】新建文件夹【槃清】",
+        "owner": "P不月水蒼Q",
+        "pubdate": "2022-08-20",
+        "view": 1954
+      }
+    },
+    {
+      "entity_id": "music:xinjianwenjianjia",
+      "entity": "music:xinjianwenjianjia",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%201973962626%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:20+08:00",
+      "checked_at": "2026-12-04T21:04:20+08:00",
+      "raw_sha256": "58a0866e8b8bb952b2d9fd21dab1d69c5f80da592cd42ba671acd6124eeb03a6",
+      "summary": "NetEase v3 song detail: id=1973962626 '新建文件夹' by ['槃清'] (2022-08-20)",
+      "extracted": {
+        "song_id": 1973962626,
+        "name": "新建文件夹",
+        "artists": [
+          "槃清"
+        ],
+        "album": "【洛天依原创】新建文件夹",
+        "publish_date": "2022-08-20"
+      }
+    },
+    {
+      "entity_id": "music:xinjianwenjianjia",
+      "entity": "music:xinjianwenjianjia",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1973962626&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:20+08:00",
+      "checked_at": "2026-12-04T21:04:20+08:00",
+      "raw_sha256": "85f90e325f5f1ca2c1fa91ae2259cc79730a5fdbff37c93a867d313b11e54530",
+      "summary": "NetEase song lyric API: id=1973962626 credits=['[00:00.000] 作曲 : 槃清', '[00:01.000] 编曲 : 槃清']",
+      "extracted": {
+        "song_id": 1973962626,
+        "credits": [
+          "[00:00.000] 作曲 : 槃清",
+          "[00:01.000] 编曲 : 槃清"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinjianwenjianjia",
+      "entity": "music:xinjianwenjianjia",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/150059842",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:21+08:00",
+      "checked_at": "2026-12-04T21:04:21+08:00",
+      "raw_sha256": "a524caf219bb6f100e43666c65d21248502a743cee0a5f0c60b7d4921487b45e",
+      "summary": "NetEase album v1 API: id=150059842 '【洛天依原创】新建文件夹'",
+      "extracted": {
+        "album_id": 150059842,
+        "name": "【洛天依原创】新建文件夹"
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyi",
+      "entity": "music:xinjiujiubashiyi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mx411J7kD",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:52+08:00",
+      "checked_at": "2026-12-04T21:02:52+08:00",
+      "raw_sha256": "2a4a2aae1464b064bdb3b4f185ae832f817682002e5fda35fde3f9bbf88ba8b6",
+      "summary": "Bilibili view API: BV1Mx411J7kD '【洛天依乐正绫】新·九九八十一2.0【原创曲pv付】' by 純白 (2017-08-17, view=410540)",
+      "extracted": {
+        "bvid": "BV1Mx411J7kD",
+        "aid": 13455352,
+        "title": "【洛天依乐正绫】新·九九八十一2.0【原创曲pv付】",
+        "owner": "純白",
+        "pubdate": "2017-08-17",
+        "view": 410540
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyi",
+      "entity": "music:xinjiujiubashiyi",
+      "kind": "bilibili_view_reference",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=13203642",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:05:48+08:00",
+      "checked_at": "2026-12-04T21:05:48+08:00",
+      "raw_sha256": "b3b9a475b91d1b9bf257bf29df8f0dc4c8a1143bedac96c3045634321eea817f",
+      "summary": "Bilibili view API (aid=13203642): code=0 bvid=BV1Yx411n7pR title='【取经计划·原创】新·九九八十一【泠鸢】'",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Yx411n7pR",
+        "title": "【取经计划·原创】新·九九八十一【泠鸢】"
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyi",
+      "entity": "music:xinjiujiubashiyi",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%20499611311%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:22+08:00",
+      "checked_at": "2026-12-04T21:04:22+08:00",
+      "raw_sha256": "b4a388a0e9d7f583d311e5ae11bbaa27a68438b6fc90caf31811d108fba03451",
+      "summary": "NetEase v3 song detail: id=499611311 '新·九九八十一' by ['洛天依Official', '乐正绫', 'Soda纯白'] (2017-08-11)",
+      "extracted": {
+        "song_id": 499611311,
+        "name": "新·九九八十一",
+        "artists": [
+          "洛天依Official",
+          "乐正绫",
+          "Soda纯白"
+        ],
+        "album": "新·九九八十一",
+        "publish_date": "2017-08-11"
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyi",
+      "entity": "music:xinjiujiubashiyi",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=499611311&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:22+08:00",
+      "checked_at": "2026-12-04T21:04:22+08:00",
+      "raw_sha256": "5ecd3f152ebdae519dfe4d145118e8e233da21d84b75c0db2de95e7a21b30431",
+      "summary": "NetEase song lyric API: id=499611311 credits=['[00:00.000] 作词 : 薇采之依', '[00:01.000] 作曲 : Soda纯白', '[00:02.000] 编曲 : Soda纯白', '[00:17.600]导演&PV制作：暗猫の祝福']",
+      "extracted": {
+        "song_id": 499611311,
+        "credits": [
+          "[00:00.000] 作词 : 薇采之依",
+          "[00:01.000] 作曲 : Soda纯白",
+          "[00:02.000] 编曲 : Soda纯白",
+          "[00:17.600]导演&PV制作：暗猫の祝福",
+          "[00:20.180]编曲:純白 丨混音:irecorder",
+          "[00:30.370]人设原案：@酥妃 丨曲绘:Children's Playground Creative"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyi",
+      "entity": "music:xinjiujiubashiyi",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/35956954",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:22+08:00",
+      "checked_at": "2026-12-04T21:04:22+08:00",
+      "raw_sha256": "b5def74472d6ff5ea517609937cebcd4e010bd42f0d71394f56d4b7aa57e4d5b",
+      "summary": "NetEase album v1 API: id=35956954 '新·九九八十一'",
+      "extracted": {
+        "album_id": 35956954,
+        "name": "新·九九八十一"
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "entity": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sx411J7Yp",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:14:35+08:00",
+      "checked_at": "2026-12-04T21:14:35+08:00",
+      "raw_sha256": "e1aef49b92a85336c0c60d4328594c1dfd981aae839b480050020c46f5729eb1",
+      "summary": "Bilibili view API: BV1sx411J7Yp '【洛天依】新·九九八十一【调：URUUT】' by URUUT (2017-08-17, view=54669)",
+      "extracted": {
+        "bvid": "BV1sx411J7Yp",
+        "aid": 13475813,
+        "title": "【洛天依】新·九九八十一【调：URUUT】",
+        "owner": "URUUT",
+        "pubdate": "2017-08-17",
+        "view": 54669
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "entity": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "kind": "bilibili_view_reference",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=13203642",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:05:49+08:00",
+      "checked_at": "2026-12-04T21:05:49+08:00",
+      "raw_sha256": "b3b9a475b91d1b9bf257bf29df8f0dc4c8a1143bedac96c3045634321eea817f",
+      "summary": "Bilibili view API (aid=13203642): code=0 bvid=BV1Yx411n7pR title='【取经计划·原创】新·九九八十一【泠鸢】'",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Yx411n7pR",
+        "title": "【取经计划·原创】新·九九八十一【泠鸢】"
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "entity": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%20500180271%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:23+08:00",
+      "checked_at": "2026-12-04T21:04:23+08:00",
+      "raw_sha256": "0fd1cf82918563a867c1fa5124a39aef97cb2692f65251a76541d96edf284d0e",
+      "summary": "NetEase v3 song detail: id=500180271 '新·九九八十一（Cover 泠鸢Yousa）' by ['URUUT', '洛天依'] (2017-08-20)",
+      "extracted": {
+        "song_id": 500180271,
+        "name": "新·九九八十一（Cover 泠鸢Yousa）",
+        "artists": [
+          "URUUT",
+          "洛天依"
+        ],
+        "album": "新·九九八十一",
+        "publish_date": "2017-08-20"
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "entity": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=500180271&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:23+08:00",
+      "checked_at": "2026-12-04T21:04:23+08:00",
+      "raw_sha256": "217162b6732b6015d38f1b46a1dddc446006841eebb64218496f03d2385692ad",
+      "summary": "NetEase song lyric API: id=500180271 credits=['[00:00.00] 作词 : 薇采之依', '[00:01.00] 作曲 : 纯白']",
+      "extracted": {
+        "song_id": 500180271,
+        "credits": [
+          "[00:00.00] 作词 : 薇采之依",
+          "[00:01.00] 作曲 : 纯白"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "entity": "music:xinjiujiubashiyicover-lingyuanyousa",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/35984574",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:23+08:00",
+      "checked_at": "2026-12-04T21:04:23+08:00",
+      "raw_sha256": "6708fea7980e92f122ed576f2b100fddf74289251c6a1e8092afd58fc9fe5c6b",
+      "summary": "NetEase album v1 API: id=35984574 '新·九九八十一'",
+      "extracted": {
+        "album_id": 35984574,
+        "name": "新·九九八十一"
+      }
+    },
+    {
+      "entity_id": "music:xinjixingmeng",
+      "entity": "music:xinjixingmeng",
+      "kind": "bilibili_view_reference",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=113154302476978",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:55+08:00",
+      "checked_at": "2026-12-04T21:02:55+08:00",
+      "raw_sha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "summary": "Bilibili view API (aid=113154302476978): code=62012 bvid=None title=None",
+      "extracted": {
+        "code": 62012,
+        "bvid": null,
+        "title": null
+      }
+    },
+    {
+      "entity_id": "music:xinjixingmeng",
+      "entity": "music:xinjixingmeng",
+      "kind": "netease_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202629697884%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:26+08:00",
+      "checked_at": "2026-12-04T21:04:26+08:00",
+      "raw_sha256": "54d6fe4f02e4dca8074e67548679091cd7ceaaf0943ef5e009ba917cf1b69c6d",
+      "summary": "NetEase v3 song detail: id=2629697884 '心迹星梦' by ['ZvT', '洛天依'] (2024-09-22)",
+      "extracted": {
+        "song_id": 2629697884,
+        "name": "心迹星梦",
+        "artists": [
+          "ZvT",
+          "洛天依"
+        ],
+        "album": "心迹星梦",
+        "publish_date": "2024-09-22"
+      }
+    },
+    {
+      "entity_id": "music:xinjixingmeng",
+      "entity": "music:xinjixingmeng",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2629697884&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:26+08:00",
+      "checked_at": "2026-12-04T21:04:26+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2629697884 credits=[]",
+      "extracted": {
+        "song_id": 2629697884,
+        "credits": []
+      }
+    },
+    {
+      "entity_id": "music:xinjixingmeng",
+      "entity": "music:xinjixingmeng",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/248595798",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:27+08:00",
+      "checked_at": "2026-12-04T21:04:27+08:00",
+      "raw_sha256": "87f203b910ac958dfe2f9319a02829cdc3986645fc1932018cc0dd77920f934d",
+      "summary": "NetEase album v1 API: id=248595798 '心迹星梦'",
+      "extracted": {
+        "album_id": 248595798,
+        "name": "心迹星梦"
+      }
+    },
+    {
+      "entity_id": "music:xinjixingmeng",
+      "entity": "music:xinjixingmeng",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202629704651%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:27+08:00",
+      "checked_at": "2026-12-04T21:04:27+08:00",
+      "raw_sha256": "8a217768c46885cae89b4ed4b911b9be656d7c265abaccda1a11437530e08b37",
+      "summary": "NetEase v3 song detail: id=2629704651 '心迹星梦 伴奏' by ['ZvT', '洛天依'] (2024-09-22)",
+      "extracted": {
+        "song_id": 2629704651,
+        "name": "心迹星梦 伴奏",
+        "artists": [
+          "ZvT",
+          "洛天依"
+        ],
+        "album": "心迹星梦",
+        "publish_date": "2024-09-22"
+      }
+    },
+    {
+      "entity_id": "music:xinjixingmeng",
+      "entity": "music:xinjixingmeng",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2629704651&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:27+08:00",
+      "checked_at": "2026-12-04T21:04:27+08:00",
+      "raw_sha256": "c2502f3f3e5cf1b99eae3ef6d505408d576e9dce67e5047151d8213da25aea2c",
+      "summary": "NetEase song lyric API: id=2629704651 credits=['[00:00.000] 作词 : ZvT', '[00:01.000] 作曲 : ZvT', '[00:02.000] 编曲 : ZvT']",
+      "extracted": {
+        "song_id": 2629704651,
+        "credits": [
+          "[00:00.000] 作词 : ZvT",
+          "[00:01.000] 作曲 : ZvT",
+          "[00:02.000] 编曲 : ZvT"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinjixingmeng",
+      "entity": "music:xinjixingmeng",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/248595798",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:27+08:00",
+      "checked_at": "2026-12-04T21:04:27+08:00",
+      "raw_sha256": "87f203b910ac958dfe2f9319a02829cdc3986645fc1932018cc0dd77920f934d",
+      "summary": "NetEase album v1 API: id=248595798 '心迹星梦'",
+      "extracted": {
+        "album_id": 248595798,
+        "name": "心迹星梦"
+      }
+    },
+    {
+      "entity_id": "music:xinkongpianover-2",
+      "entity": "music:xinkongpianover-2",
+      "kind": "bilibili_view_reference",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=13466718",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:02:56+08:00",
+      "checked_at": "2026-12-04T21:02:56+08:00",
+      "raw_sha256": "aa3dd9877b58a91fd09d8cdd310c3daa333bce30f0916ff4b229f00754e27865",
+      "summary": "Bilibili view API (aid=13466718): code=0 bvid=BV1Gx411J7gu title='【洛天依原创】心空【唯Tu】【PV付】'",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Gx411J7gu",
+        "title": "【洛天依原创】心空【唯Tu】【PV付】"
+      }
+    },
+    {
+      "entity_id": "music:xinkongpianover-2",
+      "entity": "music:xinkongpianover-2",
+      "kind": "netease_reference_v3_song_detail",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A%202038462270%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:30+08:00",
+      "checked_at": "2026-12-04T21:04:30+08:00",
+      "raw_sha256": "2659addf6e864a544003f85403481e1b7e711aded629dfe2feb664d9cbd9570e",
+      "summary": "NetEase v3 song detail: id=2038462270 '心空' by ['洛天依Official'] (2017-08-17)",
+      "extracted": {
+        "song_id": 2038462270,
+        "name": "心空",
+        "artists": [
+          "洛天依Official"
+        ],
+        "album": "《心空》---唯tu",
+        "publish_date": "2017-08-17"
+      }
+    },
+    {
+      "entity_id": "music:xinkongpianover-2",
+      "entity": "music:xinkongpianover-2",
+      "kind": "netease_reference_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2038462270&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:30+08:00",
+      "checked_at": "2026-12-04T21:04:30+08:00",
+      "raw_sha256": "c5010431a16b69bac979e2b4e44d8c279e66594b8f6ad5ca4745d2b0957c9794",
+      "summary": "NetEase song lyric API: id=2038462270 credits=['[00:00.000] 作词 : 唯Tu', '[00:01.000] 作曲 : 芹菜猪肉大馄饨', '[00:02.000] 编曲 : 芹菜猪肉大馄饨']",
+      "extracted": {
+        "song_id": 2038462270,
+        "credits": [
+          "[00:00.000] 作词 : 唯Tu",
+          "[00:01.000] 作曲 : 芹菜猪肉大馄饨",
+          "[00:02.000] 编曲 : 芹菜猪肉大馄饨"
+        ]
+      }
+    },
+    {
+      "entity_id": "music:xinkongpianover-2",
+      "entity": "music:xinkongpianover-2",
+      "kind": "netease_reference_album_v1",
+      "url": "https://music.163.com/api/v1/album/161035444",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:04:30+08:00",
+      "checked_at": "2026-12-04T21:04:30+08:00",
+      "raw_sha256": "2f12f298262cb08f6f2cc874f29287808ccb40a8d073c08dcef7e02055125222",
+      "summary": "NetEase album v1 API: id=161035444 '《心空》---唯tu'",
+      "extracted": {
+        "album_id": 161035444,
+        "name": "《心空》---唯tu"
+      }
+    },
+    {
+      "entity_id": "music:xinkongpianover-2",
+      "entity": "music:xinkongpianover-2",
+      "kind": "netease_dj_program_detail",
+      "url": "https://music.163.com/api/dj/program/detail?id=1366527300",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T21:07:13+08:00",
+      "checked_at": "2026-12-04T21:07:13+08:00",
+      "raw_sha256": "8a14a10740c5b9788f6d67468fd1630d8813f69c0e9a6afad26baaa9937ebfb1",
+      "summary": "NetEase DJ program detail: id=1366527300 '心空 洛天依' by 终将成为你-",
+      "extracted": {
+        "program_id": 1366527300,
+        "name": "心空 洛天依",
+        "dj": "终将成为你-"
+      }
+    }
+  ]
+}
