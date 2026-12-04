@@ -20,6 +20,9 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| VocaDB登记发行日期 | 2022-05-20 |
+| VocaDB | https://vocadb.net/S/407909 |
+| 核验状态 | 作品身份经2026-11-29本地VocaDB快照核对；所列B站PV（av641669874）及旧网易云链接当前不可访问；其他字段待核 |
 
 ### 创作团队
 
@@ -34,6 +37,11 @@
 
 《钟摆的小步舞曲（With. 烂兔子P）》是由zhihuixiebaledehuapianp投稿的版本，烂兔子P参与了编曲和混音制作。该曲原作为野良犬P创作，原版由猫尾++演唱，收录于专辑《Utapia2016》。
 
+### 来源核查记录（2026-12-05）
+
+- 2026-12-05 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`（实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过）及公开网页检索）：本条与 music:zhongbaidexiaobuwuqu 同指 2026-11-29 本地 VocaDB 快照收录曲《钟摆的小步舞曲》（S/407909，野良犬P, 烂兔子P feat. 洛天依AI，2022-05-20）；所列B站 av641669874 实时接口返回 code=62002（稿件不可见），旧网易云 id=1380438789 无返回曲目。 待核实字段：视频ID、B站投稿日期、播放量、调教。
+
 ### 来源
 
+- [VocaDB 作品记录（2026-11-29 本地快照）](https://vocadb.net/S/407909)
 - [VCPedia](https://vcpedia.cn/index.php?title=钟摆的小步舞曲)
