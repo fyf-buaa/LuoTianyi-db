@@ -25,6 +25,10 @@
 
 《Je t'aim》是由chiguawangmenglingmoezero创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：Bilibili 搜索接口、本地 VocaDB 索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
