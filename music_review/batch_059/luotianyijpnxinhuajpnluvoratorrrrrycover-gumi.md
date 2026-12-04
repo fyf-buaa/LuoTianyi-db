@@ -20,11 +20,16 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 未检索到可交叉确认的B站具体投稿或VocaDB条目；核心字段待核实 |
 
 ### 歌曲背景
 
 《【洛天依JPN&心华JPN】LUVORATORRRRRY！（Cover GUMI）》是由tayunshe创作由洛天依、心华演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip`、B站视频接口候选核验及公开网页检索）：本地 VocaDB 快照可见 Creuzer 版《LUVORATORRRRRY!》（S/1005470，仅登记 YouTube 源且无显式踏云社署名），暂未检索到可交叉确认的踏云社 B站具体 BV 号（旧候选 av24806659 返回 404），原导入来源线索保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及版本归属。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)
