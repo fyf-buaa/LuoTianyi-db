@@ -14,6 +14,13 @@
 | 引擎 | vocaloid |
 | 风格 | 流行 |
 | 标签 | 独唱, VOCALOID |
+| 作词 |  |
+| 作曲 |  |
+| 编曲 |  |
+| 调教 |  |
+| 视频ID |  |
+| 播放量 |  |
+| 核验状态 | P主归属冲突：B站与VocaDB《熄》均属海格P/陌然，非滑片P |
 
 ### 歌曲背景
 
@@ -38,6 +45,10 @@
 - P主：智慧卸了的花片片（zhihuixiebaledehuapianp，bilibili UP主）
 
 ### 歌曲背景
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`（实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过）及公开网页检索）：2026-11-29 本地 VocaDB 快照 S/147864 及对应 B站投稿 BV1ns41187NQ（`【洛天依原创曲】熄【PV付/沉默罪·五行Ⅱ】`，2017-01-31）署名为“词/曲/调/混/PV：海格 / 编曲：陌然”，与本条原导入 P主 `creator:zhihuixiebaledehuapianp` 冲突，不自动归并。 待核实字段：P主归属冲突（滑片P vs 海格P）、视频ID、发行日期、作词、作曲、编曲、调教。
 
 ### 来源
 
