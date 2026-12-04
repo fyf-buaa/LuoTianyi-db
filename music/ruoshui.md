@@ -9,39 +9,29 @@
 | 曲名 | 若水 |
 | P主 | creator:xiejiaojiaozhu |
 | 演唱 | core:luo-tian-yi |
+| 发行日期 |  |
+| 首发平台 | bilibili |
+| 引擎 | vocaloid |
+| 风格 | 流行 |
+| 标签 | 独唱, VOCALOID |
 | 作词 |  |
 | 作曲 |  |
 | 编曲 |  |
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
-| 发行日期 |  |
-| 首发平台 | bilibili |
-| 引擎 | vocaloid |
-| 风格 | 流行 |
-| 标签 | 独唱, VOCALOID |
+| 核验状态 | 存在演唱者与版本归属冲突线索（邪叫教主作词原曲为陈水若演唱，洛天依AI版为天亦_翻调）；暂保留待核 |
 
 ### 歌曲背景
 
 《若水》是由xiejiaojiaozhu创作由洛天依演唱的vocaloid风格音乐作品。
 
-### 演唱者
-
-洛天依
-
-### 创作团队
-
-| 角色 | 成员 |
-|------|------|
-| 作词 | xiejiaojiaozhu |
-| 作曲 | xiejiaojiaozhu |
-| 编曲 | xiejiaojiaozhu |
-| 调教 | xiejiaojiaozhu |
-
-### 歌曲背景
-
 《若水》是由xiejiaojiaozhu创作的洛天依演唱的VOCALOID原创歌曲。
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、网易云音乐公开接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［因实时 `vocadb.net` 受 Cloudflare 403 反爬限制，严格遵守反爬准则未尝试绕过］）：经实时 Bilibili `view` 接口与网易云音乐接口交叉核查：邪叫教主参与创作的《若水》本家投稿 BV1Nv4y1c7Da（《【国风/史诗】从一滴到沧海 上善〈若水〉【X Studio·陈水若│XSNOVA原创曲】》，2022-08-13，作词：邪叫教主、作曲：盖盖Nyan、编曲：盖盖Nyan/长剑同学、调校：哈士奇P）及网易云收录曲（id=2076504450，歌手：陈水若（虚拟歌手）、邪叫教主）均由陈水若演唱，并非洛天依；而 2026-11-29 本地 VocaDB 快照收录的洛天依AI版《若水》（S/710992，BV1ut4y1E7Vg，2022-08-27）系 UP主“天亦_”翻调版本，并非邪叫教主主创投稿。因原曲演唱角色与翻调创作者均与本条原收录字段冲突，暂保留待核，不擅自混同归并。 待核实字段：演唱者与版本边界确认、视频ID、发行日期、STAFF署名。
 
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
