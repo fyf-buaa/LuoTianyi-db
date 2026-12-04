@@ -34,5 +34,9 @@
 ### 歌曲背景
 《倒数到零（旧版）》是李阿充歌曲补档发布的洛天依VOCALOID歌曲旧版本。此为补档投稿，歌曲的具体创作者和原始发行日期暂无公开资料。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、Bilibili API、公开网页检索）：旧版原 av39517498 在 Bilibili API 返回稿件不可见（code 62002），暂未检索到可确认的可用 B站 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili](https://www.bilibili.com/)

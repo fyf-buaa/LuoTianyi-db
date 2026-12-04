@@ -34,5 +34,9 @@
 ### 歌曲背景
 《当你背叛了洛天依》是Xmtx创作并投稿至bilibili的VOCALOID中文原创歌曲，由洛天依演唱。歌曲以独特的视角展开叙事，展现了P主对虚拟歌手角色的情感表达。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili 搜索结果](https://search.bilibili.com/all?keyword=当你背叛了洛天依)
