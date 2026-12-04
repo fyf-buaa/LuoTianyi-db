@@ -1,0 +1,742 @@
+{
+  "worker": "music-r3-1",
+  "batch": "Batch_015",
+  "generated_at": "2026-12-04T09:38:23+08:00",
+  "http_200_count": 55,
+  "sources": [
+    {
+      "entity": "music:fangfalun",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E6%96%B9%E6%B3%95%E8%AE%BA&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:31:07+08:00",
+      "http_status": 200,
+      "raw_sha256": "bc2265f83b307e7981f0dbe70106231b616ec30827740788527f18b1abeb3cf1",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fangjiale",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E6%94%BE%E5%81%87%E4%BA%86&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:31:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "fd08c54757a990baa3bbdd57b5a985b53bff3e7f5f9ad52c93594461d8842477",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fangshou",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zC4y1m7ny",
+      "checked_at": "2026-12-04T09:27:54+08:00",
+      "http_status": 200,
+      "raw_sha256": "36ecb6008252712c979842dcc04a3252700bc1307393ce62dfbc077c6323213f",
+      "extracted": {
+        "bvid": "BV1zC4y1m7ny",
+        "title": "【洛天依/乐正绫】《放手》（ACE Cover）【原创PV付】",
+        "owner": "KunKi114514",
+        "pubdate": "2023-11-19",
+        "view": 11066
+      }
+    },
+    {
+      "entity": "music:fangu",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/332337?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:29:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "47479c14ee27294591822e1b356d9010cc390cd933ac323c2ed647dcff595e23",
+      "extracted": {
+        "id": 332337,
+        "name": "反骨100%",
+        "artistString": "伤口p feat. 洛天依 V4 (凝)",
+        "publishDate": "2020-08-28"
+      }
+    },
+    {
+      "entity": "music:fanhuachangbianfanzi-lezhengling-2",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E7%B9%81%E5%8D%8E%E5%94%B1%E9%81%8D%EF%BC%88%E7%BF%BB%E8%87%AA%20%E4%B9%90%E6%AD%A3%E7%BB%AB%EF%BC%89&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:31:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "b1750654a7607fcc12e6210c7b80892a843b21580a4ec46ea9690b1bf3451a8c",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fanhuachangbianfanzi-lezhengling-3",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m441147oj",
+      "checked_at": "2026-12-04T09:27:51+08:00",
+      "http_status": 200,
+      "raw_sha256": "0e50c2d226129aa184186ccf36d8a7e86a27df71263ccea727384a6b0714d32a",
+      "extracted": {
+        "bvid": "BV1m441147oj",
+        "title": "【洛天依】繁华唱遍【VOCALOID COVER】",
+        "owner": "URUUT",
+        "pubdate": "2019-04-30",
+        "view": 24050
+      }
+    },
+    {
+      "entity": "music:fanjinzhongju",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E8%8C%83%E8%BF%9B%E4%B8%AD%E4%B8%BE&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:31:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "56303fef1133ab14568e30b086bc519e0dd68f35535a04925b792739e1599026",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fanpaisiyuhuaduo-featluotianyi-yanhe",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CW411P75z",
+      "checked_at": "2026-12-04T09:27:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "5d802f3e17c11b8448b565911a73aed8710dc91014f6ead750c78e1899280696",
+      "extracted": {
+        "bvid": "BV1CW411P75z",
+        "title": "【洛天依、言和原创曲/PV付】反派死于话多【iKz】(真实童话 Act.3)",
+        "owner": "iKz_茶壶",
+        "pubdate": "2018-05-31",
+        "view": 3050820
+      }
+    },
+    {
+      "entity": "music:fanqie",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VW411A7WD",
+      "checked_at": "2026-12-04T09:27:49+08:00",
+      "http_status": 200,
+      "raw_sha256": "a6998e8869dc75f8ba0305d8368b9faea44a083b09f7d75d99cd5a32d16e054e",
+      "extracted": {
+        "bvid": "BV1VW411A7WD",
+        "title": "【洛天依原创】番茄（pv付）【HB to Sheep】",
+        "owner": "清风疾行没有q",
+        "pubdate": "2018-06-04",
+        "view": 3518
+      }
+    },
+    {
+      "entity": "music:fanqie",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/243791?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:56+08:00",
+      "http_status": 200,
+      "raw_sha256": "9a60769eaa25d80e869dccaff7c461b73823b09cca8eda3984ff56d81a2493c0",
+      "extracted": {
+        "id": 243791,
+        "name": "番茄",
+        "artistString": "清风疾行, 彳亍P feat. 洛天依",
+        "publishDate": "2018-06-04"
+      }
+    },
+    {
+      "entity": "music:fanshizhizifanshiduxinglvzhever",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%87%A1%E4%B8%96%E4%B9%8B%E5%AD%90%EF%BC%88%E5%87%A1%E4%B8%96%C2%B7%E7%8B%AC%E8%A1%8C%E6%97%85%E8%80%85.ver%EF%BC%89&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:32:11+08:00",
+      "http_status": 200,
+      "raw_sha256": "c7c752fd57eb2d674a0940e59a6afca63f0cde07dfce97c75871bbd1d897e5df",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fanwaipian-wosuoyongyoude",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L94y1U7nx",
+      "checked_at": "2026-12-04T09:27:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "110347d67ebc9ae04254c01f3b874f5d032a27ad93079e36c07d777a5f80520c",
+      "extracted": {
+        "bvid": "BV1L94y1U7nx",
+        "title": "【洛天依原创】我所拥有的（将会有人为你踏过荒丘）【LIFE·从一生说起】",
+        "owner": "丶信弦",
+        "pubdate": "2022-06-15",
+        "view": 70875
+      }
+    },
+    {
+      "entity": "music:fanwaipian-yunyashangdeguiniaozaigechang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L24y167H1",
+      "checked_at": "2026-12-04T09:37:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "5451812555afa3d51c6f4a350cdbab7a2253fd8bacb1345b9594cbb64997f402",
+      "extracted": {
+        "bvid": "BV1L24y167H1",
+        "title": "【洛天依AI原创】云崖上归鸟在歌唱——“该如何拟作离别，思念沸反盈天”【LIFE·从一生说起 特别曲】",
+        "owner": "丶信弦",
+        "pubdate": "2023-01-31",
+        "view": 4365
+      }
+    },
+    {
+      "entity": "music:fanwaipian",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%23%E7%95%AA%E5%A4%96%E7%AF%87%2023%EF%BC%9A59&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:32:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "58b3ba1f2ff9e540c650ba8c89fc913f0ad45ad948dcbd7d623cb941c19eeccb",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fanxia",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jC4y1t7ac",
+      "checked_at": "2026-12-04T09:27:51+08:00",
+      "http_status": 200,
+      "raw_sha256": "1f7ef4ea278156a12cd404782bbb3ca997e8121fde011213ca8cba951ffdc840",
+      "extracted": {
+        "bvid": "BV1jC4y1t7ac",
+        "title": "【洛天依原创】返夏【手书pv】",
+        "owner": "COPY",
+        "pubdate": "2020-08-16",
+        "view": 370271
+      }
+    },
+    {
+      "entity": "music:fanxia",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/291702?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:38:16+08:00",
+      "http_status": 200,
+      "raw_sha256": "fd23083393334f2be5074c0dc5c2701fbb56096f6c4735334934050d3642fc80",
+      "extracted": {
+        "id": 291702,
+        "name": "返夏",
+        "artistString": "COP feat. 洛天依 V4 (凝)",
+        "publishDate": "2020-08-16"
+      }
+    },
+    {
+      "entity": "music:fanxingmeng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pZ421W7rE",
+      "checked_at": "2026-12-04T09:37:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "bacbd95cb230033347e23fe6254ff61bbbb05fec9fc9dfff612c669b11502aa2",
+      "extracted": {
+        "bvid": "BV1pZ421W7rE",
+        "title": "【洛天依高考毕业季原创】繁星梦",
+        "owner": "10_zzzzzz",
+        "pubdate": "2024-05-25",
+        "view": 17028
+      }
+    },
+    {
+      "entity": "music:fanxingzhixiadeyueding",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1r4411V7eq",
+      "checked_at": "2026-12-04T09:27:53+08:00",
+      "http_status": 200,
+      "raw_sha256": "485b56932be909cd34534b860e3679aef2686402872bbe406ba659d1101242b1",
+      "extracted": {
+        "bvid": "BV1r4411V7eq",
+        "title": "★洛天依、乐正绫原创曲—繁星之下的约定【初灵社】",
+        "owner": "初灵社",
+        "pubdate": "2019-06-15",
+        "view": 29852
+      }
+    },
+    {
+      "entity": "music:fanxingzhixiadeyueding",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/243712?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:38:04+08:00",
+      "http_status": 200,
+      "raw_sha256": "e28c1d64d12e6d2b7a65c7e9a93798971f8e792b70c9be20f9a686f41eb2a8a7",
+      "extracted": {
+        "id": 243712,
+        "name": "繁星之下的约定",
+        "artistString": "今井伊那, 夏千夜, 初灵社 feat. 洛天依, 乐正绫",
+        "publishDate": "2019-06-15"
+      }
+    },
+    {
+      "entity": "music:fanzhuanxianshi-reality",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E7%BF%BB%E8%BD%AC%E7%8E%B0%E5%AE%9E%20RE_ALITY&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:32:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "685374a204b8037a3925a78ee98cdcc35fb18cebd8d3e62970d8acc69566e6f1",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fayixieguoqicpdefeng",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%8F%91%E4%B8%80%E4%BA%9B%E8%BF%87%E6%9C%9Fcp%E7%9A%84%E7%96%AF&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:32:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "f37db300a3f0b89552a4b0d110d13a184f7f7802490df1e8cbb044b81fb6fe46",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:feichangfeiyi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ze4y1L7K4",
+      "checked_at": "2026-12-04T09:27:50+08:00",
+      "http_status": 200,
+      "raw_sha256": "3f136b71808f3bfbf271be209f2d09a41e0b98add488f4ec2653fd49f301d1ba",
+      "extracted": {
+        "bvid": "BV1Ze4y1L7K4",
+        "title": "【洛天依AI原创曲】非常非议【别人眼中的你，是真实的你吗？】",
+        "owner": "洛天依",
+        "pubdate": "2022-12-25",
+        "view": 1196571
+      }
+    },
+    {
+      "entity": "music:feichangfeiyi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/472798?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:29:34+08:00",
+      "http_status": 200,
+      "raw_sha256": "1d4a3f0894908ddd6231503de4b4d4b5f8253176bb2ec76757180c7160d1ff75",
+      "extracted": {
+        "id": 472798,
+        "name": "非常非议",
+        "artistString": "阿良良木健 feat. 洛天依AI",
+        "publishDate": "2022-12-25"
+      }
+    },
+    {
+      "entity": "music:feicuisexuanlv",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1as41147WY",
+      "checked_at": "2026-12-04T09:37:43+08:00",
+      "http_status": 200,
+      "raw_sha256": "9930a94ed22eefcc0546be0ce9ad083a08d539ca182ae35ddf2e26969c39c961",
+      "extracted": {
+        "bvid": "BV1as41147WY",
+        "title": "【洛天依原创曲】翡翠色旋律【AnoProject】【温馨治愈风】",
+        "owner": "某FFF的V家粉",
+        "pubdate": "2016-10-15",
+        "view": 63561
+      }
+    },
+    {
+      "entity": "music:feicuisexuanlv",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/137086?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "29994531c894c377c5bf9f13b234f1b05df4d4677c86725eb685ab78a0ee3f4f",
+      "extracted": {
+        "id": 137086,
+        "name": "翡翠色旋律",
+        "artistString": "Various artists",
+        "publishDate": "2016-10-15"
+      }
+    },
+    {
+      "entity": "music:feiguangque",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dN4y1w7Q5",
+      "checked_at": "2026-12-04T09:27:50+08:00",
+      "http_status": 200,
+      "raw_sha256": "ec7c6152e137b1e100579f2e77f71f9cf14e8b0d2b307706e5813845e924110f",
+      "extracted": {
+        "bvid": "BV1dN4y1w7Q5",
+        "title": "【洛天依&心华原创】飞光阙",
+        "owner": "TeddyAster",
+        "pubdate": "2022-10-07",
+        "view": 7906
+      }
+    },
+    {
+      "entity": "music:feiguangque",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/696055?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:29:55+08:00",
+      "http_status": 200,
+      "raw_sha256": "46d52cd0249ea2361500b5ae0e6d0b3e7e4c59336c890f9a0c553bb27e3475b8",
+      "extracted": {
+        "id": 696055,
+        "name": "飞光阙",
+        "artistString": "TeddyAster, 世羽纤莫, 鬼面P feat. 洛天依AI, 心華",
+        "publishDate": "2022-10-07"
+      }
+    },
+    {
+      "entity": "music:feihuazhige",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q84y1J7JR",
+      "checked_at": "2026-12-04T09:27:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "49edd44c7ef1706073fc47bcad0847bbd18d70e0c648980b19d15a000e494620",
+      "extracted": {
+        "bvid": "BV1Q84y1J7JR",
+        "title": "【洛天依AI原创】废话之歌",
+        "owner": "WOVOP",
+        "pubdate": "2023-02-24",
+        "view": 40158
+      }
+    },
+    {
+      "entity": "music:feihuazhige",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/758257?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:30:18+08:00",
+      "http_status": 200,
+      "raw_sha256": "e6c6960162e886fb3f47cdc5c99e1f93288f8099c67b4f8c19328a11a285f0f6",
+      "extracted": {
+        "id": 758257,
+        "name": "废话之歌",
+        "artistString": "WOVOP feat. 洛天依AI",
+        "publishDate": "2023-02-24"
+      }
+    },
+    {
+      "entity": "music:feijichangdeshidianban",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E9%A3%9E%E6%9C%BA%E5%9C%BA%E7%9A%84%E5%8D%81%E7%82%B9%E5%8D%8A&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:32:46+08:00",
+      "http_status": 200,
+      "raw_sha256": "515996910facc96951be884a82e345961753c8370230b71c4b4ee8ea83c49350",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:feirenzibai",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oz411e7Ud",
+      "checked_at": "2026-12-04T09:27:52+08:00",
+      "http_status": 200,
+      "raw_sha256": "8b709ace22cf8fdc0113f89b31535f9c280456b1dc250fe6e680c65084eeb44b",
+      "extracted": {
+        "bvid": "BV1oz411e7Ud",
+        "title": "【言和 Ft.乐正绫 洛天依 星尘 原创】FEI人自白【踏云社】",
+        "owner": "Creuzer",
+        "pubdate": "2020-06-28",
+        "view": 41225
+      }
+    },
+    {
+      "entity": "music:feirenzibai",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/286209?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:29:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "5b6920f366aab11ea8faea239463d48477b3ede22243aee9d319a468b17ee9eb",
+      "extracted": {
+        "id": 286209,
+        "name": "FEI人自白",
+        "artistString": "Kevinz, Creuzer, 踏云社 feat. 言和",
+        "publishDate": "2020-06-28"
+      }
+    },
+    {
+      "entity": "music:feiseyuezhang",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E7%BB%AF%E8%89%B2%E4%B9%90%E7%AB%A0&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:32:53+08:00",
+      "http_status": 200,
+      "raw_sha256": "7f9e7e6d30eade15d998bc354e6bacd32c110154b669a6313a7b7196c2a9cacb",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:feitushijiedenaichaxiaxiang",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%BA%9F%E5%9C%9F%E4%B8%96%E7%95%8C%E7%9A%84%E5%A5%B6%E8%8C%B6%E9%81%90%E6%83%B3&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:32:58+08:00",
+      "http_status": 200,
+      "raw_sha256": "c428775b93fced2e61ea4c3052e222f03196748ba354719406fb41f452e357ba",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:feiwanjiajuese",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hX4y1577h",
+      "checked_at": "2026-12-04T09:37:43+08:00",
+      "http_status": 200,
+      "raw_sha256": "c126156b5fd366d2f530add0e952da614d1ad01ccc7b099b33539a4b4a5aac8d",
+      "extracted": {
+        "bvid": "BV1hX4y1577h",
+        "title": "【洛天依原创】非玩家角色【pv付】",
+        "owner": "Grid格子",
+        "pubdate": "2021-02-13",
+        "view": 679968
+      }
+    },
+    {
+      "entity": "music:feiwanjiajuese",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/315335?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:29:27+08:00",
+      "http_status": 200,
+      "raw_sha256": "c315cb232d854ed3696d6449d915f9b3f5ac512300f43668cf1c4b8b2ff82108",
+      "extracted": {
+        "id": 315335,
+        "name": "非玩家角色",
+        "artistString": "Grid格子君 feat. 洛天依 V4 (凝)",
+        "publishDate": "2021-02-13"
+      }
+    },
+    {
+      "entity": "music:feixiangdexiaomengdong",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E9%A3%9E%E7%BF%94%E7%9A%84%E5%B0%8F%E6%87%B5%E6%87%82&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:02+08:00",
+      "http_status": 200,
+      "raw_sha256": "cce56294397789f07a4cf54904365797d6041a8115a7df7fd8ce355e42e0f206",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:feixiangtiantang",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/758244?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:30:02+08:00",
+      "http_status": 200,
+      "raw_sha256": "5a02afe0371960cc4bfa0c874aaf3c72cefc7bf962c0f5eb5b298313d39f2d7f",
+      "extracted": {
+        "id": 758244,
+        "name": "飞向天堂",
+        "artistString": "-ZvT- feat. 洛天依AI",
+        "publishDate": "2024-08-21"
+      }
+    },
+    {
+      "entity": "music:feixuezhuxiangsi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uzBqYxEWv",
+      "checked_at": "2026-12-04T09:37:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "b773ed3c629dd15c0250d6d2656194aa3424622ad85c58f18ab7472235cc883d",
+      "extracted": {
+        "bvid": "BV1uzBqYxEWv",
+        "title": "【洛天依/星尘】沸雪煮相思[戏腔][原创曲]",
+        "owner": "Newbiao好梦一场",
+        "pubdate": "2024-11-22",
+        "view": 325638
+      }
+    },
+    {
+      "entity": "music:feixuezhuxiangsi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/758253?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:30:12+08:00",
+      "http_status": 200,
+      "raw_sha256": "9b12d9ee82af11924e6394a6f47f501749b0918c9ef0976d7f5dba3f355f29dd",
+      "extracted": {
+        "id": 758253,
+        "name": "沸雪煮相思",
+        "artistString": "Various artists",
+        "publishDate": "2024-11-22"
+      }
+    },
+    {
+      "entity": "music:feixuspawn",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E5%BA%9F%E5%A2%9FSpawn&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:07+08:00",
+      "http_status": 200,
+      "raw_sha256": "e1e292c13b2bb7fd7baf20ce4d02389856ce10ded3c24182b24cb1e93c686bdc",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:feizhouqiuzhangvsouhuangyinyangshitongrenge",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bs411a787",
+      "checked_at": "2026-12-04T09:37:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "321bdf5724d0ae84004c972281c5c78a9280a48ab6fa25dae6a5ed9221fe25a0",
+      "extracted": {
+        "bvid": "BV1Bs411a787",
+        "title": "【小旭PROX洛天依】《非洲酋长VS欧皇》【潜移默化】来一剂净白丸补补欧气",
+        "owner": "小旭PRO",
+        "pubdate": "2016-12-27",
+        "view": 37251
+      }
+    },
+    {
+      "entity": "music:fenfanliaoluan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1os411d7Mo",
+      "checked_at": "2026-12-04T09:27:52+08:00",
+      "http_status": 200,
+      "raw_sha256": "5b604fc3cd4d0199dbed1a9175a8e66ac7d4c9dd989db8854045fefc7460419d",
+      "extracted": {
+        "bvid": "BV1os411d7Mo",
+        "title": "【洛天依原创】纷繁缭乱（PV付）",
+        "owner": "黒白君",
+        "pubdate": "2015-12-03",
+        "view": 145725
+      }
+    },
+    {
+      "entity": "music:fenfanliaoluan",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/108634?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:12+08:00",
+      "http_status": 200,
+      "raw_sha256": "b0aa9bd2ae043558bcf6bc6fbdc81889240e938c1984fdc6a01fef761e9d6669",
+      "extracted": {
+        "id": 108634,
+        "name": "纷繁缭乱",
+        "artistString": "黑白P feat. 洛天依",
+        "publishDate": "2015-12-03"
+      }
+    },
+    {
+      "entity": "music:feng-2",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E6%A5%93&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "50704388de9d7d965e10dca5342112f0fc9144056597ce0a2a9e8f8c143681f5",
+      "extracted": {
+        "totalCount": 10
+      }
+    },
+    {
+      "entity": "music:feng-4",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E6%9E%AB&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "e9a889359698de8ffe04a2c52f9dd81001f0758101acaa3ec9a4373197fa3191",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fengchengzhezhongwenban",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E3%81%8A%E3%81%B9%E3%81%8B%20%EF%BC%88%E5%A5%89%E6%89%BF%E8%80%85%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:30+08:00",
+      "http_status": 200,
+      "raw_sha256": "763ef10331a46403c63e554081bef1e539af28448adf0dd19de39f07eddb43d8",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fengchuinawoyeyaochifana",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E9%A3%8E%E5%90%B9%E5%93%AA%E6%88%91%E4%B9%9F%E8%A6%81%E5%90%83%E9%A5%AD%E5%95%8A&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:33+08:00",
+      "http_status": 200,
+      "raw_sha256": "a10e628cca448d1bff59417a39b22b2f22bc7d822ee49ba5350455db2414506a",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fengchun",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E9%80%A2%E6%98%A5&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "00c880d72bb90f10e359d9bfe3546d657f7380d62b1b71650e52504d9fedc53a",
+      "extracted": {
+        "totalCount": 0
+      }
+    },
+    {
+      "entity": "music:fengdeqinghuan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV19E421A7Z6",
+      "checked_at": "2026-12-04T09:27:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "a47498ef1b3b7cb749f065de9d45b40e7e4ce5b178b32eba09db3ce551220999",
+      "extracted": {
+        "bvid": "BV19E421A7Z6",
+        "title": "【洛天依原创】风的轻唤（12周年洛天依）曲绘付",
+        "owner": "吉武仁",
+        "pubdate": "2024-07-06",
+        "view": 2661
+      }
+    },
+    {
+      "entity": "music:fengdeqinghuan",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/646871?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:29:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "8b11bd025b5811d1a17bf44991f23f3e2c98143e5e24648a45878b1d0ae87414",
+      "extracted": {
+        "id": 646871,
+        "name": "风的轻唤",
+        "artistString": "吉武仁, 只会写芭乐的滑片P feat. 洛天依AI (X Studio)",
+        "publishDate": "2024-07-06"
+      }
+    },
+    {
+      "entity": "music:fengdoumingsiji",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18x411r7HE",
+      "checked_at": "2026-12-04T09:27:46+08:00",
+      "http_status": 200,
+      "raw_sha256": "5fd1b00f0c165e5ce7e06f241642a897d700e76f8e3e1d336d3c0489d35c82b0",
+      "extracted": {
+        "bvid": "BV18x411r7HE",
+        "title": "【洛天依/乐正绫/言和原创】酆都冥司记【世界协奏之歌制作组】【Vsinger创作赛】",
+        "owner": "炽与月",
+        "pubdate": "2017-03-18",
+        "view": 294014
+      }
+    },
+    {
+      "entity": "music:fengdoumingsiji",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/152910?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "0aeb19957885475e815ab6de5e608e32909059d87df03bf1fe1f30015d2ce94c",
+      "extracted": {
+        "id": 152910,
+        "name": "酆都冥司记",
+        "artistString": "藕片坊主, 金鼠-达不溜 feat. various",
+        "publishDate": "2017-03-18"
+      }
+    },
+    {
+      "entity": "music:fenghanqingshuihanxiao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zx411A7dT",
+      "checked_at": "2026-12-04T09:27:54+08:00",
+      "http_status": 200,
+      "raw_sha256": "15955a57362cfd92aae4cda2bc5c8b04536f933703342662bef06a5e7296a40d",
+      "extracted": {
+        "bvid": "BV1zx411A7dT",
+        "title": "【洛天依】风含情水含笑【小清新PV附】",
+        "owner": "樱花吹雪丶",
+        "pubdate": "2015-02-16",
+        "view": 7944
+      }
+    },
+    {
+      "entity": "music:fenghenvhaihetudouniluotianyi",
+      "kind": "vocadb_search",
+      "url": "https://vocadb.net/api/songs?query=%E9%A3%8E%E5%92%8C%E5%A5%B3%E5%AD%A9%E5%92%8C%E5%9C%9F%E8%B1%86%E6%B3%A5%EF%BC%88%E6%B4%9B%E5%A4%A9%E4%BE%9D%EF%BC%89&nameMatchMode=Exact&fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:43+08:00",
+      "http_status": 200,
+      "raw_sha256": "583a3158f77fc113f14c32bcbccfa4ee18aafdcdab55d464004913b2766bf669",
+      "extracted": {
+        "totalCount": 0
+      }
+    }
+  ]
+}
