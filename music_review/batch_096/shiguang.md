@@ -20,6 +20,7 @@
 | 引擎 | vocaloid |
 | 风格 | 治愈 |
 | 标签 | 独唱, VOCALOID |
+| 核验状态 | 暂未检索到信弦《#29 时光》可验证的B站公开投稿BV号、VocaDB快照或网易云记录；保留待核 |
 
 ### 歌曲背景
 
@@ -36,6 +37,10 @@
 ### 歌曲背景
 
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过］及公开网页检索）：检索 2026-11-29 本地 VocaDB 快照、信弦（`creator:xinxian`，UID 74122268）公开检索线索及网易云音乐接口，可见其在企划总结专栏中提及《时光》系列筹备线索，但暂未定位到《#29 时光》可经实时 `view` 接口核实的公开投稿 BV 号，保留待核。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

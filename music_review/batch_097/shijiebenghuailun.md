@@ -20,10 +20,15 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 暂未检索到可交叉确认的B站原投稿、VocaDB快照条目或网易云音乐记录；保留待核 |
 
 ### 歌曲背景
 
 《世界崩坏论》是由zhihuixiebaledehuapianp创作由洛天依演唱的vocaloid风格音乐作品。
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过］及公开网页检索）：核查 2026-11-29 本地 VocaDB 快照、Slider_滑片P（`creator:zhihuixiebaledehuapianp`，UID 454277925，网易云音乐 `id=96964317`）公开专辑及网页检索，均未发现《世界崩坏论》的公开投稿 BV 号或音源记录，保留待核。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
 
 ### 来源
 
