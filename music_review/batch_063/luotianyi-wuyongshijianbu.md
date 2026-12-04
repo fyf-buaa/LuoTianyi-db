@@ -25,6 +25,9 @@
 
 《洛天依-无用事件簿》是由fengraoluohuachou创作由洛天依演唱的vocaloid风格音乐作品。
 
-### 来源
+### 来源核查记录（2026-12-04）
 
-- [other](https://www.bilibili.com/)
+- 2026-12-04 核查（范围：公开网页与 Bilibili 检索、本地 2026-11-29 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到可唯一确认与本条题名及创作者匹配的 B站具体 BV 号或 VocaDB 对应条目，原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
+### 来源
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
