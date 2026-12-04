@@ -20,6 +20,7 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 歌手归属冲突：伊水_Uryan名下网易云版本登记演唱为瑞琪（SoVITS），非洛天依 |
 
 ### 歌曲背景
 
@@ -36,6 +37,10 @@
 
 ### 歌曲背景
 
-### 来源
-- [bilibili](https://www.bilibili.com/)
+### 来源核查记录（2026-12-04）
 
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`（实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过）及公开网页检索）：原曲为柯立可《我多想说再见啊》（星尘Infinity，本地 VocaDB 快照 S/395527）。网易云检出伊水_Uryan名下翻唱（id=2036216607，登记歌手：伊水_Uryan、瑞琪；歌词页“翻唱：瑞琪（SoVITS）”），演唱者非洛天依；未检出 P主 `yishuiuryan` 的洛天依版本投稿，原 B站主页泛链保留为未核链接。 待核实字段：演唱（瑞琪 vs 洛天依）、视频ID、发行日期、调教。
+
+### 来源
+
+- [bilibili](https://www.bilibili.com/)

@@ -20,6 +20,7 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 主源待核实：网易云登记上传者为语晓涵，P主 Regretful Love 身份待互证 |
 
 ### 基本资料
 | 字段 | 值 | 来源 |
@@ -43,7 +44,10 @@
 
 《我和我的祖国（洛天依、艾可AiKO）》是由Regretful Love创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`（实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过）及公开网页检索）：网易云单曲《我和我的祖国（洛天依、艾可AiKO）》（id=1393775643，登记歌手：语晓涵、艾可AiKO、洛天依，2019-09-28）可对应本条曲目，但未检出 B站原投稿，P主 `Regretful Love` 与“语晓涵”的对应关系亦未获来源互证；表内演唱仅列洛天依，艾可AiKO 待补核。 待核实字段：P主身份互证（Regretful Love 与 语晓涵）、视频ID、B站投稿日期、演唱（艾可AiKO）、调教署名。
+
 ### 来源
 
 - [bilibili搜索结果](https://search.bilibili.com/all?keyword=%E6%88%91%E5%92%8C%E6%88%91%E7%9A%84%E7%A5%96%E5%9B%BD+%E6%B4%9B%E5%A4%A9%E4%BE%9D+%E8%89%BE%E5%8F%AFAiKO)
-

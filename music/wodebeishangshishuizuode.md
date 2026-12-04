@@ -12,15 +12,18 @@
 | 引擎 | vocaloid |
 | 风格 | 悲情 |
 | 标签 | 独唱, VOCALOID |
-| 作词 | YuH ChiliChill |
-| 作曲 | YuH ChiliChill |
-| 编曲 | YuH ChiliChill |
-| 调教 | YuH ChiliChill |
+| 作词 | ChiliChill（本地 VocaDB 快照记作 Cu夏） |
+| 作曲 | ChiliChill（本地 VocaDB 快照记作 Cu夏） |
+| 编曲 | ChiliChill |
+| 调教 |  |
 | 视频ID | BV1Qc411h7Ys |
-| 播放量 | 14588966 |
+| 播放量 | 14636688 |
 | B站投稿日期 | 2020-04-10 |
+| VocaDB登记发行日期 | 2020-04-10 |
 | VocaDB | https://vocadb.net/S/278049 |
-| 播放量查询时间 | 2026-11-29T13:27:34+08:00 |
+| 网易云音乐发行日期 | 2020-04-12 |
+| 网易云音乐 | https://music.163.com/#/song?id=1439814454 |
+| 播放量查询时间 | 2026-12-04T20:11:48+08:00 |
 | 核验状态 | 作品及指定投稿对应关系已核对；演唱全阵容与主辅分工未逐项确认；其他字段见核验说明 |
 
 ### 歌曲背景
@@ -29,13 +32,20 @@
 
 ### 核验说明
 
-核验截止日期：2026-11-29。作品与指定投稿的对应关系以题名、创作者和投稿信息交叉核对，匹配级别：高。B站投稿日期仅指该视频，不自动等于原曲最早发行日。表内作词、作曲、编曲、调教、风格、标签及其他未单独引证字段仍保留原始收录值，待逐项核实。演唱全阵容、主辅分工及角色/声库版本未逐项确认；数据库列示的歌手可能只是主源阵容的子集。原导入独特信息与歌词已在下方作为未核历史线索恢复；来源可直接支持的署名另列，人物/作者模板简介的排除可逐项追溯。
+核验截止日期：2026-12-04（VocaDB 信息交叉核对自 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`（实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过））。原投稿简介标注“Music：ChiliChill / Movie：Kurattes”，并说明 ChiliChill 由 Yu H. 与 CuSummer 组成；网易云单曲（id=1439814454，ChiliChill乐团、洛天依Official）歌词页署名作词/作曲/编曲均为 ChiliChill乐团。原表将上传者“YuH ChiliChill”同时填为调教，无来源显式支持，已清空待核。作品与指定投稿的对应关系以题名、创作者和实时投稿信息交叉核对，匹配级别：高。B站投稿日期仅指该视频，不自动等于原曲最早发行日。风格、标签及其他未单独引证字段保留原始收录值。原导入独特信息已在下方作为未核历史线索完整保留。
 
 ### 原投稿署名与版本信息（来源限定）
 
 以下信息据[本条指定投稿说明](https://www.bilibili.com/video/BV1Qc411h7Ys/)记录，仅表示投稿者的署名或版本说明；原曲、翻唱、PV旧版、主唱与辅助人声按来源原有措辞区分，不据此宣称演唱全阵容已穷尽。
 
-该投稿说明未提取出可安全结构化的制作署名；本条不据数据库题名匹配推断其他背景、阵容或版本事实。
+- 联合投稿STAFF：UP主：YuH_ChiliChill
+- 联合投稿STAFF：视频制作：Kurattes
+- 投稿署名：Music：ChiliChill
+- 投稿署名：Movie：Kurattes
+- 投稿署名：特别感谢没有b站账号的小号手Gergő Bille的精彩Solo
+- 投稿署名：ChiliChill是由成员Yu H.和CuSummer组成的二人独立音乐团体
+- 投稿署名：附：音频版在网易云
+- 投稿署名：再附：没有网易云的小伙伴下载伴奏请走百度云 链接:https://pan.baidu.com/s/1Apul3wCj7G2nFY7lduliEg 密码:wj6d
 
 ### 原导入线索（未逐项核实）
 
@@ -75,5 +85,6 @@
 ### 来源
 
 - [bilibili 原投稿](https://www.bilibili.com/video/BV1Qc411h7Ys/)
-- [VocaDB 作品记录](https://vocadb.net/S/278049)
+- [VocaDB 作品记录（2026-11-29 本地快照）](https://vocadb.net/S/278049)
 - [bilibili 元数据](https://api.bilibili.com/x/web-interface/view?bvid=BV1Qc411h7Ys)
+- [网易云音乐单曲](https://music.163.com/#/song?id=1439814454)
