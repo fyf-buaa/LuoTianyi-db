@@ -3,9 +3,9 @@
   "baseline_date": "2026-11-29",
   "baseline_commit": "f9a5a185",
   "totals": {
-    "batches_landed": 97,
-    "files_verified_or_checked": 8227,
-    "source_entries_logged": 8631
+    "batches_landed": 98,
+    "files_verified_or_checked": 8326,
+    "source_entries_logged": 8806
   },
   "landed_batches": [
     {
@@ -2210,6 +2210,22 @@
       "artifacts": {
         "batch_log": "qa/audit-2026-12-04/batches/music-r11-5-Batch_083.json",
         "source_log": "qa/audit-2026-12-04/sources/music-r11-5-Batch_083.json"
+      }
+    },
+    {
+      "batch": "Batch_080",
+      "worker": "music-r11-2",
+      "worker_commit": "421942aa6230d23811ea07202e5a18a618401538",
+      "merge_commit": "99bfa0a6f15a9e454cebf33f45aaf5a828c06240",
+      "entities": 49,
+      "skipped_m0": 1,
+      "files_checked_or_updated": 99,
+      "verified_or_updated": 38,
+      "retained_unresolved": 11,
+      "sources_logged": 175,
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/music-r11-2-Batch_080.json",
+        "source_log": "qa/audit-2026-12-04/sources/music-r11-2-Batch_080.json"
       }
     }
   ]
