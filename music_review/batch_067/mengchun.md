@@ -20,6 +20,9 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 | 2807 |
+| VocaDB | https://vocadb.net/S/710887 |
+| VocaDB登记发行日期 | 2023-03-25 |
+| 核验状态 | 本地 VocaDB 快照条目已核对；关联 B站原投稿当前不可见（code=62012），视频ID待进一步核实 |
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
@@ -35,6 +38,11 @@
 
 该作品是ZT无极创作的洛天依电音原创曲之一，另有原创曲《归宿》等作品，在bilibili累计播放量超过2800次。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、公开网页检索、2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询未直接抓源）：已确认本地 VocaDB 快照对应条目 [S/710887](https://vocadb.net/S/710887)（ZT无极 feat. 洛天依AI，VocaDB 登记发行日期：2023-03-25），但其关联原投稿 `av781578727` 经实时 Bilibili 接口查询返回稿件仅UP主自己可见（`code=62012`），暂不写入正式视频ID。待核实字段：可公开访问的视频ID、B站投稿日期及STAFF署名细节。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [VocaDB 作品记录（2026-11-29 本地快照）](https://vocadb.net/S/710887)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
