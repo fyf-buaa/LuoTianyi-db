@@ -9,17 +9,18 @@
 | 曲名 | 霜降（洛天依、初音ミク） |
 | P主 | creator:regretful-love |
 | 演唱 | core:luo-tian-yi, member:miku |
+| 发行日期 |  |
+| 首发平台 | bilibili |
+| 引擎 | vocaloid |
+| 风格 | 流行 |
+| 标签 | 合唱, VOCALOID |
 | 作词 |  |
 | 作曲 |  |
 | 编曲 |  |
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
-| 发行日期 |  |
-| 首发平台 | bilibili |
-| 引擎 | vocaloid |
-| 风格 | 流行 |
-| 标签 | 合唱, VOCALOID |
+| 核验状态 | 未检索到创作者 Regretful Love 对应的可确认B站投稿、网易云或VocaDB记录；核心字段待核实 |
 
 ### 歌曲背景
 
@@ -43,6 +44,10 @@
 ### 歌曲背景
 
 《霜降（洛天依、初音ミク）》是Regretful Love创作的洛天依与初音未来合唱的VOCALOID歌曲。暂未在bilibili找到精确匹配的视频条目。
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、网易云音乐公开接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［因实时 `vocadb.net` 受 Cloudflare 403 反爬限制，严格遵守反爬准则未尝试绕过］）：经查实时 Bilibili 接口、网易云音乐公开接口、公开网页检索及 2026-11-29 本地 VocaDB 快照，均未发现创作者 Regretful Love 的可核实主页或洛天依、初音ミク合唱版《霜降》记录；本地快照中同名曲 S/361857（BV1QP4y1t7K1，木糖醇企划洛天依独唱原创曲）属不同创作者与阵容，不作误归并。 待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
 
 ### 来源
 
