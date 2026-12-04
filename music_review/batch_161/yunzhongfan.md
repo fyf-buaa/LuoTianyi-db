@@ -9,23 +9,25 @@
 | 曲名 | 云中帆 |
 | P主 | creator:yugulubaijiyu |
 | 演唱 | core:luo-tian-yi |
+| 发行日期 |  |
+| 首发平台 | bilibili |
+| 引擎 | vocaloid |
+| 风格 | 流行 |
+| 标签 | 独唱, VOCALOID, Cover |
 | 作词 |  |
 | 作曲 |  |
 | 编曲 |  |
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
-| 发行日期 |  |
-| 首发平台 | bilibili |
-| 引擎 | vocaloid |
-| 风格 | 流行 |
-| 标签 | 独唱, VOCALOID, Cover |
+| 核验状态 | 待补来源：未检得魚咕噜（摆寄魚）制作的洛天依翻调《云中帆》投稿或音源记录（BV1a19zBYEqz 为 Shio_UwU 版本） |
 
 ### 歌曲背景
 
 《云中帆》是由yugulubaijiyu创作由洛天依演唱的vocaloid风格翻唱作品。原曲《云中帆》由双笙原唱，纯白P作曲编曲，薇采之依作词。
 
 ### 创作团队
+
 - **P主**: yugulubaijiyu - VOCALOID创作者
 - **原曲制作**:
   - **作词**: 薇采之依
@@ -39,6 +41,10 @@
 ### 来源核查记录（2026-11-29）
 
 - 所引 [BV1a19zBYEqz](https://www.bilibili.com/video/BV1a19zBYEqz/) 的实际视频标题为“【洛天依】云中帆（ACE Studio Cover）”，投稿者“Shio_UwU”，投稿日期 2026-04-28。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`（实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过）及公开网页检索）：《云中帆》人声原曲由双笙演唱（词：薇采之依，曲/编：纯白P）；原条目核查记录所及 BV1a19zBYEqz 经实时 Bilibili `view` 接口确认为 UP主“Shio_UwU”于 2026-04-28 投稿的《【洛天依】云中帆（ACE Studio Cover）》（非魚咕噜制作）；核查摆寄魚（魚咕噜）网易云音乐全部16张专辑（artist id=46840434）及 2026-11-29 本地 VocaDB 快照中魚咕噜名下33首作品均未见《云中帆》记录，暂保留待核。 来源中的原有链接为原导入线索，未经核实为本条主源。待核实字段：发行日期、视频ID、播放量、作词、作曲、编曲、调教。
 
 ### 来源
 
