@@ -30,6 +30,10 @@
 ### 歌曲背景
 《牵丝戏》是由kamiyadawangzhanghaozhuxiao创作、洛天依演唱的VOCALOID中文翻唱作品。原曲为银临与Aki阿杰演唱的知名古风歌曲。目前未在bilibili找到该版本的具体投稿页面，信息有待补充。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：创作者原账号（卡米亚大王，原 UID 10065388）已注销，且《牵丝戏》同名翻调版本众多，公开检索与 2026-11-29 本地 VocaDB 快照均未查得可唯一归属该创作者的有效 B站 BV 号。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
