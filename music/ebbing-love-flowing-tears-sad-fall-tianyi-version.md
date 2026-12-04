@@ -34,5 +34,9 @@
 ### 歌曲背景
 《Ebbing Love Flowing Tears (Sad Fall Tianyi Version)》是由依登洛创作、洛天依演唱的英文原创民谣风格歌曲。由于搜索未找到确切来源，具体背景信息暂缺。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入参考链接保留（未核实）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [other](https://www.bilibili.com/)
