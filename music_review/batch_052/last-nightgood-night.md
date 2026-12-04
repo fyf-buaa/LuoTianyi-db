@@ -30,6 +30,10 @@
 ### 歌曲背景
 《Last night,Good night》是由weyjimftweijinjun使用洛天依VOCALOID声库翻唱的经典VOCALOID歌曲，原曲由livetune（kz）创作、初音未来演唱，是VOCALOID史上的名曲之一。该翻唱版本以洛天依的声线重新演绎了这首温柔抒情的经典作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB 本地索引 `music-vocadb-catalog.zip`、VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号，原导入来源线索保持不变（不新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

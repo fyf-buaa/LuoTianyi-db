@@ -30,5 +30,9 @@
 ### 歌曲背景
 《多情岸》是AtonyP使用乐正绫V5 Dark声库制作的VOCALOID翻唱作品，原曲为忘川风华录系列歌曲《多情岸》。该版本以乐正绫V5 Dark声线特有的深沉质感重新演绎了这首经典古风歌曲，于2021年7月15日投稿至bilibili，播放量达5.3万。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB 本地索引 `music-vocadb-catalog.zip`、VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号，原导入来源线索保持不变（不新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili搜索](https://search.bilibili.com/all?keyword=乐正绫V5%20Dark%20多情岸%20AtonyP)
