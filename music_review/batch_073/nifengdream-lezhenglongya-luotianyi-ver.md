@@ -31,5 +31,10 @@
 ### 歌曲背景
 《逆风Dream (乐正龙牙-洛天依 ver.)》是由ludengshigelaodeng创作、洛天依和乐正龙牙演唱的VOCALOID中文原创曲，投稿至bilibili。歌曲以逆风追梦为主题，采用男女对唱形式，旋律充满力量感。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：创作者 B站投稿列表、实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：核查 A_路灯（路灯是个老灯，UID 105791477）当前公开 B站投稿列表及本地 VocaDB 快照，暂未发现《逆风Dream (乐正龙牙-洛天依 ver.)》的可公开访问 B站具体 BV 号或 VocaDB 记录。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名及演唱声库版本。
+
 ### 来源
-- [other](https://www.bilibili.com/)
+
+- [other（原导入未核实链接）](https://www.bilibili.com/)
