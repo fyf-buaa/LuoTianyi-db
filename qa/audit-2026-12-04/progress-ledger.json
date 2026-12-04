@@ -3,9 +3,9 @@
   "baseline_date": "2026-11-29",
   "baseline_commit": "f9a5a185",
   "totals": {
-    "batches_landed": 67,
-    "files_verified_or_checked": 5257,
-    "source_entries_logged": 3433
+    "batches_landed": 68,
+    "files_verified_or_checked": 5345,
+    "source_entries_logged": 3531
   },
   "landed_batches": [
     {
@@ -1711,6 +1711,23 @@
       "artifacts": {
         "batch_log": "qa/audit-2026-12-04/batches/music-r7-2-Batch_052.json",
         "source_log": "qa/audit-2026-12-04/sources/music-r7-2-Batch_052.json"
+      }
+    },
+    {
+      "batch_id": "Batch_054",
+      "worker": "music-r7-3",
+      "verifier": "verifier-music",
+      "worker_commit": "f78a517e1b3f9ff83cca7140e02764e0280dc4f7",
+      "merge_commit": "dc5a73c6ce1e8a4df486a008e5167cb0228cf610",
+      "files_checked": 88,
+      "entities_processed": 49,
+      "verified_or_updated": 38,
+      "retained_unresolved": 11,
+      "source_entries": 98,
+      "notes": "49 non-M0 entities (1 skipped M0: music:shizhige; 15 already_upgraded_refreshed, 8 verified_upgraded_existing_bv, 8 verified_newly_resolved, 7 verified_netease_only, 11 unresolved) across 88 copy files.",
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/music-r7-3-Batch_054.json",
+        "source_log": "qa/audit-2026-12-04/sources/music-r7-3-Batch_054.json"
       }
     }
   ]
