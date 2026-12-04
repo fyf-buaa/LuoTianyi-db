@@ -1,0 +1,719 @@
+{
+  "worker": "music-r6-1",
+  "batch": "Batch_039",
+  "generated_at": "2026-12-04T13:59:09+08:00",
+  "http_200_count": 40,
+  "vocadb_live_note": "Single polite check to vocadb.net timed out / restricted; respected anti-bot rule without retry/bypass and used 2026-11-29 local snapshot music-vocadb-catalog.zip (not counted as HTTP 200 live fetches).",
+  "sources": [
+    {
+      "entity": "music:mingridaodai",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q8iMBhE5p",
+      "checked_at": "2026-12-04T13:24:17+08:00",
+      "http_status": 200,
+      "raw_sha256": "566989204f44b98dbd966129acf48442043ed6b5bcd3e31a10ded5605570770f",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Q8iMBhE5p",
+        "aid": 115812987835089,
+        "title": "【洛天依摇滚原创】明日倒带",
+        "owner": "没有龟壳的乌龟",
+        "owner_mid": 890489,
+        "pubdate": "2025-12-31",
+        "view": 29125
+      }
+    },
+    {
+      "entity": "music:mingridisco-acapella",
+      "kind": "bilibili_view_unavailable_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=432393",
+      "checked_at": "2026-12-04T13:24:27+08:00",
+      "http_status": 200,
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "extracted": {
+        "code": 62002,
+        "message": "稿件不可见",
+        "queried_aid": 432393
+      }
+    },
+    {
+      "entity": "music:mingridisco",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yx411F7MT",
+      "checked_at": "2026-12-04T13:24:23+08:00",
+      "http_status": 200,
+      "raw_sha256": "91006149281f66708c4f45fa22f37f33dd070429b663a4291ad460aa27222e0c",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1yx411F7MT",
+        "aid": 424616,
+        "title": "【洛天依原创曲】明日DISCO【PV付】",
+        "owner": "阿良良木健",
+        "owner_mid": 112428,
+        "pubdate": "2012-12-27",
+        "view": 319358
+      }
+    },
+    {
+      "entity": "music:mingriqilv",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ff421q7jV",
+      "checked_at": "2026-12-04T13:24:14+08:00",
+      "http_status": 200,
+      "raw_sha256": "190573ea45cf4f1f2fd6b1b2124002874e25bc637cce6d57b9273370a7f3f376",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ff421q7jV",
+        "aid": 1206142118,
+        "title": "【洛天依原创曲】明日绮旅【洛天依十二周年同人生日会】",
+        "owner": "四海Foresea",
+        "owner_mid": 26496068,
+        "pubdate": "2024-07-12",
+        "view": 21199
+      }
+    },
+    {
+      "entity": "music:mingrixiahua",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pW41187Xj",
+      "checked_at": "2026-12-04T13:24:24+08:00",
+      "http_status": 200,
+      "raw_sha256": "7191ca255ede18a6d360d30fee98d2d8c6c4be442b29d0e45cfc9ba352f4dff5",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1pW41187Xj",
+        "aid": 17458293,
+        "title": "【洛天依原创】明日夏花【洛天依x乐正绫】【小巷子社】",
+        "owner": "折腾的髅髅噗",
+        "owner_mid": 12613195,
+        "pubdate": "2017-12-26",
+        "view": 10661
+      }
+    },
+    {
+      "entity": "music:mingtianjiushishijiemoridehua",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M741177HM",
+      "checked_at": "2026-12-04T13:24:16+08:00",
+      "http_status": 200,
+      "raw_sha256": "3175c65364e8f0f53f0dfe69e1481d2c85618a7e1ef8683a748983209cf2abd7",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1M741177HM",
+        "aid": 89779577,
+        "title": "【洛天依原创】如果明天就是世界末日的话【神兔小P】",
+        "owner": "神兔小P",
+        "owner_mid": 25558101,
+        "pubdate": "2020-02-18",
+        "view": 6194
+      }
+    },
+    {
+      "entity": "music:mingtulinyuan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jHuDzCEcA",
+      "checked_at": "2026-12-04T13:24:19+08:00",
+      "http_status": 200,
+      "raw_sha256": "dbb39bfd940c63976882e9b85f2e7824c419f9d22a98d73024390d10b6fced99",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1jHuDzCEcA",
+        "aid": 114877272228070,
+        "title": "【洛天依AI】《命途临渊》（ACE Cover）【原创PV付】",
+        "owner": "KunKi114514",
+        "owner_mid": 163104011,
+        "pubdate": "2025-07-19",
+        "view": 12046
+      }
+    },
+    {
+      "entity": "music:mingxinpian-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ae411c7Hn",
+      "checked_at": "2026-12-04T13:24:13+08:00",
+      "http_status": 200,
+      "raw_sha256": "e2c0ddd08b1d70f27a2d26117d556348654bbd45e0522ea9200b5fae955790d2",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ae411c7Hn",
+        "aid": 264028833,
+        "title": "【洛天依乐正绫V5原创】明信片2022【南北甜蜜对唱】【莫与人辩】",
+        "owner": "莫与人辩",
+        "owner_mid": 2478827,
+        "pubdate": "2022-12-24",
+        "view": 74175
+      }
+    },
+    {
+      "entity": "music:mingxinpian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rs411973m",
+      "checked_at": "2026-12-04T13:24:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "5045b2509f3929873e2d75c07eb953d7fbb97c60e5d27724da7370cb32a4fb76",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1rs411973m",
+        "aid": 3440183,
+        "title": "【洛天依乐正绫原创】明信片【南北甜蜜对唱】【莫与人辩】",
+        "owner": "莫与人辩",
+        "owner_mid": 2478827,
+        "pubdate": "2015-12-24",
+        "view": 73203
+      }
+    },
+    {
+      "entity": "music:mingyueruxionghe",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QJ411P7rg",
+      "checked_at": "2026-12-04T13:24:17+08:00",
+      "http_status": 200,
+      "raw_sha256": "bdc44f452158c84e62a523fa59fbc2edb2820c4d34413121f5424a7785bd8b66",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1QJ411P7rg",
+        "aid": 67518249,
+        "title": "【洛天依原创】明月入胸壑【PV付】",
+        "owner": "很薄のA4纸",
+        "owner_mid": 26547025,
+        "pubdate": "2019-09-13",
+        "view": 3260
+      }
+    },
+    {
+      "entity": "music:mingyuetianya-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mb411K7tL",
+      "checked_at": "2026-12-04T13:24:16+08:00",
+      "http_status": 200,
+      "raw_sha256": "a3bc4df860f2e8eeaa999202f41c8f835fd9e0c255ffa8da2f55f3c10cc80a95",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Mb411K7tL",
+        "aid": 49028646,
+        "title": "【乐正绫&洛天依】明月天涯（原创PV付）（乐正绫0412生日快乐）",
+        "owner": "伊水_Uryan",
+        "owner_mid": 1645171,
+        "pubdate": "2019-04-12",
+        "view": 47778
+      }
+    },
+    {
+      "entity": "music:mingyunzhanbuyouxi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1T3411x7rs",
+      "checked_at": "2026-12-04T13:30:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "b8439fab4a55b3b409b397df1143731d3142acf66ad7be8869fe632e7a1a45f3",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1T3411x7rs",
+        "aid": 422385511,
+        "title": "【原创曲】命运占卜游戏 feat.洛天依",
+        "owner": "A01in",
+        "owner_mid": 4677064,
+        "pubdate": "2021-12-17",
+        "view": 817
+      }
+    },
+    {
+      "entity": "music:mixiang",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NW411n7q6",
+      "checked_at": "2026-12-04T13:30:49+08:00",
+      "http_status": 200,
+      "raw_sha256": "8cf5b3a273a5f458c8a95f1a10c548a32644cd1173c2023dccaa1e37773c9760",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1NW411n7q6",
+        "aid": 19281480,
+        "title": "【洛天依】觅香（cover.粟先达）",
+        "owner": "饭多多鸭",
+        "owner_mid": 20369252,
+        "pubdate": "2018-02-07",
+        "view": 2835
+      }
+    },
+    {
+      "entity": "music:mizong-vocaloid-vercover-nomico",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ks41197kr",
+      "checked_at": "2026-12-04T13:31:17+08:00",
+      "http_status": 200,
+      "raw_sha256": "0e33558857af29b1ef2fb03b239ef08a6ac79998054671e49edd084241e98503",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ks41197kr",
+        "aid": 3814961,
+        "title": "【心华·摩庄】迷踪（原创pv附/feat.洛天依/bad apple中翻）",
+        "owner": "伊水_Uryan",
+        "owner_mid": 1645171,
+        "pubdate": "2016-02-12",
+        "view": 25879
+      }
+    },
+    {
+      "entity": "music:mizong-vocaloid-vercover-nomico",
+      "kind": "bilibili_view_identity_unconfirmed",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jx411x7Zt",
+      "checked_at": "2026-12-04T13:24:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "721fa2ca1852266386f2da42033d49b4df074c178abb59163c135cf1bbfdb850",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Jx411x7Zt",
+        "aid": 14630708,
+        "title": "[Swim录播9-20]昆特牌 短播 （1080P）",
+        "owner": "砦暮",
+        "owner_mid": 4294485,
+        "pubdate": "2017-09-20",
+        "view": 569
+      }
+    },
+    {
+      "entity": "music:mobanditiemeiyoukaiwangjiadefangxiang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rRDmYuErw",
+      "checked_at": "2026-12-04T13:24:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "0870c0eab3e3510265fc91c4c7be20a135b27b3178f34110ad7dc8fb90f4b208",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1rRDmYuErw",
+        "aid": 113440169525681,
+        "title": "「洛天依原创」末班地铁没有开往家的方向 Ver. A",
+        "owner": "蔗蓝",
+        "owner_mid": 473780327,
+        "pubdate": "2024-11-09",
+        "view": 52096
+      }
+    },
+    {
+      "entity": "music:modedabiaoke",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Lx411c7cT",
+      "checked_at": "2026-12-04T13:24:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "2030f115c293795f293e2a71e370f3b7aa5c59834edaf995c02cf93c25a16f87",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Lx411c7cT",
+        "aid": 521166,
+        "title": "【洛天依打吊针】摩的大飚客(公婆版歌词)【跳蝻P】【FlashPV】",
+        "owner": "跳蝻T-Nymph",
+        "owner_mid": 379803,
+        "pubdate": "2013-03-31",
+        "view": 732201
+      }
+    },
+    {
+      "entity": "music:moezero-shaonvxin-edm-remix",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gx411Q7Tm",
+      "checked_at": "2026-12-04T13:24:19+08:00",
+      "http_status": 200,
+      "raw_sha256": "f0405bb4f072563852af415fea3b683d0764c19792207d52faf407ef2d90ed69",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1gx411Q7Tm",
+        "aid": 9514071,
+        "title": "【洛天依】少女心（EDM REMIX）",
+        "owner": "吃瓜王萌零",
+        "owner_mid": 4599682,
+        "pubdate": "2017-04-01",
+        "view": 913
+      }
+    },
+    {
+      "entity": "music:mofachuniang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ts411S7k9",
+      "checked_at": "2026-12-04T13:24:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "b64a88f75f6219d0d6647a8eb77bc7c828df46d5f599f8ff1db14ef00dcdaaa3",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1ts411S7k9",
+        "aid": 2615953,
+        "title": "【洛天依.言和.乐正绫原创】魔法厨娘【PV付】【8bit】",
+        "owner": "账号已注销",
+        "owner_mid": 317866,
+        "pubdate": "2015-07-23",
+        "view": 555483
+      }
+    },
+    {
+      "entity": "music:mofahuayuan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b14y1s7y7",
+      "checked_at": "2026-12-04T13:24:18+08:00",
+      "http_status": 200,
+      "raw_sha256": "3af221a5334bf695beeb40f2d872fd163792ba25deb51652f3368e0f851c59d7",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1b14y1s7y7",
+        "aid": 772719428,
+        "title": "【洛天依原创】魔法花园【凌忍】",
+        "owner": "凌忍爱丽丝",
+        "owner_mid": 21134844,
+        "pubdate": "2022-09-02",
+        "view": 36705
+      }
+    },
+    {
+      "entity": "music:mofapati",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Eb411s78d",
+      "checked_at": "2026-12-04T13:24:14+08:00",
+      "http_status": 200,
+      "raw_sha256": "7357928c17e8ef68cc5dd3f4c90e4e4e2ee2dc8c837cc6305e7b4b01b4b52fe6",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Eb411s78d",
+        "aid": 47849739,
+        "title": "【洛天依心华星尘原创】魔法趴体【豆腐P】",
+        "owner": "豆腐P",
+        "owner_mid": 404701,
+        "pubdate": "2019-04-01",
+        "view": 4461
+      }
+    },
+    {
+      "entity": "music:mofasenlin",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qs411f7Fd",
+      "checked_at": "2026-12-04T13:24:17+08:00",
+      "http_status": 200,
+      "raw_sha256": "22363b52db8e59c1d13b6712b1119068773dae47a72f01aaadd77bbf594c6611",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Qs411f7Fd",
+        "aid": 776829,
+        "title": "【洛天依原创】魔法森林（pv付）【黑童话】【YGY】",
+        "owner": "YGY",
+        "owner_mid": 188294,
+        "pubdate": "2013-09-30",
+        "view": 18525
+      }
+    },
+    {
+      "entity": "music:mofashaonvdejuewang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ob411t7qX",
+      "checked_at": "2026-12-04T13:24:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "4b3e889091c8c45400b6e04e2580dda9cdce82c5f97617ea0acadac4ae563b0a",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1ob411t7qX",
+        "aid": 44894420,
+        "title": "【洛天依原创】魔法少女的绝望【咏吟轩】【GhostFinal】",
+        "owner": "GhostFinal",
+        "owner_mid": 472346,
+        "pubdate": "2019-02-28",
+        "view": 57383
+      }
+    },
+    {
+      "entity": "music:mofashaonvxiaoyuanopzhongwentianci-jiban",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JW411P7W6",
+      "checked_at": "2026-12-04T13:30:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "b2d2e8812d4dca7605f15a90b8fcab61a96228a78ca5f6d3eb85bd6e2ad1dda8",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1JW411P7W6",
+        "aid": 24625602,
+        "title": "【洛天依】魔法少女小圆op中文填词 羁绊",
+        "owner": "TM丶桑桑",
+        "owner_mid": 8398788,
+        "pubdate": "2018-06-10",
+        "view": 2046
+      }
+    },
+    {
+      "entity": "music:mofashaonvyuqiaokelizhongwentianci",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV11W421P768",
+      "checked_at": "2026-12-04T13:30:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "b360cb91d9c1db39a9c37dac993d4347ade08376117326c46ab84817690d3a9d",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV11W421P768",
+        "aid": 1850753544,
+        "title": "【洛天依|中文填词|pv付】魔法少女与巧克力",
+        "owner": "飒法尔",
+        "owner_mid": 453637239,
+        "pubdate": "2024-02-20",
+        "view": 205632
+      }
+    },
+    {
+      "entity": "music:mofashibudongmofasuoyixiangzuojinzhanfashishoujiaoyouchidunzhine",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1u94y1k7pv",
+      "checked_at": "2026-12-04T13:24:22+08:00",
+      "http_status": 200,
+      "raw_sha256": "d057cb191bd134634d77cb5e3c36ce108e79cb2003c12bafb071ef246d10837b",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1u94y1k7pv",
+        "aid": 362142385,
+        "title": "【洛天依原创】魔法师不懂魔法所以想做近战法师手脚又迟钝只能把闪避技能点满【裕剑流】",
+        "owner": "裕剑流P",
+        "owner_mid": 146339,
+        "pubdate": "2023-08-14",
+        "view": 2398
+      }
+    },
+    {
+      "entity": "music:mofashu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1os411c7LL",
+      "checked_at": "2026-12-04T13:30:50+08:00",
+      "http_status": 200,
+      "raw_sha256": "836ca7ba22c22c5d39b87c24d4969c04118f4271b3678f0b03f79ea8ed8d3cbe",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1os411c7LL",
+        "aid": 28143106,
+        "title": "【洛天依原创系列曲】魔法书【PV附】",
+        "owner": "我叫语文好",
+        "owner_mid": 7147321,
+        "pubdate": "2018-07-31",
+        "view": 14046
+      }
+    },
+    {
+      "entity": "music:mojituonvhaideshengxia-luotianyiaiver",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1534y1h75v",
+      "checked_at": "2026-12-04T13:24:12+08:00",
+      "http_status": 200,
+      "raw_sha256": "fdd787d810710321ea69a826145e5a2c40dd5940772d46e54cd42ca9773db43b",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1534y1h75v",
+        "aid": 811406301,
+        "title": "【洛天依AI】莫吉托女孩的盛夏【PoKeR】",
+        "owner": "PoKeR_扑克",
+        "owner_mid": 312381,
+        "pubdate": "2022-05-11",
+        "view": 139105
+      }
+    },
+    {
+      "entity": "music:mojituonvhaideshengxia",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ls411c7Ff",
+      "checked_at": "2026-12-04T13:24:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "2662ca4d17316155fdaa9d6e3cd5dda722c2097f4bfcdae11356ba6403f9ebd9",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ls411c7Ff",
+        "aid": 30629158,
+        "title": "【洛天依原创曲】莫吉托女孩的盛夏【PoKeR】【PV付】",
+        "owner": "PoKeR_扑克",
+        "owner_mid": 312381,
+        "pubdate": "2018-08-29",
+        "view": 133173
+      }
+    },
+    {
+      "entity": "music:moment",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ss411W7uK",
+      "checked_at": "2026-12-04T13:24:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "eaf1ba1b5d3671203372cab2f71c2b3a0d12b1a5c7920a7470a01ed3e7e1ec2b",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1ss411W7uK",
+        "aid": 7161171,
+        "title": "【原创曲·PV付】#MoMent#/洛天依",
+        "owner": "DOS_Music",
+        "owner_mid": 2066994,
+        "pubdate": "2016-11-19",
+        "view": 1750
+      }
+    },
+    {
+      "entity": "music:moments-shunjian",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hW411p7QR",
+      "checked_at": "2026-12-04T13:24:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "cc52238522751090dac17bbd0637e42eacc2a0660c3d1286be2f58783448440a",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1hW411p7QR",
+        "aid": 20838010,
+        "title": "【洛天依】Moments【Bitman】",
+        "owner": "Bitmanビットマン",
+        "owner_mid": 36168476,
+        "pubdate": "2018-03-16",
+        "view": 3890
+      }
+    },
+    {
+      "entity": "music:moments-shunjian",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Rc411p7dP",
+      "checked_at": "2026-12-04T13:24:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "e18664f0a112da15797885019f483f5ad339cc29f80c22bc1d8b913c496f4f0d",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Rc411p7dP",
+        "aid": 269502191,
+        "title": "Moments. / nitze feat.Luo Tianyi",
+        "owner": "nitze-w-",
+        "owner_mid": 35967246,
+        "pubdate": "2023-04-03",
+        "view": 4362
+      }
+    },
+    {
+      "entity": "music:monstermonster",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV14V4y157Qx",
+      "checked_at": "2026-12-04T13:24:12+08:00",
+      "http_status": 200,
+      "raw_sha256": "84392c9177d6a610226ce1912823a087353bc663f4c4e88fe076afb4ea6ee1d8",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV14V4y157Qx",
+        "aid": 859304110,
+        "title": "社恐救援！洛天依原创《Monster！Monster！》伊野奏vs坐标P",
+        "owner": "伊野奏",
+        "owner_mid": 74550390,
+        "pubdate": "2022-10-22",
+        "view": 1253174
+      }
+    },
+    {
+      "entity": "music:moridisco",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kx411F7FN",
+      "checked_at": "2026-12-04T13:24:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "5086dd1de82958256168804c8c9d3afc835707b1dc8f7942f19bdb4f327161e4",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1kx411F7FN",
+        "aid": 415362,
+        "title": "【洛天依原创曲】末日DISCO【PV付】",
+        "owner": "阿良良木健",
+        "owner_mid": 112428,
+        "pubdate": "2012-12-14",
+        "view": 546926
+      }
+    },
+    {
+      "entity": "music:moriguchenggaibianzilongzhanqishi",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ds411N7nF",
+      "checked_at": "2026-12-04T13:24:14+08:00",
+      "http_status": 200,
+      "raw_sha256": "e1dce3ffae0610c1619c3d8f09bef3a99a23020ef662f5714e8740690c68a485",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ds411N7nF",
+        "aid": 27324783,
+        "title": "【妖、洛、绫、言原创】末日孤城（改编自《龙战骑士》）",
+        "owner": "花落阁楼的午后",
+        "owner_mid": 9072952,
+        "pubdate": "2018-07-20",
+        "view": 3821
+      }
+    },
+    {
+      "entity": "music:moripairewu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ys41197Ve",
+      "checked_at": "2026-12-04T13:24:22+08:00",
+      "http_status": 200,
+      "raw_sha256": "336a26b257314719524cc6313b0ef413425ad8a22ed89597ce3271312830fcda",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1ys41197Ve",
+        "aid": 3413604,
+        "title": "【洛天依&乐正绫原创】末日派热舞【时之歌Project】",
+        "owner": "时之歌Project",
+        "owner_mid": 18075990,
+        "pubdate": "2015-12-19",
+        "view": 226531
+      }
+    },
+    {
+      "entity": "music:moriyouxirelive",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yx41167h4",
+      "checked_at": "2026-12-04T13:24:22+08:00",
+      "http_status": 200,
+      "raw_sha256": "7e237f3d17ea19a6556355024341467c2781031552a6c2a6ef1314a88e8c212e",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1yx41167h4",
+        "aid": 11672385,
+        "title": "【洛天依原创】末日游戏Relive【代投】",
+        "owner": "崩爹的字母",
+        "owner_mid": 7879109,
+        "pubdate": "2017-06-27",
+        "view": 6718
+      }
+    },
+    {
+      "entity": "music:moriyouxirelive",
+      "kind": "bilibili_view_unavailable_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=9092858",
+      "checked_at": "2026-12-04T13:24:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "extracted": {
+        "code": 62002,
+        "message": "稿件不可见",
+        "queried_aid": 9092858
+      }
+    },
+    {
+      "entity": "music:mosi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV19Y411k78E",
+      "checked_at": "2026-12-04T13:24:13+08:00",
+      "http_status": 200,
+      "raw_sha256": "f42bc1725db88ad2c65db00109aac40b133ee961980aba24fdb2a74359ec3aab",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV19Y411k78E",
+        "aid": 267465095,
+        "title": "我放弃了开歼20炸月球，写了一首超燃流浪地球原创群像曲 《莫思》洛天依【不是AI是V4凝】",
+        "owner": "阿良良木健",
+        "owner_mid": 112428,
+        "pubdate": "2023-02-24",
+        "view": 298757
+      }
+    },
+    {
+      "entity": "music:mounianmouyuedexin",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18V411n7KF",
+      "checked_at": "2026-12-04T13:30:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "0b9a4e8d4dcd852dc25abf9ee374aa517de85db3e6cfb4cde7a0b626f5fda7dd",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV18V411n7KF",
+        "aid": 417374395,
+        "title": "【洛天依原创】某年某月的信【pv付】",
+        "owner": "Grid格子",
+        "owner_mid": 13059937,
+        "pubdate": "2021-03-30",
+        "view": 10921
+      }
+    }
+  ]
+}
