@@ -13785,8 +13785,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1ix411q7WP",
       "https://www.bilibili.com/video/BV1ix411q7WP"
     ],
-    "lines": 65,
-    "sha256": "28d82db3a002e0e8cc531dd98367204c4bb845cb8ee9f0aca399ce9c26278f5c",
+    "lines": 64,
+    "sha256": "c4ff946ec47ed994f01bafb291e877afa5bbf3b6d9df5ebefc5ae23896519519",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -13812,7 +13812,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2017-07-12",
     "videoid": "BV1ix411q7WP",
-    "plays_raw": "149458"
+    "plays_raw": "149653"
   },
   {
     "file": "music\\changheyao.md",
@@ -13834,8 +13834,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 39,
-    "sha256": "ec0b46dbad655ac3aa44d4eedbcaadb24291643c50802f0d90c6c438f0499ea9",
+    "lines": 42,
+    "sha256": "f3bf0ba7ef62493b7b6f989e926b383d4458e83878c943e1f54cb153ac8440de",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -13874,10 +13874,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV19C4y1H7Br"
+      "https://www.bilibili.com/video/BV19C4y1H7Br/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV19C4y1H7Br"
     ],
-    "lines": 43,
-    "sha256": "98103241ad4e7efbe7b0cb0316617a1d0afe76042e28ee0558db31973f8ac6ae",
+    "lines": 81,
+    "sha256": "30a5f44c38360c536bdb66201f6878707000e42db33e35979039052ef8e07673",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -13893,13 +13894,16 @@
       "调教": "recorded_not_fact_verified",
       "混音": "recorded_not_fact_verified",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "yishuiuryan",
     "singer_field": "core:luo-tian-yi",
     "date": "2020-05-15",
     "videoid": "BV19C4y1H7Br",
-    "plays_raw": "6.9万"
+    "plays_raw": "70296"
   },
   {
     "file": "music\\changqingfu.md",
@@ -13924,8 +13928,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1gs411S7Z5",
       "https://www.bilibili.com/video/BV1gs411S7Z5"
     ],
-    "lines": 66,
-    "sha256": "ab2338d4d363bb94b5cf8257a1411c2a66182b96cb30b1161b32a2d540af6975",
+    "lines": 65,
+    "sha256": "947b2d0a6de705bbb22d8de611dc172c9cbe78eced6242090bb49771902fcc84",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -13951,7 +13955,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2015-07-04",
     "videoid": "BV1gs411S7Z5",
-    "plays_raw": "30226"
+    "plays_raw": "30241"
   },
   {
     "file": "music\\changsheng.md",
@@ -13959,27 +13963,29 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": true,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV1WA411d7ny/",
+      "https://vocadb.net/S/1074361",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1WA411d7ny"
     ],
-    "lines": 40,
-    "sha256": "e49ca5084a03632ca149106ad50ab6d82e52ef8d523629fe0270d231f2a74f71",
+    "lines": 61,
+    "sha256": "96363b3cd7246de71a52aa1e25f2f121b74d7ba7204abae3b049eeba1c811849",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -13989,11 +13995,18 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "linyuansu",
-    "singer_field": "core:luo-tian-yi, member:yue-zheng-ling"
+    "singer_field": "core:luo-tian-yi, member:yue-zheng-ling",
+    "date": "2023-01-21",
+    "videoid": "BV1WA411d7ny",
+    "plays_raw": "21992"
   },
   {
     "file": "music\\changtangshi-chunyexiyu-zhibinban.md",
@@ -14015,8 +14028,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 39,
-    "sha256": "dee47842df0a25e446ffbf70131b62c3a0f13d5a127ad78c2e933a6d1b557665",
+    "lines": 42,
+    "sha256": "29b447c1787c3b51845e5ad561483e2ffd33d1c84b89e5560722e701bf447d17",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14057,8 +14070,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 39,
-    "sha256": "6643fd24be44082e627ab7c5e307dd105e5ab4c44d977ffe7606f5773a086eec",
+    "lines": 42,
+    "sha256": "75ab00ae024cfbc308a893096824e74d1e833e540cdfc7e4f719f4d1b76f4904",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14102,8 +14115,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1cs411R7Gv",
       "https://www.bilibili.com/video/BV1cs411R7Gv"
     ],
-    "lines": 64,
-    "sha256": "a5ec0cfff2953b6ab9e30a4a3ac1aabeaf625ade6cc142590edafdfa06b57bf7",
+    "lines": 63,
+    "sha256": "e15e99597a667ee4ec673a0c1b204106bfabb0ca4df37f1b2bbcc8d2ff50c508",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14129,7 +14142,7 @@
     "singer_field": "core:luo-tian-yi, member:yue-zheng-ling",
     "date": "2016-01-01",
     "videoid": "BV1cs411R7Gv",
-    "plays_raw": "72825"
+    "plays_raw": "72827"
   },
   {
     "file": "music\\changyeqiannianfuliulangdiqiu.md",
@@ -14149,10 +14162,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV14b411r75V"
+      "https://www.bilibili.com/video/BV14b411r75V/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV14b411r75V"
     ],
-    "lines": 44,
-    "sha256": "bf7c952e09e04cb3901366b7f8cb3b8f3b1da2540c31ff261829d73dbabb46d2",
+    "lines": 70,
+    "sha256": "fba6f77ab9a8b69cdefc9adb98b2e4c03d204443b89a8d82a09d23b192952f72",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14168,13 +14182,16 @@
       "调教": "recorded_not_fact_verified",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "shiliangzhongzidan",
     "singer_field": "member:xing-chen, core:luo-tian-yi",
     "date": "2019-02-04",
     "videoid": "BV14b411r75V",
-    "plays_raw": "1.3万"
+    "plays_raw": "13602"
   },
   {
     "file": "music\\changyeqingge-2.md",
@@ -14199,8 +14216,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1Cg411o7FD",
       "https://www.bilibili.com/video/BV1Cg411o7FD"
     ],
-    "lines": 65,
-    "sha256": "233f7122cb979b945bf0bb69e5a8fcf6f01ce934f76906050070d12e68ab711f",
+    "lines": 64,
+    "sha256": "d8516e6c595d9f67cfce3f856aa478740cc4305f126a73c9d943e7cdf1bdc58d",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14226,7 +14243,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2022-05-27",
     "videoid": "BV1Cg411o7FD",
-    "plays_raw": "145366"
+    "plays_raw": "145396"
   },
   {
     "file": "music\\chanshiyu.md",
@@ -14248,8 +14265,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 39,
-    "sha256": "b0fd621a7750e2cc0f9a508c27d5758ffcd34f26b4feff32f54c8b93a5abb297",
+    "lines": 42,
+    "sha256": "c80cc1329241bddd7da94837aa28d3384e39c33460027a657f7a66b7d2e6920c",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14293,8 +14310,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1bfg5zvEbB",
       "https://www.bilibili.com/video/BV1bfg5zvEbB"
     ],
-    "lines": 64,
-    "sha256": "891f5c477c7d6ab670acf8f1c311a0b6c79df7d8f55be55afbb80aa7e7e845be",
+    "lines": 63,
+    "sha256": "f1ec77d99b0512057174ba534b15be31031d0b4384c10b5708208fbef58e93a3",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14320,7 +14337,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2025",
     "videoid": "BV1bfg5zvEbB",
-    "plays_raw": "340838"
+    "plays_raw": "342315"
   },
   {
     "file": "music\\chaodaotishaonv.md",
@@ -14342,8 +14359,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 35,
-    "sha256": "685aa832ca7b878d7a56e9160f0cfd6d2a7961ae0ccb67c3a5488f3fb15dcdd5",
+    "lines": 39,
+    "sha256": "e55633b995a30eff64b0ae5f25f8e084d309faa0ae3d4135221a8c09000be158",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14382,10 +14399,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1wU4y1Y7TZ"
+      "https://www.bilibili.com/video/BV1wU4y1Y7TZ/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1wU4y1Y7TZ"
     ],
-    "lines": 44,
-    "sha256": "cb5d1fa6fed994cad4e408ef35cd5ef0be48b9822c42cc80f840bc9a8333531b",
+    "lines": 71,
+    "sha256": "866c9058ff3be5d63eb3ed01123d88212d4a7baa9cc7d04148171c0fb0706600",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14401,13 +14419,16 @@
       "调教": "missing",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "pobakep",
     "singer_field": "core:luo-tian-yi",
     "date": "2021-03-27",
     "videoid": "BV1wU4y1Y7TZ",
-    "plays_raw": "3541"
+    "plays_raw": "3552"
   },
   {
     "file": "music\\chaofangzhidaotianliang.md",
@@ -14427,10 +14448,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1b5411P7Pr"
+      "https://www.bilibili.com/video/BV1b5411P7Pr/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1b5411P7Pr"
     ],
-    "lines": 44,
-    "sha256": "fd600a57e2f3dccfdba8b9fbc6b659a4fa1215c104df1f505624ddf171e028ab",
+    "lines": 68,
+    "sha256": "fa0f39917f512022ceeaeb8d29c51869dbfe4d16d673a487bcc8d5a3379f5ee8",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14446,13 +14468,16 @@
       "调教": "missing",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "pobakep",
     "singer_field": "core:luo-tian-yi",
     "date": "2021-03-27",
     "videoid": "BV1b5411P7Pr",
-    "plays_raw": "3630"
+    "plays_raw": "3640"
   },
   {
     "file": "music\\chaofengxizhi.md",
@@ -14477,8 +14502,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1xA1UYNEk1",
       "https://www.bilibili.com/video/BV1xA1UYNEk1"
     ],
-    "lines": 65,
-    "sha256": "81378f8d0a1a5e793ab53116858b7d32f47a1a87339520501b9b0cb7914b6b43",
+    "lines": 64,
+    "sha256": "8461f063d6eddaae7eb4dfb1ebe969e9f4576ea3a24eb72b75c9c9bc99452504",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14504,7 +14529,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2024-10-05",
     "videoid": "BV1xA1UYNEk1",
-    "plays_raw": "6602"
+    "plays_raw": "6609"
   },
   {
     "file": "music\\chaoguangsuyinqing.md",
@@ -14526,8 +14551,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 35,
-    "sha256": "377430fe0b03eedd79645b0507184114d3947f9d1a7c9ee45f32876cbb957913",
+    "lines": 39,
+    "sha256": "db84a0f38b8ac044d3975b47931f536e1a3d10d5f632e56b53fffe72941e1d15",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14568,8 +14593,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 36,
-    "sha256": "4eb92de5e37a942e60e698c4d4d5d8ce2fb598f726df12d2fbd0bb3f8d832863",
+    "lines": 40,
+    "sha256": "63a5488286154b2679e36013d7b105d58a8c4fafad516f63570af0db0bcdcf82",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14608,11 +14633,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1FJ411P7wa",
-      "https://www.bilibili.com/video/BV1tJ411P7AE"
+      "https://www.bilibili.com/video/BV1FJ411P7wa/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1FJ411P7wa"
     ],
-    "lines": 54,
-    "sha256": "070f225cc8039c4fcd698bde59872df2bd042c28cf3d94e6900e2cff771611a1",
+    "lines": 84,
+    "sha256": "eb37f721090521386fdb53ede17b80db1cd3d7ab8340690f06a5a648bd2edf44",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14628,13 +14653,16 @@
       "调教": "recorded_not_fact_verified",
       "混音": "recorded_not_fact_verified",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "xingkui",
     "singer_field": "member:chi-yu, member:xing-chen, core:luo-tian-yi, member:yue-zheng-ling, member:yue-zheng-long-ya, member:cang-qiong, member:xin-hua, member:zheng-yu-mo-ke, member:hai-yi",
     "date": "2019-09-15",
     "videoid": "BV1FJ411P7wa",
-    "plays_raw": "1.8万"
+    "plays_raw": "17714"
   },
   {
     "file": "music\\chaosimusheng.md",
@@ -14659,8 +14687,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV13g41117sb",
       "https://www.bilibili.com/video/BV13g41117sb"
     ],
-    "lines": 68,
-    "sha256": "0db3f468c3c8b2f10a872281789903b814afafa67e4470f54bd27489735a8011",
+    "lines": 67,
+    "sha256": "0b4d7d3cd25578b33eb2961467d354c66ffbe64eca144cb8041b1ad1c67ca292",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14686,7 +14714,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2022-07-28",
     "videoid": "BV13g41117sb",
-    "plays_raw": "322563"
+    "plays_raw": "322889"
   },
   {
     "file": "music\\chaoxianglapulanvmintyuanchuangyinyuegongzuoshi.md",
@@ -14706,10 +14734,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1Fs411C7Fh"
+      "https://www.bilibili.com/video/BV1Fs411C7Fh/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fs411C7Fh"
     ],
-    "lines": 45,
-    "sha256": "5d081a9af9125a805d047586d84cc76bd531938d1b8eb095d314ae81bb86c23d",
+    "lines": 69,
+    "sha256": "6c6d421f8e037f47274f61142cfa0a44ef28cb58b36485760f94243217b0d59d",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14725,13 +14754,16 @@
       "调教": "missing",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "zhihuixiebaledehuapianp",
     "singer_field": "core:luo-tian-yi",
     "date": "2016-07-27",
     "videoid": "BV1Fs411C7Fh",
-    "plays_raw": "4.4万"
+    "plays_raw": "43903"
   },
   {
     "file": "music\\chaoxisuoding.md",
@@ -14756,8 +14788,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1GV411s7HD",
       "https://www.bilibili.com/video/BV1GV411s7HD"
     ],
-    "lines": 71,
-    "sha256": "496330fa3e67f03a552f8163bfdfba90d87acd2a0bb0a49e289d42d41ed58b08",
+    "lines": 70,
+    "sha256": "46bda67fd0d29960125d4b503cf64ab00f68a48f3a8ce77931c5218f41272c59",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14783,7 +14815,7 @@
     "singer_field": "core:luo-tian-yi, member:yue-zheng-ling",
     "date": "2021-07-17",
     "videoid": "BV1GV411s7HD",
-    "plays_raw": "101748"
+    "plays_raw": "101806"
   },
   {
     "file": "music\\chaoyugaopianzhongwenban.md",
@@ -14803,10 +14835,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV18YWke9EBt"
+      "https://www.bilibili.com/video/BV18YWke9EBt/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV18YWke9EBt"
     ],
-    "lines": 42,
-    "sha256": "af669ebe95d2ea330cf05fdbeea9438e1d28666a568643253750f699220acf62",
+    "lines": 63,
+    "sha256": "d4172ef9acade73af3d502b4b27f16952ac38ef8713bdd538913f23213597db5",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14822,13 +14855,16 @@
       "调教": "recorded_not_fact_verified",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "meiyouhuaxiangdehana",
     "singer_field": "core:luo-tian-yi",
     "date": "2024-08-25",
     "videoid": "BV18YWke9EBt",
-    "plays_raw": "8702"
+    "plays_raw": "8903"
   },
   {
     "file": "music\\chaozai.md",
@@ -14850,8 +14886,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "ebffde57e83ee2b3830ccce87230b8cbccbfe61daba74891cf1c8224328681e3",
+    "lines": 42,
+    "sha256": "8df3ed86a2657a54db4bba08f86bf115ee5a683f08d6c8410559d271de221099",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14895,8 +14931,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1rx411a7CH",
       "https://www.bilibili.com/video/BV1rx411a7CH"
     ],
-    "lines": 64,
-    "sha256": "f69e7e804d33497c270f75716ba1e5015bf947449c2395830885d1fa72694db5",
+    "lines": 63,
+    "sha256": "93fdb714f2470ea5f51aff086eaa17ea2c6809e5ea5fa28bd31c2fa3b0992ce1",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14922,7 +14958,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2017-06-08",
     "videoid": "BV1rx411a7CH",
-    "plays_raw": "909175"
+    "plays_raw": "909324"
   },
   {
     "file": "music\\chechengwugongli.md",
@@ -14944,8 +14980,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "3f131b8d24a54d6aa7c1ad9d0a38c9e76a003c9203e2e1127fb58910a5c786e7",
+    "lines": 42,
+    "sha256": "7ed7aaf6f32b4de2eb82b8a167cefeae0b459e4bf212025a89d705e1611ae947",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -14989,8 +15025,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1fs411n7qY",
       "https://www.bilibili.com/video/BV1fs411n7qY"
     ],
-    "lines": 71,
-    "sha256": "babc3b2e5b5c26eeb045553ad42c1d0c2fab70c23dd032be8eed02d310fc8147",
+    "lines": 70,
+    "sha256": "786136452017cda84ec082e41388ae59e7713c04eb6185eda6163a53b0a4ff0b",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15016,7 +15052,7 @@
     "singer_field": "core:luo-tian-yi, member:yan-he",
     "date": "2018-07-11",
     "videoid": "BV1fs411n7qY",
-    "plays_raw": "15774"
+    "plays_raw": "15781"
   },
   {
     "file": "music\\chengsewanshengjiepaidui.md",
@@ -15038,8 +15074,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "6afe2f4e80c45fb39e841fc144aa501de2dfce5e9ed91945a6559de059e09141",
+    "lines": 42,
+    "sha256": "74e0f6b8eccfd3aaca00ee13a4c2bb33a4ec4e09b96b48bec8feadf4b8e0b3f0",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15080,8 +15116,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "b434e8480a5c5bcdd342e1aa450b25da9e16c3b649835a0b0b3c4471b2528e36",
+    "lines": 42,
+    "sha256": "4df82e6f3add5908e7ff378b3aa9ed62cba7f0527ca353511f2f2b5655b155f7",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15108,27 +15144,28 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": true,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV17s411b7qk/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV17s411b7qk"
     ],
-    "lines": 38,
-    "sha256": "389265a20525edbeb7d8bb1954284aa5083c5dcc3fc19fcebdb152805442c944",
+    "lines": 60,
+    "sha256": "73a2b3df7547f92b2a5b9b543409e121bfbe1b5d2b4504442eecd2840dc31c08",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -15138,11 +15175,17 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "kelejun",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2016-10-05",
+    "videoid": "BV17s411b7qk",
+    "plays_raw": "33226"
   },
   {
     "file": "music\\chengshilvrendeyouyu.md",
@@ -15162,10 +15205,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1JK41147mv"
+      "https://www.bilibili.com/video/BV1JK41147mv/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1JK41147mv"
     ],
-    "lines": 42,
-    "sha256": "fefa1fce496de78a8959a0969a55478237877f919a10544455c501f713ba3a7f",
+    "lines": 62,
+    "sha256": "0c16112291fad89efef210c8c6137bfb5a0c4d083939eeca606bfd666064180c",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15181,13 +15225,16 @@
       "调教": "recorded_not_fact_verified",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "yujianliu",
     "singer_field": "core:luo-tian-yi",
     "date": "2023-12-31",
     "videoid": "BV1JK41147mv",
-    "plays_raw": "19500"
+    "plays_raw": "1999"
   },
   {
     "file": "music\\chengshiyinxiang.md",
@@ -15209,8 +15256,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "c1d1bbdff3f0d55e1c7bd3f05862e2d088745654c7d26114b200c99e8d6a7495",
+    "lines": 42,
+    "sha256": "1c0b955bb2c673f283c2a7c7b86ee31000c733f56f8dc9cf4bebbf27dba2b8f9",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15251,8 +15298,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "c57a0e5d259aa605add33145dc9a0812048dd7fed5b8deb4c014325cfe8ecc84",
+    "lines": 42,
+    "sha256": "dd57942bad41170ae577ed5ba02df000f29b04f966ecdad335b0c2796ef55b98",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15293,8 +15340,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 39,
-    "sha256": "8261ca9e7def01f4668d916a2ceea48a22d6d0e6fe02e13e79157861f5b33145",
+    "lines": 43,
+    "sha256": "10a908414738fbf279e910c7da2f4b2952d111cc2fe84c4999514e1acde2a0ce",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15321,27 +15368,29 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": true,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV1dt4y1E79p/",
+      "https://vocadb.net/S/868568",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1dt4y1E79p"
     ],
-    "lines": 38,
-    "sha256": "dfbbafa627fc607a80e44f34149397650a284b0605a75ce5bd8529816b80fcf8",
+    "lines": 68,
+    "sha256": "51820e8b2ee4c10a7019470ed7354c3536f33608e648b4138a035b5d23de3061",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -15351,11 +15400,18 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "sihaiforesea",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2022-09-01",
+    "videoid": "BV1dt4y1E79p",
+    "plays_raw": "2624"
   },
   {
     "file": "music\\chenhunxian.md",
@@ -15375,10 +15431,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV18bhTzvE6L"
+      "https://www.bilibili.com/video/BV18bhTzvE6L/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV18bhTzvE6L"
     ],
-    "lines": 43,
-    "sha256": "0a95bb727b10ae3424e830feae0b843d64eef6acd7a3de34cf240924dc22ef2e",
+    "lines": 73,
+    "sha256": "ef693c9cea955322111f736650050330ead79557557458aedbd7e3211a27e0a9",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15394,13 +15451,16 @@
       "调教": "missing",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "kunki114514",
     "singer_field": "core:luo-tian-yi, member:yue-zheng-ling",
     "date": "2025-08-03",
     "videoid": "BV18bhTzvE6L",
-    "plays_raw": "3.5万"
+    "plays_raw": "42286"
   },
   {
     "file": "music\\chenluo.md",
@@ -15420,10 +15480,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV13w411d7Wt"
+      "https://www.bilibili.com/video/BV13w411d7Wt/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV13w411d7Wt"
     ],
-    "lines": 42,
-    "sha256": "4960695bf9419c0df0286cf92c63b3cab97a1e8c933e2923920cc123559ccc41",
+    "lines": 65,
+    "sha256": "286bcdac1dcda2fd27f41306e9174617efc9f422302d63b1da92bb52012a5519",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15439,13 +15500,16 @@
       "调教": "missing",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "stzhushuang",
     "singer_field": "core:luo-tian-yi",
     "date": "2021-07-09",
     "videoid": "BV13w411d7Wt",
-    "plays_raw": "4.3万"
+    "plays_raw": "4346"
   },
   {
     "file": "music\\chenmodeshouhuzhe.md",
@@ -15470,8 +15534,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1Es411h72Y",
       "https://www.bilibili.com/video/BV1Es411h72Y"
     ],
-    "lines": 64,
-    "sha256": "b1541ae0b76ed25a4f9a64576de64f818350f7f0ba27ff30a3942a8c84080fae",
+    "lines": 63,
+    "sha256": "60b90824d213955103057407d7689efe1fd81d769320af2e78d9eb090271f597",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15519,8 +15583,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "2371e49b2a593f98f2af2b9f31d84b11304ce641a9119bee92bf61aabc2f6153",
+    "lines": 42,
+    "sha256": "1ef4639a77da0ca39c9a743fc086cf88ec29b8407e3d1ba6200672bb151132e0",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15564,8 +15628,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV19d4y1d7Px",
       "https://www.bilibili.com/video/BV19d4y1d7Px"
     ],
-    "lines": 65,
-    "sha256": "fad6ca02630357e169da5598f73a55e53cc85e6b2207f7d169f39c33aae2c4c2",
+    "lines": 64,
+    "sha256": "884a56e09e8a410eddf97fdd2d4f5c2eddba605af8e6bec4d31731899ef8a5a4",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15591,7 +15655,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2022-08-27",
     "videoid": "BV19d4y1d7Px",
-    "plays_raw": "266189"
+    "plays_raw": "266404"
   },
   {
     "file": "music\\chenxing-2.md",
@@ -15611,10 +15675,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1Xt41157C6"
+      "https://www.bilibili.com/video/BV1Xt41157C6/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1Xt41157C6"
     ],
-    "lines": 42,
-    "sha256": "b3196b8bbe6d0562977fae4796b16cc0edb842b42ca6faa3e1c9c1a9d8c6a27a",
+    "lines": 65,
+    "sha256": "278cd364376fc7cbe423958ef0599136978951dcac8a4897264275e370390231",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15630,13 +15695,16 @@
       "调教": "missing",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "xinglin-alleinallein-asharya-lin",
     "singer_field": "core:luo-tian-yi",
     "date": "2019-07-12",
     "videoid": "BV1Xt41157C6",
-    "plays_raw": "2930"
+    "plays_raw": "301"
   },
   {
     "file": "music\\chenxing.md",
@@ -15644,27 +15712,29 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": true,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV12x411V7gj/",
+      "https://vocadb.net/S/175989",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV12x411V7gj"
     ],
-    "lines": 38,
-    "sha256": "1c08c62dc3016cd68e65f507bdf599f0cdd4b27d0fbec57fb80bd59946780fb5",
+    "lines": 75,
+    "sha256": "a5b70a775da9dd24cee48a3155cc369c528e724c377d1176c87265f7c6fd1c60",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "演唱": "explicitly_unverified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -15674,11 +15744,18 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "xiaoxupro",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "member:xing-chen（原导入误记为 core:luo-tian-yi，待核实是否存在洛天依版本）",
+    "date": "2017-11-24",
+    "videoid": "BV12x411V7gj",
+    "plays_raw": "14761"
   },
   {
     "file": "music\\chenxiweilu-luotianyiban.md",
@@ -15700,8 +15777,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "d844447c2ee1a510ec0e80a53fa2cf459708b059e783620ce56cb493a09af1d0",
+    "lines": 42,
+    "sha256": "751deedb995c2de7effd1d5cf8bfd51ad7d7634e36b98373d150493f9768937c",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15728,27 +15805,28 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": true,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV1uA411r7pp/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1uA411r7pp"
     ],
-    "lines": 38,
-    "sha256": "e313bd83763b9ebb57764cdb3ea4495669e79ddab83c8ff63e0b2aa5c1abaa60",
+    "lines": 56,
+    "sha256": "6e8ddd8dd90855a9ef6bdceec6141f380b6d74c5743caada77d270fb2a33da40",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -15758,11 +15836,17 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "jiwuren",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2023-01-31",
+    "videoid": "BV1uA411r7pp",
+    "plays_raw": "2528"
   },
   {
     "file": "music\\chenyuxinghe.md",
@@ -15787,8 +15871,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV19T4y1o7pG",
       "https://www.bilibili.com/video/BV19T4y1o7pG"
     ],
-    "lines": 64,
-    "sha256": "6e944150f0aaa76e149eeb56b9e9068c78d67e8bdd61e62f066628b0799f074c",
+    "lines": 63,
+    "sha256": "fd3366e6cfa28c953dcc8ac9633887ffc5ff73526a4877da8a58e8998112b27d",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15814,7 +15898,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2021-10-22",
     "videoid": "BV19T4y1o7pG",
-    "plays_raw": "60246"
+    "plays_raw": "60265"
   },
   {
     "file": "music\\chepiao.md",
@@ -15836,8 +15920,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "6bf45932f300fa749fab280325167660fea45031ea4bc32d145ac061d6e94f83",
+    "lines": 42,
+    "sha256": "540ee33c22ead0feb7ea92de79f35388e53402fb772ed3222bf1a9b3b529f742",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15880,8 +15964,8 @@
       "https://vocadb.net/S/489641",
       "https://api.bilibili.com/x/web-interface/view?bvid=BV168411F7aw"
     ],
-    "lines": 70,
-    "sha256": "0f9871384b39a46d22068f5c6c8f870e5da1b11260f3c0fc8ed5e5e733e2e168",
+    "lines": 69,
+    "sha256": "d3da6bd97a376f5a54c6ec0e7da62ff9f47179eb625564e076970fdac2512927",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15907,7 +15991,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2023-03-06",
     "videoid": "BV168411F7aw",
-    "plays_raw": "79433"
+    "plays_raw": "79445"
   },
   {
     "file": "music\\chichao-2.md",
@@ -15927,10 +16011,12 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1Uu411r74x"
+      "https://www.bilibili.com/video/BV1Uu411r74x/",
+      "https://vocadb.net/S/511466",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1Uu411r74x"
     ],
-    "lines": 54,
-    "sha256": "ea288d18f8f5aa93955579bafd6493c31ab9ec40fc42951b951f58e7d3d3cdef",
+    "lines": 73,
+    "sha256": "50cf15bf3e945baeb6e8e2d115d029db4647ded7fc53a410165256576d786436",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15948,13 +16034,17 @@
       "视频ID": "recorded_not_fact_verified",
       "播放量": "recorded_not_fact_verified",
       "和声": "recorded_not_fact_verified",
-      "念白": "recorded_not_fact_verified"
+      "念白": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "licis",
     "singer_field": "洛天依AI（主唱）",
     "date": "2022-05-09",
     "videoid": "BV1Uu411r74x",
-    "plays_raw": "18.6万"
+    "plays_raw": "192014"
   },
   {
     "file": "music\\chichao.md",
@@ -15974,10 +16064,12 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1Uu411r74x"
+      "https://www.bilibili.com/video/BV1Uu411r74x/",
+      "https://vocadb.net/S/511466",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1Uu411r74x"
     ],
-    "lines": 43,
-    "sha256": "3bce61b2f67241df2da5338b138481cafd3ae02f9b5c7729a1626d23734e6658",
+    "lines": 71,
+    "sha256": "1176e3189e072f453b4550897b1e08f18a7c118b336cd5200729adad4c2685c8",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -15993,13 +16085,17 @@
       "调教": "recorded_not_fact_verified",
       "混音": "recorded_not_fact_verified",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "licis",
     "singer_field": "core:luo-tian-yi, member:yan-he",
     "date": "2022-05-09",
     "videoid": "BV1Uu411r74x",
-    "plays_raw": "18.6万"
+    "plays_raw": "192014"
   },
   {
     "file": "music\\chichaojinqu.md",
@@ -16023,8 +16119,8 @@
       "https://vocadb.net/S/869043",
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1hbAgeyEuh"
     ],
-    "lines": 59,
-    "sha256": "b345f7c2ba542a2fcc8d366f0c67015ed13d34f52e69763331ed17dcd01539d3",
+    "lines": 58,
+    "sha256": "84d073cff3a3574a19acd5b31933b6609bd5555dfddcda02cfa29dcfbe596c11",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -16050,7 +16146,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2025-02-16",
     "videoid": "BV1hbAgeyEuh",
-    "plays_raw": "4376"
+    "plays_raw": "4380"
   },
   {
     "file": "music\\chichongji.md",
@@ -20568,8 +20664,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "1330648deea9d12cfd4203d303763fdee296648c24455dbd22f8b4925313deae",
+    "lines": 42,
+    "sha256": "a2a70ea1f949bc5cb032f5d125ad13089708813d6c809a4b34f868243818c940",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -20610,8 +20706,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 35,
-    "sha256": "b0104194d67950a1e0190ad1f6c66403e1c6eb4955276dee5d2548acc073b1fb",
+    "lines": 39,
+    "sha256": "ce7580b3e45346665eeaa92ff647d969d696a5d7b18c697b933ecf69f7772554",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -20650,10 +20746,12 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1mx411D7D7"
+      "https://www.bilibili.com/video/BV1mx411D7D7/",
+      "https://vocadb.net/S/160201",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1mx411D7D7"
     ],
-    "lines": 43,
-    "sha256": "e03a5565d8bcb1c4ce312603f900affa5896bb338056714721afe01a6ea7ede1",
+    "lines": 77,
+    "sha256": "ab7ac820e924f6555ce08b0726ed8a954987f2a2cff2dab12ca29b89f55e7252",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -20669,13 +20767,18 @@
       "调教": "recorded_not_fact_verified",
       "混音": "recorded_not_fact_verified",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "utaep",
     "singer_field": "core:luo-tian-yi",
     "date": "2017-03-27",
     "videoid": "BV1mx411D7D7",
-    "plays_raw": "1676"
+    "plays_raw": "1694"
   },
   {
     "file": "music\\ciyuanfangchengshi.md",
@@ -20700,8 +20803,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1yx411C7ur",
       "https://www.bilibili.com/video/BV1yx411C7ur"
     ],
-    "lines": 67,
-    "sha256": "b8a5427b2b235799a2ac5c04b6881ce4bf4baa922e693b15a16b83abc5939ace",
+    "lines": 68,
+    "sha256": "dcaf8f873aadce2a893fe34451f24e6f28e88c2af37c25d7271b57af1788ada0",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -20721,13 +20824,14 @@
       "B站投稿日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified"
+      "核验状态": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified"
     },
     "creator_slug": "kendegui",
     "singer_field": "core:luo-tian-yi",
     "date": "2017-03-12",
     "videoid": "BV1yx411C7ur",
-    "plays_raw": "8882"
+    "plays_raw": "8886"
   },
   {
     "file": "music\\ciyuanriji.md",
@@ -20749,8 +20853,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 35,
-    "sha256": "bd61e608c2da3ce877603cc3d4d8630f4b27b412d61c678ed8831c0eced90a47",
+    "lines": 39,
+    "sha256": "ef8dac01b39310b2bf7c17479e87b5e1d2d717ea80e79d13d635a38b2c392a2f",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -20794,8 +20898,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV12W411X78p",
       "https://www.bilibili.com/video/BV12W411X78p"
     ],
-    "lines": 65,
-    "sha256": "62ba42faeedd7d7df8d7a4521f14a0ba8d8aaec9a3105be7e471ba4c0d0d72fa",
+    "lines": 66,
+    "sha256": "768c5dcc73907de0b25664242391f8b28553044cafa29364f02c88ad85904097",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -20815,13 +20919,14 @@
       "B站投稿日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified"
+      "核验状态": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified"
     },
     "creator_slug": "padi",
     "singer_field": "core:luo-tian-yi, member:yan-he",
     "date": "2018-08-18",
     "videoid": "BV12W411X78p",
-    "plays_raw": "58040"
+    "plays_raw": "58047"
   },
   {
     "file": "music\\cizhongxieyi.md",
@@ -20829,27 +20934,28 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": false,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV1dv4y1c7BP/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1dv4y1c7BP"
     ],
-    "lines": 35,
-    "sha256": "25153866bc5d685e91c1413063d20e46bcb61abc1022b975009d3a6bd45a3612",
+    "lines": 70,
+    "sha256": "19804d216f427797494c829d73fcf9594950913c4a7291b18b746624d5397eae",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -20859,11 +20965,17 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "xinxian",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2022-05-27",
+    "videoid": "BV1dv4y1c7BP",
+    "plays_raw": "11281"
   },
   {
     "file": "music\\color.md",
@@ -20887,8 +20999,8 @@
       "https://vocadb.net/S/193292",
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qx411s76y"
     ],
-    "lines": 61,
-    "sha256": "972f9b7c9b92a1afdb29b938debc8bcdc2da72905ebdbf94d2aabf11e83d3e1f",
+    "lines": 62,
+    "sha256": "20b611dd66d14018f890d643c98ff6e22da35907b92f6f9d0f6550b525fc672f",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -20908,13 +21020,14 @@
       "B站投稿日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified"
+      "核验状态": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified"
     },
     "creator_slug": "conglaimeiyouzhongguojiangdesheep",
     "singer_field": "core:luo-tian-yi",
     "date": "2017-09-18",
     "videoid": "BV1Qx411s76y",
-    "plays_raw": "1476"
+    "plays_raw": "1477"
   },
   {
     "file": "music\\come-back.md",
@@ -20922,27 +21035,29 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": false,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV157411B7JF/",
+      "https://vocadb.net/S/271240",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV157411B7JF"
     ],
-    "lines": 36,
-    "sha256": "8fff856ef0571feb6a955c0f4c8e06400c1515f862aa9f95faedc2071615e5c3",
+    "lines": 77,
+    "sha256": "5fcc6cd365be0ae13432534a34f3b04aaaf9bae9e0d1b418add14e3c833ad34b",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -20952,11 +21067,19 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "naonao",
-    "singer_field": "core:luo-tian-yi, member:zheng-yu-mo-ke"
+    "singer_field": "core:luo-tian-yi, member:zheng-yu-mo-ke",
+    "date": "2020-01-31",
+    "videoid": "BV157411B7JF",
+    "plays_raw": "80953"
   },
   {
     "file": "music\\conglinfaze.md",
@@ -20980,8 +21103,8 @@
       "https://vocadb.net/S/1027298",
       "https://api.bilibili.com/x/web-interface/view?bvid=BV12tjHzhEsD"
     ],
-    "lines": 62,
-    "sha256": "973d79f7140af3636ad2a1d53ab7d1d3e923329d0cf5c25a82dc304eabc4e55a",
+    "lines": 63,
+    "sha256": "7ce3bedf4d60a57dc1e9226020b1a2789d7afe4528d3b5e817d570ec62a0d423",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21001,7 +21124,8 @@
       "B站投稿日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified"
+      "核验状态": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified"
     },
     "creator_slug": "kelejun",
     "singer_field": "core:luo-tian-yi, member:yan-he",
@@ -21080,8 +21204,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 35,
-    "sha256": "ef47e0ef23a68511ba5bacea8223ea768393e087ca651c016697672818be89b5",
+    "lines": 39,
+    "sha256": "6b4ffb1cc3f131c4926bb155a2c54360c0b8b2f6de37038c7db29f2dde51fb96",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21108,7 +21232,7 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -21116,19 +21240,20 @@
     "has_videoid": false,
     "has_plays": false,
     "has_placeholder": false,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://vocadb.net/S/260011",
+      "https://vocadb.net/api/songs/260011?fields=Artists,Names,PVs,WebLinks"
     ],
-    "lines": 35,
-    "sha256": "40c39d3c7cdd14854167582e50055f8bde978a94d43129edff336726e27c128c",
+    "lines": 61,
+    "sha256": "7b26eb367c4b6fe4fbd177d3590bbbb7a401d7d4531ab4088177c04b11099c67",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -21139,10 +21264,14 @@
       "调教": "missing",
       "混音": "missing",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "lyrikp",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2018-12-30"
   },
   {
     "file": "music\\congqianyouzuoshan.md",
@@ -21214,10 +21343,12 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1rG4y1U7Yc/"
+      "https://www.bilibili.com/video/BV1rG4y1U7Yc/",
+      "https://vocadb.net/S/477081",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1rG4y1U7Yc"
     ],
-    "lines": 42,
-    "sha256": "6d405eff07189b2ae364445e8d1cdcf068ad6f8310d103e0fd3fc10baae6e02d",
+    "lines": 103,
+    "sha256": "c00ceb9da86c82984131a6490a7d15f58a9005a87576f5c595e9e97d0324ca04",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21233,13 +21364,18 @@
       "调教": "missing",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "aolianduohuanxiangqupbuyueshuicangqpanqingp",
     "singer_field": "core:luo-tian-yi",
     "date": "2023-02-07",
     "videoid": "BV1rG4y1U7Yc",
-    "plays_raw": "5.4万"
+    "plays_raw": "55259"
   },
   {
     "file": "music\\connect-lianjie.md",
@@ -21247,27 +21383,29 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": true,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV1iS421R7Gr/",
+      "https://vocadb.net/S/648982",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1iS421R7Gr"
     ],
-    "lines": 38,
-    "sha256": "45fcb48428a6fae40e06e7830a004660de191f0472042678de085d6b85c434a4",
+    "lines": 74,
+    "sha256": "b33ffc34bdb9810969735da721b17479535b7f2459786f00d68e141997767aa4",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -21277,11 +21415,19 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "kevinz",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2024-07-12",
+    "videoid": "BV1iS421R7Gr",
+    "plays_raw": "79330"
   },
   {
     "file": "music\\connect-yejiamoshi.md",
@@ -21303,8 +21449,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "20ef23f1b80a350e6f8d3e87e301c2541b48bf6c99f8184736acdacbca145279",
+    "lines": 42,
+    "sha256": "6b623414501faa445c3e0c81157daa70f249e76223bffa76f7ac80fd0cf2e733",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21348,8 +21494,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1Yx411T7Uz",
       "https://search.bilibili.com/all?keyword=CONNECT+洛天依+阿良良木健"
     ],
-    "lines": 65,
-    "sha256": "bcc374bdb9c362fad82052f6d5132b84d8b5989c9bd2a9b4f979d393ff52e984",
+    "lines": 66,
+    "sha256": "a1cd6d01c8761914c03a558bc17615cc1e066ce3295257f7548975bbf1fdc4e9",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21369,13 +21515,14 @@
       "B站投稿日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified"
+      "核验状态": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified"
     },
     "creator_slug": "aliangliangmujian",
     "singer_field": "core:luo-tian-yi",
     "date": "2014-06-26",
     "videoid": "BV1Yx411T7Uz",
-    "plays_raw": "950072"
+    "plays_raw": "951136"
   },
   {
     "file": "music\\connectingfanzi-chuyin-2.md",
@@ -21397,8 +21544,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "cb7d9df262a07589711391389d3cfeb8c52a38c3907866e926bdeec69ea9fb2e",
+    "lines": 42,
+    "sha256": "024507af3afaafd08a64208d39301015c419ecfd9e2439b7d18c91230d1536bf",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21439,8 +21586,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "40e8c5cb1f87ae13e66a9f5739407246bb7971deeb8953641d0f5f1ce6e4cb9d",
+    "lines": 42,
+    "sha256": "d99c3fc22893c7ac49371c8a13dadaa55051b5495a450a9506a621b5ebecf122",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21481,8 +21628,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "29e4824447e403e1aafdf80c9421c16a00315781a43b1ce363ebd3757cd7feff",
+    "lines": 42,
+    "sha256": "6d04ca52d7f6d6a5706a5adb53e8ab4b39c1a17a3154c5dded3fb9e5868b5f79",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21523,8 +21670,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "11f69c24c88e8ea33ce3719366014eaa432077152aa42b2f220cc3cf505a1c51",
+    "lines": 42,
+    "sha256": "f6e66755581e956ecb6b9faf995226d6918478bcd7e725bf960ea9124ada72d6",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21563,10 +21710,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1YW411n7Bs/"
+      "https://www.bilibili.com/video/BV1YW411n7Bs/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1YW411n7Bs"
     ],
-    "lines": 42,
-    "sha256": "4ce7972593867802347898c4b1fa5dccc3ce1facbc29fff6ffcffe8de0275b7d",
+    "lines": 76,
+    "sha256": "d2d04981a487ce620183cf3f5a5f0813083718ac09920f6810676eabd97090de",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21582,13 +21730,16 @@
       "调教": "missing",
       "混音": "missing",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "xingkui",
     "singer_field": "core:luo-tian-yi",
     "date": "2018-02-09",
     "videoid": "BV1YW411n7Bs",
-    "plays_raw": "4.6万"
+    "plays_raw": "46540"
   },
   {
     "file": "music\\cuihui.md",
@@ -21610,8 +21761,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 39,
-    "sha256": "5aaa04c5fb4dedf87c7b75d602fede5fef20e2c9f050fe03fc2f0db64d7d6cd3",
+    "lines": 43,
+    "sha256": "7c8b111373b86aa02069fe46c30c560cfc306dc0a048375addd7386661222dae",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21652,8 +21803,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 39,
-    "sha256": "ea3512ba35bcf5b124156013117920a1eb906ea25cc5294ca8ed11759dd7bdaf",
+    "lines": 43,
+    "sha256": "01330e5df6dbdf16b295b02c295a473abbaa0796c9b2dca9c215a4e8d2cb7937",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21680,64 +21831,24 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
-    "has_platform": true,
-    "has_engine": true,
-    "has_style": true,
-    "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
-    "has_placeholder": true,
-    "has_bare_bilibili_url": true,
-    "has_wrong_heading": false,
-    "has_source_section": true,
-    "source_urls": [
-      "https://www.bilibili.com/"
-    ],
-    "lines": 39,
-    "sha256": "750ad0507ab9b172acc8b842ef71bb16e7d507fb8982237938cd161a265b3f2a",
-    "field_status": {
-      "曲名": "recorded_not_fact_verified",
-      "P主": "recorded_not_fact_verified",
-      "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
-      "首发平台": "recorded_not_fact_verified",
-      "引擎": "recorded_not_fact_verified",
-      "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified",
-      "作词": "missing",
-      "作曲": "missing",
-      "编曲": "missing",
-      "调教": "missing",
-      "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
-    },
-    "creator_slug": "meiyouhuaxiangdehana",
-    "singer_field": "core:luo-tian-yi, member:yan-he"
-  },
-  {
-    "file": "music\\cuncunbuxiangsi.md",
-    "slug": "cuncunbuxiangsi",
-    "has_title": true,
-    "has_creator_slug": true,
-    "has_singer": true,
     "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
+    "has_videoid": true,
     "has_plays": true,
     "has_placeholder": true,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=寸寸步相思+洛天依+鸾音鹤信"
+      "https://www.bilibili.com/video/BV1Qi421C79F/",
+      "https://vocadb.net/S/838649",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qi421C79F"
     ],
-    "lines": 39,
-    "sha256": "2f2c57f2c0387a66fb08878f36e452d07056b09b5e7ebef6db1a6ca95d0b755b",
+    "lines": 69,
+    "sha256": "8610210c90fcc5f695464be1acea25b1ff676c6fdc58d483130adb60cfd3e71f",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21752,13 +21863,71 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "recorded_not_fact_verified"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
+    },
+    "creator_slug": "meiyouhuaxiangdehana",
+    "singer_field": "core:luo-tian-yi, member:yan-he",
+    "date": "2024-05-01",
+    "videoid": "BV1Qi421C79F",
+    "plays_raw": "460136"
+  },
+  {
+    "file": "music\\cuncunbuxiangsi.md",
+    "slug": "cuncunbuxiangsi",
+    "has_title": true,
+    "has_creator_slug": true,
+    "has_singer": true,
+    "has_date": true,
+    "has_platform": true,
+    "has_engine": true,
+    "has_style": true,
+    "has_tags": true,
+    "has_videoid": true,
+    "has_plays": true,
+    "has_placeholder": true,
+    "has_bare_bilibili_url": false,
+    "has_wrong_heading": false,
+    "has_source_section": true,
+    "source_urls": [
+      "https://www.bilibili.com/video/BV16YBiY6EYg/",
+      "https://vocadb.net/S/854593",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV16YBiY6EYg"
+    ],
+    "lines": 73,
+    "sha256": "538ab01ebd0efc1ddac1ec44446e7df39b2afdecd6e64f69cc42546937f98157",
+    "field_status": {
+      "曲名": "recorded_not_fact_verified",
+      "P主": "recorded_not_fact_verified",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
+      "首发平台": "recorded_not_fact_verified",
+      "引擎": "recorded_not_fact_verified",
+      "风格": "recorded_not_fact_verified",
+      "标签": "recorded_not_fact_verified",
+      "作词": "missing",
+      "作曲": "missing",
+      "编曲": "missing",
+      "调教": "missing",
+      "混音": "missing",
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "luanyinhexin",
     "singer_field": "core:luo-tian-yi, member:yue-zheng-ling",
     "date": "2024-11-22",
-    "plays_raw": "2315"
+    "videoid": "BV16YBiY6EYg",
+    "plays_raw": "2381"
   },
   {
     "file": "music\\cungubuli.md",
@@ -21783,8 +21952,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1Tf4y1A7kW",
       "https://search.bilibili.com/all?keyword=寸骨不离+洛天依+言和+著小生"
     ],
-    "lines": 70,
-    "sha256": "2cc555608906f5057c0370b5485b759ecd3d46085574af316a3770d8b23dde75",
+    "lines": 71,
+    "sha256": "f1fcaa11a04bbd8c02d7b8072373ecaf3e60e71da5428f920e56cecefb41833a",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21804,13 +21973,14 @@
       "B站投稿日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified"
+      "核验状态": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified"
     },
     "creator_slug": "zhuxiaoshengzoki",
     "singer_field": "core:luo-tian-yi, member:yan-he",
     "date": "2021-10-03",
     "videoid": "BV1Tf4y1A7kW",
-    "plays_raw": "31590"
+    "plays_raw": "31593"
   },
   {
     "file": "music\\cunzaishengwu.md",
@@ -21823,18 +21993,19 @@
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": false,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://zh.moegirl.org.cn/%E5%AD%98%E5%9C%A8%EF%BC%9F%E7%94%9F%E7%89%A9",
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV15h41167Rz/",
+      "https://vocadb.net/S/668049",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV15h41167Rz"
     ],
-    "lines": 40,
-    "sha256": "582b582ec76b27679759138a14b4a058c0e198c4135e671a6ff276c33ccc19b1",
+    "lines": 68,
+    "sha256": "8f3698f44c126cd9df57236bf59d6167a923f98c47d159366074ab6702ed1ff5",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21849,12 +22020,19 @@
       "编曲": "recorded_not_fact_verified",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "qingfengjixingmeiyouq",
     "singer_field": "member:shi-an, core:luo-tian-yi",
-    "date": "2021-07-10"
+    "date": "2021-07-10",
+    "videoid": "BV15h41167Rz",
+    "plays_raw": "9683"
   },
   {
     "file": "music\\cuodeshijiancuoderen.md",
@@ -21876,8 +22054,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "07e0e7f7389604d3d88711d45d29d48dcb2d3ab57fee27873b53698ceacd7ac9",
+    "lines": 42,
+    "sha256": "eb182702098699c08e0d39d9d85c1c6f2c957a312b4e7a8c14551c61d8b7f8a6",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21918,8 +22096,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "876f1a675fc9c541c7ef654f9bc3bfdef264db959aff306f540a66d269ea1a89",
+    "lines": 42,
+    "sha256": "8ecf404ef3335770d6d4ad6ccfdd3aa79ddd0082963c8ba127d65cd74771a7b2",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -21960,8 +22138,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "3b447bc3a74b8cdadba1576dbf734d730ff99ca569a4a4a460a9d13b26c52c3c",
+    "lines": 42,
+    "sha256": "645c6ce60074d4210e5f95e79e0f6ce90a4805c49ec01270c759437fc99eab9d",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22005,8 +22183,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1dx411W7q4",
       "https://zh.moegirl.org.cn/%E5%80%94%E5%BC%BA%E7%9A%84%E8%8B%A6%E5%8A%9B%E6%80%95"
     ],
-    "lines": 65,
-    "sha256": "2232027458078283346566835dc99ea147ad6ae623c2afb575667458b6b2e670",
+    "lines": 66,
+    "sha256": "273995de7497682c463e444e244e8c38fb5de8f237053909d89f0757b28ef059",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22026,13 +22204,14 @@
       "B站投稿日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified"
+      "核验状态": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified"
     },
     "creator_slug": "padi",
     "singer_field": "core:luo-tian-yi",
     "date": "2017-07-31",
     "videoid": "BV1dx411W7q4",
-    "plays_raw": "32363"
+    "plays_raw": "32365"
   },
   {
     "file": "music\\cuyong.md",
@@ -22054,8 +22233,8 @@
     "source_urls": [
       "https://www.bilibili.com/"
     ],
-    "lines": 38,
-    "sha256": "8b2d2fd049c31271c9618f1d43247f35a54ac59a390314e5981bdba55703f282",
+    "lines": 42,
+    "sha256": "70304dfa7bcb8f6b1847adc9d40a4317d16d85afd6f1dcab1d652e2007f48ec8",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22082,27 +22261,29 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": true,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV1fpece1E6q/",
+      "https://vocadb.net/S/859785",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1fpece1E6q"
     ],
-    "lines": 38,
-    "sha256": "80891248c6df688dac9db87f3a7777e81d4cba996c5be320bffe7a5381aa92a6",
+    "lines": 76,
+    "sha256": "c0ed8782b811d9897f8e42aa373f05a80dae0a7a419166e05d4a594ddd6a76e6",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -22112,11 +22293,19 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "yugulubaijiyu",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2024-08-12",
+    "videoid": "BV1fpece1E6q",
+    "plays_raw": "1811"
   },
   {
     "file": "music\\dadiqiugetingfeatilem.md",
@@ -22129,18 +22318,19 @@
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
+    "has_videoid": true,
     "has_plays": true,
     "has_placeholder": false,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://zh.moegirl.org.cn/%E5%A4%A7%E5%9C%B0%E7%90%83%E6%AD%8C%E5%8E%85",
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV1Xs4y1377m/",
+      "https://vocadb.net/S/499091",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1Xs4y1377m"
     ],
-    "lines": 40,
-    "sha256": "c9940a178fe4e46b0db94668f996cd07377e422d6d36609c084f1136ae0daff4",
+    "lines": 72,
+    "sha256": "504236228cfb5f7808e390e86f5ee6b108308a992c519f43e7292a9f260a6cec",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22155,13 +22345,19 @@
       "编曲": "recorded_not_fact_verified",
       "调教": "recorded_not_fact_verified",
       "混音": "recorded_not_fact_verified",
-      "视频ID": "missing",
-      "播放量": "recorded_not_fact_verified"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "ilem",
     "singer_field": "core:luo-tian-yi, creator:ilem",
     "date": "2023-05-06",
-    "plays_raw": "100万+ (传说曲)"
+    "videoid": "BV1Xs4y1377m",
+    "plays_raw": "1290200"
   },
   {
     "file": "music\\dagehuanyingni.md",
@@ -22169,27 +22365,28 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": true,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/video/BV1z4411Y7Pz/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1z4411Y7Pz"
     ],
-    "lines": 38,
-    "sha256": "85b84dbd002a95aeda193bb91fd293b26ddbd54cee363401ccc05522c9921b06",
+    "lines": 66,
+    "sha256": "6e45fb3c12a58b09e332738d055d69c32fff43773deba96424debc2c37c36193",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -22199,11 +22396,17 @@
       "编曲": "missing",
       "调教": "missing",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "bizhijingzhanghaozhuxiao",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2019-05-10",
+    "videoid": "BV1z4411Y7Pz",
+    "plays_raw": "93939"
   },
   {
     "file": "music\\daguoniande.md",
@@ -22280,8 +22483,8 @@
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1Wx411q7Rc",
       "https://zh.moegirl.org.cn/%E5%A4%A7%E8%8D%92%E5%AF%BB%E6%A2%A6%E5%BD%95"
     ],
-    "lines": 65,
-    "sha256": "04c0f96907b3e746a5f82743aa81d38c993e309e8236d1a6deef0d4f8b302b58",
+    "lines": 66,
+    "sha256": "56aed7190b959f444a9998394b0ecbf13d03d596ce1ef25ff4d4bd3b9206fc78",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22301,13 +22504,14 @@
       "B站投稿日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified"
+      "核验状态": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified"
     },
     "creator_slug": "wugui",
     "singer_field": "core:luo-tian-yi, member:yue-zheng-ling",
     "date": "2017-07-11",
     "videoid": "BV1Wx411q7Rc",
-    "plays_raw": "213383"
+    "plays_raw": "213459"
   },
   {
     "file": "music\\dahuilangyumianhuatang.md",
@@ -22327,10 +22531,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://zh.moegirl.org.cn/%E5%A4%A7%E7%81%B0%E7%8B%BC%E4%B8%8E%E6%A3%89%E8%8A%B1%E7%B3%96"
+      "https://vocadb.net/S/177127",
+      "https://vocadb.net/api/songs/177127?fields=Artists,Names,PVs,WebLinks"
     ],
-    "lines": 38,
-    "sha256": "547cf140578e5a716ffe9683b83ef3c6d54333c5bbb9ef168ef818a21b47a6ed",
+    "lines": 67,
+    "sha256": "8a57c67e13bf4d04fa23aa435eae22f265374a1af55bdb06762c9560939d9659",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22346,7 +22551,10 @@
       "调教": "recorded_not_fact_verified",
       "混音": "recorded_not_fact_verified",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "chiguawangmenglingmoezero",
     "singer_field": "core:luo-tian-yi",
@@ -22365,18 +22573,19 @@
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
+    "has_videoid": true,
     "has_plays": true,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://zh.moegirl.org.cn/%E5%91%86%E5%91%86%E4%B8%80%E5%91%86%E5%91%86",
-      "https://baike.baidu.com/item/%E5%91%86%E5%91%86%E4%B8%80%E5%91%86%E5%91%86/64757659"
+      "https://www.bilibili.com/video/BV1sx4y1g7Hh/",
+      "https://vocadb.net/S/484749",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1sx4y1g7Hh"
     ],
-    "lines": 42,
-    "sha256": "7403c97195e2615fc70312fcb85612bc2518fbbcaa0ecd52d02add678d43e356",
+    "lines": 81,
+    "sha256": "51d97d576cf6c406d549e7b5407344f61a1a4cf56cda22ea394c9ff481f37825",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22391,13 +22600,19 @@
       "编曲": "recorded_not_fact_verified",
       "调教": "recorded_not_fact_verified",
       "混音": "recorded_not_fact_verified",
-      "视频ID": "missing",
-      "播放量": "recorded_not_fact_verified"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "chahu",
     "singer_field": "core:luo-tian-yi",
     "date": "2023-01-19",
-    "plays_raw": "传说曲（100万+）"
+    "videoid": "BV1sx4y1g7Hh",
+    "plays_raw": "1166389"
   },
   {
     "file": "music\\daitiwo-yanhe.md",
@@ -22417,8 +22632,8 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [],
-    "lines": 35,
-    "sha256": "0122fb897c27fb6294596fa19cd7fa51f43ad1a8bf575bcc48189488647c0e9f",
+    "lines": 39,
+    "sha256": "c2fac38887e77268326396be42445d1d1e88f1a5009be0032c11f52476e1c595",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22450,17 +22665,19 @@
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://zh.moegirl.org.cn/%E5%BE%85%E6%9C%88%E6%97%A0%E6%97%B6"
+      "https://www.bilibili.com/video/BV1CP411z7WF/",
+      "https://vocadb.net/S/526689",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1CP411z7WF"
     ],
-    "lines": 38,
-    "sha256": "7de4469ec1311ebb32191cc8552ed007b29a3cd986dfcee2de5fa70ec9c568ab",
+    "lines": 67,
+    "sha256": "7beca0c414725df31f74af70ffbafc0bfdcb462a31565c9a810334cdc233212a",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22475,12 +22692,19 @@
       "编曲": "recorded_not_fact_verified",
       "调教": "recorded_not_fact_verified",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "jiwuren",
     "singer_field": "core:luo-tian-yi",
-    "date": "2023-07-27"
+    "date": "2023-07-27",
+    "videoid": "BV1CP411z7WF",
+    "plays_raw": "4664"
   },
   {
     "file": "music\\daji.md",
@@ -22507,7 +22731,7 @@
       "https://zh.moegirl.org.cn/%E5%A4%A7%E5%90%89(%E6%AD%8C%E6%9B%B2)"
     ],
     "lines": 64,
-    "sha256": "fc8c75ae90a6092521a74dde119649a2ecb8427f8cfaa0b37da9dd927d614c66",
+    "sha256": "be0d2c64803dd0f0e305c8c7cc657c07546a10c99298ec96af848c60eb19ec36",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22533,7 +22757,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2022-07-05",
     "videoid": "BV1za411X7BJ",
-    "plays_raw": "3051569"
+    "plays_raw": "3052679"
   },
   {
     "file": "music\\dajiayiqixiyangyang.md",
@@ -22553,8 +22777,8 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [],
-    "lines": 35,
-    "sha256": "db87259c3a25611d19c74546594f8eced23b038d6e4ecb81a2862053162d0497",
+    "lines": 39,
+    "sha256": "3391300a4d1f621b321be172e111bc7982d381fd338b9ddb532b897b3c612672",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22593,8 +22817,8 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [],
-    "lines": 35,
-    "sha256": "4d02ac7ce0ffe0b46ba9039a81120add75e30b6848616f65f2cba3b4fc5c5398",
+    "lines": 39,
+    "sha256": "08d049ab66c19ca3f9e33fbb6eb4d816f1d52cecdc635f6561b9bc2e1529a88a",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22640,8 +22864,8 @@
       "https://zh.moegirl.org.cn/%E8%BE%BE%E6%8B%89%E5%B4%A9%E5%90%A7",
       "https://zh.wikipedia.org/zh-hans/%E8%BE%BE%E6%8B%89%E5%B4%A9%E5%90%A7"
     ],
-    "lines": 67,
-    "sha256": "a227bd5ac4b2062636efc34dbaef861d8b901963830cf991b929bcd177e1f6e7",
+    "lines": 68,
+    "sha256": "0c68385b4d5d29eed48adef6841a9fb578d4b0582a4b1ffce1f12bc9572c96d4",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22661,13 +22885,14 @@
       "B站投稿日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified"
+      "核验状态": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified"
     },
     "creator_slug": "ilem",
     "singer_field": "core:luo-tian-yi, member:yan-he",
     "date": "2017-03-25",
     "videoid": "BV1sx411k7ug",
-    "plays_raw": "16414737"
+    "plays_raw": "16423696"
   },
   {
     "file": "music\\dalabengbaupzhukaixueshijiao.md",
@@ -22687,8 +22912,8 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [],
-    "lines": 35,
-    "sha256": "bab0c095bf0ce37a89c53fb534903971c095aaf0b0b1cdb249c9c888305bd363",
+    "lines": 39,
+    "sha256": "46b5f3b3942980b0c803ca557f9ef015180190a3de8d63ab9d4327f60ac8e8bb",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22720,17 +22945,19 @@
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
+    "has_videoid": true,
     "has_plays": true,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://zh.moegirl.org.cn/%E5%A4%A7%E4%BD%AC%E5%A4%A7%E4%BD%AC%E6%88%91%E6%83%B3%E5%BD%93%E6%BC%AB%E7%94%BB%E5%AE%B6%EF%BC%81"
+      "https://www.bilibili.com/video/BV1Ax411B7Fx/",
+      "https://vocadb.net/S/942590",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ax411B7Fx"
     ],
-    "lines": 37,
-    "sha256": "e8b35890c6c430b8a1c5d86d864bbf2f7eda88474a269d66e2a5f1c0edce9c25",
+    "lines": 65,
+    "sha256": "045f77591509ccee1f08e34e8092a98e36d886fdd2dc978f87265748a9188ad9",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -22745,13 +22972,19 @@
       "编曲": "recorded_not_fact_verified",
       "调教": "recorded_not_fact_verified",
       "混音": "missing",
-      "视频ID": "missing",
-      "播放量": "recorded_not_fact_verified"
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "heibaijun",
     "singer_field": "core:luo-tian-yi, member:yan-he",
     "date": "2017-07-14",
-    "plays_raw": "殿堂曲（10万+）"
+    "videoid": "BV1Ax411B7Fx",
+    "plays_raw": "134084"
   },
   {
     "file": "music\\damenggong.md",
@@ -22771,8 +23004,8 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [],
-    "lines": 35,
-    "sha256": "239cf816336bce8da1fd6cb3cd578e50b1af98469230220c04057a6b8913e9a1",
+    "lines": 39,
+    "sha256": "aeed106260557896b3806ececfce0f12a4550a68a783df68e38c1b36824bcbbe",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
