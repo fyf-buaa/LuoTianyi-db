@@ -20,10 +20,15 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 存在创作者归属冲突（BV17g4y1A76i / VocaDB S/670364 实为忘记了P_roducer作品，非只会写芭乐的滑片P）；暂保留待核 |
 
 ### 歌曲背景
 
 《夏日与你与长大成人》是由zhihuixiebaledehuapianp创作由洛天依演唱的vocaloid风格音乐作品。
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［实时 VocaDB 受 Cloudflare 反爬限制未尝试绕过］及公开网页检索）：2026-11-29 本地 VocaDB 快照 S/670364 所列 av827863054 经实时接口核实对应 `BV17g4y1A76i`（“【洛天依原创】夏日与你与长大成人”，UP主 忘记了P_roducer UID 143933064，2023-06-30，简介“词/曲：我”），与表内 P主 `zhihuixiebaledehuapianp`（只会写芭乐的滑片P）不符，故不作误归并升格；原导入搜索链接原样保留。待核实字段：P主归属更正（忘记了P_roducer）。
 
 ### 来源
 
