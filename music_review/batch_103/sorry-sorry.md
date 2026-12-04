@@ -20,6 +20,7 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 未检索到创作者 桃黎 对应的洛天依《sorry sorry》可确认B站投稿、网易云或VocaDB记录；核心字段待核实 |
 
 ### 歌曲背景
 《sorry sorry》是由taoli创作由洛天依演唱的vocaloid风格音乐作品。
@@ -33,5 +34,9 @@
 ### 歌曲背景
 该作品为洛天依演唱的一首VOCALOID原创歌曲。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［实时 VocaDB API 受 Cloudflare 403 反爬限制未尝试绕过］及公开网页检索）：核查创作者桃黎（こいずみ桃黎，B站 UID 26216524，网易云 artist id=34136672）公开曲库、本地 VocaDB 快照及全网检索，均未发现洛天依曲目《sorry sorry》的可验证投稿或音频记录。原导入 B站主页占位链接保持原状（未新增裸域名链接）。待核实字段：视频ID、B站投稿日期、发行日期、原创/翻唱属性及STAFF署名。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

@@ -1,42 +1,67 @@
 # music:silent-majority
 ## Silent Majority
 
-> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
-
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | 曲名 | Silent Majority |
 | P主 | creator:moufffdevjiafenfffjun |
 | 演唱 | core:luo-tian-yi |
+| 发行日期 |  |
+| 首发平台 | bilibili |
+| 引擎 | vocaloid |
+| 风格 | 流行 |
+| 标签 | 独唱, VOCALOID |
 | 作词 |  |
 | 作曲 |  |
 | 编曲 |  |
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
-| 发行日期 |  |
-| 首发平台 | bilibili |
-| 引擎 | vocaloid |
-| 风格 | 流行 |
-| 标签 | 独唱, VOCALOID |
+| 网易云音乐发行日期 | 2021-01-25 |
+| 网易云音乐 | https://music.163.com/#/song?id=1814903904 |
+| 核验状态 | 指定网易云音乐翻调单曲及合集记录已核对（单源核验）；B站原投稿与VocaDB未匹配；其他字段见核验说明 |
 
 ### 歌曲背景
 
-《Silent Majority》是由moufffdevjiafenfffjun创作由洛天依演唱的vocaloid风格音乐作品。
+本条对应网易云音乐收录单曲《Silent Majority》（所属专辑：《翻调合集（二）》，登记歌手：FFF君［某FFF的V家粉］、洛天依，平台登记日期：2021-01-25）。
 
-### 演唱者
+### 核验说明
 
-- 主唱：洛天依
+核验截止日期：2026-12-04。本条结合实时公开接口与 2026-11-29 本地 VocaDB 快照（`qa/audit-2026-11-29/music-vocadb-catalog.zip`；因实时 `vocadb.net` 返回 HTTP 403 Cloudflare 反爬拦截，严格遵守反爬准则未尝试绕过，本地快照核对不计入实时 HTTP 200 来源日志）交叉核对。B站投稿日期、VocaDB 登记发行日期与音乐平台上架日期在存在差异时分别列示，不自动混同为最早首发日；表内作词、作曲、编曲、调教、混音仅据显式 STAFF/简介/歌词署名填入，未凭上传者身份自动推定。经实时网易云音乐公开接口核对创作者某FFF的V家粉（FFF君）名下单曲《Silent Majority》（id=1814903904，歌手：FFF君、洛天依，专辑《翻调合集（二）》 id=122101165，登记日期 2021-01-25）确认作品身份；歌词页将作词/作曲标为“无”（未列原曲作者），故词曲编调细分署名暂留空待补。
 
-### 创作团队
+### 原投稿署名与版本信息（来源限定）
 
-（待bilibili来源验证）
+以下信息据[网易云音乐单曲记录](https://music.163.com/#/song?id=1814903904)及关联记录整理，仅反映平台登记与内嵌署名信息。
 
-### 歌曲背景
+- 网易云音乐单曲（id=1814903904）：登记歌手 FFF君、洛天依；所属专辑《翻调合集（二）》（id=122101165，平台登记日期 2021-01-25）
+- 专辑简介：封面by链君 / 这个合集的曲子是我非常喜欢的一些歌
 
-（待bilibili来源验证）
+### 原导入线索（未逐项核实）
+
+以下逐段保留本库原导入资料，仅供检索与追溯；未逐项核实，可能混有其他演唱版本、错误日期、错误链接或主观解读，不属于上述已核对的平台事实。
+
+> 原段落：歌曲背景
+>
+> 《Silent Majority》是由moufffdevjiafenfffjun创作由洛天依演唱的vocaloid风格音乐作品。
+
+> 原段落：演唱者
+>
+> - 主唱：洛天依
+
+> 原段落：创作团队
+>
+> （待bilibili来源验证）
+
+> 原段落：歌曲背景
+>
+> （待bilibili来源验证）
+
+> 原段落：来源
+>
+> - [bilibili搜索 - Silent Majority 洛天依](https://search.bilibili.com/all?keyword=Silent%20Majority%20%E6%B4%9B%E5%A4%A9%E4%BE%9D)
 
 ### 来源
 
-- [bilibili搜索 - Silent Majority 洛天依](https://search.bilibili.com/all?keyword=Silent%20Majority%20%E6%B4%9B%E5%A4%A9%E4%BE%9D)
+- [网易云音乐单曲](https://music.163.com/#/song?id=1814903904)
+- [网易云音乐专辑](https://music.163.com/#/album?id=122101165)
