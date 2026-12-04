@@ -30,6 +30,10 @@
 ### 歌曲背景
 《ローファー（Looper）》是由AtonyP使用洛天依日语声库制作的VOCALOID翻唱作品，原曲由40mP创作、小春六花演唱。歌曲以流行风格为主，是AtonyP的VOCALOID日语翻唱系列作品之一。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：Bilibili 公开接口与关联投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到可确认与本条版本一致的 B站具体 BV 号或 VocaDB 对应条目，原导入来源线索按未核实状态原样保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
