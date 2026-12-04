@@ -34,5 +34,9 @@
 ### 歌曲背景
 《Dream It Possible 天依曙光版》是洛天依翻唱的《Dream It Possible》曙光版。原曲为华为品牌主题曲，由Delacey演唱。该版本由ludengshigelaodeng（路灯是个老灯）以洛天依的声库重新演绎。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [other](https://www.bilibili.com/)
