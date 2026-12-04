@@ -9,19 +9,21 @@
 | 曲名 | 朽 |
 | P主 | creator:zhihuixiebaledehuapianp |
 | 演唱 | core:luo-tian-yi |
+| 发行日期 |  |
+| 首发平台 | bilibili |
+| 引擎 | vocaloid |
+| 风格 | 流行 |
+| 标签 | 独唱, VOCALOID |
 | 作词 |  |
 | 作曲 |  |
 | 编曲 |  |
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
-| 发行日期 |  |
-| 首发平台 | bilibili |
-| 引擎 | vocaloid |
-| 风格 | 流行 |
-| 标签 | 独唱, VOCALOID |
+| 核验状态 | 存在创作者归属冲突线索（B站 BV13q4y1c7AJ / 网易云 id=1977950458 登记为海格P作品，非只会写芭乐的滑片P）；暂保留待核 |
 
 ### 创作团队
+
 - **P主/作者**: 只会写芭乐的滑片P - 暂无资料
 - **作词**: 暂无资料
 - **作曲**: 暂无资料
@@ -29,11 +31,16 @@
 - **调教**: 暂无资料
 
 ### 歌曲背景
+
 《朽》是由zhihuixiebaledehuapianp创作、洛天依演唱的VOCALOID中文原创歌曲。"朽"字寓意衰败与消逝，歌曲以流行曲风演绎这一主题。
 
 ### 歌曲背景
 
 《朽》是由zhihuixiebaledehuapianp创作由洛天依演唱的vocaloid风格音乐作品。
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`（实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过）及公开网页检索）：核查创作者只会写芭乐的滑片P（Slider_滑片P，UID 454277925）网易云音乐作品集未见《朽》；2026-11-29 本地 VocaDB 快照 S/809139、实时 Bilibili 投稿 BV13q4y1c7AJ（2022-02-05，《【洛天依&言和原创曲】朽【PV付/沉默罪·五行Ⅲ】》）及实时网易云音乐 id=1977950458 均为海格P、ムラサキP 创作的洛天依&言和合唱曲，与本条表内 P主 creator:zhihuixiebaledehuapianp 及独唱标签冲突，不作误归并。 待核实字段：P主、视频ID、发行日期、播放量、作词、作曲、编曲、调教。
 
 ### 来源
 
