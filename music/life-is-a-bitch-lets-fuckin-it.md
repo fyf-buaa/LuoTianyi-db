@@ -25,6 +25,10 @@
 
 《Life Is A Bitch Let's Fuckin' It》是由yidengluoeden-ro-swift创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili API、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到依登洛（Eden Ro Swift）名下《Life Is A Bitch Let's Fuckin' It》的可确认 B站具体 BV 号或 VocaDB 对应条目。原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)
