@@ -25,6 +25,10 @@
 
 《PUSH！ME》是由mikumiao创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：公开检索显示米库喵（恩雅NYA）创作的《PUSH!ME》主要为《初音速》手游初音未来与 MEIKO 宣传曲，暂未在 B站公开投稿或 2026-11-29 本地 VocaDB 快照中查得可确认的洛天依版本对应 BV 号。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
 
 - [other](https://www.bilibili.com/)

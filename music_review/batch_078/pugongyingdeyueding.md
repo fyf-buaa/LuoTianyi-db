@@ -25,6 +25,10 @@
 
 《蒲公英的约定》是由kamiyadawangzhanghaozhuxiao创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：创作者原账号（卡米亚大王，原 UID 10065388）已注销，公开检索与 2026-11-29 本地 VocaDB 快照均未查得该洛天依翻唱版《蒲公英的约定》对应的有效 B站 BV 号或归档元数据。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
 
 - [other](https://www.bilibili.com/)
