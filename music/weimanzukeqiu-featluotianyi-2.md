@@ -14,6 +14,13 @@
 | 引擎 | vocaloid |
 | 风格 | ACG |
 | 标签 | 独唱, VOCALOID |
+| 作词 |  |
+| 作曲 |  |
+| 编曲 |  |
+| 调教 |  |
+| 视频ID |  |
+| 播放量 |  |
+| 核验状态 | 疑似重复拆分条目待归并：词作者署名（creator:luoyibugaoxing）拆分自《未满足渴求》（主条目 music:weimanzukeqiu-featluotianyi） |
 
 ### 歌曲背景
 
@@ -40,6 +47,10 @@
 ### 来源核查记录（2026-11-29）
 
 - 所引 [BV1LP411R7Ar](https://www.bilibili.com/video/BV1LP411R7Ar/) 的实际视频标题为“2023最新古装韩剧：相师为大王算命 却发现惊天变数”，投稿者“小幸运咩手工”，投稿日期 2023-05-11。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`（实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过）及公开网页检索）：2026-11-29本地 VocaDB 快照 S/721172 与B站本家投稿 `BV1ig4y1P7pv`（UP主：枫音Atsuko，2023-06-22）显示《未满足渴求》由枫音Atsuko作编曲混音、珞一不高兴（联合投稿ID：珞一总是不高兴）作词、阿伟要开心喵调声，已精确绑定于同批主条目 `music:weimanzukeqiu-featluotianyi`；本条 `P主` 标 `creator:luoyibugaoxing` 系按作词人重复拆分的冗余条目（且原正文所引 `BV1LP411R7Ar` 实为不相关古装韩剧视频），为避免一稿双绑冲突，保持待归并核验状态。 待核实字段：重复条目归并、视频ID、发行日期、播放量。
 
 ### 来源
 
