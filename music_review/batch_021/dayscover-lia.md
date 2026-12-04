@@ -34,5 +34,9 @@
 ### 歌曲背景
 《Days（Cover Lia）》是由伊水_Uryan调教的洛天依翻唱作品，原曲为日本歌手Lia演唱的《Days》。伊水_Uryan以洛天依的声库演绎了这首经典ACG歌曲。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili](https://search.bilibili.com/all?keyword=Days+Lia+Cover+洛天依+伊水)
