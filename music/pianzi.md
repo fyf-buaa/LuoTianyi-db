@@ -20,6 +20,7 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 同名VocaDB条目创作者非おばけP；未检出匹配B站投稿或VocaDB记录，待核实 |
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
@@ -30,5 +31,9 @@
 ### 歌曲背景
 《うそつき（骗子）》是由pobakep创作、洛天依演唱的VOCALOID中文原创曲，投稿至bilibili平台。歌曲以"骗子"为主题，使用日语标题。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip` 及公开网页检索）：本地 VocaDB 快照中同名洛天依日文翻唱条目 `S/582229`（《うそつき》，CatYss Elaia feat. 洛天依，仅登记 YouTube 链接）创作者并非原表 `P主` `creator:pobakep`（おばけP / OBAKEP，UID 513288122），不予混入；暂未检出おばけP名下《うそつき（骗子）》的可确认 B站 BV 号或 VocaDB 记录。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

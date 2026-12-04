@@ -20,6 +20,7 @@
 | 调教 | 鬼面P |
 | 视频ID | BV1gL4y1A7xd |
 | 播放量 | 8.8万 |
+| 核验状态 | 曲名标注ACE Studio AI版（对应2023年BV1pG4y1c7sL），但表内视频ID与日期指向2022年VC本家版（BV1gL4y1A7xd），版本混同待核实 |
 
 ### 演唱者
 - **luo-tian-yi (洛天依)**: 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
@@ -41,5 +42,9 @@
 
 - 所引 [BV1gL4y1A7xd](https://www.bilibili.com/video/BV1gL4y1A7xd/) 的实际视频标题为“【洛天依乐正绫原创曲】《平江午茶》再来清茶一杯~【砖厂浪人/原创PV付】「依梦·洛拾_企划5.0」”，投稿者“青天纤云-TsingClouds”，投稿日期 2022-07-04。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip` 及公开网页检索）：实时核验发现本条存在双版本信息混同——（1）表内所引 [BV1gL4y1A7xd](https://www.bilibili.com/video/BV1gL4y1A7xd/)（UP主：青天纤云-TsingClouds［UID 85722894］，2022-07-04，实时播放量 90133，合作栏调校：纳兰思绫、Akashic以太）实为 2022 年 VOCALOID 本家版，且原表 `调教: 鬼面P` 疑误采自该简介所附姊妹曲《山塘恋雨》；（2）曲名后缀“（ACE Studio AI）”则对应砖厂浪人（UID 2664345）于 2023-01-14 投稿的 `BV1pG4y1c7sL`（标题“【洛天依AI乐正绫AI原创曲】《平江午茶》再来清茶一杯！【2023AI.ver】”，实时播放量 30202，对应本地 VocaDB 快照 `S/635903`）。因无法单方面裁定本条应归属 2022 VC 版还是 2023 AI 版，暂保留未升级状态。待核实字段：目标版本归属（VC版 vs 2023AI版）、视频ID、引擎及调教署名。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/video/BV1gL4y1A7xd/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/video/BV1gL4y1A7xd/)
