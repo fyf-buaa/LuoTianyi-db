@@ -3,9 +3,9 @@
   "baseline_date": "2026-11-29",
   "baseline_commit": "f9a5a185",
   "totals": {
-    "batches_landed": 72,
-    "files_verified_or_checked": 5731,
-    "source_entries_logged": 4142
+    "batches_landed": 73,
+    "files_verified_or_checked": 5824,
+    "source_entries_logged": 4279
   },
   "landed_batches": [
     {
@@ -1796,6 +1796,23 @@
       "artifacts": {
         "batch_log": "qa/audit-2026-12-04/batches/music-r8-2-Batch_056.json",
         "source_log": "qa/audit-2026-12-04/sources/music-r8-2-Batch_056.json"
+      }
+    },
+    {
+      "batch_id": "Batch_055",
+      "worker": "music-r8-1",
+      "verifier": "verifier-music",
+      "worker_commit": "b8bef9db74e2690d52a9bd2a21ed158786aee957",
+      "merge_commit": "249995616d21010a3147aa15f3eb476b5461a221",
+      "files_checked": 93,
+      "entities_processed": 49,
+      "verified_or_updated": 38,
+      "retained_unresolved": 11,
+      "source_entries": 137,
+      "notes": "49 non-M0 entities (1 skipped M0: music:shizhonghuaixiang; 9 already_upgraded_refreshed, 3 verified_upgraded_existing_bv, 20 verified_newly_resolved, 2 verified_vocadb_and_netease, 4 verified_netease_only, 11 unresolved) across 93 copy files.",
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/music-r8-1-Batch_055.json",
+        "source_log": "qa/audit-2026-12-04/sources/music-r8-1-Batch_055.json"
       }
     }
   ]
