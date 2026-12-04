@@ -118444,7 +118444,7 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -118452,26 +118452,39 @@
     "has_videoid": false,
     "has_plays": false,
     "has_placeholder": false,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://music.163.com/#/song?id=550557625",
+      "https://music.163.com/#/album?id=38232181",
+      "https://music.163.com/api/song/detail/?id=550557625&ids=%5B550557625%5D",
+      "https://music.163.com/api/song/lyric?id=550557625&lv=1"
     ],
-    "lines": 44,
-    "sha256": "e05f9edb48009537d0af26bc6eee3a9e08a51370a70d91bdea443ea52f60ccc4",
+    "lines": 80,
+    "sha256": "45a951e1c8e1e8d2a293d1ad0b0d81bb68698923f75b1a1469e63e77135af7b1",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified"
+      "标签": "recorded_not_fact_verified",
+      "作词": "recorded_not_fact_verified",
+      "作曲": "recorded_not_fact_verified",
+      "编曲": "missing",
+      "调教": "missing",
+      "视频ID": "missing",
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "shentuxiaop",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2018-04-05"
   },
   {
     "file": "music\\shennvpiguan.md",
@@ -118491,10 +118504,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1kS4y1T7kK"
+      "https://www.bilibili.com/video/BV1kS4y1T7kK/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1kS4y1T7kK"
     ],
-    "lines": 48,
-    "sha256": "ac047f13ce0ad87baf05d34ae2244af7c3e32fd43d3e92854f764f30d13d2673",
+    "lines": 49,
+    "sha256": "d4174a62a2126d9e7257aa63711c9f0f3ef4effd34b3e28f7afad4419692daf6",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -118503,7 +118517,14 @@
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified"
+      "标签": "recorded_not_fact_verified",
+      "作词": "missing",
+      "作曲": "missing",
+      "编曲": "missing",
+      "调教": "missing",
+      "视频ID": "missing",
+      "播放量": "missing",
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "regretful-love",
     "singer_field": "core:luo-tian-yi"
@@ -118511,41 +118532,6 @@
   {
     "file": "music\\shenpanyouxi.md",
     "slug": "shenpanyouxi",
-    "has_title": true,
-    "has_creator_slug": true,
-    "has_singer": true,
-    "has_date": false,
-    "has_platform": true,
-    "has_engine": true,
-    "has_style": true,
-    "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
-    "has_placeholder": false,
-    "has_bare_bilibili_url": true,
-    "has_wrong_heading": false,
-    "has_source_section": true,
-    "source_urls": [
-      "https://www.bilibili.com/"
-    ],
-    "lines": 44,
-    "sha256": "b36f880b25d3a50779103a15806dcb3bebc5a9ae0860fc4cfeeba2e1dea52f97",
-    "field_status": {
-      "曲名": "recorded_not_fact_verified",
-      "P主": "recorded_not_fact_verified",
-      "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
-      "首发平台": "recorded_not_fact_verified",
-      "引擎": "recorded_not_fact_verified",
-      "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified"
-    },
-    "creator_slug": "huashuir",
-    "singer_field": "core:luo-tian-yi"
-  },
-  {
-    "file": "music\\shenshi.md",
-    "slug": "shenshi",
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
@@ -118561,10 +118547,13 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1vipnzZEBD"
+      "https://music.163.com/#/song?id=2665908252",
+      "https://music.163.com/#/album?id=131937515",
+      "https://music.163.com/api/song/detail/?id=2665908252&ids=%5B2665908252%5D",
+      "https://music.163.com/api/song/lyric?id=2665908252&lv=1"
     ],
-    "lines": 52,
-    "sha256": "a530db979a3bea4c3f61ad534763ac8f68f15c89fc277a263a7097e13f95133f",
+    "lines": 80,
+    "sha256": "e0048722c6b7a5a602efb3757828af3c1679c053a461b5f8e9ba6dfc360fa78a",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -118573,11 +118562,69 @@
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified"
+      "标签": "recorded_not_fact_verified",
+      "作词": "recorded_not_fact_verified",
+      "作曲": "recorded_not_fact_verified",
+      "编曲": "recorded_not_fact_verified",
+      "调教": "missing",
+      "视频ID": "missing",
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
+    },
+    "creator_slug": "huashuir",
+    "singer_field": "core:luo-tian-yi",
+    "date": "2021-08-18"
+  },
+  {
+    "file": "music\\shenshi.md",
+    "slug": "shenshi",
+    "has_title": true,
+    "has_creator_slug": true,
+    "has_singer": true,
+    "has_date": true,
+    "has_platform": true,
+    "has_engine": true,
+    "has_style": true,
+    "has_tags": true,
+    "has_videoid": true,
+    "has_plays": true,
+    "has_placeholder": false,
+    "has_bare_bilibili_url": false,
+    "has_wrong_heading": false,
+    "has_source_section": true,
+    "source_urls": [
+      "https://www.bilibili.com/video/BV1vipnzZEBD/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1vipnzZEBD"
+    ],
+    "lines": 96,
+    "sha256": "13d8f5d0459c4ac970c47afca98bda263b392b3b398c20d978be79cf79c7b84c",
+    "field_status": {
+      "曲名": "recorded_not_fact_verified",
+      "P主": "recorded_not_fact_verified",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
+      "首发平台": "recorded_not_fact_verified",
+      "引擎": "recorded_not_fact_verified",
+      "风格": "recorded_not_fact_verified",
+      "标签": "recorded_not_fact_verified",
+      "作词": "missing",
+      "作曲": "missing",
+      "编曲": "missing",
+      "调教": "recorded_not_fact_verified",
+      "混音": "recorded_not_fact_verified",
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "kunki114514",
     "singer_field": "core:luo-tian-yi",
-    "date": "2025-09-14"
+    "date": "2025-09-14",
+    "videoid": "BV1vipnzZEBD",
+    "plays_raw": "24080"
   },
   {
     "file": "music\\shenshidemeiguihua.md",
@@ -118585,7 +118632,7 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -118593,26 +118640,39 @@
     "has_videoid": false,
     "has_plays": false,
     "has_placeholder": false,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://music.163.com/#/song?id=504524269",
+      "https://music.163.com/#/album?id=36157060",
+      "https://music.163.com/api/song/detail/?id=504524269&ids=%5B504524269%5D",
+      "https://music.163.com/api/song/lyric?id=504524269&lv=1"
     ],
-    "lines": 44,
-    "sha256": "f1190cc0af5cb75f90fa1e2aa659556be7ba71a2c1a9773ebe7a5c1e40f86682",
+    "lines": 81,
+    "sha256": "8f1d2f7297062059f0a21d55c7cc03dac8097284cd24234bed50a227411bc2f8",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified"
+      "标签": "recorded_not_fact_verified",
+      "作词": "recorded_not_fact_verified",
+      "作曲": "recorded_not_fact_verified",
+      "编曲": "missing",
+      "调教": "recorded_not_fact_verified",
+      "视频ID": "missing",
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "xingren",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2017-09-07"
   },
   {
     "file": "music\\shenshuo.md",
@@ -118635,10 +118695,13 @@
       "https://www.bilibili.com/video/BV1gz4y1k7Zw/",
       "https://vocadb.net/S/556000",
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1gz4y1k7Zw",
-      "https://www.bilibili.com/video/BV1gz4y1k7Zw"
+      "https://music.163.com/#/song?id=1804819176",
+      "https://music.163.com/#/album?id=120471189",
+      "https://music.163.com/api/song/detail/?id=1804819176&ids=%5B1804819176%5D",
+      "https://music.163.com/api/song/lyric?id=1804819176&lv=1"
     ],
-    "lines": 85,
-    "sha256": "8a5fe2f5b24cb7c933c1e4695c03a505447a888c43fd8b49e9fcca7a162c4ba2",
+    "lines": 110,
+    "sha256": "8c1db5b0667e6e6f638a45639ee03d0b0ca1d5cd767ab3da319ed989e15667d4",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -118648,18 +118711,26 @@
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
       "标签": "recorded_not_fact_verified",
-      "B站投稿日期": "recorded_not_fact_verified",
-      "VocaDB": "recorded_not_fact_verified",
-      "播放量查询时间": "recorded_not_fact_verified",
-      "核验状态": "recorded_not_fact_verified",
+      "作词": "recorded_not_fact_verified",
+      "作曲": "recorded_not_fact_verified",
+      "编曲": "recorded_not_fact_verified",
+      "调教": "recorded_not_fact_verified",
+      "混音": "recorded_not_fact_verified",
       "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "zhuxiaoshengzoki",
     "singer_field": "core:luo-tian-yi",
     "date": "2020-11-27",
     "videoid": "BV1gz4y1k7Zw",
-    "plays_raw": "127760"
+    "plays_raw": "127783"
   },
   {
     "file": "music\\shentijinqianmiwang.md",
@@ -118667,7 +118738,7 @@
     "has_title": true,
     "has_creator_slug": true,
     "has_singer": true,
-    "has_date": false,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -118675,26 +118746,38 @@
     "has_videoid": false,
     "has_plays": false,
     "has_placeholder": false,
-    "has_bare_bilibili_url": true,
+    "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://music.163.com/#/song?id=1475397605",
+      "https://music.163.com/#/album?id=94680151",
+      "https://music.163.com/api/song/detail/?id=1475397605&ids=%5B1475397605%5D"
     ],
-    "lines": 44,
-    "sha256": "04c90f3ed061d88263521559d9da8062c52ca8cd61cf1edf7d019bb014b80aee",
+    "lines": 76,
+    "sha256": "b19bc0c34819075befeaf25d88781a12ca48ecad84888e802ae29a7b66579cf0",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "发行日期": "missing",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified"
+      "标签": "recorded_not_fact_verified",
+      "作词": "missing",
+      "作曲": "missing",
+      "编曲": "missing",
+      "调教": "missing",
+      "视频ID": "missing",
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "aolianduohuanxiangqupbuyueshuicangqpanqingp",
-    "singer_field": "core:luo-tian-yi"
+    "singer_field": "core:luo-tian-yi",
+    "date": "2020-08-31"
   },
   {
     "file": "music\\shenxingzaowu.md",
@@ -118714,31 +118797,44 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1dHrhYWE48"
+      "https://www.bilibili.com/video/BV1dHrhYWE48/",
+      "https://vocadb.net/S/810540",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1dHrhYWE48",
+      "https://music.163.com/#/song?id=2667278376",
+      "https://music.163.com/#/album?id=251144858",
+      "https://music.163.com/api/song/detail/?id=2667278376&ids=%5B2667278376%5D"
     ],
-    "lines": 49,
-    "sha256": "979140f385c3f1aef0cb0f50da9557fe31b138faa93364cda8f7465541a220f8",
+    "lines": 108,
+    "sha256": "083eead5cf7d06e8a83b599a7ca226f588b46dc121c1c1057fbccc774c6323e5",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "作词": "recorded_not_fact_verified",
-      "作曲": "recorded_not_fact_verified",
-      "编曲": "recorded_not_fact_verified",
-      "调教": "recorded_not_fact_verified",
-      "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified",
       "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified"
+      "标签": "recorded_not_fact_verified",
+      "作词": "recorded_not_fact_verified",
+      "作曲": "recorded_not_fact_verified",
+      "编曲": "recorded_not_fact_verified",
+      "调教": "recorded_not_fact_verified",
+      "混音": "recorded_not_fact_verified",
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "秦欲坠",
     "singer_field": "core:luo-tian-yi",
     "date": "2025-01-18",
     "videoid": "BV1dHrhYWE48",
-    "plays_raw": "约1.0万"
+    "plays_raw": "10909"
   },
   {
     "file": "music\\shenyeazhai.md",
@@ -118758,31 +118854,41 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/video/BV1ps4y1674J"
+      "https://www.bilibili.com/video/BV1ps4y1674J/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1ps4y1674J",
+      "https://music.163.com/#/song?id=2061235919",
+      "https://music.163.com/#/album?id=168823583",
+      "https://music.163.com/api/song/detail/?id=2061235919&ids=%5B2061235919%5D",
+      "https://music.163.com/api/song/lyric?id=2061235919&lv=1"
     ],
-    "lines": 46,
-    "sha256": "bd449bb4c8fe94f9a42fa469684d5212fa173cf21f5ad44132e3d724aa3cd4df",
+    "lines": 87,
+    "sha256": "05fb60d00301851501eb96227d91dca3c4d6b3047953b5c9e0a9907670de01b5",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "作词": "recorded_not_fact_verified",
-      "作曲": "recorded_not_fact_verified",
-      "编曲": "recorded_not_fact_verified",
-      "调教": "recorded_not_fact_verified",
-      "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified",
       "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified"
+      "标签": "recorded_not_fact_verified",
+      "作词": "recorded_not_fact_verified",
+      "作曲": "recorded_not_fact_verified",
+      "编曲": "recorded_not_fact_verified",
+      "调教": "explicitly_unverified",
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "linchew",
     "singer_field": "core:luo-tian-yi",
     "date": "2023-07-04",
     "videoid": "BV1ps4y1674J",
-    "plays_raw": "约1.1万"
+    "plays_raw": "11155"
   },
   {
     "file": "music\\shenyedianduyangwangxingkong.md",
@@ -118795,38 +118901,48 @@
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
+    "has_videoid": true,
     "has_plays": true,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=深夜12点45度仰望星空+洛天依"
+      "https://www.bilibili.com/video/BV1fm4y177sx/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1fm4y177sx",
+      "https://music.163.com/#/song?id=2064642286",
+      "https://music.163.com/#/album?id=169734324",
+      "https://music.163.com/api/song/detail/?id=2064642286&ids=%5B2064642286%5D",
+      "https://music.163.com/api/song/lyric?id=2064642286&lv=1"
     ],
-    "lines": 42,
-    "sha256": "0954e10449a069b420cafe0ccd91b73180f752725c12de9a4bf3dc7125e6d61b",
+    "lines": 81,
+    "sha256": "d37c3c65be91a778218fbbcacd91c13671c2faf56f6bee67a8766c345016ae8e",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
+      "首发平台": "recorded_not_fact_verified",
+      "引擎": "recorded_not_fact_verified",
+      "风格": "recorded_not_fact_verified",
+      "标签": "recorded_not_fact_verified",
       "作词": "recorded_not_fact_verified",
       "作曲": "recorded_not_fact_verified",
       "编曲": "recorded_not_fact_verified",
       "调教": "recorded_not_fact_verified",
       "视频ID": "recorded_not_fact_verified",
       "播放量": "recorded_not_fact_verified",
-      "发行日期": "recorded_not_fact_verified",
-      "首发平台": "recorded_not_fact_verified",
-      "引擎": "recorded_not_fact_verified",
-      "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified"
+      "B站投稿日期": "recorded_not_fact_verified",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
     "creator_slug": "李子プラーム",
     "singer_field": "core:luo-tian-yi",
     "date": "2023-07-12",
-    "videoid": "待确认",
-    "plays_raw": "约8230"
+    "videoid": "BV1fm4y177sx",
+    "plays_raw": "828"
   },
   {
     "file": "music\\shenyemobingqi.md",
@@ -118849,27 +118965,33 @@
       "https://www.bilibili.com/video/BV1Jt42157Mp/",
       "https://vocadb.net/S/714400",
       "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jt42157Mp",
-      "https://www.bilibili.com/video/BV1Jt42157Mp"
+      "https://music.163.com/#/song?id=2139784666",
+      "https://music.163.com/#/album?id=190226312",
+      "https://music.163.com/api/song/detail/?id=2139784666&ids=%5B2139784666%5D"
     ],
-    "lines": 75,
-    "sha256": "c316a9e66061d1d367d4eff1ce09a76e4787b1c81eba4dcb38fcd8d1ed99e217",
+    "lines": 93,
+    "sha256": "766dd72276da99ca9bb63b74877f4377f27fae76060dc45d69ae9d62aaba3381",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "作词": "recorded_not_fact_verified",
-      "作曲": "recorded_not_fact_verified",
-      "编曲": "recorded_not_fact_verified",
-      "调教": "recorded_not_fact_verified",
-      "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified",
       "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "explicitly_unverified",
       "风格": "recorded_not_fact_verified",
       "标签": "recorded_not_fact_verified",
+      "作词": "recorded_not_fact_verified",
+      "作曲": "recorded_not_fact_verified",
+      "编曲": "recorded_not_fact_verified",
+      "调教": "recorded_not_fact_verified",
+      "混音": "recorded_not_fact_verified",
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
       "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
       "核验状态": "recorded_not_fact_verified"
     },
@@ -118877,7 +118999,7 @@
     "singer_field": "core:luo-tian-yi",
     "date": "2024-03-15",
     "videoid": "BV1Jt42157Mp",
-    "plays_raw": "40752"
+    "plays_raw": "40781"
   },
   {
     "file": "music\\shenyeshiren.md",
@@ -118900,27 +119022,33 @@
       "https://www.bilibili.com/video/BV16s411Y7Si/",
       "https://vocadb.net/S/141717",
       "https://api.bilibili.com/x/web-interface/view?bvid=BV16s411Y7Si",
-      "https://www.bilibili.com/video/BV16s411Y7Si"
+      "https://music.163.com/#/song?id=477936261",
+      "https://music.163.com/#/album?id=154800348",
+      "https://music.163.com/api/song/detail/?id=477936261&ids=%5B477936261%5D",
+      "https://music.163.com/api/song/lyric?id=477936261&lv=1"
     ],
-    "lines": 70,
-    "sha256": "f2977232e562c444152d676abd6189e024668179cd04032ed1fe70555ac4ffb9",
+    "lines": 81,
+    "sha256": "78b2534cc4273a19edad701a358ee2be9dca2e46904a5e93d142c2efe03589c1",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
       "演唱": "recorded_not_fact_verified",
-      "作词": "recorded_not_fact_verified",
-      "作曲": "recorded_not_fact_verified",
-      "编曲": "recorded_not_fact_verified",
-      "调教": "recorded_not_fact_verified",
-      "视频ID": "recorded_not_fact_verified",
-      "播放量": "recorded_not_fact_verified",
       "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
       "标签": "recorded_not_fact_verified",
+      "作词": "recorded_not_fact_verified",
+      "作曲": "recorded_not_fact_verified",
+      "编曲": "recorded_not_fact_verified",
+      "调教": "explicitly_unverified",
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
       "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
       "VocaDB": "recorded_not_fact_verified",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
       "播放量查询时间": "recorded_not_fact_verified",
       "核验状态": "recorded_not_fact_verified"
     },
@@ -118928,7 +119056,7 @@
     "singer_field": "core:luo-tian-yi, member:yan-he",
     "date": "2016-12-05",
     "videoid": "BV16s411Y7Si",
-    "plays_raw": "6737328"
+    "plays_raw": "6744264"
   },
   {
     "file": "music\\shenyuanlidejiushu.md",
@@ -118948,10 +119076,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://www.bilibili.com/"
+      "https://www.bilibili.com/",
+      "https://music.163.com/#/song?id=2097469162"
     ],
-    "lines": 43,
-    "sha256": "10cdb25eeeb3b9ee81fd6977faa7ebf3f0fb6c0d0657ae739ae3e9334d824b4e",
+    "lines": 48,
+    "sha256": "cca6f15210b64559fe77ed4f7f3df400096bbc5fef7026e9de4e27f73de42c63",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -118966,7 +119095,8 @@
       "编曲": "missing",
       "调教": "missing",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "lvyegesongzhe",
     "singer_field": "core:luo-tian-yi"
@@ -118976,49 +119106,63 @@
     "slug": "shianchubenjiameimuyixi",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+眉目依稀"
+      "https://www.bilibili.com/video/BV1sh4y1w7Mu/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1sh4y1w7Mu",
+      "https://music.163.com/#/song?id=2070636127",
+      "https://music.163.com/#/album?id=171331795",
+      "https://music.163.com/api/song/detail/?id=2070636127&ids=%5B2070636127%5D",
+      "https://music.163.com/api/song/lyric?id=2070636127&lv=1"
     ],
-    "lines": 45,
-    "sha256": "9e77ae6b60b45e48235913e59b2a92c36aa7a190ca9d1ca5da0c601b8184c1e5",
+    "lines": 91,
+    "sha256": "320b0ed690e43405b29910b1807b98a1754cb8faf7e4fb37474fe2cb75132d09",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
       "标签": "recorded_not_fact_verified",
-      "作词": "missing",
-      "作曲": "missing",
-      "编曲": "missing",
-      "调教": "missing",
-      "视频ID": "missing",
-      "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "作词": "recorded_not_fact_verified",
+      "作曲": "recorded_not_fact_verified",
+      "编曲": "recorded_not_fact_verified",
+      "调教": "recorded_not_fact_verified",
+      "混音": "recorded_not_fact_verified",
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
-    "creator_slug": "youshanlei"
+    "creator_slug": "youshanlei",
+    "singer_field": "member:shi-an",
+    "date": "2023-08-05",
+    "videoid": "BV1sh4y1w7Mu",
+    "plays_raw": "3244"
   },
   {
     "file": "music\\shianchulianrijisuohun.md",
     "slug": "shianchulianrijisuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119030,15 +119174,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+初恋日记"
+      "https://music.163.com/#/song?id=2026122293",
+      "https://music.163.com/#/album?id=160823605",
+      "https://music.163.com/api/song/detail/?id=2026122293&ids=%5B2026122293%5D"
     ],
-    "lines": 45,
-    "sha256": "549755fb5f09367e17a3e1f25212812300919ff0ad779a9a8c9a26136b6dc153",
+    "lines": 69,
+    "sha256": "96b827190a1597154928b617c28baa544e3ec8e477d2ac60e120fdf73dfb90e8",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119049,17 +119195,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2023-02-28"
   },
   {
     "file": "music\\shiandaitiwosuohun.md",
     "slug": "shiandaitiwosuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119071,15 +119221,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+代替我"
+      "https://music.163.com/#/song?id=2055617425",
+      "https://music.163.com/#/album?id=167511602",
+      "https://music.163.com/api/song/detail/?id=2055617425&ids=%5B2055617425%5D"
     ],
-    "lines": 45,
-    "sha256": "ac3eab46b55a6434f79f4f0362c892cbb0baae43fc5022b83a12f0c3db8b313e",
+    "lines": 69,
+    "sha256": "f230a821c19b49123e4ec3b525b79d794385edd7c8553633191c224bb22e05ae",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119090,9 +119242,13 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2023-06-14"
   },
   {
     "file": "music\\shiandididaxindiantusuohun.md",
@@ -119114,8 +119270,8 @@
     "source_urls": [
       "https://search.bilibili.com/all?keyword=诗岸+滴滴答心电图"
     ],
-    "lines": 45,
-    "sha256": "29be89416cde0e0bcc1a67851c6b16108ab48f09a12577852c53d62bd88894db",
+    "lines": 49,
+    "sha256": "d4d3c42bd74c2420c9485cf8101e731ab9362d508a699c2b2946be91d46f2e94",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -119131,7 +119287,7 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "taoli"
   },
@@ -119153,10 +119309,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+第三列地狱"
+      "https://search.bilibili.com/all?keyword=诗岸+第三列地狱",
+      "https://music.163.com/#/song?id=1822845103"
     ],
-    "lines": 45,
-    "sha256": "2414c101047f4c6c4e1e8de139055ca057fe9d565d4a40608e6d23eb73ac92a8",
+    "lines": 50,
+    "sha256": "77c4056fbfe4871dc55113113815cca70903a54eda40a826eca9b9a7a3b999bc",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -119172,7 +119329,7 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "taoli"
   },
@@ -119181,8 +119338,8 @@
     "slug": "shiandongjingtaidixiong",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119194,15 +119351,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+东京泰迪熊"
+      "https://music.163.com/#/song?id=1500492334",
+      "https://music.163.com/#/album?id=84960672",
+      "https://music.163.com/api/song/detail/?id=1500492334&ids=%5B1500492334%5D"
     ],
-    "lines": 45,
-    "sha256": "34ba02140662ecfed17f201c80f44938d8fc283de436ea7c23d256bb8191f7fe",
+    "lines": 69,
+    "sha256": "db72ae6fb40423b989b57995efb1db7ca8b64e20069fca84c887a6d1b6cef5be",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119213,17 +119372,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2020-01-14"
   },
   {
     "file": "music\\shianduimamabaomixiaomiezhengjushaonvchunjiesuohun.md",
     "slug": "shianduimamabaomixiaomiezhengjushaonvchunjiesuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119235,15 +119398,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+消灭证据+少女纯洁"
+      "https://music.163.com/#/song?id=1973406563",
+      "https://music.163.com/#/album?id=149951444",
+      "https://music.163.com/api/song/detail/?id=1973406563&ids=%5B1973406563%5D"
     ],
-    "lines": 45,
-    "sha256": "dee2757417914837deea812ae2dafd07d33f7d03a789cf8700142b345377fb40",
+    "lines": 69,
+    "sha256": "48fbbf90de991bb76909292f0e3881a606ff0f09ad0365ff778e92db3a1ddb07",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119254,17 +119419,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2022-08-18"
   },
   {
     "file": "music\\shianenvy-babysuohun.md",
     "slug": "shianenvy-babysuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119276,15 +119445,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+envy+baby"
+      "https://music.163.com/#/song?id=1822482642",
+      "https://music.163.com/#/album?id=123408050",
+      "https://music.163.com/api/song/detail/?id=1822482642&ids=%5B1822482642%5D"
     ],
-    "lines": 45,
-    "sha256": "e6ffc895f393b561234dc3f961840a4765e9a4ecf058be3620341164ea9825fe",
+    "lines": 69,
+    "sha256": "cccd758f592034df2e74d584605b8bc2dacd2c25a7b925a15f9beda646364131",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119295,17 +119466,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-02-23"
   },
   {
     "file": "music\\shianexpressuohun.md",
     "slug": "shianexpressuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119317,15 +119492,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+expres"
+      "https://music.163.com/#/song?id=1830258582",
+      "https://music.163.com/#/album?id=124292121",
+      "https://music.163.com/api/song/detail/?id=1830258582&ids=%5B1830258582%5D"
     ],
-    "lines": 45,
-    "sha256": "97aa82a273a520327777d1d2ff5483174e0fada29317a31e6f8fe4731c3170fc",
+    "lines": 69,
+    "sha256": "78a4edfd12c38808bd516107863dcc2c7539b9e645377df7f4a9d1b6621c0037",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119336,9 +119513,13 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-03-17"
   },
   {
     "file": "music\\shianfanchangnaishui.md",
@@ -119358,10 +119539,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+奶水+翻唱"
+      "https://search.bilibili.com/all?keyword=诗岸+奶水+翻唱",
+      "https://music.163.com/#/song?id=1434554285"
     ],
-    "lines": 45,
-    "sha256": "9159e3c87aba342ed84c33a3263e10b7772fca2198c3cb1c83189601e04cb9e9",
+    "lines": 50,
+    "sha256": "f747db217bea48642654e847e6990328ec5459ee52a04340c4c783cedbcf72e8",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -119377,7 +119559,7 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "yugulubaijiyu"
   },
@@ -119401,8 +119583,8 @@
     "source_urls": [
       "https://search.bilibili.com/all?keyword=诗岸+蒸发都市+翻唱"
     ],
-    "lines": 45,
-    "sha256": "00a1f395b5aeffc673927d95462b39d246062c7c68545c5325727c887276a86e",
+    "lines": 49,
+    "sha256": "d9e6c64550026ad7de309a67a5967410cfcc5174b08934aa22ab2aab08d93549",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -119418,7 +119600,7 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "yugulubaijiyu"
   },
@@ -119427,8 +119609,8 @@
     "slug": "shianfanlunwuyongsuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119440,15 +119622,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+反论无用"
+      "https://music.163.com/#/song?id=1814851470",
+      "https://music.163.com/#/album?id=122102070",
+      "https://music.163.com/api/song/detail/?id=1814851470&ids=%5B1814851470%5D"
     ],
-    "lines": 45,
-    "sha256": "84e4cb550e179106c251c5c9e0a70741890398b9d09d2c87ef2736afd01ceef0",
+    "lines": 69,
+    "sha256": "b8bb42e07ec70cb9954c4465bf22240d200b2465e96ee9f3297dcd582a541290",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119459,17 +119643,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-01-25"
   },
   {
     "file": "music\\shianfeibenyisuohun.md",
     "slug": "shianfeibenyisuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119481,15 +119669,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+非本意"
+      "https://music.163.com/#/song?id=1877777142",
+      "https://music.163.com/#/album?id=133153494",
+      "https://music.163.com/api/song/detail/?id=1877777142&ids=%5B1877777142%5D"
     ],
-    "lines": 45,
-    "sha256": "f969506fdbbdfc16d220aa283f88af19b3caf98140881f63bc864e87fd3a8608",
+    "lines": 69,
+    "sha256": "7f6381eeaee22a7089e4c08f8b2c5488be52ac7ce01c3a3cfac68fb9a3d932f7",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119500,17 +119690,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-09-13"
   },
   {
     "file": "music\\shianfeigongkaisuohun.md",
     "slug": "shianfeigongkaisuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119522,15 +119716,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+非公开"
+      "https://music.163.com/#/song?id=1928124237",
+      "https://music.163.com/#/album?id=141795136",
+      "https://music.163.com/api/song/detail/?id=1928124237&ids=%5B1928124237%5D"
     ],
-    "lines": 45,
-    "sha256": "28817580da634934fab2e820d66e196067ea2ec92260c5a448c16a78ab9b797b",
+    "lines": 69,
+    "sha256": "7fb5701ec72f3d0121cef5da2cc38e04484ed4b52f183169ae2e2b7bfa1a487e",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119541,17 +119737,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2022-03-14"
   },
   {
     "file": "music\\shianfeitongxinsuohun.md",
     "slug": "shianfeitongxinsuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119563,15 +119763,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+非同心"
+      "https://music.163.com/#/song?id=1883952351",
+      "https://music.163.com/#/album?id=134214904",
+      "https://music.163.com/api/song/detail/?id=1883952351&ids=%5B1883952351%5D"
     ],
-    "lines": 45,
-    "sha256": "7cf7247d2814a3dc1bcd6026a12a87b00487ea6b8c8c7daa1b15c75001ddb2af",
+    "lines": 69,
+    "sha256": "f54ee1e28cbea49fba92faa77fbd0e60d3b24a56a6d5bbc249deee8ea1b14074",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119582,17 +119784,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-10-04"
   },
   {
     "file": "music\\shianfeiwanmeisuohun.md",
     "slug": "shianfeiwanmeisuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119604,15 +119810,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+非完美"
+      "https://music.163.com/#/song?id=1820354124",
+      "https://music.163.com/#/album?id=123064055",
+      "https://music.163.com/api/song/detail/?id=1820354124&ids=%5B1820354124%5D"
     ],
-    "lines": 45,
-    "sha256": "fd194741d417b56e35ff35af675cee26a8b8c435004c68863e4fbb6a4636b4c8",
+    "lines": 69,
+    "sha256": "f081200dd5a0396ba24d1a7ebd6ba533d1df851253546c6342c4ad39b3d0fbd8",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119623,17 +119831,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-02-14"
   },
   {
     "file": "music\\shianfeizhenshisuohun.md",
     "slug": "shianfeizhenshisuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119645,15 +119857,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+非真实"
+      "https://music.163.com/#/song?id=1821450209",
+      "https://music.163.com/#/album?id=123242025",
+      "https://music.163.com/api/song/detail/?id=1821450209&ids=%5B1821450209%5D"
     ],
-    "lines": 45,
-    "sha256": "3442898d65db4e06d872e8fca008061f9be1493cdd2dd0af178e9e656fc29326",
+    "lines": 69,
+    "sha256": "1c9a33933fb036062f1a62f1da9e68030687953fe9daaec908c9d3660f85f3a0",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119664,17 +119878,21 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-02-19"
   },
   {
     "file": "music\\shianfengmirijisuohun.md",
     "slug": "shianfengmirijisuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119686,15 +119904,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸+蜂蜜日记"
+      "https://music.163.com/#/song?id=2679230799",
+      "https://music.163.com/#/album?id=264113589",
+      "https://music.163.com/api/song/detail/?id=2679230799&ids=%5B2679230799%5D"
     ],
-    "lines": 45,
-    "sha256": "afcd119efd181cd1f545a34bbdf508339801c7b0dd292fa6ba2d73cf2cd56c4e",
+    "lines": 69,
+    "sha256": "f2f3f9b74d7443cd83ef54be00030e90e85acf3b83d8d55c600746871e105baa",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119705,36 +119925,42 @@
       "调教": "missing",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2025-02-27"
   },
   {
     "file": "music\\shiankatasuohun.md",
     "slug": "shiankatasuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
+    "has_singer": true,
     "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
     "has_videoid": false,
-    "has_plays": true,
+    "has_plays": false,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸%20KATA%20缩混"
+      "https://music.163.com/#/song?id=1950111701",
+      "https://music.163.com/#/album?id=145426658",
+      "https://music.163.com/api/song/detail/?id=1950111701&ids=%5B1950111701%5D"
     ],
-    "lines": 42,
-    "sha256": "2c49e96fa3c878e62ac965a9aab9f52164167ac4ab92a4f82a00b3e75ce212b8",
+    "lines": 67,
+    "sha256": "b3dded843e10d1fb270476f3bf5899be5c4ca1b5f7318f18289b32f1fe4f921b",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
+      "演唱": "recorded_not_fact_verified",
       "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
@@ -119743,40 +119969,45 @@
       "作词": "missing",
       "作曲": "missing",
       "编曲": "missing",
-      "调教": "recorded_not_fact_verified",
+      "调教": "explicitly_unverified",
       "视频ID": "missing",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "taoli",
-    "date": "2022-05-23",
-    "plays_raw": "约3.1万"
+    "singer_field": "member:shi-an",
+    "date": "2022-05-23"
   },
   {
     "file": "music\\shiankill-my-name.md",
     "slug": "shiankill-my-name",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
+    "has_singer": true,
     "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
     "has_videoid": false,
-    "has_plays": true,
+    "has_plays": false,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸%20kill%20my%20name"
+      "https://music.163.com/#/song?id=1805236369",
+      "https://music.163.com/#/album?id=120439925",
+      "https://music.163.com/api/song/detail/?id=1805236369&ids=%5B1805236369%5D"
     ],
-    "lines": 42,
-    "sha256": "b8090e53dac44bc53651e14b606477e2c6b8d8ca82a0717134c13f560002ad81",
+    "lines": 67,
+    "sha256": "6b899a6bc7411e7c4f6bedb8a83bfc5ead7d16be42207d2ea81993067abbb7db",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
+      "演唱": "recorded_not_fact_verified",
       "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
@@ -119785,21 +120016,24 @@
       "作词": "missing",
       "作曲": "missing",
       "编曲": "missing",
-      "调教": "recorded_not_fact_verified",
+      "调教": "explicitly_unverified",
       "视频ID": "missing",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "taoli",
-    "date": "2020-12-18",
-    "plays_raw": "约3.3万"
+    "singer_field": "member:shi-an",
+    "date": "2020-12-18"
   },
   {
     "file": "music\\shiankitsune-no-madosuohun.md",
     "slug": "shiankitsune-no-madosuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119810,14 +120044,18 @@
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "063c9beec120bc0ac957690c3d35037f3e3f98165ff0db8f3d3059a1d07b8250",
+    "source_urls": [
+      "https://music.163.com/#/song?id=1920427798",
+      "https://music.163.com/#/album?id=140392793",
+      "https://music.163.com/api/song/detail/?id=1920427798&ids=%5B1920427798%5D"
+    ],
+    "lines": 67,
+    "sha256": "7dc9055e467361f991980a21ca33468501002c9d1c21b8dc0f727bff5e4bd1aa",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119827,17 +120065,22 @@
       "编曲": "missing",
       "调教": "missing",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an, 铃爱莉（虚拟歌手；本库未设对应member标识）",
+    "date": "2022-02-14"
   },
   {
     "file": "music\\shiankuaimiananmianshenghuosuohun.md",
     "slug": "shiankuaimiananmianshenghuosuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119848,14 +120091,18 @@
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "02ba508057a0a7fb0d3e3b653db12651663159b775a98125034ec1cc7b884ae0",
+    "source_urls": [
+      "https://music.163.com/#/song?id=1811029808",
+      "https://music.163.com/#/album?id=121438356",
+      "https://music.163.com/api/song/detail/?id=1811029808&ids=%5B1811029808%5D"
+    ],
+    "lines": 67,
+    "sha256": "ef5488751f23650e22061d0e8164b6362eb989cf257116a04ff9a56ea2cdef3b",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119865,17 +120112,22 @@
       "编曲": "missing",
       "调教": "missing",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-01-19"
   },
   {
     "file": "music\\shianliurizhishisuohun.md",
     "slug": "shianliurizhishisuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119886,14 +120138,18 @@
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "4be06c12c2dfea8feab0d3533ca4e19faa51aa8c6773c58cdf7a9affe5b9004b",
+    "source_urls": [
+      "https://music.163.com/#/song?id=1820042510",
+      "https://music.163.com/#/album?id=122928607",
+      "https://music.163.com/api/song/detail/?id=1820042510&ids=%5B1820042510%5D"
+    ],
+    "lines": 67,
+    "sha256": "69de4241c4fe0163ba8cec841c93be36ea2810380cfea0d22782c355d7163522",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119903,17 +120159,22 @@
       "编曲": "missing",
       "调教": "missing",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-02-22"
   },
   {
     "file": "music\\shianlvshukuangresuohun.md",
     "slug": "shianlvshukuangresuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -119924,14 +120185,18 @@
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "44f46397724f71e994d8e1529f7c005042561e5d692584802837c0caccb8d48a",
+    "source_urls": [
+      "https://music.163.com/#/song?id=1859730609",
+      "https://music.163.com/#/album?id=130110186",
+      "https://music.163.com/api/song/detail/?id=1859730609&ids=%5B1859730609%5D"
+    ],
+    "lines": 67,
+    "sha256": "78a51cbcc91838247b5439e46e4ad606d50259d851dafe0021fda480f91f4a87",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -119941,36 +120206,43 @@
       "编曲": "missing",
       "调教": "missing",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-07-08"
   },
   {
     "file": "music\\shianmaibafenzhiyisuohun.md",
     "slug": "shianmaibafenzhiyisuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
+    "has_singer": true,
     "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
     "has_videoid": false,
-    "has_plays": true,
+    "has_plays": false,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸%20八分之一%20桃黎"
+      "https://music.163.com/#/song?id=2026129263",
+      "https://music.163.com/#/album?id=160823637",
+      "https://music.163.com/api/song/detail/?id=2026129263&ids=%5B2026129263%5D"
     ],
-    "lines": 42,
-    "sha256": "4036de18d5822244f8b7b1e9e5bf27b2ef862141a5a5e5e3db90bbbbcf3dbc6d",
+    "lines": 67,
+    "sha256": "877676314015b0ac3b1daa24f8f1b2328a5459bab1afb5cc3b3e2b860d99e19e",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
+      "演唱": "recorded_not_fact_verified",
       "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
@@ -119979,116 +120251,45 @@
       "作词": "missing",
       "作曲": "missing",
       "编曲": "missing",
-      "调教": "recorded_not_fact_verified",
+      "调教": "explicitly_unverified",
       "视频ID": "missing",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "taoli",
-    "date": "2023-01-18",
-    "plays_raw": "约18.4万"
+    "singer_field": "member:shi-an, Mai（Synthesizer V声库；本库未设对应member标识）",
+    "date": "2023-02-28"
   },
   {
     "file": "music\\shianmaimakeupsuohun.md",
     "slug": "shianmaimakeupsuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
-    "has_platform": true,
-    "has_engine": true,
-    "has_style": true,
-    "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
-    "has_placeholder": false,
-    "has_bare_bilibili_url": false,
-    "has_wrong_heading": false,
-    "has_source_section": true,
-    "source_urls": [],
-    "lines": 43,
-    "sha256": "820663717f6ef99b45026cb4aa84831854e3597a9abef3487e6fc3e86dbc22b2",
-    "field_status": {
-      "曲名": "recorded_not_fact_verified",
-      "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
-      "首发平台": "recorded_not_fact_verified",
-      "引擎": "recorded_not_fact_verified",
-      "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified",
-      "作词": "missing",
-      "作曲": "missing",
-      "编曲": "missing",
-      "调教": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
-    },
-    "creator_slug": "taoli"
-  },
-  {
-    "file": "music\\shianmangsuohun.md",
-    "slug": "shianmangsuohun",
-    "has_title": true,
-    "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
-    "has_platform": true,
-    "has_engine": true,
-    "has_style": true,
-    "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
-    "has_placeholder": false,
-    "has_bare_bilibili_url": false,
-    "has_wrong_heading": false,
-    "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "d0b8bf43468bc2b79a118bb195a2153b2b46ab8bf77d94531030504b4bb14896",
-    "field_status": {
-      "曲名": "recorded_not_fact_verified",
-      "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
-      "首发平台": "recorded_not_fact_verified",
-      "引擎": "recorded_not_fact_verified",
-      "风格": "recorded_not_fact_verified",
-      "标签": "recorded_not_fact_verified",
-      "作词": "missing",
-      "作曲": "missing",
-      "编曲": "missing",
-      "调教": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
-    },
-    "creator_slug": "taoli"
-  },
-  {
-    "file": "music\\shianmengdusuohun.md",
-    "slug": "shianmengdusuohun",
-    "has_title": true,
-    "has_creator_slug": true,
-    "has_singer": false,
+    "has_singer": true,
     "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
     "has_videoid": false,
-    "has_plays": true,
+    "has_plays": false,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸%20猛毒%20桃黎"
+      "https://music.163.com/#/song?id=2049067377",
+      "https://music.163.com/#/album?id=166018742",
+      "https://music.163.com/api/song/detail/?id=2049067377&ids=%5B2049067377%5D"
     ],
-    "lines": 42,
-    "sha256": "8d384a54c79bdde8a1ec96f614723aff31366e15f2254afcaa4fab6e5241e083",
+    "lines": 68,
+    "sha256": "7223701d9924884f6c603cf170eefeebc79bbaf4aa4c657e77a53a5305f2db4f",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
+      "演唱": "recorded_not_fact_verified",
       "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
@@ -120097,13 +120298,110 @@
       "作词": "missing",
       "作曲": "missing",
       "编曲": "missing",
-      "调教": "recorded_not_fact_verified",
+      "调教": "missing",
       "视频ID": "missing",
-      "播放量": "recorded_not_fact_verified"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "taoli",
-    "date": "2021-04-21",
-    "plays_raw": "约27.5万"
+    "singer_field": "member:shi-an, Mai（Synthesizer V声库；本库未设对应member标识）",
+    "date": "2023-05-20"
+  },
+  {
+    "file": "music\\shianmangsuohun.md",
+    "slug": "shianmangsuohun",
+    "has_title": true,
+    "has_creator_slug": true,
+    "has_singer": true,
+    "has_date": true,
+    "has_platform": true,
+    "has_engine": true,
+    "has_style": true,
+    "has_tags": true,
+    "has_videoid": false,
+    "has_plays": false,
+    "has_placeholder": false,
+    "has_bare_bilibili_url": false,
+    "has_wrong_heading": false,
+    "has_source_section": true,
+    "source_urls": [
+      "https://music.163.com/#/song?id=1490038052",
+      "https://music.163.com/#/album?id=97297071",
+      "https://music.163.com/api/song/detail/?id=1490038052&ids=%5B1490038052%5D"
+    ],
+    "lines": 67,
+    "sha256": "29d9666e62c90a7343ce12892fe1c4f14b9bc1c369d11454cdd51bcfc409d334",
+    "field_status": {
+      "曲名": "recorded_not_fact_verified",
+      "P主": "recorded_not_fact_verified",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
+      "首发平台": "recorded_not_fact_verified",
+      "引擎": "recorded_not_fact_verified",
+      "风格": "recorded_not_fact_verified",
+      "标签": "recorded_not_fact_verified",
+      "作词": "missing",
+      "作曲": "missing",
+      "编曲": "missing",
+      "调教": "missing",
+      "视频ID": "missing",
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
+    },
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2020-10-26"
+  },
+  {
+    "file": "music\\shianmengdusuohun.md",
+    "slug": "shianmengdusuohun",
+    "has_title": true,
+    "has_creator_slug": true,
+    "has_singer": true,
+    "has_date": true,
+    "has_platform": true,
+    "has_engine": true,
+    "has_style": true,
+    "has_tags": true,
+    "has_videoid": false,
+    "has_plays": false,
+    "has_placeholder": false,
+    "has_bare_bilibili_url": false,
+    "has_wrong_heading": false,
+    "has_source_section": true,
+    "source_urls": [
+      "https://music.163.com/#/song?id=1838855039",
+      "https://music.163.com/#/album?id=126262732",
+      "https://music.163.com/api/song/detail/?id=1838855039&ids=%5B1838855039%5D"
+    ],
+    "lines": 67,
+    "sha256": "8be09687a2cd657a5b179fd3447adec1b33ed321735736252fed5751acfaf19e",
+    "field_status": {
+      "曲名": "recorded_not_fact_verified",
+      "P主": "recorded_not_fact_verified",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
+      "首发平台": "recorded_not_fact_verified",
+      "引擎": "recorded_not_fact_verified",
+      "风格": "recorded_not_fact_verified",
+      "标签": "recorded_not_fact_verified",
+      "作词": "missing",
+      "作曲": "missing",
+      "编曲": "missing",
+      "调教": "explicitly_unverified",
+      "视频ID": "missing",
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
+    },
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-04-21"
   },
   {
     "file": "music\\shianmengduyuan.md",
@@ -120123,10 +120421,11 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://search.bilibili.com/all?keyword=诗岸%20猛毒%20桃黎"
+      "https://search.bilibili.com/all?keyword=诗岸%20猛毒%20桃黎",
+      "https://music.163.com/#/song?id=1838855039"
     ],
-    "lines": 42,
-    "sha256": "6b9c20b1eb56eceb7e860b8c2b07a49e178db9131610c0fa85862a660093be24",
+    "lines": 48,
+    "sha256": "30240cd5f3b1adfb5898eebbb70562170e911de099b38555f635ee4fb3110f89",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
@@ -120141,7 +120440,8 @@
       "编曲": "missing",
       "调教": "recorded_not_fact_verified",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "核验状态": "explicitly_unverified"
     },
     "creator_slug": "taoli"
   },
@@ -120150,8 +120450,8 @@
     "slug": "shianmercisuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -120162,14 +120462,18 @@
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "464ea875dfbabbf6e9ad7b26c25c955d85838801342a85fd4770a47bc1ac06eb",
+    "source_urls": [
+      "https://music.163.com/#/song?id=1820042862",
+      "https://music.163.com/#/album?id=122942396",
+      "https://music.163.com/api/song/detail/?id=1820042862&ids=%5B1820042862%5D"
+    ],
+    "lines": 67,
+    "sha256": "bd6ea46934828b2a497c0ee1629c4e341af56d02c748d37e30e17739d539668f",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -120179,17 +120483,22 @@
       "编曲": "missing",
       "调教": "missing",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-02-14"
   },
   {
     "file": "music\\shianmermaid-girlsuohun.md",
     "slug": "shianmermaid-girlsuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -120200,14 +120509,18 @@
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "6484cb0e8b479d73c9c27c49ce42e47a6096572819e1fff2150f1889fc3ee382",
+    "source_urls": [
+      "https://music.163.com/#/song?id=1469108159",
+      "https://music.163.com/#/album?id=93570271",
+      "https://music.163.com/api/song/detail/?id=1469108159&ids=%5B1469108159%5D"
+    ],
+    "lines": 67,
+    "sha256": "162bda22951138f860018d4630243261da5c13339e42ac6cb77fd412e89116e6",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -120217,35 +120530,46 @@
       "编曲": "missing",
       "调教": "missing",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2020-08-07"
   },
   {
     "file": "music\\shianmonvzhilvsuohun.md",
     "slug": "shianmonvzhilvsuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "d350a4e55c9f2e7fb980a1405f0b0f18d79aa2fc4854d956209beb7f49a84b52",
+    "source_urls": [
+      "https://www.bilibili.com/video/BV16v411x7WW/",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV16v411x7WW",
+      "https://music.163.com/#/song?id=1811030288",
+      "https://music.163.com/#/album?id=121441354",
+      "https://music.163.com/api/song/detail/?id=1811030288&ids=%5B1811030288%5D"
+    ],
+    "lines": 98,
+    "sha256": "38dc237893699b18b38eabf7feaee2e686b1d7723c7bb9932b72b894ad209a96",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -120253,37 +120577,54 @@
       "作词": "missing",
       "作曲": "missing",
       "编曲": "missing",
-      "调教": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "调教": "recorded_not_fact_verified",
+      "混音": "recorded_not_fact_verified",
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-01-10",
+    "videoid": "BV16v411x7WW",
+    "plays_raw": "386"
   },
   {
     "file": "music\\shianmuouyudiesuohun.md",
     "slug": "shianmuouyudiesuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
     "has_tags": true,
-    "has_videoid": false,
-    "has_plays": false,
+    "has_videoid": true,
+    "has_plays": true,
     "has_placeholder": false,
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "69a50ac95ffdefbf4cea69aea12234a9dbd3f7f95129879de533f087e78a8261",
+    "source_urls": [
+      "https://www.bilibili.com/video/BV1vy4y1v7n7/",
+      "https://vocadb.net/S/828458",
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1vy4y1v7n7",
+      "https://music.163.com/#/song?id=1811023647",
+      "https://music.163.com/#/album?id=121437312",
+      "https://music.163.com/api/song/detail/?id=1811023647&ids=%5B1811023647%5D"
+    ],
+    "lines": 101,
+    "sha256": "a1e861d40dc5dcf07705714e3a532e0a237b43452cff4f03b9f66c8376155b8a",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -120291,19 +120632,31 @@
       "作词": "missing",
       "作曲": "missing",
       "编曲": "missing",
-      "调教": "missing",
-      "视频ID": "missing",
-      "播放量": "missing"
+      "调教": "recorded_not_fact_verified",
+      "混音": "recorded_not_fact_verified",
+      "视频ID": "recorded_not_fact_verified",
+      "播放量": "recorded_not_fact_verified",
+      "B站投稿日期": "recorded_not_fact_verified",
+      "VocaDB登记发行日期": "recorded_not_fact_verified",
+      "VocaDB": "recorded_not_fact_verified",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "播放量查询时间": "recorded_not_fact_verified",
+      "核验状态": "recorded_not_fact_verified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2021-01-19",
+    "videoid": "BV1vy4y1v7n7",
+    "plays_raw": "574"
   },
   {
     "file": "music\\shianniansuohun.md",
     "slug": "shianniansuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -120314,14 +120667,18 @@
     "has_bare_bilibili_url": false,
     "has_wrong_heading": false,
     "has_source_section": true,
-    "source_urls": [],
-    "lines": 42,
-    "sha256": "2cee64b547d4c9230a266b1a3208e99a9512d3babdf4d94d73e96408d7ea9a30",
+    "source_urls": [
+      "https://music.163.com/#/song?id=1832309583",
+      "https://music.163.com/#/album?id=124870848",
+      "https://music.163.com/api/song/detail/?id=1832309583&ids=%5B1832309583%5D"
+    ],
+    "lines": 67,
+    "sha256": "96afe6b52b06d8da08dea1c7abcc1e90691db4b9ea9a9c453ba34b9285b940f7",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -120331,17 +120688,22 @@
       "编曲": "missing",
       "调教": "missing",
       "视频ID": "missing",
-      "播放量": "missing"
+      "播放量": "missing",
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an, 小春六花（Synthesizer V声库；本库未设对应member标识）",
+    "date": "2021-03-25"
   },
   {
     "file": "music\\shianshibaizuoshaonv.md",
     "slug": "shianshibaizuoshaonv",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -120353,16 +120715,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://space.bilibili.com/26216524",
-      "https://search.bilibili.com/all?keyword=诗岸+失败作少女+桃黎"
+      "https://music.163.com/#/song?id=1804412451",
+      "https://music.163.com/#/album?id=120383693",
+      "https://music.163.com/api/song/detail/?id=1804412451&ids=%5B1804412451%5D"
     ],
-    "lines": 42,
-    "sha256": "87e340e7dc52bdbc18f2f469c1d358f45854c1011cc77006339e5a9c3781bd3e",
+    "lines": 69,
+    "sha256": "45958cb314b8cce8c13590e0081f0cdaae3aa98293e29b6bbc72ab807c4b3763",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -120370,20 +120733,24 @@
       "作词": "missing",
       "作曲": "missing",
       "编曲": "missing",
-      "调教": "recorded_not_fact_verified",
+      "调教": "explicitly_unverified",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2020-12-14"
   },
   {
     "file": "music\\shianshiyihaokuangnuzhesuohun.md",
     "slug": "shianshiyihaokuangnuzhesuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -120395,16 +120762,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://space.bilibili.com/26216524",
-      "https://search.bilibili.com/all?keyword=诗岸+十一号狂怒者+桃黎"
+      "https://music.163.com/#/song?id=1828114572",
+      "https://music.163.com/#/album?id=84960672",
+      "https://music.163.com/api/song/detail/?id=1828114572&ids=%5B1828114572%5D"
     ],
-    "lines": 42,
-    "sha256": "551895213a49d316d16a92b6a1bd6e7bf4ac6b54b9c8ba482c5b0b351ccbc6b6",
+    "lines": 69,
+    "sha256": "513575c3a113f27efacceb7a692be897ab4c209aac9ce9b16a3b6f5edf2d97c5",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -120412,20 +120780,24 @@
       "作词": "missing",
       "作曲": "missing",
       "编曲": "missing",
-      "调教": "recorded_not_fact_verified",
+      "调教": "explicitly_unverified",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2020-01-14"
   },
   {
     "file": "music\\shianshuixuhufengsuohun.md",
     "slug": "shianshuixuhufengsuohun",
     "has_title": true,
     "has_creator_slug": true,
-    "has_singer": false,
-    "has_date": false,
+    "has_singer": true,
+    "has_date": true,
     "has_platform": true,
     "has_engine": true,
     "has_style": true,
@@ -120437,16 +120809,17 @@
     "has_wrong_heading": false,
     "has_source_section": true,
     "source_urls": [
-      "https://space.bilibili.com/26216524",
-      "https://search.bilibili.com/all?keyword=诗岸+水叙湖风+桃黎"
+      "https://music.163.com/#/song?id=1484021464",
+      "https://music.163.com/#/album?id=84960672",
+      "https://music.163.com/api/song/detail/?id=1484021464&ids=%5B1484021464%5D"
     ],
-    "lines": 42,
-    "sha256": "b60b8371bbd6c21e5be0167da58a522a7fb0519681949f512a254a45f0f8ab9a",
+    "lines": 69,
+    "sha256": "356056f357ebced8ea73bde2965e5d0f37b9949732cac1a896ce0a7df4dc00c1",
     "field_status": {
       "曲名": "recorded_not_fact_verified",
       "P主": "recorded_not_fact_verified",
-      "演唱": "missing",
-      "发行日期": "missing",
+      "演唱": "recorded_not_fact_verified",
+      "发行日期": "recorded_not_fact_verified",
       "首发平台": "recorded_not_fact_verified",
       "引擎": "recorded_not_fact_verified",
       "风格": "recorded_not_fact_verified",
@@ -120454,12 +120827,16 @@
       "作词": "missing",
       "作曲": "missing",
       "编曲": "missing",
-      "调教": "recorded_not_fact_verified",
+      "调教": "explicitly_unverified",
       "视频ID": "missing",
       "播放量": "missing",
-      "视频ID (BV号)": "missing"
+      "网易云音乐": "recorded_not_fact_verified",
+      "平台上架日期": "recorded_not_fact_verified",
+      "核验状态": "explicitly_unverified"
     },
-    "creator_slug": "taoli"
+    "creator_slug": "taoli",
+    "singer_field": "member:shi-an",
+    "date": "2020-01-14"
   },
   {
     "file": "music\\shiansuohun-2.md",
