@@ -1,0 +1,869 @@
+{
+  "worker": "music-r2-2",
+  "batch": "Batch_008",
+  "generated_at": "2026-12-04T08:58:31+08:00",
+  "http_200_count": 51,
+  "sources": [
+    {
+      "entity": "music:chihaohehaoxinnianhao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zVcRe2E9p",
+      "checked_at": "2026-12-04T08:56:58+08:00",
+      "http_status": 200,
+      "raw_sha256": "2ee617ea87f1689ddc1bfc0b79c0358da8484022b3691412fa81be865e95d654",
+      "extracted": {
+        "bvid": "BV1zVcRe2E9p",
+        "title": "【物华弥新新春会】吃好喝好新年好【洛天依原创】",
+        "owner": "丨闹闹丶丨",
+        "pubdate": "2025-01-17",
+        "view": 29611
+      }
+    },
+    {
+      "entity": "music:chihaohehaoxinnianhao",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/746287?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:01+08:00",
+      "http_status": 200,
+      "raw_sha256": "5aab420dd8bff5db12a6885e2f156fbac937379e800079eb9b8a9dd2f559b2ac",
+      "extracted": {
+        "id": 746287,
+        "name": "吃好喝好新年好",
+        "publishDate": "2025-01-17T00:00:00Z",
+        "artists": [
+          "闹闹",
+          "洛天依AI",
+          "举烛",
+          "玖蝶",
+          "虎皮猫P",
+          "苍鸩",
+          "风铃",
+          "鹣芝Gingeli",
+          "____懒惰的小黑叔__",
+          "局部理论"
+        ]
+      }
+    },
+    {
+      "entity": "music:chihuoguodanian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Hx411A7W7",
+      "checked_at": "2026-12-04T08:57:01+08:00",
+      "http_status": 200,
+      "raw_sha256": "9b926df33076f1c0cfe5187fde3516dd65c7b55aea2645d2da3b85c12672c1b2",
+      "extracted": {
+        "bvid": "BV1Hx411A7W7",
+        "title": "【洛天依原创】吃货过大年【南北组贺年曲】【PV付】",
+        "owner": "阿原Adam",
+        "pubdate": "2015-02-11",
+        "view": 67379
+      }
+    },
+    {
+      "entity": "music:chiqingke",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pP411R7KQ",
+      "checked_at": "2026-12-04T08:57:02+08:00",
+      "http_status": 200,
+      "raw_sha256": "877e5e1b195e7c9a2de71cff8f28413cba896ce8f26dfa4c004c9f1848361eae",
+      "extracted": {
+        "bvid": "BV1pP411R7KQ",
+        "title": "【洛天依原创/绝美古风】痴情客（半木生出品）",
+        "owner": "著小生zoki",
+        "pubdate": "2023-05-14",
+        "view": 67264
+      }
+    },
+    {
+      "entity": "music:chiqingke",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/746288?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:04+08:00",
+      "http_status": 200,
+      "raw_sha256": "e04acb470001542171b7c3b6e7c27328590f24caf9f4e4beca61d5a598d84538",
+      "extracted": {
+        "id": 746288,
+        "name": "痴情客",
+        "publishDate": "2023-05-14T00:00:00Z",
+        "artists": [
+          "著小生zoki",
+          "洛天依AI",
+          "半木生工作室",
+          "非白",
+          "洛劫",
+          "古小枫i",
+          "渡渡",
+          "娃仔",
+          "Yukido",
+          "有鹤将栖"
+        ]
+      }
+    },
+    {
+      "entity": "music:chiranliuying",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1js411W755",
+      "checked_at": "2026-12-04T08:57:05+08:00",
+      "http_status": 200,
+      "raw_sha256": "15c5141f44716da81c4f7364c414caa0b2d081f19ea669f360e602875d725706",
+      "extracted": {
+        "bvid": "BV1js411W755",
+        "title": "【翔和原创曲】赤染流樱【PV付】",
+        "owner": "栗洲中专",
+        "pubdate": "2016-11-17",
+        "view": 35771
+      }
+    },
+    {
+      "entity": "music:chiranliuying",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/141428?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:14+08:00",
+      "http_status": 200,
+      "raw_sha256": "5f2233ba4ead760a24b14b1474156b03211d6d77cdc119e366a6fbf8b27fa330",
+      "extracted": {
+        "id": 141428,
+        "name": "赤染流樱",
+        "publishDate": "2016-11-17T00:00:00Z",
+        "artists": [
+          "言和",
+          "lizzz_w",
+          "果汁凉菜",
+          "我乃小施",
+          "Aka",
+          "阿阿阿阿叶",
+          "小叶懒人",
+          "重剑妖精"
+        ]
+      }
+    },
+    {
+      "entity": "music:chishige",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1moZyYRE32",
+      "checked_at": "2026-12-04T08:57:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "4fec69ee328b99ae2daf074fe91799e3cf287fe48ea882c1aebb77a187746095",
+      "extracted": {
+        "bvid": "BV1moZyYRE32",
+        "title": "【洛天依原创曲】赤石歌",
+        "owner": "litterzy",
+        "pubdate": "2025-04-03",
+        "view": 64160
+      }
+    },
+    {
+      "entity": "music:chitushaonv",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Xs411X7vE",
+      "checked_at": "2026-12-04T08:57:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "3f9e710eb4745480658edaadb07eb2ff2daafb40d2f8666d6138b7590eb57686",
+      "extracted": {
+        "bvid": "BV1Xs411X7vE",
+        "title": "【正弦函数P】《吃土少女》洛天依、乐正绫",
+        "owner": "正弦P",
+        "pubdate": "2016-02-06",
+        "view": 239699
+      }
+    },
+    {
+      "entity": "music:chitushaonv",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/115001?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:18+08:00",
+      "http_status": 200,
+      "raw_sha256": "8e4d8012c0cfa5372271034170ba579770442a6678ea415b8f40d3a944a1acf1",
+      "extracted": {
+        "id": 115001,
+        "name": "吃土少女",
+        "publishDate": "2016-02-06T00:00:00Z",
+        "artists": [
+          "正弦函数P",
+          "穆玛飞飞",
+          "洛天依",
+          "乐正绫",
+          "12ben"
+        ]
+      }
+    },
+    {
+      "entity": "music:chongqigudugaiyonghezhongfangshi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RqiLeJE7a",
+      "checked_at": "2026-12-04T08:57:19+08:00",
+      "http_status": 200,
+      "raw_sha256": "5575c5b0b8ccccdaebdcf89071319d3dac2f477dedb1693b395a7a42d180fec3",
+      "extracted": {
+        "bvid": "BV1RqiLeJE7a",
+        "title": "【洛天依原创】重启孤独该用何种方式【HB to YAFLY】",
+        "owner": "丶信弦",
+        "pubdate": "2024-08-03",
+        "view": 3772
+      }
+    },
+    {
+      "entity": "music:chongqigudugaiyonghezhongfangshi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/711686?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:24+08:00",
+      "http_status": 200,
+      "raw_sha256": "a935fc5090e12eea61955b249b0bac9108a00101febe5c25faa9213df27e5865",
+      "extracted": {
+        "id": 711686,
+        "name": "重启孤独该用何种方式",
+        "publishDate": "2024-08-03T00:00:00Z",
+        "artists": [
+          "信弦",
+          "洛天依AI (X Studio)",
+          "云洛",
+          "YAFLY",
+          "霜玉TX",
+          "阿妍Minus"
+        ]
+      }
+    },
+    {
+      "entity": "music:chongqixitong",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18j411j7oa",
+      "checked_at": "2026-12-04T08:57:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "1f50e01cca7e66ae9820d484e025b94231cb1d742d538eb01cdcaf102cbd714e",
+      "extracted": {
+        "bvid": "BV18j411j7oa",
+        "title": "【洛天依原创】《重启系统》“用1000次遗忘换一个真实的记忆”【MV】",
+        "owner": "WeyJimft围巾君",
+        "pubdate": "2023-12-04",
+        "view": 13961
+      }
+    },
+    {
+      "entity": "music:chongying",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KmVFztEjr",
+      "checked_at": "2026-12-04T08:57:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "1142fc32c115a39915208104d7931b8e01d2651aee7c7bb39ac1c4706532a943",
+      "extracted": {
+        "bvid": "BV1KmVFztEjr",
+        "title": "【洛天依原创】《重影》当电子歌姬遇见中西部情绪摇滚",
+        "owner": "的确如此如确的",
+        "pubdate": "2025-05-04",
+        "view": 21819
+      }
+    },
+    {
+      "entity": "music:chongying",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/859855?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:30+08:00",
+      "http_status": 200,
+      "raw_sha256": "e88b57bcd93c6f06f808bcab497716a898cb836110d38b93b60249fea2de894c",
+      "extracted": {
+        "id": 859855,
+        "name": "重影",
+        "publishDate": "2025-05-04T00:00:00Z",
+        "artists": [
+          "的确如此如确的",
+          "洛天依AI (X Studio)",
+          "TKCaseinStudio"
+        ]
+      }
+    },
+    {
+      "entity": "music:chuanbeidaikudelinjiaxiaomei-demo",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ns411t7Qg",
+      "checked_at": "2026-12-04T08:57:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "3e4b9e0b5868e611eead376bc8d90fc7cd107ea84824b790bcc6774b7ef123c5",
+      "extracted": {
+        "bvid": "BV1ns411t7Qg",
+        "title": "【洛天依原创】穿背带裤的邻家小妹（短发乐正绫超可爱）【原创PV付】【运佳BlackberryP】",
+        "owner": "运佳BlackberryP",
+        "pubdate": "2016-09-18",
+        "view": 9333
+      }
+    },
+    {
+      "entity": "music:chuang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16s411o7tA",
+      "checked_at": "2026-12-04T08:57:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "04185787ff201c5ca9c8a9c2c07ceae9981e4d58398ff4b45abf422da220dae0",
+      "extracted": {
+        "bvid": "BV16s411o7tA",
+        "title": "【洛天依原创·正能量】窗【PV付】【YGY】",
+        "owner": "YGY",
+        "pubdate": "2013-12-17",
+        "view": 66131
+      }
+    },
+    {
+      "entity": "music:chuang",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/45470?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "52e2c09988b72967fe61a42c5359e0622f3d3657efb6c5edc045f7e5e4adc199",
+      "extracted": {
+        "id": 45470,
+        "name": "窗",
+        "publishDate": "2013-12-16T00:00:00Z",
+        "artists": [
+          "YGY",
+          "洛天依",
+          "墨兰花语",
+          "洲川Terras"
+        ]
+      }
+    },
+    {
+      "entity": "music:chuangwaidenghuotongming",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pezYYTECP",
+      "checked_at": "2026-12-04T08:57:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "62d9f530d89652af6b683eedc915faab3898d1f7339397eb45db2adaab43343e",
+      "extracted": {
+        "bvid": "BV1pezYYTECP",
+        "title": "【洛天依原创】窗外灯火通明——“你说这一定会是很温暖的冬”",
+        "owner": "丶信弦",
+        "pubdate": "2024-11-28",
+        "view": 29195
+      }
+    },
+    {
+      "entity": "music:chuangwaidenghuotongming",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/746291?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "78eddff7367a5c82a579f46e717b10dd8de4b31a8b9cfa0f28614bc6328c6ab0",
+      "extracted": {
+        "id": 746291,
+        "name": "窗外灯火通明",
+        "publishDate": "2024-11-28T00:00:00Z",
+        "artists": [
+          "信弦",
+          "洛天依AI",
+          "苏",
+          "张栋",
+          "chbNuoHuang",
+          "凌羽"
+        ]
+      }
+    },
+    {
+      "entity": "music:chuangzuo-luotianyi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dG4y1o7Ji",
+      "checked_at": "2026-12-04T08:57:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "8e9bffb1847977e53d9fb2a100e3cd5ce4588ccdacac1ffe5eff4fe7b5cdc95d",
+      "extracted": {
+        "bvid": "BV1dG4y1o7Ji",
+        "title": "【洛天依原创】创作",
+        "owner": "鸽稀拉",
+        "pubdate": "2022-11-18",
+        "view": 373175
+      }
+    },
+    {
+      "entity": "music:chuangzuozhezhisi-invictus-maneo",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hM411F7VA",
+      "checked_at": "2026-12-04T08:57:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "4d0f77f294f003fce6dc57633fe99fa0aeb893e16b109650bba0e6d371a594fc",
+      "extracted": {
+        "bvid": "BV1hM411F7VA",
+        "title": "【洛天依狐狸座原创】“作者将因何而亡？”【DELA&雨狸十周年投稿纪念】《创作者之死》",
+        "owner": "雨狸",
+        "pubdate": "2023-01-13",
+        "view": 504234
+      }
+    },
+    {
+      "entity": "music:chuanyue",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/462941?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:41+08:00",
+      "http_status": 200,
+      "raw_sha256": "d9af69977cec2baa39f01e089fed02070eec35944b84a8094e5bdd207fb5f72e",
+      "extracted": {
+        "id": 462941,
+        "name": "穿越",
+        "publishDate": "2022-12-31T00:00:00Z",
+        "artists": [
+          "沉林川"
+        ]
+      }
+    },
+    {
+      "entity": "music:chuanyuexingji",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c4411p749",
+      "checked_at": "2026-12-04T08:57:42+08:00",
+      "http_status": 200,
+      "raw_sha256": "facc983a8bfa6a1e4d9a9c09ca29de449f59e5c72fcbc5b6802a5120ae967eb1",
+      "extracted": {
+        "bvid": "BV1c4411p749",
+        "title": "【洛天依原创】《穿越星际》向着星际出发吧~",
+        "owner": "奇怪雷子QGRay",
+        "pubdate": "2019-05-31",
+        "view": 4098
+      }
+    },
+    {
+      "entity": "music:chuanyuexingji",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/482277?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "30ddba13aab8c4375ec985c3884dd928f5bd7365e08c3d3a26709ff61886e660",
+      "extracted": {
+        "id": 482277,
+        "name": "穿越星际",
+        "publishDate": "2019-05-31T00:00:00Z",
+        "artists": [
+          "QGRay",
+          "洛天依"
+        ]
+      }
+    },
+    {
+      "entity": "music:chuchudiyuzhimenzhongwentianci",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV12b411H7HT",
+      "checked_at": "2026-12-04T08:57:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "d0d00be0a146a658b75e09cdfe8ad14cb40abf342ec59648e0e427b3974d934d",
+      "extracted": {
+        "bvid": "BV12b411H7HT",
+        "title": "【楚楚】地狱之门【踏云社】【VOCALOID COVER】",
+        "owner": "Creuzer",
+        "pubdate": "2019-03-15",
+        "view": 23335
+      }
+    },
+    {
+      "entity": "music:chuchudiyuzhimenzhongwentianci",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/325669?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "86c19d8956ccbfddc0977b270f771df4843de6c2e47d9b7f0c029bbd1799884a",
+      "extracted": {
+        "id": 325669,
+        "name": "地狱之门",
+        "publishDate": "2019-03-15T00:00:00Z",
+        "artists": [
+          "Creuzer",
+          "墓小八",
+          "河冰浮生",
+          "琥柯",
+          "颗粒",
+          "章楚楚"
+        ]
+      }
+    },
+    {
+      "entity": "music:chuchuweixiejiujiubashiyi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qs411w76z",
+      "checked_at": "2026-12-04T08:57:49+08:00",
+      "http_status": 200,
+      "raw_sha256": "41e3b9baeaff762b158a9c3671e247c495bbc3269aa30001bc5fa5df86412095",
+      "extracted": {
+        "bvid": "BV1Qs411w76z",
+        "title": "【楚楚】为邪·九九八十一【VOCALOID COVER】",
+        "owner": "Creuzer",
+        "pubdate": "2018-08-01",
+        "view": 24342
+      }
+    },
+    {
+      "entity": "music:chuchuweixiejiujiubashiyi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/205925?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:51+08:00",
+      "http_status": 200,
+      "raw_sha256": "abc7c54cb7fc59c0217fbdde0e432aac1d2a0966c245f47d9b42e6edeea140e1",
+      "extracted": {
+        "id": 205925,
+        "name": "为邪·九九八十一",
+        "publishDate": "2018-08-01T00:00:00Z",
+        "artists": [
+          "Creuzer",
+          "章楚楚",
+          "流绪绪绪",
+          "冰山"
+        ]
+      }
+    },
+    {
+      "entity": "music:chufengfazexiehoufaze",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV19V411J7Pc",
+      "checked_at": "2026-12-04T08:57:52+08:00",
+      "http_status": 200,
+      "raw_sha256": "f749d19979044540d289b248018c84a401b814efcb86499003c9043f8b3ba31d",
+      "extracted": {
+        "bvid": "BV19V411J7Pc",
+        "title": "新图【洛天依原创】出逢いの法則【OBAKE_P】",
+        "owner": "OBAKE_P",
+        "pubdate": "2021-04-30",
+        "view": 2289
+      }
+    },
+    {
+      "entity": "music:chufengfazexiehoufaze",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/271653?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:54+08:00",
+      "http_status": 200,
+      "raw_sha256": "6a4e55fb2858c4983d295ef6ed25d9780689dfea1842f301b55e11c11b67eceb",
+      "extracted": {
+        "id": 271653,
+        "name": "出逢いの法則",
+        "publishDate": "2020-02-01T00:00:00Z",
+        "artists": [
+          "おばけP",
+          "洛天依 V4 日本語 (Unknown)",
+          "ななみはす_"
+        ]
+      }
+    },
+    {
+      "entity": "music:chuidouktv",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KVpgesEoV",
+      "checked_at": "2026-12-04T08:57:55+08:00",
+      "http_status": 200,
+      "raw_sha256": "82815255c367c6e980a15375f0b963fcf6ada3d85bb7f346c8b8595f87d8d287",
+      "extracted": {
+        "bvid": "BV1KVpgesEoV",
+        "title": "洛天依原创-垂都KTV",
+        "owner": "Linchew",
+        "pubdate": "2024-09-06",
+        "view": 520
+      }
+    },
+    {
+      "entity": "music:chuijishan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LytwefE2q",
+      "checked_at": "2026-12-04T08:57:56+08:00",
+      "http_status": 200,
+      "raw_sha256": "5178e065250b0c9a2225d4197b69fe2f0e3f5b189189fca69135742288c91164",
+      "extracted": {
+        "bvid": "BV1LytwefE2q",
+        "title": "洛天依原创-垂棘山",
+        "owner": "Linchew",
+        "pubdate": "2024-09-14",
+        "view": 541
+      }
+    },
+    {
+      "entity": "music:chuinixiongkou",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ns41187HQ",
+      "checked_at": "2026-12-04T08:57:56+08:00",
+      "http_status": 200,
+      "raw_sha256": "110abfaaa0c4a406aa37664d038cc08d32c835654f682d5d9429cd44ce1aec55",
+      "extracted": {
+        "bvid": "BV1ns41187HQ",
+        "title": "【洛天依原创曲】捶你胸口！",
+        "owner": "PoKeR_扑克",
+        "pubdate": "2017-01-31",
+        "view": 635645
+      }
+    },
+    {
+      "entity": "music:chuinixiongkou",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/147840?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:57:59+08:00",
+      "http_status": 200,
+      "raw_sha256": "7cc4eaad0635d192d51508b17a637c64a4a5e0ea2ac63ed2fe5ed137500ad383",
+      "extracted": {
+        "id": 147840,
+        "name": "捶你胸口！",
+        "publishDate": "2017-01-31T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "PoKeR"
+        ]
+      }
+    },
+    {
+      "entity": "music:chujian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Yv4y1K7uu",
+      "checked_at": "2026-12-04T08:58:00+08:00",
+      "http_status": 200,
+      "raw_sha256": "35e612963c9e1c3f160d12637f05dc1ef4e87c99cc0f7b405e6119a61aae779b",
+      "extracted": {
+        "bvid": "BV1Yv4y1K7uu",
+        "title": "初见 / 洛天依",
+        "owner": "心脏扭蛋_rabbitrite",
+        "pubdate": "2022-05-08",
+        "view": 4841
+      }
+    },
+    {
+      "entity": "music:chujian",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/497155?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:58:04+08:00",
+      "http_status": 200,
+      "raw_sha256": "83bf742e5a03f59776f80e517e4d0be6f9446670fd38ecdfe43db67110bd4e67",
+      "extracted": {
+        "id": 497155,
+        "name": "初见",
+        "publishDate": "2022-05-07T00:00:00Z",
+        "artists": [
+          "心脏扭蛋",
+          "洛天依",
+          "普通的咩"
+        ]
+      }
+    },
+    {
+      "entity": "music:chukongdeqiyuan-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ws411Y7xk",
+      "checked_at": "2026-12-04T08:58:04+08:00",
+      "http_status": 200,
+      "raw_sha256": "57a69be3066b70b06ca4d0809b88280a2658b342eb76d3c6b47eb6735d9caea4",
+      "extracted": {
+        "bvid": "BV1ws411Y7xk",
+        "title": "【洛天依原创曲】初空的祈愿【AkoR】",
+        "owner": "情侣之敌AkoR",
+        "pubdate": "2017-01-01",
+        "view": 1853
+      }
+    },
+    {
+      "entity": "music:chukongdeqiyuan-2",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/145658?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:58:08+08:00",
+      "http_status": 200,
+      "raw_sha256": "98f13af7af13eccba1c518cecc5e5c5860b6472d41132501e9c74c6758a33140",
+      "extracted": {
+        "id": 145658,
+        "name": "初空的祈愿",
+        "publishDate": "2017-01-01T00:00:00Z",
+        "artists": [
+          "情侣之敌P",
+          "洛天依"
+        ]
+      }
+    },
+    {
+      "entity": "music:chumofankui",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h96sB9E8F",
+      "checked_at": "2026-12-04T08:58:08+08:00",
+      "http_status": 200,
+      "raw_sha256": "5a017619be3f885890b39ada4e27723e124bc18b6e9eec944f1c5d6878f813a7",
+      "extracted": {
+        "bvid": "BV1h96sB9E8F",
+        "title": "【洛天依原创】触摸反馈",
+        "owner": "的确如此如确的",
+        "pubdate": "2026-02-01",
+        "view": 50368
+      }
+    },
+    {
+      "entity": "music:chumofankui",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/912966?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:58:12+08:00",
+      "http_status": 200,
+      "raw_sha256": "24e2f53017db9713396c05d8356e45c5feb1bf1c632f65ca7c17ae3956dba195",
+      "extracted": {
+        "id": 912966,
+        "name": "触摸反馈",
+        "publishDate": "2026-02-01T00:00:00Z",
+        "artists": [
+          "的确如此如确的",
+          "时亦",
+          "洛天依 V5 (婉)",
+          "洛天依AI (X Studio)"
+        ]
+      }
+    },
+    {
+      "entity": "music:chunalaiya",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eJ4m1p7g7",
+      "checked_at": "2026-12-04T08:58:12+08:00",
+      "http_status": 200,
+      "raw_sha256": "048f3e167bd85523a6bc2a5cd0252fe087ac7478e65f27a6a1d775ff255eaad7",
+      "extracted": {
+        "bvid": "BV1eJ4m1p7g7",
+        "title": "【洛天依原创曲】春啊.来呀（修改版）【水桶耶P】",
+        "owner": "水水母母P",
+        "pubdate": "2024-04-14",
+        "view": 3795
+      }
+    },
+    {
+      "entity": "music:chunalaiya",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/803923?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:58:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "a2b103f8154c392fc42d33cde5de68407a4659045593d7dd2147be6fb6f5db46",
+      "extracted": {
+        "id": 803923,
+        "name": "春啊.来呀",
+        "publishDate": "2024-04-14T00:00:00Z",
+        "artists": [
+          "水桶耶P",
+          "洛天依"
+        ]
+      }
+    },
+    {
+      "entity": "music:chunalaiyalingyibanben",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Hm411D71Q",
+      "checked_at": "2026-12-04T08:58:16+08:00",
+      "http_status": 200,
+      "raw_sha256": "5aa7252d4219efeaef32222053e2a8578e60da4e6ffdc785cffcb73e02e4b20e",
+      "extracted": {
+        "bvid": "BV1Hm411D71Q",
+        "title": "【洛天依原创曲】春啊.来呀【水桶耶P】烟火一闪一闪映今晚！",
+        "owner": "水水母母P",
+        "pubdate": "2024-02-15",
+        "view": 3876
+      }
+    },
+    {
+      "entity": "music:chunalaiyalingyibanben",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/803922?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:58:18+08:00",
+      "http_status": 200,
+      "raw_sha256": "b072a913237bb00db49565e930e887b240954cce62a235a4b11848dc6f25f612",
+      "extracted": {
+        "id": 803922,
+        "name": "春啊.来呀",
+        "publishDate": "2024-02-15T00:00:00Z",
+        "artists": [
+          "水桶耶P",
+          "洛天依"
+        ]
+      }
+    },
+    {
+      "entity": "music:chunbaiqingshi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV15M4m1y7qh",
+      "checked_at": "2026-12-04T08:58:19+08:00",
+      "http_status": 200,
+      "raw_sha256": "5c1ac80a32d6e5f744e456d1eb0be8fcced95bb42300ce5def061065af6eca5c",
+      "extracted": {
+        "bvid": "BV15M4m1y7qh",
+        "title": "【洛天依】纯白情诗（超甜的婚礼主题曲，你是未来无可替代的结局）",
+        "owner": "陌上蓝鸢",
+        "pubdate": "2024-05-18",
+        "view": 14293
+      }
+    },
+    {
+      "entity": "music:chunbaiqingshi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/816394?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:58:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "a56ad8e52d151ba4579356bf609af6905a7c747ebd759ebbeba43981ff5d5123",
+      "extracted": {
+        "id": 816394,
+        "name": "纯白情诗",
+        "publishDate": "2024-05-18T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "陌上蓝鸢",
+          "宇崇p",
+          "枫绘QwQ",
+          "朵芊",
+          "规玄"
+        ]
+      }
+    },
+    {
+      "entity": "music:chunbaiyunyuqingsefeng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gM4m1k7F5",
+      "checked_at": "2026-12-04T08:58:22+08:00",
+      "http_status": 200,
+      "raw_sha256": "c4d7a73ef1df1dd3afc3bedd821edfb10176b5abba0dd08cd1ce92c0e38a3f83",
+      "extracted": {
+        "bvid": "BV1gM4m1k7F5",
+        "title": "【洛天依原创】纯白云与青色风",
+        "owner": "透明樹",
+        "pubdate": "2024-05-21",
+        "view": 44572
+      }
+    },
+    {
+      "entity": "music:chunbaiyunyuqingsefeng",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/636164?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:58:27+08:00",
+      "http_status": 200,
+      "raw_sha256": "3713f58a867ae31d42f8a3261b497f2d757d93b1550eb090f97db38d283d50a3",
+      "extracted": {
+        "id": 636164,
+        "name": "纯白云与青色风",
+        "publishDate": "2024-05-21T00:00:00Z",
+        "artists": [
+          "透明樹",
+          "洛天依",
+          "月见棂"
+        ]
+      }
+    },
+    {
+      "entity": "music:chundefusushi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kx411C7sH",
+      "checked_at": "2026-12-04T08:58:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "d998730f9f02028e28ffc178db82425ebd206b29eead8141dd49751d42c612e1",
+      "extracted": {
+        "bvid": "BV1Kx411C7sH",
+        "title": "【洛天依原创】春的复苏诗【年季 • 春/pv付】",
+        "owner": "花落阁楼的午后",
+        "pubdate": "2017-03-05",
+        "view": 3725
+      }
+    },
+    {
+      "entity": "music:chundefusushi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/150772?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T08:58:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "03252a966e09d4931a0b0b302f13f91768bfffb289482ffa6f965aecca3bf1ac",
+      "extracted": {
+        "id": 150772,
+        "name": "春的复苏诗",
+        "publishDate": "2017-03-05T00:00:00Z",
+        "artists": [
+          "无刃妖影",
+          "洛天依",
+          "安澜",
+          "路人戊"
+        ]
+      }
+    }
+  ]
+}
