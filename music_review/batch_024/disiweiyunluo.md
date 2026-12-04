@@ -34,5 +34,9 @@
 ### 歌曲背景
 《第四位陨落》是由辞Jinse创作由洛天依演唱的VOCALOID原创歌曲。作为辞Jinse系列作品之一，歌曲以"陨落"为题，用富有诗意的歌词和旋律讲述了一个关于消逝与记忆的故事。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili搜索](https://search.bilibili.com/all?keyword=%E7%AC%AC%E5%9B%9B%E4%BD%8D%E9%99%A8%E8%90%BD%20%E6%B4%9B%E5%A4%A9%E4%BE%9D%20%E8%BE%9EJinse)

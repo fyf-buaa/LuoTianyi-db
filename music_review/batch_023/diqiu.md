@@ -34,5 +34,9 @@
 ### 歌曲背景
 《748地球》是由zhihuixiebaledehuapianp创作由洛天依演唱的VOCALOID原创歌曲。歌曲以独特的数字"748"命名，是一首流行风格的VOCALOID音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili搜索](https://search.bilibili.com/all?keyword=748%E5%9C%B0%E7%90%83%20%E6%B4%9B%E5%A4%A9%E4%BE%9D)

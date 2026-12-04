@@ -35,5 +35,9 @@
 ### 歌曲背景
 《第四封情书（VC本家）》是由yugulubaijiyu创作，洛天依与初音未来合唱的VOCALOID原创歌曲，于2020年11月21日在bilibili发布。歌曲以"情书"为主题，用甜美动人的旋律演绎了一段跨越语言的恋爱故事，是中日VOCALOID歌手合作的经典作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili搜索](https://search.bilibili.com/all?keyword=%E7%AC%AC%E5%9B%9B%E5%B0%81%E6%83%85%E4%B9%A6%20%E6%B4%9B%E5%A4%A9%E4%BE%9D%20%E5%88%9D%E9%9F%B3%E6%9C%AA%E6%9D%A5)
