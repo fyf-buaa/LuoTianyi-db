@@ -1,0 +1,2913 @@
+{
+  "worker": "music-r9-3",
+  "batch": "Batch_069",
+  "generated_at": "2026-12-04T20:35:47+08:00",
+  "http_200_count": 165,
+  "vocadb_live_note": "Live vocadb.net returns HTTP 403 Cloudflare challenges; per anti-bot rule no challenge solving or bypass was attempted, and local 2026-11-29 snapshot qa/audit-2026-11-29/music-vocadb-catalog.zip was used for VocaDB cross-checks (not logged as live HTTP 200).",
+  "sources": [
+    {
+      "entity_id": "music:xiaoxiangqiusheng",
+      "entity": "music:xiaoxiangqiusheng",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2105229755%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:14+08:00",
+      "checked_at": "2026-12-04T20:33:14+08:00",
+      "raw_sha256": "552123b8266a79af57452a05e118194e0e515a1e8181a4822c44ccffb042a63c",
+      "summary": "NetEase v3 song detail API: id=2105229755 '潇湘秋生' by ['绿叶歌颂者', '陈子渝（虚拟歌手）'] (2023-10-18)",
+      "extracted": {
+        "song_id": 2105229755,
+        "name": "潇湘秋生",
+        "artists": [
+          "绿叶歌颂者",
+          "陈子渝（虚拟歌手）"
+        ],
+        "album": "潇湘秋深",
+        "publish_date": "2023-10-18"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiangqiusheng",
+      "entity": "music:xiaoxiangqiusheng",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/177077006",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:15+08:00",
+      "checked_at": "2026-12-04T20:33:15+08:00",
+      "raw_sha256": "00f4620a4fe2e6c0a4313fea9a9e0052a55410c1e945a37d9cea86de30dd149d",
+      "summary": "NetEase album v1 API: id=177077006 '潇湘秋深'",
+      "extracted": {
+        "album_id": 177077006,
+        "name": "潇湘秋深"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiangqiusheng",
+      "entity": "music:xiaoxiangqiusheng",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2105229755&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:14+08:00",
+      "checked_at": "2026-12-04T20:33:14+08:00",
+      "raw_sha256": "0c2e1065d937d3d111455e5920e12bfc0632f1fcdb0d01bacc2b9afc816e7563",
+      "summary": "NetEase song lyric API: id=2105229755 '潇湘秋生'",
+      "extracted": {
+        "song_id": 2105229755
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiangyueguang",
+      "entity": "music:xiaoxiangyueguang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BL411k7GZ",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:18+08:00",
+      "checked_at": "2026-12-04T20:31:18+08:00",
+      "raw_sha256": "079e5916e5b5ad8aa454bfb419a139dc7b711c82caa7f3d12e041c54905b1db3",
+      "summary": "Bilibili view API: BV1BL411k7GZ '【洛天依AI原创】小巷月光（你的回忆里是否也有一条洒满月光的小巷）' by 陌上蓝鸢 (2023-03-17, view=11481)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1BL411k7GZ",
+        "aid": 441023143,
+        "title": "【洛天依AI原创】小巷月光（你的回忆里是否也有一条洒满月光的小巷）",
+        "owner": "陌上蓝鸢",
+        "owner_mid": 30388631,
+        "pubdate": "2023-03-17",
+        "view": 11481
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaodemengxiang",
+      "entity": "music:xiaoxiaodemengxiang",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2092221712%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:15+08:00",
+      "checked_at": "2026-12-04T20:33:15+08:00",
+      "raw_sha256": "eeb1dc1764afd37b8b9142abe48d01be4743064e02c2d5864802b94f01795a37",
+      "summary": "NetEase v3 song detail API: id=2092221712 '小小的梦想' by ['绿叶歌颂者', '陈子渝（虚拟歌手）'] (2023-11-21)",
+      "extracted": {
+        "song_id": 2092221712,
+        "name": "小小的梦想",
+        "artists": [
+          "绿叶歌颂者",
+          "陈子渝（虚拟歌手）"
+        ],
+        "album": "雪山之恋",
+        "publish_date": "2023-11-21"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaodemengxiang",
+      "entity": "music:xiaoxiaodemengxiang",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/179417825",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:16+08:00",
+      "checked_at": "2026-12-04T20:33:16+08:00",
+      "raw_sha256": "1cd4d4f1ddbcf2b2b2382d34f2bfb60b2f71bb140828f1e3e6ac5e2223ffd558",
+      "summary": "NetEase album v1 API: id=179417825 '雪山之恋'",
+      "extracted": {
+        "album_id": 179417825,
+        "name": "雪山之恋"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaodemengxiang",
+      "entity": "music:xiaoxiaodemengxiang",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2092221712&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:15+08:00",
+      "checked_at": "2026-12-04T20:33:15+08:00",
+      "raw_sha256": "e03269a221f8b4533bbd5f96c85d8443fc512872bc5b4419449d94a0a47a3abd",
+      "summary": "NetEase song lyric API: id=2092221712 '小小的梦想'",
+      "extracted": {
+        "song_id": 2092221712
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaodexiaomimi",
+      "entity": "music:xiaoxiaodexiaomimi",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1982259218%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:16+08:00",
+      "checked_at": "2026-12-04T20:33:16+08:00",
+      "raw_sha256": "3219e586228839ccf563147652c1eaf3a0238076f30f58fd3ed7190c8a4dc450",
+      "summary": "NetEase v3 song detail API: id=1982259218 '小小的小秘密' by ['lizzz', '洛天依'] (2022-09-17)",
+      "extracted": {
+        "song_id": 1982259218,
+        "name": "小小的小秘密",
+        "artists": [
+          "lizzz",
+          "洛天依"
+        ],
+        "album": "小小的小秘密",
+        "publish_date": "2022-09-17"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaodexiaomimi",
+      "entity": "music:xiaoxiaodexiaomimi",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/151775680",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:17+08:00",
+      "checked_at": "2026-12-04T20:33:17+08:00",
+      "raw_sha256": "000f775d29a7afedcb5b6f5ad61b3978300a943e587d04c847c3c455fa4b6bb9",
+      "summary": "NetEase album v1 API: id=151775680 '小小的小秘密'",
+      "extracted": {
+        "album_id": 151775680,
+        "name": "小小的小秘密"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaodexiaomimi",
+      "entity": "music:xiaoxiaodexiaomimi",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1982259218&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:16+08:00",
+      "checked_at": "2026-12-04T20:33:16+08:00",
+      "raw_sha256": "cb4c4d3fba22c6de388a0e11dc9eac9dc6504d5eac8a20aaebdbdf573f0d0940",
+      "summary": "NetEase song lyric API: id=1982259218 '小小的小秘密'",
+      "extracted": {
+        "song_id": 1982259218
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaorenjianfeat-luotianyilezhengling",
+      "entity": "music:xiaoxiaorenjianfeat-luotianyilezhengling",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sB4y1P7VA",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:10+08:00",
+      "checked_at": "2026-12-04T20:33:10+08:00",
+      "raw_sha256": "822d48ad34e5198e608f9bb67ed040a22932973a7dc73862278b18d4d6edda84",
+      "summary": "Bilibili view API: BV1sB4y1P7VA '【洛天依&乐正绫原创】小小人间【琴瑟】' by 丶信弦 (2021-03-29, view=4743)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1sB4y1P7VA",
+        "aid": 587350398,
+        "title": "【洛天依&乐正绫原创】小小人间【琴瑟】",
+        "owner": "丶信弦",
+        "owner_mid": 74122268,
+        "pubdate": "2021-03-29",
+        "view": 4743
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaorenjianfeat-luotianyilezhengling",
+      "entity": "music:xiaoxiaorenjianfeat-luotianyilezhengling",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1819845996%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:17+08:00",
+      "checked_at": "2026-12-04T20:33:17+08:00",
+      "raw_sha256": "e9a7781e29f30205ccb85321882aed4743e3668bbdeb7ba033d30b21b0daf5a8",
+      "summary": "NetEase v3 song detail API: id=1819845996 '小小人间（Feat. 洛天依&乐正绫）' by ['信弦', '焱依', '洛天依', '乐正绫'] (2021-02-12)",
+      "extracted": {
+        "song_id": 1819845996,
+        "name": "小小人间（Feat. 洛天依&乐正绫）",
+        "artists": [
+          "信弦",
+          "焱依",
+          "洛天依",
+          "乐正绫"
+        ],
+        "album": "小小人间",
+        "publish_date": "2021-02-12"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaorenjianfeat-luotianyilezhengling",
+      "entity": "music:xiaoxiaorenjianfeat-luotianyilezhengling",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/122949966",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:18+08:00",
+      "checked_at": "2026-12-04T20:33:18+08:00",
+      "raw_sha256": "ae3ac8c93bff35a473d35ded21aadae4d471bb06f25c0a6c00ace214c9325d43",
+      "summary": "NetEase album v1 API: id=122949966 '小小人间'",
+      "extracted": {
+        "album_id": 122949966,
+        "name": "小小人间"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaorenjianfeat-luotianyilezhengling",
+      "entity": "music:xiaoxiaorenjianfeat-luotianyilezhengling",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1819845996&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:17+08:00",
+      "checked_at": "2026-12-04T20:33:17+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=1819845996 '小小人间（Feat. 洛天依&乐正绫）'",
+      "extracted": {
+        "song_id": 1819845996
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaoshenyihongmaolantuqixiachuan",
+      "entity": "music:xiaoxiaoshenyihongmaolantuqixiachuan",
+      "kind": "netease_candidate_conflict_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1842970655%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:18+08:00",
+      "checked_at": "2026-12-04T20:33:18+08:00",
+      "raw_sha256": "1a1e1b9babf1e0eeda95d53a62d4832b2428e6922a77d39335601a0cc34bbc2f",
+      "summary": "NetEase v3 song detail API: id=1842970655 '小小神医' by ['一夜竹白'] (2021-05-07)",
+      "extracted": {
+        "song_id": 1842970655,
+        "name": "小小神医",
+        "artists": [
+          "一夜竹白"
+        ],
+        "album": "虹七同人",
+        "publish_date": "2021-05-07"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaoshenyihongmaolantuqixiachuan",
+      "entity": "music:xiaoxiaoshenyihongmaolantuqixiachuan",
+      "kind": "netease_candidate_conflict_album_v1",
+      "url": "https://music.163.com/api/v1/album/127039626",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:19+08:00",
+      "checked_at": "2026-12-04T20:33:19+08:00",
+      "raw_sha256": "72c748de16c67f301c9def6440639a5c6f5e472874b1b7be860fcc52e3ee508e",
+      "summary": "NetEase album v1 API: id=127039626 '虹七同人'",
+      "extracted": {
+        "album_id": 127039626,
+        "name": "虹七同人"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaoshenyihongmaolantuqixiachuan",
+      "entity": "music:xiaoxiaoshenyihongmaolantuqixiachuan",
+      "kind": "netease_candidate_conflict_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1842970655&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:18+08:00",
+      "checked_at": "2026-12-04T20:33:18+08:00",
+      "raw_sha256": "3d8360b6f39ae1cb554728f406aff47bcff0a0b8f7147891ec5e86aa16801380",
+      "summary": "NetEase song lyric API: id=1842970655 '小小神医'",
+      "extracted": {
+        "song_id": 1842970655
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaosinian",
+      "entity": "music:xiaoxiaosinian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rs411o7Jx",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:11+08:00",
+      "checked_at": "2026-12-04T20:33:11+08:00",
+      "raw_sha256": "96a0ad1a3f4a74a25a6e476dd6c8b9a2d949e0ad3ff275c6e5ac7b2a13b1cc47",
+      "summary": "Bilibili view API: BV1rs411o7Jx '【洛天依】小小思念【原创曲PV?】' by 純白 (2013-12-21, view=143359)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1rs411o7Jx",
+        "aid": 880580,
+        "title": "【洛天依】小小思念【原创曲PV?】",
+        "owner": "純白",
+        "owner_mid": 123372,
+        "pubdate": "2013-12-21",
+        "view": 143359
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaosinian",
+      "entity": "music:xiaoxiaosinian",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A28987160%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:19+08:00",
+      "checked_at": "2026-12-04T20:33:19+08:00",
+      "raw_sha256": "d919af8c92b8ceb2a663604d1fbd7b10a6b087b779e20b36cad80bad2ff14105",
+      "summary": "NetEase v3 song detail API: id=28987160 '小小思念' by ['Soda纯白', '洛天依Official'] (2014-05-08)",
+      "extracted": {
+        "song_id": 28987160,
+        "name": "小小思念",
+        "artists": [
+          "Soda纯白",
+          "洛天依Official"
+        ],
+        "album": "透明色",
+        "publish_date": "2014-05-08"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaosinian",
+      "entity": "music:xiaoxiaosinian",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/2971151",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:20+08:00",
+      "checked_at": "2026-12-04T20:33:20+08:00",
+      "raw_sha256": "4f71b312484537e6907d28dbfa91d2c51e6ec52fdc9ebdd6f06415c504624306",
+      "summary": "NetEase album v1 API: id=2971151 '透明色'",
+      "extracted": {
+        "album_id": 2971151,
+        "name": "透明色"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiaosinian",
+      "entity": "music:xiaoxiaosinian",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=28987160&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:19+08:00",
+      "checked_at": "2026-12-04T20:33:19+08:00",
+      "raw_sha256": "bc1a2f734599731db65c7a6d4cf893234ce8791303fd54e08ccc577f6cdb80d4",
+      "summary": "NetEase song lyric API: id=28987160 '小小思念'",
+      "extracted": {
+        "song_id": 28987160
+      }
+    },
+    {
+      "entity_id": "music:xiaoxingqiure-featluotianyi",
+      "entity": "music:xiaoxingqiure-featluotianyi",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2100686563%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:20+08:00",
+      "checked_at": "2026-12-04T20:33:20+08:00",
+      "raw_sha256": "077c86e9956cbe812b85af9a2d8734c1debd7860094a9440ce5d451b28a80cb1",
+      "summary": "NetEase v3 song detail API: id=2100686563 '小星球RE (feat.洛天依)' by ['QGRay', '洛天依'] (2023-11-17)",
+      "extracted": {
+        "song_id": 2100686563,
+        "name": "小星球RE (feat.洛天依)",
+        "artists": [
+          "QGRay",
+          "洛天依"
+        ],
+        "album": "小星球RE",
+        "publish_date": "2023-11-17"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxingqiure-featluotianyi",
+      "entity": "music:xiaoxingqiure-featluotianyi",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/179181547",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:21+08:00",
+      "checked_at": "2026-12-04T20:33:21+08:00",
+      "raw_sha256": "239bfb749a04470dc6f93888398fe0ab4266c155211a4dd030d43feef4e49a35",
+      "summary": "NetEase album v1 API: id=179181547 '小星球RE'",
+      "extracted": {
+        "album_id": 179181547,
+        "name": "小星球RE"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxingqiure-featluotianyi",
+      "entity": "music:xiaoxingqiure-featluotianyi",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2100686563&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:20+08:00",
+      "checked_at": "2026-12-04T20:33:20+08:00",
+      "raw_sha256": "5be5c761135301d0f7d89ef429dc88558620d4d4b7efe3e58788f8243c878e41",
+      "summary": "NetEase song lyric API: id=2100686563 '小星球RE (feat.洛天依)'",
+      "extracted": {
+        "song_id": 2100686563
+      }
+    },
+    {
+      "entity_id": "music:xiaoxingxing",
+      "entity": "music:xiaoxingxing",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ct4y1d728",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:18+08:00",
+      "checked_at": "2026-12-04T20:31:18+08:00",
+      "raw_sha256": "33dd5a318da597f90e75a2cf14bdb11a3280fceba6b2509f1e8f2d1b2ee0003d",
+      "summary": "Bilibili view API: BV1Ct4y1d728 '【洛天依】《123小星星》——“发射我的小心心 一起去旅行~”【原创PV付】' by _时尚 (2024-01-06, view=4354)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ct4y1d728",
+        "aid": 623466092,
+        "title": "【洛天依】《123小星星》——“发射我的小心心 一起去旅行~”【原创PV付】",
+        "owner": "_时尚",
+        "owner_mid": 57251621,
+        "pubdate": "2024-01-06",
+        "view": 4354
+      }
+    },
+    {
+      "entity_id": "music:xiaoxingxing",
+      "entity": "music:xiaoxingxing",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2115001602%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:21+08:00",
+      "checked_at": "2026-12-04T20:33:21+08:00",
+      "raw_sha256": "f17df3a304ca866dec8d52918197b9214fa7f13194e601c08238f923762c1903",
+      "summary": "NetEase v3 song detail API: id=2115001602 '123小星星' by ['时尚', '洛天依Official'] (2021-01-18)",
+      "extracted": {
+        "song_id": 2115001602,
+        "name": "123小星星",
+        "artists": [
+          "时尚",
+          "洛天依Official"
+        ],
+        "album": "时尚的作品集",
+        "publish_date": "2021-01-18"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxingxing",
+      "entity": "music:xiaoxingxing",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/121756668",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:22+08:00",
+      "checked_at": "2026-12-04T20:33:22+08:00",
+      "raw_sha256": "dfb204e1c34691a988b7c68606fbf78f3e10a501f9b5c12dcd73d8de64a41f79",
+      "summary": "NetEase album v1 API: id=121756668 '时尚的作品集'",
+      "extracted": {
+        "album_id": 121756668,
+        "name": "时尚的作品集"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxingxing",
+      "entity": "music:xiaoxingxing",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2115001602&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:21+08:00",
+      "checked_at": "2026-12-04T20:33:21+08:00",
+      "raw_sha256": "7d54f46c430d784127ac8ee7c6ad25dc5225c94433c1d74cfa85157f73fac4a5",
+      "summary": "NetEase song lyric API: id=2115001602 '123小星星'",
+      "extracted": {
+        "song_id": 2115001602
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "entity": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1St41177k1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:11+08:00",
+      "checked_at": "2026-12-04T20:33:11+08:00",
+      "raw_sha256": "7ba091c5d8c411bc118b528ae0592fa3514f2947706443f420a1753872dddb68",
+      "summary": "Bilibili view API: BV1St41177k1 '【洛天依原创】小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵' by 鸽稀拉 (2019-07-24, view=14157)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1St41177k1",
+        "aid": 60439125,
+        "title": "【洛天依原创】小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵",
+        "owner": "鸽稀拉",
+        "owner_mid": 2374053,
+        "pubdate": "2019-07-24",
+        "view": 14157
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "entity": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "kind": "bilibili_view_cover_replaced",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E14y1o7Eq",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:19+08:00",
+      "checked_at": "2026-12-04T20:31:19+08:00",
+      "raw_sha256": "3c0c78118ef8ab5e24a0c5c60dd116e72d05f03a24fdea0db8083d37d6e39563",
+      "summary": "Bilibili view API: BV1E14y1o7Eq '小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵【cover.洛天依】' by 洺知-故犯 (2023-07-05, view=1940)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1E14y1o7Eq",
+        "aid": 785522083,
+        "title": "小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵【cover.洛天依】",
+        "owner": "洺知-故犯",
+        "owner_mid": 32159860,
+        "pubdate": "2023-07-05",
+        "view": 1940
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "entity": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1386475922%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:22+08:00",
+      "checked_at": "2026-12-04T20:33:22+08:00",
+      "raw_sha256": "3d6aee3ee1a74f40b4292cf3f1d69e5dd11032352e301ef3cf7050c70b6697f1",
+      "summary": "NetEase v3 song detail API: id=1386475922 '小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵' by ['鸽稀拉', '洛天依'] (2019-08-25)",
+      "extracted": {
+        "song_id": 1386475922,
+        "name": "小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵",
+        "artists": [
+          "鸽稀拉",
+          "洛天依"
+        ],
+        "album": "小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵",
+        "publish_date": "2019-08-25"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "entity": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/81105140",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:22+08:00",
+      "checked_at": "2026-12-04T20:33:22+08:00",
+      "raw_sha256": "c3070d586995012ab7547d6849158d777b1024336e8ac99876cb2ca88942dbea",
+      "summary": "NetEase album v1 API: id=81105140 '小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵'",
+      "extracted": {
+        "album_id": 81105140,
+        "name": "小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵"
+      }
+    },
+    {
+      "entity_id": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "entity": "music:xiaoxiongmaomolemomolemomolemoxiaoxiongmaodeerduodexiaoxiongmaod",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1386475922&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:22+08:00",
+      "checked_at": "2026-12-04T20:33:22+08:00",
+      "raw_sha256": "1b8b7f77b3a9c6cb1d12ef8bd17cf80ce2b1dcba83d7f503abd725852a64bf3e",
+      "summary": "NetEase song lyric API: id=1386475922 '小熊猫摸了摸摸了摸摸了摸小熊猫的耳朵的小熊猫的耳朵的小熊猫的耳朵'",
+      "extracted": {
+        "song_id": 1386475922
+      }
+    },
+    {
+      "entity_id": "music:xiaoyao",
+      "entity": "music:xiaoyao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vX4y157jn",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:11+08:00",
+      "checked_at": "2026-12-04T20:33:11+08:00",
+      "raw_sha256": "4f9628013a9003489776b6f051dc909cff529da98666d49cc6821a180f6802f9",
+      "summary": "Bilibili view API: BV1vX4y157jn '【洛天依原创曲】《小遥》（不是角色歌）【运佳个人出品|局外人系列|原创PV付】' by 运佳BlackberryP (2021-02-13, view=36560)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1vX4y157jn",
+        "aid": 714179303,
+        "title": "【洛天依原创曲】《小遥》（不是角色歌）【运佳个人出品|局外人系列|原创PV付】",
+        "owner": "运佳BlackberryP",
+        "owner_mid": 5009841,
+        "pubdate": "2021-02-13",
+        "view": 36560
+      }
+    },
+    {
+      "entity_id": "music:xiaoyao",
+      "entity": "music:xiaoyao",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1821673426%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:23+08:00",
+      "checked_at": "2026-12-04T20:33:23+08:00",
+      "raw_sha256": "81361e24b408cdef69a9544320fd599127bebc7259f52096995ac0c3a2d85e76",
+      "summary": "NetEase v3 song detail API: id=1821673426 '小遥' by ['运佳BlackberryP', '洛天依'] (2021-02-13)",
+      "extracted": {
+        "song_id": 1821673426,
+        "name": "小遥",
+        "artists": [
+          "运佳BlackberryP",
+          "洛天依"
+        ],
+        "album": "小遥",
+        "publish_date": "2021-02-13"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyao",
+      "entity": "music:xiaoyao",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/123240488",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:23+08:00",
+      "checked_at": "2026-12-04T20:33:23+08:00",
+      "raw_sha256": "3dd6a41577d65273f9280788e4ee542106445fb6eef7694c9a6e4c1027a65b49",
+      "summary": "NetEase album v1 API: id=123240488 '小遥'",
+      "extracted": {
+        "album_id": 123240488,
+        "name": "小遥"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyao",
+      "entity": "music:xiaoyao",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1821673426&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:23+08:00",
+      "checked_at": "2026-12-04T20:33:23+08:00",
+      "raw_sha256": "fc53ab158da996922144e67711d3a4a13af5add7a7a22c61a30a7f8ecc038d6b",
+      "summary": "NetEase song lyric API: id=1821673426 '小遥'",
+      "extracted": {
+        "song_id": 1821673426
+      }
+    },
+    {
+      "entity_id": "music:xiaoyifanzi-lezhengling",
+      "entity": "music:xiaoyifanzi-lezhengling",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1436607176%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:25+08:00",
+      "checked_at": "2026-12-04T20:33:25+08:00",
+      "raw_sha256": "c4b33ccde4b17cce787138e6b8e2ac49bcde0f5d91aa06ca993c0fdadf8eb4de",
+      "summary": "NetEase v3 song detail API: id=1436607176 '笑意（翻自 乐正绫）' by ['神兔小P', '洛天依'] (2020-04-01)",
+      "extracted": {
+        "song_id": 1436607176,
+        "name": "笑意（翻自 乐正绫）",
+        "artists": [
+          "神兔小P",
+          "洛天依"
+        ],
+        "album": "笑意",
+        "publish_date": "2020-04-01"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyifanzi-lezhengling",
+      "entity": "music:xiaoyifanzi-lezhengling",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/87213184",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:25+08:00",
+      "checked_at": "2026-12-04T20:33:25+08:00",
+      "raw_sha256": "d30d2548e975c6f1c997149fc9bfee675306b64a0eb19edeced98ed38179c020",
+      "summary": "NetEase album v1 API: id=87213184 '笑意'",
+      "extracted": {
+        "album_id": 87213184,
+        "name": "笑意"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyifanzi-lezhengling",
+      "entity": "music:xiaoyifanzi-lezhengling",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1436607176&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:25+08:00",
+      "checked_at": "2026-12-04T20:33:25+08:00",
+      "raw_sha256": "f65838abb42442e1aabe590f79811a7c2bd70cab9895e7406d069c7426eda837",
+      "summary": "NetEase song lyric API: id=1436607176 '笑意（翻自 乐正绫）'",
+      "extracted": {
+        "song_id": 1436607176
+      }
+    },
+    {
+      "entity_id": "music:xiaoyifanzi-lezhengling",
+      "entity": "music:xiaoyifanzi-lezhengling",
+      "kind": "netease_related_version_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1302690314%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:24+08:00",
+      "checked_at": "2026-12-04T20:33:24+08:00",
+      "raw_sha256": "869c71c8c08690789e0ef031268b33763d525a93510dcc3b8ff47aec8c28cc4a",
+      "summary": "NetEase v3 song detail API: id=1302690314 '你的笑意' by ['神兔小P', '洛天依Official'] (2018-08-19)",
+      "extracted": {
+        "song_id": 1302690314,
+        "name": "你的笑意",
+        "artists": [
+          "神兔小P",
+          "洛天依Official"
+        ],
+        "album": "你的笑意",
+        "publish_date": "2018-08-19"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyifanzi-lezhengling",
+      "entity": "music:xiaoyifanzi-lezhengling",
+      "kind": "netease_related_version_album_v1",
+      "url": "https://music.163.com/api/v1/album/72330425",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:24+08:00",
+      "checked_at": "2026-12-04T20:33:24+08:00",
+      "raw_sha256": "045b4511a5af25f26b8ba0db45bd24ef8b815ee686fad58d01602d0eb1012e8b",
+      "summary": "NetEase album v1 API: id=72330425 '你的笑意'",
+      "extracted": {
+        "album_id": 72330425,
+        "name": "你的笑意"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyifanzi-lezhengling",
+      "entity": "music:xiaoyifanzi-lezhengling",
+      "kind": "netease_related_version_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1302690314&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:24+08:00",
+      "checked_at": "2026-12-04T20:33:24+08:00",
+      "raw_sha256": "f0cfcd30ebbaa8a5513f729fecfe6b5dff1ebd6b717103b5bcbadfc740c12512",
+      "summary": "NetEase song lyric API: id=1302690314 '你的笑意'",
+      "extracted": {
+        "song_id": 1302690314
+      }
+    },
+    {
+      "entity_id": "music:xiaoyouyishi",
+      "entity": "music:xiaoyouyishi",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1854970098%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:26+08:00",
+      "checked_at": "2026-12-04T20:33:26+08:00",
+      "raw_sha256": "3c8d24fafc28953aef92be57f4799d3c9f96ff0dec8d8829bfdb00ee1d3bf794",
+      "summary": "NetEase v3 song detail API: id=1854970098 '逍游一世' by ['永远幻影', '言和', '洛天依'] (2021-06-20)",
+      "extracted": {
+        "song_id": 1854970098,
+        "name": "逍游一世",
+        "artists": [
+          "永远幻影",
+          "言和",
+          "洛天依"
+        ],
+        "album": "逍游一世",
+        "publish_date": "2021-06-20"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyouyishi",
+      "entity": "music:xiaoyouyishi",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/129300219",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:26+08:00",
+      "checked_at": "2026-12-04T20:33:26+08:00",
+      "raw_sha256": "3c095de4d7d83fc38879ce3130749376f3e1ca4cca7e41b3ba641ffb0a4b318d",
+      "summary": "NetEase album v1 API: id=129300219 '逍游一世'",
+      "extracted": {
+        "album_id": 129300219,
+        "name": "逍游一世"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyouyishi",
+      "entity": "music:xiaoyouyishi",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1854970098&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:26+08:00",
+      "checked_at": "2026-12-04T20:33:26+08:00",
+      "raw_sha256": "cd45d1f8b7be000a6611756e64d5a4941a51128241a4898ec08eb193acc66459",
+      "summary": "NetEase song lyric API: id=1854970098 '逍游一世'",
+      "extracted": {
+        "song_id": 1854970098
+      }
+    },
+    {
+      "entity_id": "music:xiaoyuanbinggan",
+      "entity": "music:xiaoyuanbinggan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Xe4y1A7f2",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:20+08:00",
+      "checked_at": "2026-12-04T20:31:20+08:00",
+      "raw_sha256": "dc8d48569d1c50d0657051ea746258a2e354036ebe06b02703f763f4b693b71b",
+      "summary": "Bilibili view API: BV1Xe4y1A7f2 '【洛天依】小圆饼干' by Dizzy_TC3 (2023-02-10, view=2040)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Xe4y1A7f2",
+        "aid": 651526384,
+        "title": "【洛天依】小圆饼干",
+        "owner": "Dizzy_TC3",
+        "owner_mid": 74429723,
+        "pubdate": "2023-02-10",
+        "view": 2040
+      }
+    },
+    {
+      "entity_id": "music:xiaoyuanbinggan",
+      "entity": "music:xiaoyuanbinggan",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2027722114%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:27+08:00",
+      "checked_at": "2026-12-04T20:33:27+08:00",
+      "raw_sha256": "95063a5346e372fa90f9aacb49b6add2022a49b99b55675f9b4ee89f0d40bf3d",
+      "summary": "NetEase v3 song detail API: id=2027722114 '小圆饼干' by ['Dizzy.TC3', '洛天依'] (2023-03-05)",
+      "extracted": {
+        "song_id": 2027722114,
+        "name": "小圆饼干",
+        "artists": [
+          "Dizzy.TC3",
+          "洛天依"
+        ],
+        "album": "小圆饼干",
+        "publish_date": "2023-03-05"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyuanbinggan",
+      "entity": "music:xiaoyuanbinggan",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/161273322",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:27+08:00",
+      "checked_at": "2026-12-04T20:33:27+08:00",
+      "raw_sha256": "82fe662db8d27c60ad7f64c68b1482dc473ef363c55966f5be461b08066709f9",
+      "summary": "NetEase album v1 API: id=161273322 '小圆饼干'",
+      "extracted": {
+        "album_id": 161273322,
+        "name": "小圆饼干"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyuanbinggan",
+      "entity": "music:xiaoyuanbinggan",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2027722114&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:27+08:00",
+      "checked_at": "2026-12-04T20:33:27+08:00",
+      "raw_sha256": "93a85fe585827a1e710b4329b71795d1935e98cba54aee7a7090a5e42a258abe",
+      "summary": "NetEase song lyric API: id=2027722114 '小圆饼干'",
+      "extracted": {
+        "song_id": 2027722114
+      }
+    },
+    {
+      "entity_id": "music:xiaoyuanmeirenxinteng",
+      "entity": "music:xiaoyuanmeirenxinteng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1swN2zKEVL",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:11+08:00",
+      "checked_at": "2026-12-04T20:33:11+08:00",
+      "raw_sha256": "2a99d8451423e906f37bc0b59627ef26a973714cbfba5afdc82580f2bd65bd4d",
+      "summary": "Bilibili view API: BV1swN2zKEVL '“天依,来帮我控诉校园欺凌吧”/10后原创情绪说唱' by 账号已注销 (2025-06-21, view=3518)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1swN2zKEVL",
+        "aid": 114721210502666,
+        "title": "“天依,来帮我控诉校园欺凌吧”/10后原创情绪说唱",
+        "owner": "账号已注销",
+        "owner_mid": 3546917753587936,
+        "pubdate": "2025-06-21",
+        "view": 3518
+      }
+    },
+    {
+      "entity_id": "music:xiaoyuanmeirenxinteng",
+      "entity": "music:xiaoyuanmeirenxinteng",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2716033156%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:28+08:00",
+      "checked_at": "2026-12-04T20:33:28+08:00",
+      "raw_sha256": "776ead52a408641a73f95aab514570d51318f1839536350bcb5848f98509fd7d",
+      "summary": "NetEase v3 song detail API: id=2716033156 '校园70没人心疼' by ['洛天依'] (2025-06-18)",
+      "extracted": {
+        "song_id": 2716033156,
+        "name": "校园70没人心疼",
+        "artists": [
+          "洛天依"
+        ],
+        "album": "校园70没人心疼",
+        "publish_date": "2025-06-18"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyuanmeirenxinteng",
+      "entity": "music:xiaoyuanmeirenxinteng",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/275307095",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:28+08:00",
+      "checked_at": "2026-12-04T20:33:28+08:00",
+      "raw_sha256": "27e9da2bdda55e906f35af11fcd94c139009bcd9b55a3bd0882be2d1d11f2676",
+      "summary": "NetEase album v1 API: id=275307095 '校园70没人心疼'",
+      "extracted": {
+        "album_id": 275307095,
+        "name": "校园70没人心疼"
+      }
+    },
+    {
+      "entity_id": "music:xiaoyuanmeirenxinteng",
+      "entity": "music:xiaoyuanmeirenxinteng",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2716033156&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:28+08:00",
+      "checked_at": "2026-12-04T20:33:28+08:00",
+      "raw_sha256": "0a1c3df0a91fe14aa39398da0909161f66cc1796702ddf100755445d9dad3f59",
+      "summary": "NetEase song lyric API: id=2716033156 '校园70没人心疼'",
+      "extracted": {
+        "song_id": 2716033156
+      }
+    },
+    {
+      "entity_id": "music:xiaozhiguang",
+      "entity": "music:xiaozhiguang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV13s411674M",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:17+08:00",
+      "checked_at": "2026-12-04T20:31:17+08:00",
+      "raw_sha256": "c1b7fe42a7c8505dc2072891474b2ba10e92b198a2c0febbe8ab73aad776bfca",
+      "summary": "Bilibili view API: BV13s411674M '【洛天依原创】晓之光【rinu】' by rinu (2016-08-28, view=51059)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV13s411674M",
+        "aid": 6048203,
+        "title": "【洛天依原创】晓之光【rinu】",
+        "owner": "rinu",
+        "owner_mid": 29292892,
+        "pubdate": "2016-08-28",
+        "view": 51059
+      }
+    },
+    {
+      "entity_id": "music:xiaozhiguang",
+      "entity": "music:xiaozhiguang",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A479824255%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:28+08:00",
+      "checked_at": "2026-12-04T20:33:28+08:00",
+      "raw_sha256": "f9aa267ffc403ea4c5203b18aeaf3c5fdc1741535a1079337795c659991e6c8e",
+      "summary": "NetEase v3 song detail API: id=479824255 '晓之光' by ['洛天依'] (2017-05-21)",
+      "extracted": {
+        "song_id": 479824255,
+        "name": "晓之光",
+        "artists": [
+          "洛天依"
+        ],
+        "album": "fragments of dreams",
+        "publish_date": "2017-05-21"
+      }
+    },
+    {
+      "entity_id": "music:xiaozhiguang",
+      "entity": "music:xiaozhiguang",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/35533938",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:29+08:00",
+      "checked_at": "2026-12-04T20:33:29+08:00",
+      "raw_sha256": "47302458f2c57306bc159c336b754666cbcd9fe0106b7cda8998d2a6e20c3a55",
+      "summary": "NetEase album v1 API: id=35533938 'fragments of dreams'",
+      "extracted": {
+        "album_id": 35533938,
+        "name": "fragments of dreams"
+      }
+    },
+    {
+      "entity_id": "music:xiaozhiguang",
+      "entity": "music:xiaozhiguang",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=479824255&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:29+08:00",
+      "checked_at": "2026-12-04T20:33:29+08:00",
+      "raw_sha256": "db573d4e86dbf1aa2c5ca8e483135e6a5ec46bcd41033e905f705296402e7d34",
+      "summary": "NetEase song lyric API: id=479824255 '晓之光'",
+      "extracted": {
+        "song_id": 479824255
+      }
+    },
+    {
+      "entity_id": "music:xiaridedisancijieshu",
+      "entity": "music:xiaridedisancijieshu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV15z4y147hY",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:18+08:00",
+      "checked_at": "2026-12-04T20:31:18+08:00",
+      "raw_sha256": "1a56f66cb5d2895a425c7a4f6c3a9b37913034cc2cc21ef0ea0920f7f6633462",
+      "summary": "Bilibili view API: BV15z4y147hY '把回忆埋在《夏日的第三次结束》【洛天依/乐正绫原创曲】' by Orangesoda橙子汽水 (2023-07-31, view=26176)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV15z4y147hY",
+        "aid": 574092911,
+        "title": "把回忆埋在《夏日的第三次结束》【洛天依/乐正绫原创曲】",
+        "owner": "Orangesoda橙子汽水",
+        "owner_mid": 2058936,
+        "pubdate": "2023-07-31",
+        "view": 26176
+      }
+    },
+    {
+      "entity_id": "music:xiaridedisancijieshu",
+      "entity": "music:xiaridedisancijieshu",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2069729894%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:29+08:00",
+      "checked_at": "2026-12-04T20:33:29+08:00",
+      "raw_sha256": "3bdbc5f8480762541453cf56b5a7b3da82b71d5ed377176944e54cec1dfda313",
+      "summary": "NetEase v3 song detail API: id=2069729894 '夏日的第三次结束' by ['Orange Soda', '洛天依', '乐正绫'] (2023-08-02)",
+      "extracted": {
+        "song_id": 2069729894,
+        "name": "夏日的第三次结束",
+        "artists": [
+          "Orange Soda",
+          "洛天依",
+          "乐正绫"
+        ],
+        "album": "夏日的第三次结束",
+        "publish_date": "2023-08-02"
+      }
+    },
+    {
+      "entity_id": "music:xiaridedisancijieshu",
+      "entity": "music:xiaridedisancijieshu",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/171171065",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:30+08:00",
+      "checked_at": "2026-12-04T20:33:30+08:00",
+      "raw_sha256": "9adaae24058f587d291b4b7afca08291a622c4a804003b227ec5308c31c607fd",
+      "summary": "NetEase album v1 API: id=171171065 '夏日的第三次结束'",
+      "extracted": {
+        "album_id": 171171065,
+        "name": "夏日的第三次结束"
+      }
+    },
+    {
+      "entity_id": "music:xiaridedisancijieshu",
+      "entity": "music:xiaridedisancijieshu",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2069729894&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:30+08:00",
+      "checked_at": "2026-12-04T20:33:30+08:00",
+      "raw_sha256": "ab656643925129d084ac51f3ed7002d8a5c8a7229a6b13010076c3c9fccd4203",
+      "summary": "NetEase song lyric API: id=2069729894 '夏日的第三次结束'",
+      "extracted": {
+        "song_id": 2069729894
+      }
+    },
+    {
+      "entity_id": "music:xiarifangyingshi",
+      "entity": "music:xiarifangyingshi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RJ411x7uQ",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:20+08:00",
+      "checked_at": "2026-12-04T20:31:20+08:00",
+      "raw_sha256": "52065ca020f7674be5be1aeca58051f3812275cb4c400c39066a023621d4e114",
+      "summary": "Bilibili view API: BV1RJ411x7uQ '【花之祭P 沈病娇】夏日放映室【洛天依心华原创曲】❀' by 花之祭P (2019-12-21, view=38806)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1RJ411x7uQ",
+        "aid": 80041235,
+        "title": "【花之祭P 沈病娇】夏日放映室【洛天依心华原创曲】❀",
+        "owner": "花之祭P",
+        "owner_mid": 16758,
+        "pubdate": "2019-12-21",
+        "view": 38806
+      }
+    },
+    {
+      "entity_id": "music:xiarifengyuxingbingle",
+      "entity": "music:xiarifengyuxingbingle",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Yy411z72o",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:12+08:00",
+      "checked_at": "2026-12-04T20:33:12+08:00",
+      "raw_sha256": "5e21d0f10a9d47cd3048455a5a323f53048728e04f8ceee0d6d7085ae79e770a",
+      "summary": "Bilibili view API: BV1Yy411z72o '【洛天依原创】夏日风与星冰乐' by 昨日的青空酱 (2024-07-12, view=41073)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Yy411z72o",
+        "aid": 1955772242,
+        "title": "【洛天依原创】夏日风与星冰乐",
+        "owner": "昨日的青空酱",
+        "owner_mid": 352831167,
+        "pubdate": "2024-07-12",
+        "view": 41073
+      }
+    },
+    {
+      "entity_id": "music:xiarifengyuxingbingle",
+      "entity": "music:xiarifengyuxingbingle",
+      "kind": "bilibili_view_misbound_replaced",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LQmrYKEdB",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:19+08:00",
+      "checked_at": "2026-12-04T20:31:19+08:00",
+      "raw_sha256": "4371c7ef5cf053b2c7215adb64a32ae6953fc145ded809cef1afb0230651194b",
+      "summary": "Bilibili view API: BV1LQmrYKEdB '【洛天依原创】云朵棉花糖' by 昨日的青空酱 (2024-11-11, view=160776)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1LQmrYKEdB",
+        "aid": 113459563860694,
+        "title": "【洛天依原创】云朵棉花糖",
+        "owner": "昨日的青空酱",
+        "owner_mid": 352831167,
+        "pubdate": "2024-11-11",
+        "view": 160776
+      }
+    },
+    {
+      "entity_id": "music:xiarifengyuxingbingle",
+      "entity": "music:xiarifengyuxingbingle",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2603335866%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:30+08:00",
+      "checked_at": "2026-12-04T20:33:30+08:00",
+      "raw_sha256": "931bbdcfc1f36c5a6d7973c0ce33f12833ec06df65a03a69655842ef83360eaa",
+      "summary": "NetEase v3 song detail API: id=2603335866 '夏日风与星冰乐' by ['洛天依'] (2024-06-29)",
+      "extracted": {
+        "song_id": 2603335866,
+        "name": "夏日风与星冰乐",
+        "artists": [
+          "洛天依"
+        ],
+        "album": "夏日风与星冰乐",
+        "publish_date": "2024-06-29"
+      }
+    },
+    {
+      "entity_id": "music:xiarifengyuxingbingle",
+      "entity": "music:xiarifengyuxingbingle",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/240549083",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:31+08:00",
+      "checked_at": "2026-12-04T20:33:31+08:00",
+      "raw_sha256": "30cae2a152632ff9a67a87d25819c0554627113933a3630da16f8afe28d3c57d",
+      "summary": "NetEase album v1 API: id=240549083 '夏日风与星冰乐'",
+      "extracted": {
+        "album_id": 240549083,
+        "name": "夏日风与星冰乐"
+      }
+    },
+    {
+      "entity_id": "music:xiarifengyuxingbingle",
+      "entity": "music:xiarifengyuxingbingle",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2603335866&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:31+08:00",
+      "checked_at": "2026-12-04T20:33:31+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2603335866 '夏日风与星冰乐'",
+      "extracted": {
+        "song_id": 2603335866
+      }
+    },
+    {
+      "entity_id": "music:xiarijiangjin",
+      "entity": "music:xiarijiangjin",
+      "kind": "bilibili_view_dead_link_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=113644784459112",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:22+08:00",
+      "checked_at": "2026-12-04T20:31:22+08:00",
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view API: av113644784459112 'None' by None (None, view=None)",
+      "extracted": {
+        "code": 62002,
+        "bvid": null,
+        "aid": null,
+        "title": null,
+        "owner": null,
+        "owner_mid": null,
+        "pubdate": null,
+        "view": null
+      }
+    },
+    {
+      "entity_id": "music:xiarijiangjin",
+      "entity": "music:xiarijiangjin",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2149838304%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:31+08:00",
+      "checked_at": "2026-12-04T20:33:31+08:00",
+      "raw_sha256": "b4e9edab2e85e2027f038fcfada7d41904de6fd596434bde2cdbf8f790af5180",
+      "summary": "NetEase v3 song detail API: id=2149838304 '夏日将尽' by ['Merston'] (2024-04-26)",
+      "extracted": {
+        "song_id": 2149838304,
+        "name": "夏日将尽",
+        "artists": [
+          "Merston"
+        ],
+        "album": "夏日将尽——献给所有曾辉煌过的事物",
+        "publish_date": "2024-04-26"
+      }
+    },
+    {
+      "entity_id": "music:xiarijiangjin",
+      "entity": "music:xiarijiangjin",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/193609506",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:32+08:00",
+      "checked_at": "2026-12-04T20:33:32+08:00",
+      "raw_sha256": "dd69192b10dd66a814ad384931df2a258414e3e495d67b279d36262398248006",
+      "summary": "NetEase album v1 API: id=193609506 '夏日将尽——献给所有曾辉煌过的事物'",
+      "extracted": {
+        "album_id": 193609506,
+        "name": "夏日将尽——献给所有曾辉煌过的事物"
+      }
+    },
+    {
+      "entity_id": "music:xiarijiangjin",
+      "entity": "music:xiarijiangjin",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2149838304&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:32+08:00",
+      "checked_at": "2026-12-04T20:33:32+08:00",
+      "raw_sha256": "d71b25564bc58e6fc6fdcfab512ea1856f68c7823664d9dbc82263cfa421ba63",
+      "summary": "NetEase song lyric API: id=2149838304 '夏日将尽'",
+      "extracted": {
+        "song_id": 2149838304
+      }
+    },
+    {
+      "entity_id": "music:xiariliechezhongdianzhan",
+      "entity": "music:xiariliechezhongdianzhan",
+      "kind": "netease_candidate_conflict_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1857038948%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:32+08:00",
+      "checked_at": "2026-12-04T20:33:32+08:00",
+      "raw_sha256": "63667742e7c3ae7ee5a28e286fcf996ab70413531eb627a40657021233a6c9a8",
+      "summary": "NetEase v3 song detail API: id=1857038948 '夏日，列车，终点站' by ['暮色'] (2021-06-28)",
+      "extracted": {
+        "song_id": 1857038948,
+        "name": "夏日，列车，终点站",
+        "artists": [
+          "暮色"
+        ],
+        "album": "再见，夏天",
+        "publish_date": "2021-06-28"
+      }
+    },
+    {
+      "entity_id": "music:xiariliechezhongdianzhan",
+      "entity": "music:xiariliechezhongdianzhan",
+      "kind": "netease_candidate_conflict_album_v1",
+      "url": "https://music.163.com/api/v1/album/129632490",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:33+08:00",
+      "checked_at": "2026-12-04T20:33:33+08:00",
+      "raw_sha256": "df10b8ebcffbf6ed53e31ada167b43ccb02af2258a40b855d8bdc91626619550",
+      "summary": "NetEase album v1 API: id=129632490 '再见，夏天'",
+      "extracted": {
+        "album_id": 129632490,
+        "name": "再见，夏天"
+      }
+    },
+    {
+      "entity_id": "music:xiariliechezhongdianzhan",
+      "entity": "music:xiariliechezhongdianzhan",
+      "kind": "netease_candidate_conflict_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1857038948&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:32+08:00",
+      "checked_at": "2026-12-04T20:33:32+08:00",
+      "raw_sha256": "78093a82ca3fb53f36eef0c54637dbf0ef6516580906077e3be4e383b0d20e6b",
+      "summary": "NetEase song lyric API: id=1857038948 '夏日，列车，终点站'",
+      "extracted": {
+        "song_id": 1857038948
+      }
+    },
+    {
+      "entity_id": "music:xiaripingxin",
+      "entity": "music:xiaripingxin",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1979920834%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:33+08:00",
+      "checked_at": "2026-12-04T20:33:33+08:00",
+      "raw_sha256": "1b5a936d6d24c60f2654d4c6f8b30eab6425952daed2657898329bd3dade761f",
+      "summary": "NetEase v3 song detail API: id=1979920834 '夏日瓶信' by ['颛宇', '洛天依'] (2021-09-09)",
+      "extracted": {
+        "song_id": 1979920834,
+        "name": "夏日瓶信",
+        "artists": [
+          "颛宇",
+          "洛天依"
+        ],
+        "album": "春华秋实，夏菡冬蕴",
+        "publish_date": "2021-09-09"
+      }
+    },
+    {
+      "entity_id": "music:xiaripingxin",
+      "entity": "music:xiaripingxin",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/132989370",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:34+08:00",
+      "checked_at": "2026-12-04T20:33:34+08:00",
+      "raw_sha256": "f3a63a54504f0e3d378e2cdb09297b2c856ea19597ee8480908e76daa5751bf3",
+      "summary": "NetEase album v1 API: id=132989370 '春华秋实，夏菡冬蕴'",
+      "extracted": {
+        "album_id": 132989370,
+        "name": "春华秋实，夏菡冬蕴"
+      }
+    },
+    {
+      "entity_id": "music:xiaripingxin",
+      "entity": "music:xiaripingxin",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1979920834&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:33+08:00",
+      "checked_at": "2026-12-04T20:33:33+08:00",
+      "raw_sha256": "c72be8573dbfa1788b9e8f1630bfa3c94c69df94145d0cc6a6bf7b58663ad439",
+      "summary": "NetEase song lyric API: id=1979920834 '夏日瓶信'",
+      "extracted": {
+        "song_id": 1979920834
+      }
+    },
+    {
+      "entity_id": "music:xiariqingshi",
+      "entity": "music:xiariqingshi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DacReYEEK",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:19+08:00",
+      "checked_at": "2026-12-04T20:31:19+08:00",
+      "raw_sha256": "a902af0d5e4d5b1860ae94af27a4a9297e2f4a66f1250051966874f838d54253",
+      "summary": "Bilibili view API: BV1DacReYEEK '【洛天依原创】夏日情诗（在寒冷的冬日来一首温暖的夏日小情歌吧~）' by 陌上蓝鸢 (2025-01-17, view=7072)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1DacReYEEK",
+        "aid": 113843057459733,
+        "title": "【洛天依原创】夏日情诗（在寒冷的冬日来一首温暖的夏日小情歌吧~）",
+        "owner": "陌上蓝鸢",
+        "owner_mid": 30388631,
+        "pubdate": "2025-01-17",
+        "view": 7072
+      }
+    },
+    {
+      "entity_id": "music:xiariqingshi",
+      "entity": "music:xiariqingshi",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2666974161%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:34+08:00",
+      "checked_at": "2026-12-04T20:33:34+08:00",
+      "raw_sha256": "714a16bfae03912095f1f37d9871a6fa49951d9858a5f23d02ce779c176115bc",
+      "summary": "NetEase v3 song detail API: id=2666974161 '夏日情诗' by ['洛天依', '陌上蓝鸢'] (2025-01-17)",
+      "extracted": {
+        "song_id": 2666974161,
+        "name": "夏日情诗",
+        "artists": [
+          "洛天依",
+          "陌上蓝鸢"
+        ],
+        "album": "夏日情诗",
+        "publish_date": "2025-01-17"
+      }
+    },
+    {
+      "entity_id": "music:xiariqingshi",
+      "entity": "music:xiariqingshi",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/259914704",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:35+08:00",
+      "checked_at": "2026-12-04T20:33:35+08:00",
+      "raw_sha256": "2185e0991032f0c16220fbc29555559bc501496ffb356a2b41e8256b33d0fe0b",
+      "summary": "NetEase album v1 API: id=259914704 '夏日情诗'",
+      "extracted": {
+        "album_id": 259914704,
+        "name": "夏日情诗"
+      }
+    },
+    {
+      "entity_id": "music:xiariqingshi",
+      "entity": "music:xiariqingshi",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2666974161&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:34+08:00",
+      "checked_at": "2026-12-04T20:33:34+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2666974161 '夏日情诗'",
+      "extracted": {
+        "song_id": 2666974161
+      }
+    },
+    {
+      "entity_id": "music:xiariqingshu",
+      "entity": "music:xiariqingshu",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2603086590%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:35+08:00",
+      "checked_at": "2026-12-04T20:33:35+08:00",
+      "raw_sha256": "0e99f38bf86762dcf27b53d96394309df8f9927006980b3597fd3ad5126e7e5a",
+      "summary": "NetEase v3 song detail API: id=2603086590 '夏日情书' by ['洛天依', '乐正绫', '鸾音鹤信'] (2024-07-22)",
+      "extracted": {
+        "song_id": 2603086590,
+        "name": "夏日情书",
+        "artists": [
+          "洛天依",
+          "乐正绫",
+          "鸾音鹤信"
+        ],
+        "album": "夏日情书",
+        "publish_date": "2024-07-22"
+      }
+    },
+    {
+      "entity_id": "music:xiariqingshu",
+      "entity": "music:xiariqingshu",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/240660481",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:36+08:00",
+      "checked_at": "2026-12-04T20:33:36+08:00",
+      "raw_sha256": "fde9cfc43ab9d9f188bcdddfbbb68678a6c77f692af57b528e5b70fb3658273e",
+      "summary": "NetEase album v1 API: id=240660481 '夏日情书'",
+      "extracted": {
+        "album_id": 240660481,
+        "name": "夏日情书"
+      }
+    },
+    {
+      "entity_id": "music:xiariqingshu",
+      "entity": "music:xiariqingshu",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2603086590&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:35+08:00",
+      "checked_at": "2026-12-04T20:33:35+08:00",
+      "raw_sha256": "2a804c64586104fa4864a42f7e32d8b7424de1c9cddfe49aa1106441704a0fb3",
+      "summary": "NetEase song lyric API: id=2603086590 '夏日情书'",
+      "extracted": {
+        "song_id": 2603086590
+      }
+    },
+    {
+      "entity_id": "music:xiariweiyingda",
+      "entity": "music:xiariweiyingda",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV131421b7qH",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:17+08:00",
+      "checked_at": "2026-12-04T20:31:17+08:00",
+      "raw_sha256": "7e15275a8d17b038fcacb48992d72c815c1668c8f7458d59a2cddbcf19f676b0",
+      "summary": "Bilibili view API: BV131421b7qH '【洛天依原创】夏日未应答【遇依/回环十二归】' by 純白 (2024-07-15, view=206352)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV131421b7qH",
+        "aid": 1556106834,
+        "title": "【洛天依原创】夏日未应答【遇依/回环十二归】",
+        "owner": "純白",
+        "owner_mid": 123372,
+        "pubdate": "2024-07-15",
+        "view": 206352
+      }
+    },
+    {
+      "entity_id": "music:xiariweiyingda",
+      "entity": "music:xiariweiyingda",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2608553980%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:36+08:00",
+      "checked_at": "2026-12-04T20:33:36+08:00",
+      "raw_sha256": "608517f5c7f3b520f054ce97c38595b457f569afc004a271321605b2be430d43",
+      "summary": "NetEase v3 song detail API: id=2608553980 '夏日未应答' by ['Soda纯白', '洛天依'] (2024-07-16)",
+      "extracted": {
+        "song_id": 2608553980,
+        "name": "夏日未应答",
+        "artists": [
+          "Soda纯白",
+          "洛天依"
+        ],
+        "album": "夏日未应答",
+        "publish_date": "2024-07-16"
+      }
+    },
+    {
+      "entity_id": "music:xiariweiyingda",
+      "entity": "music:xiariweiyingda",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/242194852",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:37+08:00",
+      "checked_at": "2026-12-04T20:33:37+08:00",
+      "raw_sha256": "0b01bcfad63d339b972ce8d30de25efe932db03bddffb9b5b252021f74f2687f",
+      "summary": "NetEase album v1 API: id=242194852 '夏日未应答'",
+      "extracted": {
+        "album_id": 242194852,
+        "name": "夏日未应答"
+      }
+    },
+    {
+      "entity_id": "music:xiariweiyingda",
+      "entity": "music:xiariweiyingda",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2608553980&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:36+08:00",
+      "checked_at": "2026-12-04T20:33:36+08:00",
+      "raw_sha256": "5f20df79905a0be758166880aab2e1dee9c4713e9f069332fd51c15cc477c567",
+      "summary": "NetEase song lyric API: id=2608553980 '夏日未应答'",
+      "extracted": {
+        "song_id": 2608553980
+      }
+    },
+    {
+      "entity_id": "music:xiariyanchangzhan-2",
+      "entity": "music:xiariyanchangzhan-2",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1312621041%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:37+08:00",
+      "checked_at": "2026-12-04T20:33:37+08:00",
+      "raw_sha256": "5b9a31d6c747027cf795cb4e80a5883615707b949fd7e6dede75b1e471ea9201",
+      "summary": "NetEase v3 song detail API: id=1312621041 '夏日延长战' by ['伊水_Uryan', '心明', '言明'] (2018-09-26)",
+      "extracted": {
+        "song_id": 1312621041,
+        "name": "夏日延长战",
+        "artists": [
+          "伊水_Uryan",
+          "心明",
+          "言明"
+        ],
+        "album": "夏日延长战（重明组）",
+        "publish_date": "2018-09-26"
+      }
+    },
+    {
+      "entity_id": "music:xiariyanchangzhan-2",
+      "entity": "music:xiariyanchangzhan-2",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/73486607",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:38+08:00",
+      "checked_at": "2026-12-04T20:33:38+08:00",
+      "raw_sha256": "c70de41432fadaf212750177502873d2d8644d0a62472c2ab8f180351dba7796",
+      "summary": "NetEase album v1 API: id=73486607 '夏日延长战（重明组）'",
+      "extracted": {
+        "album_id": 73486607,
+        "name": "夏日延长战（重明组）"
+      }
+    },
+    {
+      "entity_id": "music:xiariyanchangzhan-2",
+      "entity": "music:xiariyanchangzhan-2",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1312621041&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:37+08:00",
+      "checked_at": "2026-12-04T20:33:37+08:00",
+      "raw_sha256": "097668ebaaa5d6f4b187f435ee784f983e2e8797cb08518fcc20fbea8a44d73a",
+      "summary": "NetEase song lyric API: id=1312621041 '夏日延长战'",
+      "extracted": {
+        "song_id": 1312621041
+      }
+    },
+    {
+      "entity_id": "music:xiariyanchangzhan",
+      "entity": "music:xiariyanchangzhan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oW41167xD",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:21+08:00",
+      "checked_at": "2026-12-04T20:31:21+08:00",
+      "raw_sha256": "d464506acefbc634012a54cbbf2cec9457a72e0959ef6c4c6b0752934a608230",
+      "summary": "Bilibili view API: BV1oW41167xD '【bilibili音乐】夏日延长战【洛天依原创曲】' by DOS_Music (2018-09-21, view=204278)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1oW41167xD",
+        "aid": 32102084,
+        "title": "【bilibili音乐】夏日延长战【洛天依原创曲】",
+        "owner": "DOS_Music",
+        "owner_mid": 2066994,
+        "pubdate": "2018-09-21",
+        "view": 204278
+      }
+    },
+    {
+      "entity_id": "music:xiariyanchangzhan",
+      "entity": "music:xiariyanchangzhan",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1397949915%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:38+08:00",
+      "checked_at": "2026-12-04T20:33:38+08:00",
+      "raw_sha256": "1883e4e559a9546ba7b04b190122b17bffd974289969fc732724484574deaca6",
+      "summary": "NetEase v3 song detail API: id=1397949915 '夏日延长战' by ['DOS_Music'] (2019-10-19)",
+      "extracted": {
+        "song_id": 1397949915,
+        "name": "夏日延长战",
+        "artists": [
+          "DOS_Music"
+        ],
+        "album": "夏日延长战EP",
+        "publish_date": "2019-10-19"
+      }
+    },
+    {
+      "entity_id": "music:xiariyanchangzhan",
+      "entity": "music:xiariyanchangzhan",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/82479360",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:39+08:00",
+      "checked_at": "2026-12-04T20:33:39+08:00",
+      "raw_sha256": "660b170a7ccc796c719dd9edd578d1431c091563d2e144f4263310b8f38160fc",
+      "summary": "NetEase album v1 API: id=82479360 '夏日延长战EP'",
+      "extracted": {
+        "album_id": 82479360,
+        "name": "夏日延长战EP"
+      }
+    },
+    {
+      "entity_id": "music:xiariyanchangzhan",
+      "entity": "music:xiariyanchangzhan",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1397949915&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:38+08:00",
+      "checked_at": "2026-12-04T20:33:38+08:00",
+      "raw_sha256": "f1ad0b8a7035298c56f452e9e8bb8268344685bf05f9ee2e20cd94f86332970d",
+      "summary": "NetEase song lyric API: id=1397949915 '夏日延长战'",
+      "extracted": {
+        "song_id": 1397949915
+      }
+    },
+    {
+      "entity_id": "music:xiariyanhuodaoying-togrs-remix",
+      "entity": "music:xiariyanhuodaoying-togrs-remix",
+      "kind": "bilibili_view_original_song",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dq421c78R",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:20+08:00",
+      "checked_at": "2026-12-04T20:31:20+08:00",
+      "raw_sha256": "0c86b38446eda78f329c8c13c88103831b4d2d7009504c28b39c2e768ded2ab2",
+      "summary": "Bilibili view API: BV1dq421c78R '“待烟火升起后，照亮眼眸”——夏日烟火倒影//洛天依乐正绫原创' by 枫音Atsuko (2024-04-03, view=103623)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1dq421c78R",
+        "aid": 1452550076,
+        "title": "“待烟火升起后，照亮眼眸”——夏日烟火倒影//洛天依乐正绫原创",
+        "owner": "枫音Atsuko",
+        "owner_mid": 8824322,
+        "pubdate": "2024-04-03",
+        "view": 103623
+      }
+    },
+    {
+      "entity_id": "music:xiariyanhuodaoying-togrs-remix",
+      "entity": "music:xiariyanhuodaoying-togrs-remix",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2147560355%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:40+08:00",
+      "checked_at": "2026-12-04T20:33:40+08:00",
+      "raw_sha256": "6193b624fa7c5bbd3ef510271f9184814391731d8f8b79eb26d291f0c85a62e9",
+      "summary": "NetEase v3 song detail API: id=2147560355 '夏日烟火倒影 (TOGRS Remix)' by ['シルム★P', 'Atsuko', '洛天依', '乐正绫'] (2024-04-19)",
+      "extracted": {
+        "song_id": 2147560355,
+        "name": "夏日烟火倒影 (TOGRS Remix)",
+        "artists": [
+          "シルム★P",
+          "Atsuko",
+          "洛天依",
+          "乐正绫"
+        ],
+        "album": "夏日烟火倒影 (TOGRS Remix)",
+        "publish_date": "2024-04-19"
+      }
+    },
+    {
+      "entity_id": "music:xiariyanhuodaoying-togrs-remix",
+      "entity": "music:xiariyanhuodaoying-togrs-remix",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/192851194",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:41+08:00",
+      "checked_at": "2026-12-04T20:33:41+08:00",
+      "raw_sha256": "c680d8e8457429da3d4396662012681e8c9f8db1ea2d83177982746ff0946d0f",
+      "summary": "NetEase album v1 API: id=192851194 '夏日烟火倒影 (TOGRS Remix)'",
+      "extracted": {
+        "album_id": 192851194,
+        "name": "夏日烟火倒影 (TOGRS Remix)"
+      }
+    },
+    {
+      "entity_id": "music:xiariyanhuodaoying-togrs-remix",
+      "entity": "music:xiariyanhuodaoying-togrs-remix",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2147560355&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:40+08:00",
+      "checked_at": "2026-12-04T20:33:40+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2147560355 '夏日烟火倒影 (TOGRS Remix)'",
+      "extracted": {
+        "song_id": 2147560355
+      }
+    },
+    {
+      "entity_id": "music:xiariyanhuodaoyingfeatluotianyi-lezhengling",
+      "entity": "music:xiariyanhuodaoyingfeatluotianyi-lezhengling",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dq421c78R",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:20+08:00",
+      "checked_at": "2026-12-04T20:31:20+08:00",
+      "raw_sha256": "0c86b38446eda78f329c8c13c88103831b4d2d7009504c28b39c2e768ded2ab2",
+      "summary": "Bilibili view API: BV1dq421c78R '“待烟火升起后，照亮眼眸”——夏日烟火倒影//洛天依乐正绫原创' by 枫音Atsuko (2024-04-03, view=103623)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1dq421c78R",
+        "aid": 1452550076,
+        "title": "“待烟火升起后，照亮眼眸”——夏日烟火倒影//洛天依乐正绫原创",
+        "owner": "枫音Atsuko",
+        "owner_mid": 8824322,
+        "pubdate": "2024-04-03",
+        "view": 103623
+      }
+    },
+    {
+      "entity_id": "music:xiariyanhuodaoyingfeatluotianyi-lezhengling",
+      "entity": "music:xiariyanhuodaoyingfeatluotianyi-lezhengling",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2143046690%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:39+08:00",
+      "checked_at": "2026-12-04T20:33:39+08:00",
+      "raw_sha256": "3ff575ba8384fc50232d74abab47f58c06764146632faf4a20310b8f9b7868b5",
+      "summary": "NetEase v3 song detail API: id=2143046690 '夏日烟火倒影（Feat.洛天依/乐正绫）' by ['洛天依', 'Atsuko', '小墨P', '林墨白citrum'] (2024-04-06)",
+      "extracted": {
+        "song_id": 2143046690,
+        "name": "夏日烟火倒影（Feat.洛天依/乐正绫）",
+        "artists": [
+          "洛天依",
+          "Atsuko",
+          "小墨P",
+          "林墨白citrum"
+        ],
+        "album": "夏日烟火倒影",
+        "publish_date": "2024-04-06"
+      }
+    },
+    {
+      "entity_id": "music:xiariyanhuodaoyingfeatluotianyi-lezhengling",
+      "entity": "music:xiariyanhuodaoyingfeatluotianyi-lezhengling",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/191194920",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:40+08:00",
+      "checked_at": "2026-12-04T20:33:40+08:00",
+      "raw_sha256": "72a513c03481d736f01040838d96d417736540ef439e9dc7083680b0a15fc835",
+      "summary": "NetEase album v1 API: id=191194920 '夏日烟火倒影'",
+      "extracted": {
+        "album_id": 191194920,
+        "name": "夏日烟火倒影"
+      }
+    },
+    {
+      "entity_id": "music:xiariyanhuodaoyingfeatluotianyi-lezhengling",
+      "entity": "music:xiariyanhuodaoyingfeatluotianyi-lezhengling",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2143046690&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:39+08:00",
+      "checked_at": "2026-12-04T20:33:39+08:00",
+      "raw_sha256": "d79f2572aad2fba39abe057f9aa5c41f40f0bb9ff07f86693b3d4f85506d9934",
+      "summary": "NetEase song lyric API: id=2143046690 '夏日烟火倒影（Feat.洛天依/乐正绫）'",
+      "extracted": {
+        "song_id": 2143046690
+      }
+    },
+    {
+      "entity_id": "music:xiariyuniyuzhangdachengren",
+      "entity": "music:xiariyuniyuzhangdachengren",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV17g4y1A76i",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:13+08:00",
+      "checked_at": "2026-12-04T20:33:13+08:00",
+      "raw_sha256": "4126f991d4f3c2f64c9063a620b6dd82f28317022a542f5cae8326f4c023a587",
+      "summary": "Bilibili view API: BV17g4y1A76i '【洛天依原创】夏日与你与长大成人' by 忘记了P_roducer (2023-06-30, view=15302)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV17g4y1A76i",
+        "aid": 827863054,
+        "title": "【洛天依原创】夏日与你与长大成人",
+        "owner": "忘记了P_roducer",
+        "owner_mid": 143933064,
+        "pubdate": "2023-06-30",
+        "view": 15302
+      }
+    },
+    {
+      "entity_id": "music:xiarizhang-featyanhe-xingchen",
+      "entity": "music:xiarizhang-featyanhe-xingchen",
+      "kind": "bilibili_view_dead_link_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=451582848",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:24+08:00",
+      "checked_at": "2026-12-04T20:31:24+08:00",
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view API: av451582848 'None' by None (None, view=None)",
+      "extracted": {
+        "code": 62002,
+        "bvid": null,
+        "aid": null,
+        "title": null,
+        "owner": null,
+        "owner_mid": null,
+        "pubdate": null,
+        "view": null
+      }
+    },
+    {
+      "entity_id": "music:xiatiandeyushixiaomao",
+      "entity": "music:xiatiandeyushixiaomao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xG411477d",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:22+08:00",
+      "checked_at": "2026-12-04T20:31:22+08:00",
+      "raw_sha256": "dd2aaf563d937387ebc7294f01a3a25bc4aac10cd6b4ffd19506e521af73cd64",
+      "summary": "Bilibili view API: BV1xG411477d '【洛天依AI原创】夏天的雨是小猫' by Dizzy_TC3 (2022-08-23, view=3763)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1xG411477d",
+        "aid": 429762239,
+        "title": "【洛天依AI原创】夏天的雨是小猫",
+        "owner": "Dizzy_TC3",
+        "owner_mid": 74429723,
+        "pubdate": "2022-08-23",
+        "view": 3763
+      }
+    },
+    {
+      "entity_id": "music:xiatiandeyushixiaomao",
+      "entity": "music:xiatiandeyushixiaomao",
+      "kind": "bilibili_view_pv_remake",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TM411L74y",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:20+08:00",
+      "checked_at": "2026-12-04T20:31:20+08:00",
+      "raw_sha256": "81011d745337fd2c48132797e1cd98fb73ba95dd1444eba78bf6b4ec5590842e",
+      "summary": "Bilibili view API: BV1TM411L74y '【洛天依AI原创】夏天的雨是小猫吗？【PV重置】' by 云海station (2023-04-15, view=1906)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1TM411L74y",
+        "aid": 527550264,
+        "title": "【洛天依AI原创】夏天的雨是小猫吗？【PV重置】",
+        "owner": "云海station",
+        "owner_mid": 35742792,
+        "pubdate": "2023-04-15",
+        "view": 1906
+      }
+    },
+    {
+      "entity_id": "music:xiatiandeyushixiaomao",
+      "entity": "music:xiatiandeyushixiaomao",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2009347817%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:41+08:00",
+      "checked_at": "2026-12-04T20:33:41+08:00",
+      "raw_sha256": "6a82ec4d036cfde35e4f45ef2c56985746cfb38a1860e3a73ecc20604e63c608",
+      "summary": "NetEase v3 song detail API: id=2009347817 '夏天的雨是小猫' by ['Dizzy.TC3', '洛天依'] (2022-12-25)",
+      "extracted": {
+        "song_id": 2009347817,
+        "name": "夏天的雨是小猫",
+        "artists": [
+          "Dizzy.TC3",
+          "洛天依"
+        ],
+        "album": "下雨，然后被困在奶茶店",
+        "publish_date": "2022-12-25"
+      }
+    },
+    {
+      "entity_id": "music:xiatiandeyushixiaomao",
+      "entity": "music:xiatiandeyushixiaomao",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/157136663",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:41+08:00",
+      "checked_at": "2026-12-04T20:33:41+08:00",
+      "raw_sha256": "1fbe2ea60bae1ef6160140d543f8f4bf36f89434212554a3eaccaaaf4908960e",
+      "summary": "NetEase album v1 API: id=157136663 '下雨，然后被困在奶茶店'",
+      "extracted": {
+        "album_id": 157136663,
+        "name": "下雨，然后被困在奶茶店"
+      }
+    },
+    {
+      "entity_id": "music:xiatiandeyushixiaomao",
+      "entity": "music:xiatiandeyushixiaomao",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2009347817&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:41+08:00",
+      "checked_at": "2026-12-04T20:33:41+08:00",
+      "raw_sha256": "16977ce8896fc50bf7059ece6d34cbdf4df535ca5a4f42c581767788c458b00c",
+      "summary": "NetEase song lyric API: id=2009347817 '夏天的雨是小猫'",
+      "extracted": {
+        "song_id": 2009347817
+      }
+    },
+    {
+      "entity_id": "music:xiatiankuaiyaoguoqule",
+      "entity": "music:xiatiankuaiyaoguoqule",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BE411g7b3",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:18+08:00",
+      "checked_at": "2026-12-04T20:31:18+08:00",
+      "raw_sha256": "790d4dfae80f0af817180264391c3d1cbb07c00337875cab8e088a82313e58ad",
+      "summary": "Bilibili view API: BV1BE411g7b3 '【洛天依原创曲】《夏天快要过去了》【原创PV付】【运佳BlackberryP】' by 运佳BlackberryP (2020-03-08, view=79871)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1BE411g7b3",
+        "aid": 94550684,
+        "title": "【洛天依原创曲】《夏天快要过去了》【原创PV付】【运佳BlackberryP】",
+        "owner": "运佳BlackberryP",
+        "owner_mid": 5009841,
+        "pubdate": "2020-03-08",
+        "view": 79871
+      }
+    },
+    {
+      "entity_id": "music:xiatiankuaiyaoguoqule",
+      "entity": "music:xiatiankuaiyaoguoqule",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1430410547%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:42+08:00",
+      "checked_at": "2026-12-04T20:33:42+08:00",
+      "raw_sha256": "56268f93f654356a13b519c1e9928c1edc2da78d6e4402507d156fdb22339113",
+      "summary": "NetEase v3 song detail API: id=1430410547 '夏天快要过去了' by ['运佳BlackberryP', '洛天依Official'] (2020-03-13)",
+      "extracted": {
+        "song_id": 1430410547,
+        "name": "夏天快要过去了",
+        "artists": [
+          "运佳BlackberryP",
+          "洛天依Official"
+        ],
+        "album": "夏天快要过去了",
+        "publish_date": "2020-03-13"
+      }
+    },
+    {
+      "entity_id": "music:xiatiankuaiyaoguoqule",
+      "entity": "music:xiatiankuaiyaoguoqule",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/86446669",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:42+08:00",
+      "checked_at": "2026-12-04T20:33:42+08:00",
+      "raw_sha256": "cb9426d2c68a9a46a6437d17097794185f4a4c2bf1e858b49a59a89ad3dbaa89",
+      "summary": "NetEase album v1 API: id=86446669 '夏天快要过去了'",
+      "extracted": {
+        "album_id": 86446669,
+        "name": "夏天快要过去了"
+      }
+    },
+    {
+      "entity_id": "music:xiatiankuaiyaoguoqule",
+      "entity": "music:xiatiankuaiyaoguoqule",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1430410547&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:42+08:00",
+      "checked_at": "2026-12-04T20:33:42+08:00",
+      "raw_sha256": "f49d3c9fec5cb9f9fdc0b3ad9f3b002b0576931a9c526dc02fea5025bae18901",
+      "summary": "NetEase song lyric API: id=1430410547 '夏天快要过去了'",
+      "extracted": {
+        "song_id": 1430410547
+      }
+    },
+    {
+      "entity_id": "music:xiatianmiewendengyuhudiexingcheninf-ver",
+      "entity": "music:xiatianmiewendengyuhudiexingcheninf-ver",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PEWzeqEkk",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:13+08:00",
+      "checked_at": "2026-12-04T20:33:13+08:00",
+      "raw_sha256": "8f553fe6f69412f06b2bff3a9eea6ec6d755dc1c50117c3ca2be45ae5a0c007e",
+      "summary": "Bilibili view API: BV1PEWzeqEkk '【星尘inf原创】夏天、灭蚊灯与蝴蝶' by 1mol梨花茶 (2024-08-25, view=99950)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1PEWzeqEkk",
+        "aid": 113020101461016,
+        "title": "【星尘inf原创】夏天、灭蚊灯与蝴蝶",
+        "owner": "1mol梨花茶",
+        "owner_mid": 353784518,
+        "pubdate": "2024-08-25",
+        "view": 99950
+      }
+    },
+    {
+      "entity_id": "music:xiatianmiewendengyuhudiexingcheninf-ver",
+      "entity": "music:xiatianmiewendengyuhudiexingcheninf-ver",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2623648781%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:43+08:00",
+      "checked_at": "2026-12-04T20:33:43+08:00",
+      "raw_sha256": "7d45ccbe08d348fe731ba5cd94f9ec0a925935f255e7a8d1c852171dd065eb59",
+      "summary": "NetEase v3 song detail API: id=2623648781 '夏天、灭蚊灯与蝴蝶【星尘inf ver.】' by ['1mol梨花茶'] (2024-09-04)",
+      "extracted": {
+        "song_id": 2623648781,
+        "name": "夏天、灭蚊灯与蝴蝶【星尘inf ver.】",
+        "artists": [
+          "1mol梨花茶"
+        ],
+        "album": "夏天、灭蚊灯与蝴蝶",
+        "publish_date": "2024-09-04"
+      }
+    },
+    {
+      "entity_id": "music:xiatianmiewendengyuhudiexingcheninf-ver",
+      "entity": "music:xiatianmiewendengyuhudiexingcheninf-ver",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/246714010",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:43+08:00",
+      "checked_at": "2026-12-04T20:33:43+08:00",
+      "raw_sha256": "59c9b7288ec1809ce703309f852d5a9bdaf671a0d30b804efa3ad7103a3b4fbe",
+      "summary": "NetEase album v1 API: id=246714010 '夏天、灭蚊灯与蝴蝶'",
+      "extracted": {
+        "album_id": 246714010,
+        "name": "夏天、灭蚊灯与蝴蝶"
+      }
+    },
+    {
+      "entity_id": "music:xiatianmiewendengyuhudiexingcheninf-ver",
+      "entity": "music:xiatianmiewendengyuhudiexingcheninf-ver",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2623648781&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:43+08:00",
+      "checked_at": "2026-12-04T20:33:43+08:00",
+      "raw_sha256": "38865dc6010338f3dfc062d3be6de8607bd6b5809344aaab7f434ea2133d821c",
+      "summary": "NetEase song lyric API: id=2623648781 '夏天、灭蚊灯与蝴蝶【星尘inf ver.】'",
+      "extracted": {
+        "song_id": 2623648781
+      }
+    },
+    {
+      "entity_id": "music:xiatianyanchangzhan",
+      "entity": "music:xiatianyanchangzhan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yx411n7Ly",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:22+08:00",
+      "checked_at": "2026-12-04T20:31:22+08:00",
+      "raw_sha256": "257340242803a6421cddc88a561db115d60e95484df866973ce4137a5b0b1a4a",
+      "summary": "Bilibili view API: BV1yx411n7Ly '【洛天依原创】夏天·延长战【MV】' by DOS_Music (2017-08-11, view=35514)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1yx411n7Ly",
+        "aid": 13209494,
+        "title": "【洛天依原创】夏天·延长战【MV】",
+        "owner": "DOS_Music",
+        "owner_mid": 2066994,
+        "pubdate": "2017-08-11",
+        "view": 35514
+      }
+    },
+    {
+      "entity_id": "music:xiatianyanchangzhan",
+      "entity": "music:xiatianyanchangzhan",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A499272397%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:44+08:00",
+      "checked_at": "2026-12-04T20:33:44+08:00",
+      "raw_sha256": "dd064663a96abe14b70d9ee89140a1e36806aa423f9378b3bf9ac1311ffa26a0",
+      "summary": "NetEase v3 song detail API: id=499272397 '夏天·延长战' by ['DOS_Music', '洛天依'] (2017-04-26)",
+      "extracted": {
+        "song_id": 499272397,
+        "name": "夏天·延长战",
+        "artists": [
+          "DOS_Music",
+          "洛天依"
+        ],
+        "album": "Immaturity",
+        "publish_date": "2017-04-26"
+      }
+    },
+    {
+      "entity_id": "music:xiatianyanchangzhan",
+      "entity": "music:xiatianyanchangzhan",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/35435271",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:44+08:00",
+      "checked_at": "2026-12-04T20:33:44+08:00",
+      "raw_sha256": "dbbc668f67327f9a530d0c3e2a6083f1742d4f4c53f062b75fc4f51f1fbcbe5a",
+      "summary": "NetEase album v1 API: id=35435271 'Immaturity'",
+      "extracted": {
+        "album_id": 35435271,
+        "name": "Immaturity"
+      }
+    },
+    {
+      "entity_id": "music:xiatianyanchangzhan",
+      "entity": "music:xiatianyanchangzhan",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=499272397&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:44+08:00",
+      "checked_at": "2026-12-04T20:33:44+08:00",
+      "raw_sha256": "6f8dc47402e57705852854d979d180dc5e07beda28f35d65f887f8a5e406237a",
+      "summary": "NetEase song lyric API: id=499272397 '夏天·延长战'",
+      "extracted": {
+        "song_id": 499272397
+      }
+    },
+    {
+      "entity_id": "music:xiatianyanhuoxiawodeshiti",
+      "entity": "music:xiatianyanhuoxiawodeshiti",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ui4y1F7a7",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:12+08:00",
+      "checked_at": "2026-12-04T20:33:12+08:00",
+      "raw_sha256": "8e11a1f2eb58fd57fb2a58097a0a326d399098d5835b044707439961df9304b4",
+      "summary": "Bilibili view API: BV1ui4y1F7a7 '【洛天依原创曲】夏天烟火下我的尸体' by 卅九LEN (2021-01-02, view=167628)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1ui4y1F7a7",
+        "aid": 543442224,
+        "title": "【洛天依原创曲】夏天烟火下我的尸体",
+        "owner": "卅九LEN",
+        "owner_mid": 11213273,
+        "pubdate": "2021-01-02",
+        "view": 167628
+      }
+    },
+    {
+      "entity_id": "music:xiatianyanhuoxiawodeshiti",
+      "entity": "music:xiatianyanhuoxiawodeshiti",
+      "kind": "bilibili_view_dead_link_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1394y177GL",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:17+08:00",
+      "checked_at": "2026-12-04T20:31:17+08:00",
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view API: BV1394y177GL 'None' by None (None, view=None)",
+      "extracted": {
+        "code": 62002,
+        "bvid": null,
+        "aid": null,
+        "title": null,
+        "owner": null,
+        "owner_mid": null,
+        "pubdate": null,
+        "view": null
+      }
+    },
+    {
+      "entity_id": "music:xiauntitledfeatzhongyin",
+      "entity": "music:xiauntitledfeatzhongyin",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2657896075%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:45+08:00",
+      "checked_at": "2026-12-04T20:33:45+08:00",
+      "raw_sha256": "0e343ce8c44a01cb5f552e6be4e7e5e231bacd2d3512b3b0526fa14c9442fe00",
+      "summary": "NetEase v3 song detail API: id=2657896075 '夏：untitled（feat.重音テト）' by ['-物理'] (2024-12-21)",
+      "extracted": {
+        "song_id": 2657896075,
+        "name": "夏：untitled（feat.重音テト）",
+        "artists": [
+          "-物理"
+        ],
+        "album": "夏：untitled",
+        "publish_date": "2024-12-21"
+      }
+    },
+    {
+      "entity_id": "music:xiauntitledfeatzhongyin",
+      "entity": "music:xiauntitledfeatzhongyin",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/257186034",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:45+08:00",
+      "checked_at": "2026-12-04T20:33:45+08:00",
+      "raw_sha256": "758a5ea22214ee2b3d496652d653ff2f491a004fe05e95e2a7d04977f02c1fef",
+      "summary": "NetEase album v1 API: id=257186034 '夏：untitled'",
+      "extracted": {
+        "album_id": 257186034,
+        "name": "夏：untitled"
+      }
+    },
+    {
+      "entity_id": "music:xiauntitledfeatzhongyin",
+      "entity": "music:xiauntitledfeatzhongyin",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2657896075&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:45+08:00",
+      "checked_at": "2026-12-04T20:33:45+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2657896075 '夏：untitled（feat.重音テト）'",
+      "extracted": {
+        "song_id": 2657896075
+      }
+    },
+    {
+      "entity_id": "music:xiaweiyihaidechongfeng",
+      "entity": "music:xiaweiyihaidechongfeng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tx41187sb",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:12+08:00",
+      "checked_at": "2026-12-04T20:33:12+08:00",
+      "raw_sha256": "46f99037287de670300fd5919200d27e0fc34e8f7721cd06e58712b3765e7f31",
+      "summary": "Bilibili view API: BV1tx41187sb '【洛天依原创曲】夏威夷海的重逢' by 栗洲中专 (2017-08-28, view=8666)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1tx41187sb",
+        "aid": 13890219,
+        "title": "【洛天依原创曲】夏威夷海的重逢",
+        "owner": "栗洲中专",
+        "owner_mid": 32695457,
+        "pubdate": "2017-08-28",
+        "view": 8666
+      }
+    },
+    {
+      "entity_id": "music:xiaweiyihaidechongfeng",
+      "entity": "music:xiaweiyihaidechongfeng",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A502307661%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:46+08:00",
+      "checked_at": "2026-12-04T20:33:46+08:00",
+      "raw_sha256": "1abf5f720e1932fbdcbec9f8e903ea30cb48a45b5ae46f433cff64a8695b560d",
+      "summary": "NetEase v3 song detail API: id=502307661 '夏威夷海的重逢' by ['洛天依', 'lizzz'] (2017-07-31)",
+      "extracted": {
+        "song_id": 502307661,
+        "name": "夏威夷海的重逢",
+        "artists": [
+          "洛天依",
+          "lizzz"
+        ],
+        "album": "lizzz作品集",
+        "publish_date": "2017-07-31"
+      }
+    },
+    {
+      "entity_id": "music:xiaweiyihaidechongfeng",
+      "entity": "music:xiaweiyihaidechongfeng",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/35859121",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:46+08:00",
+      "checked_at": "2026-12-04T20:33:46+08:00",
+      "raw_sha256": "382768dc7b13cc26f44ab17c70fed27b3a07682efb1623a1293f305204bd6173",
+      "summary": "NetEase album v1 API: id=35859121 'lizzz作品集'",
+      "extracted": {
+        "album_id": 35859121,
+        "name": "lizzz作品集"
+      }
+    },
+    {
+      "entity_id": "music:xiaweiyihaidechongfeng",
+      "entity": "music:xiaweiyihaidechongfeng",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=502307661&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:46+08:00",
+      "checked_at": "2026-12-04T20:33:46+08:00",
+      "raw_sha256": "5e6a60826adab400a784128161bf42f267cdfa211f8f2c6b3c5b15b0ead642d2",
+      "summary": "NetEase song lyric API: id=502307661 '夏威夷海的重逢'",
+      "extracted": {
+        "song_id": 502307661
+      }
+    },
+    {
+      "entity_id": "music:xiaye",
+      "entity": "music:xiaye",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV17MGB6vEMX",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:12+08:00",
+      "checked_at": "2026-12-04T20:33:12+08:00",
+      "raw_sha256": "a64ce6860b22bff3d52aa7a1d663ec6c907f2079dbfbdc4151bba617a1041e0e",
+      "summary": "Bilibili view API: BV17MGB6vEMX '【诗岸原创/摇篮曲】夏夜“凉爽的夏夜，可供人无扰的安眠”' by 天使杰瑞angeljerry (2026-05-23, view=4390)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV17MGB6vEMX",
+        "aid": 116623931413772,
+        "title": "【诗岸原创/摇篮曲】夏夜“凉爽的夏夜，可供人无扰的安眠”",
+        "owner": "天使杰瑞angeljerry",
+        "owner_mid": 283640185,
+        "pubdate": "2026-05-23",
+        "view": 4390
+      }
+    },
+    {
+      "entity_id": "music:xiayekong",
+      "entity": "music:xiayekong",
+      "kind": "netease_candidate_unattributed_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2651253610%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:46+08:00",
+      "checked_at": "2026-12-04T20:33:46+08:00",
+      "raw_sha256": "73353a2b964e2ecc126f3db6887b054490582df19c7489783e9fbc819066a949",
+      "summary": "NetEase v3 song detail API: id=2651253610 '夏夜空COVER' by ['洛天依'] (2024-11-28)",
+      "extracted": {
+        "song_id": 2651253610,
+        "name": "夏夜空COVER",
+        "artists": [
+          "洛天依"
+        ],
+        "album": "夏夜空",
+        "publish_date": "2024-11-28"
+      }
+    },
+    {
+      "entity_id": "music:xiayekong",
+      "entity": "music:xiayekong",
+      "kind": "netease_candidate_unattributed_album_v1",
+      "url": "https://music.163.com/api/v1/album/255147861",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:47+08:00",
+      "checked_at": "2026-12-04T20:33:47+08:00",
+      "raw_sha256": "b961fcc50bc5372e99c8f7f10e109eedcb6d1c95754f7cc77e5288bbbc7fa49c",
+      "summary": "NetEase album v1 API: id=255147861 '夏夜空'",
+      "extracted": {
+        "album_id": 255147861,
+        "name": "夏夜空"
+      }
+    },
+    {
+      "entity_id": "music:xiayekong",
+      "entity": "music:xiayekong",
+      "kind": "netease_candidate_unattributed_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2651253610&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:47+08:00",
+      "checked_at": "2026-12-04T20:33:47+08:00",
+      "raw_sha256": "1597f8c7bef4066def97e5619e6dacb04e8bf6dc2c8db01de4158c3a44f6c20e",
+      "summary": "NetEase song lyric API: id=2651253610 '夏夜空COVER'",
+      "extracted": {
+        "song_id": 2651253610
+      }
+    },
+    {
+      "entity_id": "music:xiayichangliuxingyudengwoa",
+      "entity": "music:xiayichangliuxingyudengwoa",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2615384921%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:47+08:00",
+      "checked_at": "2026-12-04T20:33:47+08:00",
+      "raw_sha256": "2549e4f69ac7d2049f45608f2a4f6f83601e8f8ccf50c6bdb17345a500e55333",
+      "summary": "NetEase v3 song detail API: id=2615384921 '下一场流星雨等我啊' by ['绿叶歌颂者', '何畅（虚拟歌手）'] (2024-08-08)",
+      "extracted": {
+        "song_id": 2615384921,
+        "name": "下一场流星雨等我啊",
+        "artists": [
+          "绿叶歌颂者",
+          "何畅（虚拟歌手）"
+        ],
+        "album": "下一场流星雨等我啊",
+        "publish_date": "2024-08-08"
+      }
+    },
+    {
+      "entity_id": "music:xiayichangliuxingyudengwoa",
+      "entity": "music:xiayichangliuxingyudengwoa",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/244403337",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:48+08:00",
+      "checked_at": "2026-12-04T20:33:48+08:00",
+      "raw_sha256": "3de97f86dbc97236f758ec02c88ad8282a6a86dc09b5f863bad2de0a5449bd10",
+      "summary": "NetEase album v1 API: id=244403337 '下一场流星雨等我啊'",
+      "extracted": {
+        "album_id": 244403337,
+        "name": "下一场流星雨等我啊"
+      }
+    },
+    {
+      "entity_id": "music:xiayichangliuxingyudengwoa",
+      "entity": "music:xiayichangliuxingyudengwoa",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2615384921&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:48+08:00",
+      "checked_at": "2026-12-04T20:33:48+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2615384921 '下一场流星雨等我啊'",
+      "extracted": {
+        "song_id": 2615384921
+      }
+    },
+    {
+      "entity_id": "music:xiayigemeng",
+      "entity": "music:xiayigemeng",
+      "kind": "bilibili_view_dead_link_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=12130787",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:23+08:00",
+      "checked_at": "2026-12-04T20:31:23+08:00",
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view API: av12130787 'None' by None (None, view=None)",
+      "extracted": {
+        "code": 62002,
+        "bvid": null,
+        "aid": null,
+        "title": null,
+        "owner": null,
+        "owner_mid": null,
+        "pubdate": null,
+        "view": null
+      }
+    },
+    {
+      "entity_id": "music:xiayigemeng",
+      "entity": "music:xiayigemeng",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A490229773%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:48+08:00",
+      "checked_at": "2026-12-04T20:33:48+08:00",
+      "raw_sha256": "8115af713ddf4129d9d9a858a0b2d548268ebc6f1e02661f826e00ab10b4d043",
+      "summary": "NetEase v3 song detail API: id=490229773 '下一个梦' by ['敌门', '洛天依'] (2017-07-12)",
+      "extracted": {
+        "song_id": 490229773,
+        "name": "下一个梦",
+        "artists": [
+          "敌门",
+          "洛天依"
+        ],
+        "album": "下一個夢",
+        "publish_date": "2017-07-12"
+      }
+    },
+    {
+      "entity_id": "music:xiayigemeng",
+      "entity": "music:xiayigemeng",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/35737567",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:49+08:00",
+      "checked_at": "2026-12-04T20:33:49+08:00",
+      "raw_sha256": "19fd4d2ef7cac1a613355bac1176e2159982089b46d3c9361f702e3b2c2a548a",
+      "summary": "NetEase album v1 API: id=35737567 '下一個夢'",
+      "extracted": {
+        "album_id": 35737567,
+        "name": "下一個夢"
+      }
+    },
+    {
+      "entity_id": "music:xiayigemeng",
+      "entity": "music:xiayigemeng",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=490229773&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:49+08:00",
+      "checked_at": "2026-12-04T20:33:49+08:00",
+      "raw_sha256": "7cfb91ecee7e3b86064c3bec1f9d142127716141719ff0b4aa3d22246d84f4a4",
+      "summary": "NetEase song lyric API: id=490229773 '下一个梦'",
+      "extracted": {
+        "song_id": 490229773
+      }
+    },
+    {
+      "entity_id": "music:xiayinghuo",
+      "entity": "music:xiayinghuo",
+      "kind": "netease_candidate_conflict_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1392834624%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:49+08:00",
+      "checked_at": "2026-12-04T20:33:49+08:00",
+      "raw_sha256": "d75555c5e6c89b248881df3fb84eb8589057e86458696481a7b5cb51bb463d48",
+      "summary": "NetEase v3 song detail API: id=1392834624 '夏蛍火-赤羽中文版' by ['豆腐P', '赤羽'] (2019-09-18)",
+      "extracted": {
+        "song_id": 1392834624,
+        "name": "夏蛍火-赤羽中文版",
+        "artists": [
+          "豆腐P",
+          "赤羽"
+        ],
+        "album": "夏萤火",
+        "publish_date": "2019-09-18"
+      }
+    },
+    {
+      "entity_id": "music:xiayinghuo",
+      "entity": "music:xiayinghuo",
+      "kind": "netease_candidate_conflict_album_v1",
+      "url": "https://music.163.com/api/v1/album/81835949",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:50+08:00",
+      "checked_at": "2026-12-04T20:33:50+08:00",
+      "raw_sha256": "d58d64b45da054e4b31c9b679b61fabc617e6d945a4ea14efd9f8ba0ddcb0a88",
+      "summary": "NetEase album v1 API: id=81835949 '夏萤火'",
+      "extracted": {
+        "album_id": 81835949,
+        "name": "夏萤火"
+      }
+    },
+    {
+      "entity_id": "music:xiayinghuo",
+      "entity": "music:xiayinghuo",
+      "kind": "netease_candidate_conflict_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1392834624&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:49+08:00",
+      "checked_at": "2026-12-04T20:33:49+08:00",
+      "raw_sha256": "23b73efbd2455ca7f0efc9b29f6d8d3794e18b0c7223909f075960b8a0c06a90",
+      "summary": "NetEase song lyric API: id=1392834624 '夏蛍火-赤羽中文版'",
+      "extracted": {
+        "song_id": 1392834624
+      }
+    },
+    {
+      "entity_id": "music:xiayizhanlvcheng-2",
+      "entity": "music:xiayizhanlvcheng-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A7ATexExB",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:10+08:00",
+      "checked_at": "2026-12-04T20:33:10+08:00",
+      "raw_sha256": "8a35aa16dea3344fca65428944a4cc7ae4661b69613af5d413209e7fc346e7c9",
+      "summary": "Bilibili view API: BV1A7ATexExB '【洛天依原创】下一站旅程' by 猫桃桃Momoka (2025-02-15, view=22990)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1A7ATexExB",
+        "aid": 114007994270472,
+        "title": "【洛天依原创】下一站旅程",
+        "owner": "猫桃桃Momoka",
+        "owner_mid": 546787237,
+        "pubdate": "2025-02-15",
+        "view": 22990
+      }
+    },
+    {
+      "entity_id": "music:xiayizhanlvcheng-2",
+      "entity": "music:xiayizhanlvcheng-2",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2675808936%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:50+08:00",
+      "checked_at": "2026-12-04T20:33:50+08:00",
+      "raw_sha256": "849a34b6848cd7a2b9eaae39320195a77cac880afe1fc9ae39f63a4957709c73",
+      "summary": "NetEase v3 song detail API: id=2675808936 '下一站旅程' by ['洛天依'] (2025-02-16)",
+      "extracted": {
+        "song_id": 2675808936,
+        "name": "下一站旅程",
+        "artists": [
+          "洛天依"
+        ],
+        "album": "下一站旅程",
+        "publish_date": "2025-02-16"
+      }
+    },
+    {
+      "entity_id": "music:xiayizhanlvcheng-2",
+      "entity": "music:xiayizhanlvcheng-2",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/263044695",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:51+08:00",
+      "checked_at": "2026-12-04T20:33:51+08:00",
+      "raw_sha256": "9cdb874bd7594b0734a46556a5e41d244068b442d16cd3a10903640a291bdc51",
+      "summary": "NetEase album v1 API: id=263044695 '下一站旅程'",
+      "extracted": {
+        "album_id": 263044695,
+        "name": "下一站旅程"
+      }
+    },
+    {
+      "entity_id": "music:xiayizhanlvcheng-2",
+      "entity": "music:xiayizhanlvcheng-2",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2675808936&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:50+08:00",
+      "checked_at": "2026-12-04T20:33:50+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2675808936 '下一站旅程'",
+      "extracted": {
+        "song_id": 2675808936
+      }
+    },
+    {
+      "entity_id": "music:xiayizhanlvcheng",
+      "entity": "music:xiayizhanlvcheng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A7ATexExB",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:10+08:00",
+      "checked_at": "2026-12-04T20:33:10+08:00",
+      "raw_sha256": "8a35aa16dea3344fca65428944a4cc7ae4661b69613af5d413209e7fc346e7c9",
+      "summary": "Bilibili view API: BV1A7ATexExB '【洛天依原创】下一站旅程' by 猫桃桃Momoka (2025-02-15, view=22990)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1A7ATexExB",
+        "aid": 114007994270472,
+        "title": "【洛天依原创】下一站旅程",
+        "owner": "猫桃桃Momoka",
+        "owner_mid": 546787237,
+        "pubdate": "2025-02-15",
+        "view": 22990
+      }
+    },
+    {
+      "entity_id": "music:xiayizhanlvcheng",
+      "entity": "music:xiayizhanlvcheng",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2675808936%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:50+08:00",
+      "checked_at": "2026-12-04T20:33:50+08:00",
+      "raw_sha256": "849a34b6848cd7a2b9eaae39320195a77cac880afe1fc9ae39f63a4957709c73",
+      "summary": "NetEase v3 song detail API: id=2675808936 '下一站旅程' by ['洛天依'] (2025-02-16)",
+      "extracted": {
+        "song_id": 2675808936,
+        "name": "下一站旅程",
+        "artists": [
+          "洛天依"
+        ],
+        "album": "下一站旅程",
+        "publish_date": "2025-02-16"
+      }
+    },
+    {
+      "entity_id": "music:xiayizhanlvcheng",
+      "entity": "music:xiayizhanlvcheng",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/263044695",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:51+08:00",
+      "checked_at": "2026-12-04T20:33:51+08:00",
+      "raw_sha256": "9cdb874bd7594b0734a46556a5e41d244068b442d16cd3a10903640a291bdc51",
+      "summary": "NetEase album v1 API: id=263044695 '下一站旅程'",
+      "extracted": {
+        "album_id": 263044695,
+        "name": "下一站旅程"
+      }
+    },
+    {
+      "entity_id": "music:xiayizhanlvcheng",
+      "entity": "music:xiayizhanlvcheng",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2675808936&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:50+08:00",
+      "checked_at": "2026-12-04T20:33:50+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2675808936 '下一站旅程'",
+      "extracted": {
+        "song_id": 2675808936
+      }
+    },
+    {
+      "entity_id": "music:xiayuranhoubeikunzainaichadian",
+      "entity": "music:xiayuranhoubeikunzainaichadian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ur4y1L7Yc",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:31:21+08:00",
+      "checked_at": "2026-12-04T20:31:21+08:00",
+      "raw_sha256": "452ad57049881cc672d7245382dc30b6cee1a623e73bbe8928ca77da97132af2",
+      "summary": "Bilibili view API: BV1ur4y1L7Yc '【洛天依AI原创】下雨，然后被困在奶茶店' by Dizzy_TC3 (2022-07-26, view=148750)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1ur4y1L7Yc",
+        "aid": 771252070,
+        "title": "【洛天依AI原创】下雨，然后被困在奶茶店",
+        "owner": "Dizzy_TC3",
+        "owner_mid": 74429723,
+        "pubdate": "2022-07-26",
+        "view": 148750
+      }
+    },
+    {
+      "entity_id": "music:xiayuranhoubeikunzainaichadian",
+      "entity": "music:xiayuranhoubeikunzainaichadian",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2009344604%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:51+08:00",
+      "checked_at": "2026-12-04T20:33:51+08:00",
+      "raw_sha256": "bd2ca74cbf96dfa9edc9e1b20b05c4853f64203fd480762a65c28e9b0a052712",
+      "summary": "NetEase v3 song detail API: id=2009344604 '下雨，然后被困在奶茶店' by ['Dizzy.TC3', '洛天依'] (2022-12-25)",
+      "extracted": {
+        "song_id": 2009344604,
+        "name": "下雨，然后被困在奶茶店",
+        "artists": [
+          "Dizzy.TC3",
+          "洛天依"
+        ],
+        "album": "下雨，然后被困在奶茶店",
+        "publish_date": "2022-12-25"
+      }
+    },
+    {
+      "entity_id": "music:xiayuranhoubeikunzainaichadian",
+      "entity": "music:xiayuranhoubeikunzainaichadian",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/157136663",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:41+08:00",
+      "checked_at": "2026-12-04T20:33:41+08:00",
+      "raw_sha256": "1fbe2ea60bae1ef6160140d543f8f4bf36f89434212554a3eaccaaaf4908960e",
+      "summary": "NetEase album v1 API: id=157136663 '下雨，然后被困在奶茶店'",
+      "extracted": {
+        "album_id": 157136663,
+        "name": "下雨，然后被困在奶茶店"
+      }
+    },
+    {
+      "entity_id": "music:xiayuranhoubeikunzainaichadian",
+      "entity": "music:xiayuranhoubeikunzainaichadian",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2009344604&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:51+08:00",
+      "checked_at": "2026-12-04T20:33:51+08:00",
+      "raw_sha256": "a2e537fb6f53d6ad6ac813ae5cf98e71d967cb3902269599f4ca05bd75998232",
+      "summary": "NetEase song lyric API: id=2009344604 '下雨，然后被困在奶茶店'",
+      "extracted": {
+        "song_id": 2009344604
+      }
+    },
+    {
+      "entity_id": "music:xiayutian-2",
+      "entity": "music:xiayutian-2",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A1981779921%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:52+08:00",
+      "checked_at": "2026-12-04T20:33:52+08:00",
+      "raw_sha256": "e16e580093745281e8f657262131e01e60e8ec8f24ba3ae0e4a435e30e79cf23",
+      "summary": "NetEase v3 song detail API: id=1981779921 '下雨天' by ['Linchew', '洛天依'] (2022-08-18)",
+      "extracted": {
+        "song_id": 1981779921,
+        "name": "下雨天",
+        "artists": [
+          "Linchew",
+          "洛天依"
+        ],
+        "album": "下雨天",
+        "publish_date": "2022-08-18"
+      }
+    },
+    {
+      "entity_id": "music:xiayutian-2",
+      "entity": "music:xiayutian-2",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/151691656",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:52+08:00",
+      "checked_at": "2026-12-04T20:33:52+08:00",
+      "raw_sha256": "9b9cc008f918f44e14c4b87c511205a7cad0074e15965348a6479d0594e8e6bb",
+      "summary": "NetEase album v1 API: id=151691656 '下雨天'",
+      "extracted": {
+        "album_id": 151691656,
+        "name": "下雨天"
+      }
+    },
+    {
+      "entity_id": "music:xiayutian-2",
+      "entity": "music:xiayutian-2",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=1981779921&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:52+08:00",
+      "checked_at": "2026-12-04T20:33:52+08:00",
+      "raw_sha256": "3a49b375874df63dfb044aa11561a3620e654600cc4a23d18996c17d5ce36bdf",
+      "summary": "NetEase song lyric API: id=1981779921 '下雨天'",
+      "extracted": {
+        "song_id": 1981779921
+      }
+    },
+    {
+      "entity_id": "music:xiazang",
+      "entity": "music:xiazang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV148TuzuEvQ",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:13+08:00",
+      "checked_at": "2026-12-04T20:33:13+08:00",
+      "raw_sha256": "1c0ff85571a92e5d15229e1c786be26f3fef1284fe940efde5f652461d26d5f8",
+      "summary": "Bilibili view API: BV148TuzuEvQ '那么夏天的葬礼一定很热吧 【洛天依原创】' by 花水r_Official (2025-06-06, view=373870)",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV148TuzuEvQ",
+        "aid": 114635915141117,
+        "title": "那么夏天的葬礼一定很热吧 【洛天依原创】",
+        "owner": "花水r_Official",
+        "owner_mid": 3537108226541988,
+        "pubdate": "2025-06-06",
+        "view": 373870
+      }
+    },
+    {
+      "entity_id": "music:xiazang",
+      "entity": "music:xiazang",
+      "kind": "netease_song_detail_v3",
+      "url": "https://music.163.com/api/v3/song/detail?c=%5B%7B%22id%22%3A2713044829%7D%5D",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:53+08:00",
+      "checked_at": "2026-12-04T20:33:53+08:00",
+      "raw_sha256": "bbf5eb5c7cc81cadb4a6d9041ecba2ddedc00a508b70fe1be287b46543c2515b",
+      "summary": "NetEase v3 song detail API: id=2713044829 '夏葬' by ['花水r', '洛天依'] (2025-04-11)",
+      "extracted": {
+        "song_id": 2713044829,
+        "name": "夏葬",
+        "artists": [
+          "花水r",
+          "洛天依"
+        ],
+        "album": "黑色磁带",
+        "publish_date": "2025-04-11"
+      }
+    },
+    {
+      "entity_id": "music:xiazang",
+      "entity": "music:xiazang",
+      "kind": "netease_album_v1",
+      "url": "https://music.163.com/api/v1/album/268691331",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:53+08:00",
+      "checked_at": "2026-12-04T20:33:53+08:00",
+      "raw_sha256": "3da5a86e5d827cc7a0a6839f82f2188d0619f4e065f5b26c2cb9b456a0bb00f1",
+      "summary": "NetEase album v1 API: id=268691331 '黑色磁带'",
+      "extracted": {
+        "album_id": 268691331,
+        "name": "黑色磁带"
+      }
+    },
+    {
+      "entity_id": "music:xiazang",
+      "entity": "music:xiazang",
+      "kind": "netease_song_lyric",
+      "url": "https://music.163.com/api/song/lyric?id=2713044829&lv=1",
+      "http_status": 200,
+      "fetched_at": "2026-12-04T20:33:53+08:00",
+      "checked_at": "2026-12-04T20:33:53+08:00",
+      "raw_sha256": "00245c420555a2845522c7e94a41120f04a2b3e7ced0dd8deee24f290645ae27",
+      "summary": "NetEase song lyric API: id=2713044829 '夏葬'",
+      "extracted": {
+        "song_id": 2713044829
+      }
+    }
+  ]
+}
