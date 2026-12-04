@@ -34,5 +34,9 @@
 
 - 所引 [BV1XWFozAEJc](https://www.bilibili.com/video/BV1XWFozAEJc/) 的实际视频标题为“［17：01路过天桥］From：花水r”，投稿者“两仪秋秋叶”，投稿日期 2026-02-11。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 复核（范围：实时 Bilibili `view` 接口、公开网页检索、本地 2026-11-29 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：所引 [BV1XWFozAEJc](https://www.bilibili.com/video/BV1XWFozAEJc/) 经实时接口核实（查询时间 2026-12-04T11:40:01+08:00，播放量 891），标题为“［17：01路过天桥］From：花水r”，投稿者为“两仪秋秋叶”（投稿日期 2026-02-11），简介注明“@花水r_Official 作者 很不错的音乐，做的视频不好请见谅”，属第三方二创配视频而非创作者本人正式原投稿，且本地 VocaDB 快照未检索到对应条目。故保留原线索，不将其升格为已确认本家投稿。待核实字段：正式原投稿视频ID、最早发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili](https://www.bilibili.com/video/BV1XWFozAEJc/)
