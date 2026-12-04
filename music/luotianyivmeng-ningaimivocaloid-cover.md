@@ -30,6 +30,10 @@
 ### 歌曲背景
 《【洛天依V4萌 · 凝】艾米【VOCALOID COVER】》是由AtonyP创作、洛天依演唱的VOCALOID翻唱作品，使用洛天依V4萌·凝声库进行翻调。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：Bilibili 公开接口与关联投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到可确认与本条版本一致的 B站具体 BV 号或 VocaDB 对应条目，原导入来源线索按未核实状态原样保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
