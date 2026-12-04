@@ -30,5 +30,9 @@
 ### 歌曲背景
 《集美们来学成语啦 (洛天依 ver.)》是由ludengshigelaodeng创作、洛天依演唱的VOCALOID风格音乐作品，以趣味教学成语为主题。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB 本地索引 `music-vocadb-catalog.zip`、VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号，原导入来源线索保持不变（不新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)
