@@ -20,6 +20,7 @@
 | 引擎 | vocaloid |
 | 风格 | 流行 |
 | 标签 | 独唱, VOCALOID |
+| 核验状态 | 存在演唱者与工程版本冲突线索（桃黎公开 Queen Fox 翻调版登记为诗岸、铃爱莉演唱）；暂保留待核 |
 
 ### 歌曲背景
 
@@ -37,6 +38,10 @@
 
 《【山】queen fox_缩混》是taoli创作的VOCALOID原创歌曲。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、网易云音乐公开单曲/专辑接口、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照（`qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受 Cloudflare 限制，严格遵守反爬准则未尝试绕过））：网易云音乐检出こいずみ桃黎名下《キツネノマド(Queen Fox)》（`id=1920427798`，上架日 2022-02-14，登记歌手：こいずみ桃黎、诗岸、铃爱莉），其演唱者为诗岸与铃爱莉而非原导入正文所称洛天依，且“【山】queen fox_缩混”疑为未确认的混音工程标题，故暂保留待核。待核实字段：演唱者、视频ID、发行日期、STAFF署名及版本性质。
+
 ### 来源
 
-- [bilibili - 搜索结果](https://search.bilibili.com/all?keyword=queen+fox+洛天依)
+- [bilibili - 搜索结果（原导入未核实检索入口）](https://search.bilibili.com/all?keyword=queen+fox+洛天依)

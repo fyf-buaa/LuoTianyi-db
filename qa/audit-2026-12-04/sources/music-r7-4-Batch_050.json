@@ -1,0 +1,1351 @@
+{
+  "worker": "music-r7-4",
+  "batch": "Batch_050",
+  "generated_at": "2026-12-04T17:59:39+08:00",
+  "http_200_count": 60,
+  "vocadb_live_note": "Live VocaDB restricted by Cloudflare anti-bot challenge; zero bypass attempted per anti-bot rules. Cross-checks performed against 2026-11-29 local snapshot qa/audit-2026-11-29/music-vocadb-catalog.zip and NOT counted as live HTTP 200 fetches.",
+  "sources": [
+    {
+      "entity": "music:shangchenggongfumianluotianyiban",
+      "entity_id": "music:shangchenggongfumianluotianyiban",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qs411Y7MQ",
+      "checked_at": "2026-12-04T17:59:39+08:00",
+      "fetched_at": "2026-12-04T17:59:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "bf279a69abcab669ff943be031889301b2604559d23458d4c726e43c6b33c0a4",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1Qs411Y7MQ title=【小旭PROX洛天依】《上乘功夫面》【绛舞乱丸】没吃饭千万别点开",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Qs411Y7MQ",
+        "aid": 7431761,
+        "title": "【小旭PROX洛天依】《上乘功夫面》【绛舞乱丸】没吃饭千万别点开",
+        "owner": "小旭PRO",
+        "owner_mid": 31041614,
+        "pubdate": "2016-12-08",
+        "view": 47326
+      }
+    },
+    {
+      "entity": "music:shangchenggongfumianluotianyiban",
+      "entity_id": "music:shangchenggongfumianluotianyiban",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=445464560&ids=%5B445464560%5D",
+      "checked_at": "2026-12-04T16:42:38+08:00",
+      "fetched_at": "2026-12-04T16:42:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "3ba238ec4dcfb536520b3bf5601cd142407d8e8c307e1d8ff62d0f0b24cb8aa2",
+      "summary": "NetEase song detail (netease_song_detail): id=445464560 name=上乘功夫面（洛天依版） artists=['小旭PRO']",
+      "extracted": {
+        "code": 200,
+        "song_id": 445464560,
+        "name": "上乘功夫面（洛天依版）",
+        "artists": [
+          "小旭PRO"
+        ],
+        "album_id": 34976046,
+        "album_name": "次元模拟",
+        "publish_cst": "2016-11-03"
+      }
+    },
+    {
+      "entity": "music:shangchun",
+      "entity_id": "music:shangchun",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2603086825&ids=%5B2603086825%5D",
+      "checked_at": "2026-12-04T16:42:38+08:00",
+      "fetched_at": "2026-12-04T16:42:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "893491cd648d5aadae064d09e8b89e8ecd4db4e10668cfd371ec3696eb22927f",
+      "summary": "NetEase song detail (netease_song_detail): id=2603086825 name=伤春 artists=['洛天依Official', '乐正绫', '鸾音鹤信']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2603086825,
+        "name": "伤春",
+        "artists": [
+          "洛天依Official",
+          "乐正绫",
+          "鸾音鹤信"
+        ],
+        "album_id": 240660690,
+        "album_name": "伤春",
+        "publish_cst": "2024-07-10"
+      }
+    },
+    {
+      "entity": "music:shanghaishiminnimenzhuyile",
+      "entity_id": "music:shanghaishiminnimenzhuyile",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wW411L7bf",
+      "checked_at": "2026-12-04T17:59:39+08:00",
+      "fetched_at": "2026-12-04T17:59:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "53a84b22c6c13301f120546db46a7fe61cc5f5ebf70ab34b898b666e669f7c35",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1wW411L7bf title=【洛天依原创】上海市民你们注意了！",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1wW411L7bf",
+        "aid": 22487674,
+        "title": "【洛天依原创】上海市民你们注意了！",
+        "owner": "账号已注销11604",
+        "owner_mid": 8674025,
+        "pubdate": "2018-04-23",
+        "view": 1060
+      }
+    },
+    {
+      "entity": "music:shangletadechuang",
+      "entity_id": "music:shangletadechuang",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=527242718&ids=%5B527242718%5D",
+      "checked_at": "2026-12-04T16:42:38+08:00",
+      "fetched_at": "2026-12-04T16:42:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "6cf9296f1975d4e88a610097635f60950eeed9ac9d7b385759f12ac7c790a6e2",
+      "summary": "NetEase song detail (netease_song_detail): id=527242718 name=上了她的床 artists=['沙雕少年可乐君', '洛天依']",
+      "extracted": {
+        "code": 200,
+        "song_id": 527242718,
+        "name": "上了她的床",
+        "artists": [
+          "沙雕少年可乐君",
+          "洛天依"
+        ],
+        "album_id": 35586714,
+        "album_name": "中国女孩",
+        "publish_cst": "2020-02-07"
+      }
+    },
+    {
+      "entity": "music:shangshideai",
+      "entity_id": "music:shangshideai",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2603086183&ids=%5B2603086183%5D",
+      "checked_at": "2026-12-04T16:42:39+08:00",
+      "fetched_at": "2026-12-04T16:42:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "fc3f9116a03b5d8788f1d4dab0fafe6590371c9429659dea3e9ed59b3631ace4",
+      "summary": "NetEase song detail (netease_song_detail): id=2603086183 name=伤逝的爱 artists=['洛天依', '鸾音鹤信']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2603086183,
+        "name": "伤逝的爱",
+        "artists": [
+          "洛天依",
+          "鸾音鹤信"
+        ],
+        "album_id": 240660181,
+        "album_name": "伤逝的爱",
+        "publish_cst": "2024-08-13"
+      }
+    },
+    {
+      "entity": "music:shangtianzhiyi",
+      "entity_id": "music:shangtianzhiyi",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2645965691&ids=%5B2645965691%5D",
+      "checked_at": "2026-12-04T16:42:39+08:00",
+      "fetched_at": "2026-12-04T16:42:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "3522d0cb5963c52f0cf34737e4269fa7848ee5d315e8c7edf30c8d800fbfc07f",
+      "summary": "NetEase song detail (netease_song_detail): id=2645965691 name=上天旨意 artists=['菁芜音阙', '洛天依']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2645965691,
+        "name": "上天旨意",
+        "artists": [
+          "菁芜音阙",
+          "洛天依"
+        ],
+        "album_id": 253515879,
+        "album_name": "上天旨意",
+        "publish_cst": "2024-11-12"
+      }
+    },
+    {
+      "entity": "music:shangxianyuebingwu",
+      "entity_id": "music:shangxianyuebingwu",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=424498660&ids=%5B424498660%5D",
+      "checked_at": "2026-12-04T16:42:39+08:00",
+      "fetched_at": "2026-12-04T16:42:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "1a875c9b651e45897c78c18b29224e50e2e7068ff3c53c7654765212b77ab13c",
+      "summary": "NetEase song detail (netease_song_detail): id=424498660 name=上弦月冰舞 artists=['洛天依Official']",
+      "extracted": {
+        "code": 200,
+        "song_id": 424498660,
+        "name": "上弦月冰舞",
+        "artists": [
+          "洛天依Official"
+        ],
+        "album_id": 34813280,
+        "album_name": "上弦月冰舞",
+        "publish_cst": "2016-08-08"
+      }
+    },
+    {
+      "entity": "music:shangxianyuebingwu",
+      "entity_id": "music:shangxianyuebingwu",
+      "kind": "netease_song_detail_album_corroboration",
+      "url": "https://music.163.com/api/song/detail/?id=479054953&ids=%5B479054953%5D",
+      "checked_at": "2026-12-04T16:42:40+08:00",
+      "fetched_at": "2026-12-04T16:42:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "2931750a489b6c0f5b2fb5c39f1c9e7a0ab9fa38682a9c4f5fa62c17021413c5",
+      "summary": "NetEase song detail (netease_song_detail_album_corroboration): id=479054953 name=上弦月冰舞（钢琴版） artists=['天儿道友']",
+      "extracted": {
+        "code": 200,
+        "song_id": 479054953,
+        "name": "上弦月冰舞（钢琴版）",
+        "artists": [
+          "天儿道友"
+        ],
+        "album_id": 34813280,
+        "album_name": "上弦月冰舞",
+        "publish_cst": "2016-08-08"
+      }
+    },
+    {
+      "entity": "music:shangyin",
+      "entity_id": "music:shangyin",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2651232540&ids=%5B2651232540%5D",
+      "checked_at": "2026-12-04T16:42:40+08:00",
+      "fetched_at": "2026-12-04T16:42:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "82df5c1b0951e27606711fb8995bac39e659d3e16a9289c4c46c09ddf0f6d25d",
+      "summary": "NetEase song detail (netease_song_detail): id=2651232540 name=上瘾 (feat. 洛天依 & 初音未来) artists=['BoyuanP', '雾谷久城', '洛天依Official', '初音ミク']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2651232540,
+        "name": "上瘾 (feat. 洛天依 & 初音未来)",
+        "artists": [
+          "BoyuanP",
+          "雾谷久城",
+          "洛天依Official",
+          "初音ミク"
+        ],
+        "album_id": 255245058,
+        "album_name": "二字真言",
+        "publish_cst": "2024-11-30"
+      }
+    },
+    {
+      "entity": "music:shangzaishidai",
+      "entity_id": "music:shangzaishidai",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L3411Q7ot",
+      "checked_at": "2026-12-04T16:35:52+08:00",
+      "fetched_at": "2026-12-04T16:35:52+08:00",
+      "http_status": 200,
+      "raw_sha256": "57ee060b0119225f4964700fce0b78fff015f2e029a01321239cea83a1c2791b",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1L3411Q7ot title=【洛天依原创曲】上载时代",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1L3411Q7ot",
+        "aid": 434141942,
+        "title": "【洛天依原创曲】上载时代",
+        "owner": "尧鼠CQC",
+        "owner_mid": 514769137,
+        "pubdate": "2022-12-25",
+        "view": 907
+      }
+    },
+    {
+      "entity": "music:shangzaishidai",
+      "entity_id": "music:shangzaishidai",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2020682285&ids=%5B2020682285%5D",
+      "checked_at": "2026-12-04T16:42:40+08:00",
+      "fetched_at": "2026-12-04T16:42:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "02cc6e907031f683ae61f6ba8789ae97b381c8d77871e54bba88a07488ad0e2b",
+      "summary": "NetEase song detail (netease_song_detail): id=2020682285 name=上载时代 artists=['尧鼠CQC']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2020682285,
+        "name": "上载时代",
+        "artists": [
+          "尧鼠CQC"
+        ],
+        "album_id": 159593526,
+        "album_name": "2022末",
+        "publish_cst": "2023-02-07"
+      }
+    },
+    {
+      "entity": "music:shanheyin",
+      "entity_id": "music:shanheyin",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=533891929&ids=%5B533891929%5D",
+      "checked_at": "2026-12-04T16:42:40+08:00",
+      "fetched_at": "2026-12-04T16:42:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "31106bf22ca1d18b80bbd191de84b499cefcd7aa8c527cd6aed43286ce9286f1",
+      "summary": "NetEase song detail (netease_song_detail): id=533891929 name=山河吟 artists=['沙雕少年可乐君', '洛天依']",
+      "extracted": {
+        "code": 200,
+        "song_id": 533891929,
+        "name": "山河吟",
+        "artists": [
+          "沙雕少年可乐君",
+          "洛天依"
+        ],
+        "album_id": 84300439,
+        "album_name": "心中的歌",
+        "publish_cst": "2019-12-26"
+      }
+    },
+    {
+      "entity": "music:shanheyin",
+      "entity_id": "music:shanheyin",
+      "kind": "bilibili_view_unavailable_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=18839323",
+      "checked_at": "2026-12-04T16:30:18+08:00",
+      "fetched_at": "2026-12-04T16:30:18+08:00",
+      "http_status": 200,
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view (bilibili_view_unavailable_check): code=62002 bvid=None title=None",
+      "extracted": {
+        "code": 62002,
+        "bvid": null,
+        "aid": null,
+        "title": null,
+        "owner": null,
+        "owner_mid": null,
+        "pubdate": null,
+        "view": null
+      }
+    },
+    {
+      "entity": "music:shanjuqiumingluotianyifanzi-yinlin",
+      "entity_id": "music:shanjuqiumingluotianyifanzi-yinlin",
+      "kind": "netease_song_detail_candidate_conflict",
+      "url": "https://music.163.com/api/song/detail/?id=1451757581&ids=%5B1451757581%5D",
+      "checked_at": "2026-12-04T16:42:41+08:00",
+      "fetched_at": "2026-12-04T16:42:41+08:00",
+      "http_status": 200,
+      "raw_sha256": "c302c610afa6256074a960fd49f4941e77ab05e742d721ac6d48973582f67dcc",
+      "summary": "NetEase song detail (netease_song_detail_candidate_conflict): id=1451757581 name=山居秋暝（洛天依）（翻自 银临） artists=['语晓涵', '洛天依']",
+      "extracted": {
+        "code": 200,
+        "song_id": 1451757581,
+        "name": "山居秋暝（洛天依）（翻自 银临）",
+        "artists": [
+          "语晓涵",
+          "洛天依"
+        ],
+        "album_id": 90012572,
+        "album_name": "山居秋暝",
+        "publish_cst": "2020-05-29"
+      }
+    },
+    {
+      "entity": "music:shanmai",
+      "entity_id": "music:shanmai",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=470544100&ids=%5B470544100%5D",
+      "checked_at": "2026-12-04T16:42:41+08:00",
+      "fetched_at": "2026-12-04T16:42:41+08:00",
+      "http_status": 200,
+      "raw_sha256": "d011628e00c3a736a94f181a2fe05f0821e5de3d349c8548a7c4a1d3ba672150",
+      "summary": "NetEase song detail (netease_song_detail): id=470544100 name=【言洛】山脉（Cover 小爱的妈 / 河图） artists=['言和', '洛天依', '伊水_Uryan', 'URUUT']",
+      "extracted": {
+        "code": 200,
+        "song_id": 470544100,
+        "name": "【言洛】山脉（Cover 小爱的妈 / 河图）",
+        "artists": [
+          "言和",
+          "洛天依",
+          "伊水_Uryan",
+          "URUUT"
+        ],
+        "album_id": 35345429,
+        "album_name": "盗墓笔记同人曲V翻集合",
+        "publish_cst": "2018-08-17"
+      }
+    },
+    {
+      "entity": "music:shanqueen-foxsuohun",
+      "entity_id": "music:shanqueen-foxsuohun",
+      "kind": "netease_song_detail_candidate_conflict",
+      "url": "https://music.163.com/api/song/detail/?id=1920427798&ids=%5B1920427798%5D",
+      "checked_at": "2026-12-04T16:42:41+08:00",
+      "fetched_at": "2026-12-04T16:42:41+08:00",
+      "http_status": 200,
+      "raw_sha256": "a8396062d4ae4449b454098843f1801fa56dc6eefbd8fb39ef3908777322ad58",
+      "summary": "NetEase song detail (netease_song_detail_candidate_conflict): id=1920427798 name=キツネノマド(Queen Fox) artists=['こいずみ桃黎', '诗岸', '铃爱莉']",
+      "extracted": {
+        "code": 200,
+        "song_id": 1920427798,
+        "name": "キツネノマド(Queen Fox)",
+        "artists": [
+          "こいずみ桃黎",
+          "诗岸",
+          "铃爱莉"
+        ],
+        "album_id": 140392793,
+        "album_name": "【诗岸·铃爱莉】キツネノマド(Queen Fox)",
+        "publish_cst": "2022-02-14"
+      }
+    },
+    {
+      "entity": "music:shantanglianyu",
+      "entity_id": "music:shantanglianyu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gt4y1t7sP",
+      "checked_at": "2026-12-04T16:30:20+08:00",
+      "fetched_at": "2026-12-04T16:30:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "3a1041e21b2b2f861c256c39d02eb07aef4209534d191ddbf8f987d06324e7b4",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1Gt4y1t7sP title=【洛天依AI原创】山塘恋雨【砖厂浪人/原创曲PV付】【国风电子-吴语段付】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Gt4y1t7sP",
+        "aid": 983524791,
+        "title": "【洛天依AI原创】山塘恋雨【砖厂浪人/原创曲PV付】【国风电子-吴语段付】",
+        "owner": "青天纤云-TsingClouds",
+        "owner_mid": 85722894,
+        "pubdate": "2022-07-20",
+        "view": 81778
+      }
+    },
+    {
+      "entity": "music:shantanglianyuv-shantang-romance",
+      "entity_id": "music:shantanglianyuv-shantang-romance",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ed4y1N7zw",
+      "checked_at": "2026-12-04T16:38:58+08:00",
+      "fetched_at": "2026-12-04T16:38:58+08:00",
+      "http_status": 200,
+      "raw_sha256": "9f4dc3126fe13e90b7d5c0e2d97bb5eea2e4b853f44a880f517dd86f266d666f",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1Ed4y1N7zw title=【洛天依原创】山塘恋雨V4ver.【砖厂浪人/原创曲PV付】【国风电子-吴语段付】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ed4y1N7zw",
+        "aid": 344223861,
+        "title": "【洛天依原创】山塘恋雨V4ver.【砖厂浪人/原创曲PV付】【国风电子-吴语段付】",
+        "owner": "砖厂浪人",
+        "owner_mid": 2664345,
+        "pubdate": "2022-08-07",
+        "view": 25243
+      }
+    },
+    {
+      "entity": "music:shantanglianyuv-shantang-romance",
+      "entity_id": "music:shantanglianyuv-shantang-romance",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2094902661&ids=%5B2094902661%5D",
+      "checked_at": "2026-12-04T16:42:42+08:00",
+      "fetched_at": "2026-12-04T16:42:42+08:00",
+      "http_status": 200,
+      "raw_sha256": "3ff964f88b648ee3b8a1e8af9589508b1c3d00c2df64e1e77cc8485b991edd30",
+      "summary": "NetEase song detail (netease_song_detail): id=2094902661 name=山塘恋雨(V4) SHANTANG ROMANCE artists=['洛天依', '花间有鹿来']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2094902661,
+        "name": "山塘恋雨(V4) SHANTANG ROMANCE",
+        "artists": [
+          "洛天依",
+          "花间有鹿来"
+        ],
+        "album_id": 177869513,
+        "album_name": "【洛天依V4】山塘恋雨SHANTANG ROMANCE",
+        "publish_cst": "2023-10-29"
+      }
+    },
+    {
+      "entity": "music:shantanglianyuv-shantang-romance",
+      "entity_id": "music:shantanglianyuv-shantang-romance",
+      "kind": "bilibili_view_version_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gt4y1t7sP",
+      "checked_at": "2026-12-04T16:30:20+08:00",
+      "fetched_at": "2026-12-04T16:30:20+08:00",
+      "http_status": 200,
+      "raw_sha256": "3a1041e21b2b2f861c256c39d02eb07aef4209534d191ddbf8f987d06324e7b4",
+      "summary": "Bilibili view (bilibili_view_version_check): code=0 bvid=BV1Gt4y1t7sP title=【洛天依AI原创】山塘恋雨【砖厂浪人/原创曲PV付】【国风电子-吴语段付】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Gt4y1t7sP",
+        "aid": 983524791,
+        "title": "【洛天依AI原创】山塘恋雨【砖厂浪人/原创曲PV付】【国风电子-吴语段付】",
+        "owner": "青天纤云-TsingClouds",
+        "owner_mid": 85722894,
+        "pubdate": "2022-07-20",
+        "view": 81778
+      }
+    },
+    {
+      "entity": "music:shantanglianyux-studioluotianyiai",
+      "entity_id": "music:shantanglianyux-studioluotianyiai",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tu4m1N7aw",
+      "checked_at": "2026-12-04T16:30:21+08:00",
+      "fetched_at": "2026-12-04T16:30:21+08:00",
+      "http_status": 200,
+      "raw_sha256": "94736864f413ffeae0d084fa92c1ed62cb1999ea438e8d06ba9c851239887540",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1tu4m1N7aw title=【洛天依X苏州文旅】《山塘恋雨》：带你“细品千年的姑苏情律”！【X Studio Cover-国风电子-吴语付】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1tu4m1N7aw",
+        "aid": 1300736695,
+        "title": "【洛天依X苏州文旅】《山塘恋雨》：带你“细品千年的姑苏情律”！【X Studio Cover-国风电子-吴语付】",
+        "owner": "青天纤云-TsingClouds",
+        "owner_mid": 85722894,
+        "pubdate": "2024-02-12",
+        "view": 9163
+      }
+    },
+    {
+      "entity": "music:shantanglianyux-studioluotianyiai",
+      "entity_id": "music:shantanglianyux-studioluotianyiai",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2125941632&ids=%5B2125941632%5D",
+      "checked_at": "2026-12-04T16:42:42+08:00",
+      "fetched_at": "2026-12-04T16:42:42+08:00",
+      "http_status": 200,
+      "raw_sha256": "fb708559ef03588b8d293e824e8c3476e42c07bf9339356efa85a412ca0252da",
+      "summary": "NetEase song detail (netease_song_detail): id=2125941632 name=山塘恋雨（X Studio洛天依AI） artists=['青天纤云·纳兰清婧', '洛天依', '灰儿白', '砖厂浪人', '洛翼党']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2125941632,
+        "name": "山塘恋雨（X Studio洛天依AI）",
+        "artists": [
+          "青天纤云·纳兰清婧",
+          "洛天依",
+          "灰儿白",
+          "砖厂浪人",
+          "洛翼党"
+        ],
+        "album_id": 185717293,
+        "album_name": "【洛天依X Studio AI】山塘恋雨SHANTANG ROMANCE【XS翻唱版】",
+        "publish_cst": "2024-02-12"
+      }
+    },
+    {
+      "entity": "music:shanwaixiaolouyetingyu",
+      "entity_id": "music:shanwaixiaolouyetingyu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bs411x7A2",
+      "checked_at": "2026-12-04T17:59:40+08:00",
+      "fetched_at": "2026-12-04T17:59:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "b4742a78d626126ad9779f15658f0dcf4fc6c8110f4c2e335a9a378b707f75c3",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1Bs411x7A2 title=【洛天依版】山外小楼夜听雨",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Bs411x7A2",
+        "aid": 7072684,
+        "title": "【洛天依版】山外小楼夜听雨",
+        "owner": "音阙诗听",
+        "owner_mid": 55775966,
+        "pubdate": "2016-11-12",
+        "view": 238048
+      }
+    },
+    {
+      "entity": "music:shanwaixiaolouyetingyu",
+      "entity_id": "music:shanwaixiaolouyetingyu",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AA411c7jG",
+      "checked_at": "2026-12-04T16:30:22+08:00",
+      "fetched_at": "2026-12-04T16:30:22+08:00",
+      "http_status": 200,
+      "raw_sha256": "620f1fc42d3a81de2db815e4cb71fb7eb829db52ae331ddf1228f096c74735d9",
+      "summary": "Bilibili view (bilibili_view_candidate_conflict): code=0 bvid=BV1AA411c7jG title=《山外小楼夜听雨》——洛天依版本",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1AA411c7jG",
+        "aid": 335022507,
+        "title": "《山外小楼夜听雨》——洛天依版本",
+        "owner": "守护世界最好的礼芽桑",
+        "owner_mid": 24959196,
+        "pubdate": "2021-08-27",
+        "view": 4808
+      }
+    },
+    {
+      "entity": "music:shanyao-2",
+      "entity_id": "music:shanyao-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV19t411p7xY",
+      "checked_at": "2026-12-04T17:59:40+08:00",
+      "fetched_at": "2026-12-04T17:59:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "e48c9362cae59c6772cff92fa04d55b8e2aff9b4fe3c4ef8d2e937e401fe025f",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV19t411p7xY title=【洛天依原创】闪耀",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV19t411p7xY",
+        "aid": 40486625,
+        "title": "【洛天依原创】闪耀",
+        "owner": "阿原Adam",
+        "owner_mid": 658667,
+        "pubdate": "2019-01-11",
+        "view": 9377
+      }
+    },
+    {
+      "entity": "music:shanyao-2",
+      "entity_id": "music:shanyao-2",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1339783610&ids=%5B1339783610%5D",
+      "checked_at": "2026-12-04T16:42:42+08:00",
+      "fetched_at": "2026-12-04T16:42:42+08:00",
+      "http_status": 200,
+      "raw_sha256": "bbdaf79aeb1f23d7a652d73dc1a48f179488cb5b5cdfaf9bb676c102f78f6f2f",
+      "summary": "NetEase song detail (netease_song_detail): id=1339783610 name=闪耀 artists=['阿原Adam', '洛天依Official']",
+      "extracted": {
+        "code": 200,
+        "song_id": 1339783610,
+        "name": "闪耀",
+        "artists": [
+          "阿原Adam",
+          "洛天依Official"
+        ],
+        "album_id": 75183803,
+        "album_name": "虚拟偶像电音",
+        "publish_cst": "2019-01-14"
+      }
+    },
+    {
+      "entity": "music:shanyao-2",
+      "entity_id": "music:shanyao-2",
+      "kind": "bilibili_view_version_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fx411k7N6",
+      "checked_at": "2026-12-04T17:59:41+08:00",
+      "fetched_at": "2026-12-04T17:59:41+08:00",
+      "http_status": 200,
+      "raw_sha256": "40e7d38c7702ac0003f91eb15356c94430d050c7252b49e8c0ef09eaed64e318",
+      "summary": "Bilibili view (bilibili_view_version_check): code=0 bvid=BV1Fx411k7N6 title=【乐正绫原创】闪耀【Vsinger创作赛】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Fx411k7N6",
+        "aid": 9330074,
+        "title": "【乐正绫原创】闪耀【Vsinger创作赛】",
+        "owner": "阿原Adam",
+        "owner_mid": 658667,
+        "pubdate": "2017-03-23",
+        "view": 7726
+      }
+    },
+    {
+      "entity": "music:shanyaoguangcailezhenglingluotianyi",
+      "entity_id": "music:shanyaoguangcailezhenglingluotianyi",
+      "kind": "netease_song_detail_candidate_conflict",
+      "url": "https://music.163.com/api/song/detail/?id=1386660592&ids=%5B1386660592%5D",
+      "checked_at": "2026-12-04T16:42:43+08:00",
+      "fetched_at": "2026-12-04T16:42:43+08:00",
+      "http_status": 200,
+      "raw_sha256": "c60c70525360a4d176b727f83d7862010e6dd2f0ab2f20a1b587e1fb7a4a682c",
+      "summary": "NetEase song detail (netease_song_detail_candidate_conflict): id=1386660592 name=闪耀光彩（乐正绫、洛天依） artists=['语晓涵', '乐正绫 / 洛天依']",
+      "extracted": {
+        "code": 200,
+        "song_id": 1386660592,
+        "name": "闪耀光彩（乐正绫、洛天依）",
+        "artists": [
+          "语晓涵",
+          "乐正绫 / 洛天依"
+        ],
+        "album_id": 81105392,
+        "album_name": "闪耀光彩",
+        "publish_cst": "2019-08-26"
+      }
+    },
+    {
+      "entity": "music:shanyerenjia",
+      "entity_id": "music:shanyerenjia",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2603088350&ids=%5B2603088350%5D",
+      "checked_at": "2026-12-04T16:42:43+08:00",
+      "fetched_at": "2026-12-04T16:42:43+08:00",
+      "http_status": 200,
+      "raw_sha256": "d977154f039a8ae3bbf3e492b98e8c1b07602758f71040b6d5f7f3387dce2f14",
+      "summary": "NetEase song detail (netease_song_detail): id=2603088350 name=山野人家 artists=['洛天依Official', '乐正绫', '鸾音鹤信']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2603088350,
+        "name": "山野人家",
+        "artists": [
+          "洛天依Official",
+          "乐正绫",
+          "鸾音鹤信"
+        ],
+        "album_id": 240660701,
+        "album_name": "山野人家",
+        "publish_cst": "2024-07-08"
+      }
+    },
+    {
+      "entity": "music:shanyexunjing",
+      "entity_id": "music:shanyexunjing",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sH4y1J7he",
+      "checked_at": "2026-12-04T16:30:26+08:00",
+      "fetched_at": "2026-12-04T16:30:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "83e148be96d60fab13b8324efd368c7833cf76ab5855cbefca8f43c496d3b84b",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1sH4y1J7he title=【洛天依原创】山夜寻景",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1sH4y1J7he",
+        "aid": 1050911790,
+        "title": "【洛天依原创】山夜寻景",
+        "owner": "Dizzy_TC3",
+        "owner_mid": 74429723,
+        "pubdate": "2024-02-24",
+        "view": 10759
+      }
+    },
+    {
+      "entity": "music:shaohuameng",
+      "entity_id": "music:shaohuameng",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1413981432&ids=%5B1413981432%5D",
+      "checked_at": "2026-12-04T16:42:43+08:00",
+      "fetched_at": "2026-12-04T16:42:43+08:00",
+      "http_status": 200,
+      "raw_sha256": "6fc25166d06e8b5939bd155420677c42f486d2ce4e5d82fbe9b4c11843200bec",
+      "summary": "NetEase song detail (netease_song_detail): id=1413981432 name=韶华梦 artists=['Allein Asharya Lin', '洛天依 / 星尘']",
+      "extracted": {
+        "code": 200,
+        "song_id": 1413981432,
+        "name": "韶华梦",
+        "artists": [
+          "Allein Asharya Lin",
+          "洛天依 / 星尘"
+        ],
+        "album_id": 84653293,
+        "album_name": "韶华梦",
+        "publish_cst": "2020-01-01"
+      }
+    },
+    {
+      "entity": "music:shaohuaweiji",
+      "entity_id": "music:shaohuaweiji",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fs411X7Qf",
+      "checked_at": "2026-12-04T17:59:42+08:00",
+      "fetched_at": "2026-12-04T17:59:42+08:00",
+      "http_status": 200,
+      "raw_sha256": "897620fa8659c2e4d3c51888421e0680993d5682c3ab87ae5dd3a94319e7034b",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1fs411X7Qf title=【天依・绫】韶华未既",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1fs411X7Qf",
+        "aid": 3829202,
+        "title": "【天依・绫】韶华未既",
+        "owner": "風守miNado",
+        "owner_mid": 700875,
+        "pubdate": "2016-02-13",
+        "view": 448638
+      }
+    },
+    {
+      "entity": "music:shaohuaweiji",
+      "entity_id": "music:shaohuaweiji",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=410714692&ids=%5B410714692%5D",
+      "checked_at": "2026-12-04T16:42:44+08:00",
+      "fetched_at": "2026-12-04T16:42:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "ec5f4a3acf4ddeabad71aadaecf76f5629e8115a8c842cf89a27fdf9ccb7d9c5",
+      "summary": "NetEase song detail (netease_song_detail): id=410714692 name=韶华未既 artists=['風守miNado']",
+      "extracted": {
+        "code": 200,
+        "song_id": 410714692,
+        "name": "韶华未既",
+        "artists": [
+          "風守miNado"
+        ],
+        "album_id": 34672282,
+        "album_name": "韶华未既",
+        "publish_cst": "2016-04-26"
+      }
+    },
+    {
+      "entity": "music:shaonian",
+      "entity_id": "music:shaonian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bb411n759",
+      "checked_at": "2026-12-04T16:30:28+08:00",
+      "fetched_at": "2026-12-04T16:30:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "f5b2e5a9c3137366ec2fd2f9b37ae0d761e7540022f45a1ececefe74eed12923",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1bb411n759 title=【洛天依原创】少年",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1bb411n759",
+        "aid": 46615019,
+        "title": "【洛天依原创】少年",
+        "owner": "阿原Adam",
+        "owner_mid": 658667,
+        "pubdate": "2019-03-18",
+        "view": 15942
+      }
+    },
+    {
+      "entity": "music:shaonianchujueyishi",
+      "entity_id": "music:shaonianchujueyishi",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2156610564&ids=%5B2156610564%5D",
+      "checked_at": "2026-12-04T16:42:44+08:00",
+      "fetched_at": "2026-12-04T16:42:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "9a8d851de4115abe85d68fe495fbc5fa0774ddeb1d652cdd5a2fa5e34af40a6b",
+      "summary": "NetEase song detail (netease_song_detail): id=2156610564 name=少年处决仪式 artists=['洛天依', 'VD不溶也不燃']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2156610564,
+        "name": "少年处决仪式",
+        "artists": [
+          "洛天依",
+          "VD不溶也不燃"
+        ],
+        "album_id": 195985893,
+        "album_name": "少年处决仪式",
+        "publish_cst": "2024-05-17"
+      }
+    },
+    {
+      "entity": "music:shaonianlang",
+      "entity_id": "music:shaonianlang",
+      "kind": "netease_song_detail_candidate_conflict",
+      "url": "https://music.163.com/api/song/detail/?id=2075797790&ids=%5B2075797790%5D",
+      "checked_at": "2026-12-04T16:42:44+08:00",
+      "fetched_at": "2026-12-04T16:42:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "d94ca1784f2892a29fed90a1037587d29bb571b58cc126984b592ffd2adb2406",
+      "summary": "NetEase song detail (netease_song_detail_candidate_conflict): id=2075797790 name=少年郎 artists=['云龙军惠', '夏语冰（虚拟歌手）']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2075797790,
+        "name": "少年郎",
+        "artists": [
+          "云龙军惠",
+          "夏语冰（虚拟歌手）"
+        ],
+        "album_id": 173056209,
+        "album_name": "少年郎",
+        "publish_cst": "2023-08-22"
+      }
+    },
+    {
+      "entity": "music:shaonianmofashaonianyumofajiqi",
+      "entity_id": "music:shaonianmofashaonianyumofajiqi",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2727880990&ids=%5B2727880990%5D",
+      "checked_at": "2026-12-04T16:42:44+08:00",
+      "fetched_at": "2026-12-04T16:42:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "7974f1117bc7f31f77fa428557e1ccba8a21e5d8cafa54ef5892f1156974221d",
+      "summary": "NetEase song detail (netease_song_detail): id=2727880990 name=【洛天依V4日语】少年と魔法のロボット【VOCALOID COVER】 artists=['AtonyP']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2727880990,
+        "name": "【洛天依V4日语】少年と魔法のロボット【VOCALOID COVER】",
+        "artists": [
+          "AtonyP"
+        ],
+        "album_id": 278893948,
+        "album_name": "Atony作品集长更版",
+        "publish_cst": "2025-07-21"
+      }
+    },
+    {
+      "entity": "music:shaonianpaihuaiyuxiyuzhong",
+      "entity_id": "music:shaonianpaihuaiyuxiyuzhong",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ex411S7qR",
+      "checked_at": "2026-12-04T16:30:30+08:00",
+      "fetched_at": "2026-12-04T16:30:30+08:00",
+      "http_status": 200,
+      "raw_sha256": "f70886bb8be2de5d9afb0849649408b4dcd7b9ac033e69d37ae1041455d76fda",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1Ex411S7qR title=【洛天依原创】少年，徘徊于细雨中『少年昔话系列』",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ex411S7qR",
+        "aid": 10196782,
+        "title": "【洛天依原创】少年，徘徊于细雨中『少年昔话系列』",
+        "owner": "黒白君",
+        "owner_mid": 3250055,
+        "pubdate": "2017-04-30",
+        "view": 23581
+      }
+    },
+    {
+      "entity": "music:shaonianqihangba",
+      "entity_id": "music:shaonianqihangba",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1348875187&ids=%5B1348875187%5D",
+      "checked_at": "2026-12-04T16:42:45+08:00",
+      "fetched_at": "2026-12-04T16:42:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "2e0bc181c40134f72e7113dab483b834e117f7d8acf68f1ca3ff8b635e4dbb0b",
+      "summary": "NetEase song detail (netease_song_detail): id=1348875187 name=少年！起航吧！（开学依然要励志） artists=['Allein Asharya Lin', '洛天依Official', '心华', '徵羽摩柯', '墨清弦']",
+      "extracted": {
+        "code": 200,
+        "song_id": 1348875187,
+        "name": "少年！起航吧！（开学依然要励志）",
+        "artists": [
+          "Allein Asharya Lin",
+          "洛天依Official",
+          "心华",
+          "徵羽摩柯",
+          "墨清弦"
+        ],
+        "album_id": 75683615,
+        "album_name": "少年！起航吧！",
+        "publish_cst": "2019-02-27"
+      }
+    },
+    {
+      "entity": "music:shaonianshangganlun",
+      "entity_id": "music:shaonianshangganlun",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1e34y1g7YK",
+      "checked_at": "2026-12-04T16:30:31+08:00",
+      "fetched_at": "2026-12-04T16:30:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "bb6b1bd635e72f8bd21d098fd984d2ef093211952a9e3b80190f5d46a9e66dd2",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1e34y1g7YK title=【洛天依AI原创/初投稿】 《少年伤感论》 我“自以为是”的十七岁，在ta们嘴里叫做“无病呻吟”",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1e34y1g7YK",
+        "aid": 832216401,
+        "title": "【洛天依AI原创/初投稿】 《少年伤感论》 我“自以为是”的十七岁，在ta们嘴里叫做“无病呻吟”",
+        "owner": "透明樹",
+        "owner_mid": 3546558115088506,
+        "pubdate": "2023-10-18",
+        "view": 5891
+      }
+    },
+    {
+      "entity": "music:shaonianyou-qixiadayingjiu-luotianyi-ver",
+      "entity_id": "music:shaonianyou-qixiadayingjiu-luotianyi-ver",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1B2cxehER1",
+      "checked_at": "2026-12-04T16:35:53+08:00",
+      "fetched_at": "2026-12-04T16:35:53+08:00",
+      "http_status": 200,
+      "raw_sha256": "473dcc0127b91492208ba37ea44e2ea295fb0080b67f8e0b115ed80366031f84",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1B2cxehER1 title=【洛天依】羊村守护者10奇侠大营救OP《少年游》虚拟歌姬首唱！一曲声远，情义浩荡！奇侠江湖，幸会！",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1B2cxehER1",
+        "aid": 113807523386009,
+        "title": "【洛天依】羊村守护者10奇侠大营救OP《少年游》虚拟歌姬首唱！一曲声远，情义浩荡！奇侠江湖，幸会！",
+        "owner": "A_路灯",
+        "owner_mid": 105791477,
+        "pubdate": "2025-01-11",
+        "view": 7113
+      }
+    },
+    {
+      "entity": "music:shaonianyou-qixiadayingjiu-luotianyi-ver",
+      "entity_id": "music:shaonianyou-qixiadayingjiu-luotianyi-ver",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2664934235&ids=%5B2664934235%5D",
+      "checked_at": "2026-12-04T16:42:45+08:00",
+      "fetched_at": "2026-12-04T16:42:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "0ba3c84b96513a11b768d138c75a5fcf842eb6824c372446e8d88a843cc386d5",
+      "summary": "NetEase song detail (netease_song_detail): id=2664934235 name=少年游 (奇侠大营救|洛天依 ver.) artists=['路灯', '洛天依']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2664934235,
+        "name": "少年游 (奇侠大营救|洛天依 ver.)",
+        "artists": [
+          "路灯",
+          "洛天依"
+        ],
+        "album_id": 259226870,
+        "album_name": "《喜羊羊与灰太狼之奇侠大营救》歌曲翻唱翻调",
+        "publish_cst": "2025-01-11"
+      }
+    },
+    {
+      "entity": "music:shaonianyuan-luotianyi-ver",
+      "entity_id": "music:shaonianyuan-luotianyi-ver",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2068396018&ids=%5B2068396018%5D",
+      "checked_at": "2026-12-04T16:42:45+08:00",
+      "fetched_at": "2026-12-04T16:42:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "c94eee294b8d1c1fccd9d96dbbf225bf999d04d524f8e59483c6017b2fa837d3",
+      "summary": "NetEase song detail (netease_song_detail): id=2068396018 name=少年缘2022 (洛天依 ver.) artists=['R.A.D. Music Club', '路灯', '尘清', '洛天依']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2068396018,
+        "name": "少年缘2022 (洛天依 ver.)",
+        "artists": [
+          "R.A.D. Music Club",
+          "路灯",
+          "尘清",
+          "洛天依"
+        ],
+        "album_id": 170642841,
+        "album_name": "少年缘2022",
+        "publish_cst": "2023-07-29"
+      }
+    },
+    {
+      "entity": "music:shaonianyuandj",
+      "entity_id": "music:shaonianyuandj",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2113026322&ids=%5B2113026322%5D",
+      "checked_at": "2026-12-04T16:42:46+08:00",
+      "fetched_at": "2026-12-04T16:42:46+08:00",
+      "http_status": 200,
+      "raw_sha256": "95b7c333955618009e457b5b72f26d06d1f7b7fdd5ef6d9c84bd3d4202be35f1",
+      "summary": "NetEase song detail (netease_song_detail): id=2113026322 name=少年缘DJ artists=['洛天依', '路灯']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2113026322,
+        "name": "少年缘DJ",
+        "artists": [
+          "洛天依",
+          "路灯"
+        ],
+        "album_id": 170642841,
+        "album_name": "少年缘2022",
+        "publish_cst": "2023-07-29"
+      }
+    },
+    {
+      "entity": "music:shaonvchuxing-feat-luotianyi",
+      "entity_id": "music:shaonvchuxing-feat-luotianyi",
+      "kind": "netease_song_detail_candidate_conflict",
+      "url": "https://music.163.com/api/song/detail/?id=2065969819&ids=%5B2065969819%5D",
+      "checked_at": "2026-12-04T16:42:46+08:00",
+      "fetched_at": "2026-12-04T16:42:46+08:00",
+      "http_status": 200,
+      "raw_sha256": "aa962e3c0e289d9f481f8d54af43239b00bbbc2f02a78bb9a149f7d7e91cfe03",
+      "summary": "NetEase song detail (netease_song_detail_candidate_conflict): id=2065969819 name=少女处刑 feat. 洛天依 artists=['ㅤ']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2065969819,
+        "name": "少女处刑 feat. 洛天依",
+        "artists": [
+          "ㅤ"
+        ],
+        "album_id": 169996842,
+        "album_name": "少女处刑 feat. 洛天依",
+        "publish_cst": "2023-07-21"
+      }
+    },
+    {
+      "entity": "music:shaonvchuxing-feat-luotianyi",
+      "entity_id": "music:shaonvchuxing-feat-luotianyi",
+      "kind": "netease_song_detail_candidate_conflict",
+      "url": "https://music.163.com/api/song/detail/?id=2065968524&ids=%5B2065968524%5D",
+      "checked_at": "2026-12-04T16:42:46+08:00",
+      "fetched_at": "2026-12-04T16:42:46+08:00",
+      "http_status": 200,
+      "raw_sha256": "eb9a3f21d0ea3fdf3b8707ecd311de6823a4ba2d8dbd804db7a9820b262504ce",
+      "summary": "NetEase song detail (netease_song_detail_candidate_conflict): id=2065968524 name=少女处刑 feat. 洛天依 伴奏 artists=['野良犬P']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2065968524,
+        "name": "少女处刑 feat. 洛天依 伴奏",
+        "artists": [
+          "野良犬P"
+        ],
+        "album_id": 169996842,
+        "album_name": "少女处刑 feat. 洛天依",
+        "publish_cst": "2023-07-21"
+      }
+    },
+    {
+      "entity": "music:shaonvchuxing-feat-xiasehuali",
+      "entity_id": "music:shaonvchuxing-feat-xiasehuali",
+      "kind": "netease_song_detail_candidate_conflict",
+      "url": "https://music.163.com/api/song/detail/?id=2067073297&ids=%5B2067073297%5D",
+      "checked_at": "2026-12-04T16:42:47+08:00",
+      "fetched_at": "2026-12-04T16:42:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "fdb0a246bd62b903a931717fb29127d17459d003791adf8ade8fab985ca73fe6",
+      "summary": "NetEase song detail (netease_song_detail_candidate_conflict): id=2067073297 name=少女处刑 feat. 夏色花梨 artists=['ㅤ']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2067073297,
+        "name": "少女处刑 feat. 夏色花梨",
+        "artists": [
+          "ㅤ"
+        ],
+        "album_id": 170271536,
+        "album_name": "少女处刑（feat. 夏色花梨）",
+        "publish_cst": "2023-07-25"
+      }
+    },
+    {
+      "entity": "music:shaonvjiadefenggou",
+      "entity_id": "music:shaonvjiadefenggou",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=1343400229&ids=%5B1343400229%5D",
+      "checked_at": "2026-12-04T16:42:47+08:00",
+      "fetched_at": "2026-12-04T16:42:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "72a2308a5e64e549a489c97d8a76fd14c80819cf93f193d6985faa852986a5e6",
+      "summary": "NetEase song detail (netease_song_detail): id=1343400229 name=少女家的疯狗 artists=['湫刀鱼Saury', '东方栀子', '洛天依', '言和', '乐正绫']",
+      "extracted": {
+        "code": 200,
+        "song_id": 1343400229,
+        "name": "少女家的疯狗",
+        "artists": [
+          "湫刀鱼Saury",
+          "东方栀子",
+          "洛天依",
+          "言和",
+          "乐正绫"
+        ],
+        "album_id": 75305277,
+        "album_name": "天空中的恋人",
+        "publish_cst": "2018-04-20"
+      }
+    },
+    {
+      "entity": "music:shaonvlianshi",
+      "entity_id": "music:shaonvlianshi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c44y1E7V7",
+      "checked_at": "2026-12-04T16:30:35+08:00",
+      "fetched_at": "2026-12-04T16:30:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "c5bf0ba98673c802405c3b3b6f4757d82c720f93c22ee10268b2c2a224599c9c",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1c44y1E7V7 title=【洛天依原创/用最可爱的模样与你跨年】少女恋诗（半木生出品）",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1c44y1E7V7",
+        "aid": 977752364,
+        "title": "【洛天依原创/用最可爱的模样与你跨年】少女恋诗（半木生出品）",
+        "owner": "著小生zoki",
+        "owner_mid": 173583326,
+        "pubdate": "2021-12-31",
+        "view": 37577
+      }
+    },
+    {
+      "entity": "music:shaonvsiyuzhinan",
+      "entity_id": "music:shaonvsiyuzhinan",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=2636309731&ids=%5B2636309731%5D",
+      "checked_at": "2026-12-04T16:42:47+08:00",
+      "fetched_at": "2026-12-04T16:42:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "010dfea55db94bd94b602851c133e1f7a0eaf21bd6f1835087c21c8ca2f8e5ae",
+      "summary": "NetEase song detail (netease_song_detail): id=2636309731 name=少女饲育指南 artists=['洛天依', '乐正绫', '星葵77']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2636309731,
+        "name": "少女饲育指南",
+        "artists": [
+          "洛天依",
+          "乐正绫",
+          "星葵77"
+        ],
+        "album_id": 250592645,
+        "album_name": "少女饲育指南",
+        "publish_cst": "2024-10-14"
+      }
+    },
+    {
+      "entity": "music:shaonvwushen",
+      "entity_id": "music:shaonvwushen",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV13s411R7wd",
+      "checked_at": "2026-12-04T16:30:35+08:00",
+      "fetched_at": "2026-12-04T16:30:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "ca4040376c2b53b6c308887d44ecc85951e8f8a9f500c15cf27af9153654fa69",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV13s411R7wd title=【洛天依原创】少女武神【莫与人辩|雨狸|手环|ilem|阿原|Misaki|某某汉子|墨兰花语】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV13s411R7wd",
+        "aid": 3531045,
+        "title": "【洛天依原创】少女武神【莫与人辩|雨狸|手环|ilem|阿原|Misaki|某某汉子|墨兰花语】",
+        "owner": "莫与人辩",
+        "owner_mid": 2478827,
+        "pubdate": "2016-01-07",
+        "view": 263914
+      }
+    },
+    {
+      "entity": "music:shaonvxin-2",
+      "entity_id": "music:shaonvxin-2",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1As411U77q",
+      "checked_at": "2026-12-04T16:30:38+08:00",
+      "fetched_at": "2026-12-04T16:30:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "79318d761a7e4145efe457e8c772ec70a6e257cac09379a3646aee240989a6fb",
+      "summary": "Bilibili view (bilibili_view_candidate_conflict): code=0 bvid=BV1As411U77q title=【洛天依原创】少女心【无名社】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1As411U77q",
+        "aid": 2828185,
+        "title": "【洛天依原创】少女心【无名社】",
+        "owner": "吃瓜王萌零",
+        "owner_mid": 4599682,
+        "pubdate": "2015-08-29",
+        "view": 34172
+      }
+    },
+    {
+      "entity": "music:shaonvxin-2",
+      "entity_id": "music:shaonvxin-2",
+      "kind": "bilibili_view_unavailable_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=18767329",
+      "checked_at": "2026-12-04T16:30:37+08:00",
+      "fetched_at": "2026-12-04T16:30:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view (bilibili_view_unavailable_check): code=62002 bvid=None title=None",
+      "extracted": {
+        "code": 62002,
+        "bvid": null,
+        "aid": null,
+        "title": null,
+        "owner": null,
+        "owner_mid": null,
+        "pubdate": null,
+        "view": null
+      }
+    },
+    {
+      "entity": "music:shaonvxin-original-mix-2",
+      "entity_id": "music:shaonvxin-original-mix-2",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=484925714&ids=%5B484925714%5D",
+      "checked_at": "2026-12-04T16:42:48+08:00",
+      "fetched_at": "2026-12-04T16:42:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "286f41439202d30d4de3862af862ccc53a58aa65b908901cb99931639eb35b19",
+      "summary": "NetEase song detail (netease_song_detail): id=484925714 name=少女心 （Original Mix） artists=['动点', '敌门', '洛天依Official']",
+      "extracted": {
+        "code": 200,
+        "song_id": 484925714,
+        "name": "少女心 （Original Mix）",
+        "artists": [
+          "动点",
+          "敌门",
+          "洛天依Official"
+        ],
+        "album_id": 35638539,
+        "album_name": "少女心",
+        "publish_cst": "2017-06-17"
+      }
+    },
+    {
+      "entity": "music:shaonvxin-original-mix-2",
+      "entity_id": "music:shaonvxin-original-mix-2",
+      "kind": "bilibili_view_unavailable_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=18767329",
+      "checked_at": "2026-12-04T16:30:37+08:00",
+      "fetched_at": "2026-12-04T16:30:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view (bilibili_view_unavailable_check): code=62002 bvid=None title=None",
+      "extracted": {
+        "code": 62002,
+        "bvid": null,
+        "aid": null,
+        "title": null,
+        "owner": null,
+        "owner_mid": null,
+        "pubdate": null,
+        "view": null
+      }
+    },
+    {
+      "entity": "music:shaonvxin-original-mix",
+      "entity_id": "music:shaonvxin-original-mix",
+      "kind": "netease_song_detail",
+      "url": "https://music.163.com/api/song/detail/?id=484925714&ids=%5B484925714%5D",
+      "checked_at": "2026-12-04T16:42:48+08:00",
+      "fetched_at": "2026-12-04T16:42:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "286f41439202d30d4de3862af862ccc53a58aa65b908901cb99931639eb35b19",
+      "summary": "NetEase song detail (netease_song_detail): id=484925714 name=少女心 （Original Mix） artists=['动点', '敌门', '洛天依Official']",
+      "extracted": {
+        "code": 200,
+        "song_id": 484925714,
+        "name": "少女心 （Original Mix）",
+        "artists": [
+          "动点",
+          "敌门",
+          "洛天依Official"
+        ],
+        "album_id": 35638539,
+        "album_name": "少女心",
+        "publish_cst": "2017-06-17"
+      }
+    },
+    {
+      "entity": "music:shaonvxin-original-mix",
+      "entity_id": "music:shaonvxin-original-mix",
+      "kind": "bilibili_view_unavailable_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=18767329",
+      "checked_at": "2026-12-04T16:30:37+08:00",
+      "fetched_at": "2026-12-04T16:30:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "summary": "Bilibili view (bilibili_view_unavailable_check): code=62002 bvid=None title=None",
+      "extracted": {
+        "code": 62002,
+        "bvid": null,
+        "aid": null,
+        "title": null,
+        "owner": null,
+        "owner_mid": null,
+        "pubdate": null,
+        "view": null
+      }
+    },
+    {
+      "entity": "music:shaonvxin",
+      "entity_id": "music:shaonvxin",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1As411U77q",
+      "checked_at": "2026-12-04T16:30:38+08:00",
+      "fetched_at": "2026-12-04T16:30:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "79318d761a7e4145efe457e8c772ec70a6e257cac09379a3646aee240989a6fb",
+      "summary": "Bilibili view (bilibili_view): code=0 bvid=BV1As411U77q title=【洛天依原创】少女心【无名社】",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1As411U77q",
+        "aid": 2828185,
+        "title": "【洛天依原创】少女心【无名社】",
+        "owner": "吃瓜王萌零",
+        "owner_mid": 4599682,
+        "pubdate": "2015-08-29",
+        "view": 34172
+      }
+    },
+    {
+      "entity": "music:shaonvzhuangzhou",
+      "entity_id": "music:shaonvzhuangzhou",
+      "kind": "netease_song_detail_candidate_conflict",
+      "url": "https://music.163.com/api/song/detail/?id=2614206657&ids=%5B2614206657%5D",
+      "checked_at": "2026-12-04T16:42:48+08:00",
+      "fetched_at": "2026-12-04T16:42:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "2a397c70d494e33fc0ddab4b31e4fe1e1b2784d887d7cf4fd2f181d8bf78e8f1",
+      "summary": "NetEase song detail (netease_song_detail_candidate_conflict): id=2614206657 name=【Minus】少女庄周 artists=['霜凝玥', 'Minus']",
+      "extracted": {
+        "code": 200,
+        "song_id": 2614206657,
+        "name": "【Minus】少女庄周",
+        "artists": [
+          "霜凝玥",
+          "Minus"
+        ],
+        "album_id": 244045407,
+        "album_name": "山色有无中翻调合集",
+        "publish_cst": "2024-08-04"
+      }
+    }
+  ]
+}

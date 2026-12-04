@@ -20,6 +20,7 @@
 | 引擎 | vocaloid |
 | 风格 | 流行 |
 | 标签 | 独唱, VOCALOID |
+| 核验状态 | B站原投稿、网易云音乐及本地VocaDB快照均暂未检出可交叉确认的主源记录；暂保留待核 |
 
 ### 歌曲背景
 
@@ -43,7 +44,11 @@
 
 （暂无bilibili来源验证信息）
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、网易云音乐公开单曲/专辑接口、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照（`qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受 Cloudflare 限制，严格遵守反爬准则未尝试绕过））：检索实时 Bilibili 接口、网易云音乐“半只金蓝”曲目列表及 2026-11-29 本地 VocaDB 快照均未命中可确认的《珊瑚》公开视频或音频主源，暂保留未决状态。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名及声库版本。
+
 ### 来源
 
-- [bilibili搜索 - 珊瑚](https://search.bilibili.com/all?keyword=%E7%8F%8A%E7%91%9A%20%E6%B4%9B%E5%A4%A9%E4%BE%9D)
-- [bilibili](https://www.bilibili.com/)
+- [bilibili搜索 - 珊瑚（原导入未核实检索入口）](https://search.bilibili.com/all?keyword=%E7%8F%8A%E7%91%9A%20%E6%B4%9B%E5%A4%A9%E4%BE%9D)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
