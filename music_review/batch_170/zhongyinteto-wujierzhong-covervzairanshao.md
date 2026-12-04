@@ -8,14 +8,22 @@
 |------|----|
 | 曲名 | 重音teto 无疾而终 (Cover.V在燃烧) |
 | P主 | creator:zhihuixiebaledehuapianp |
-| 演唱 |  |
+| 演唱 | 待核实（原引 BV1EZyhY6EDV 署名重音teto、永夜Minus和声，但实际作者为戬希Haleksius，与本条P主冲突） |
 | 发行日期 | 2024-10-20 |
 | 首发平台 | bilibili |
 | 引擎 | vocaloid |
 | 风格 | 燃系, ACG |
 | 标签 | 独唱, VOCALOID |
+| 作词 |  |
+| 作曲 |  |
+| 编曲 |  |
+| 调教 |  |
+| 视频ID |  |
+| 播放量 |  |
+| 核验状态 | 存在P主归属冲突：所引 BV1EZyhY6EDV 简介显式署名作者为戬希Haleksius（重音teto、永夜Minus和声），非只会写芭乐的滑片P；待复核 |
 
 ### 基本信息补充（bilibili来源）
+
 | 作词 |  |
 | 作曲 |  |
 | 编曲 |  |
@@ -39,6 +47,10 @@
 ### 来源核查记录（2026-11-29）
 
 - 所引 [BV1EZyhY6EDV](https://www.bilibili.com/video/BV1EZyhY6EDV/) 的实际视频标题为“【重音teto】无疾而终  翻调【cover. V在燃烧】”，投稿者“账号已注销”，投稿日期 2024-10-20。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
+
+### 来源核查记录（2026-12-05）
+
+- 2026-12-05 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`（实时 VocaDB API 受 Cloudflare 反爬限制未尝试绕过）及公开网页检索）：原条所附 BV1EZyhY6EDV（标题“【重音teto】无疾而终 翻调【cover. V在燃烧】”，2024-10-20，UID 35975009）经B站实时 view 接口核查简介显式署名“演唱：重音teto 永夜Minus（和声）”“调教/曲绘/扒谱/混音/PV：戬希Haleksius”，与本条收录P主 creator:zhihuixiebaledehuapianp 冲突，故保留待复核并对原本留空的演唱字段作来源边界标注。 待核实字段：P主、演唱、视频ID、播放量、作词、作曲、编曲、调教。
 
 ### 来源
 
