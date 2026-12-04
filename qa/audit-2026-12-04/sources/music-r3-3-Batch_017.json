@@ -1,0 +1,763 @@
+{
+  "worker": "music-r3-3",
+  "batch": "Batch_017",
+  "generated_at": "2026-12-04T09:36:08+08:00",
+  "http_200_count": 44,
+  "sources": [
+    {
+      "entity": "music:fuzhongyiwanjinzhangda",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iu4y1E7cP",
+      "checked_at": "2026-12-04T09:27:24+08:00",
+      "http_status": 200,
+      "raw_sha256": "e5f0866a8a2003cf4bd8c0e8a7792727dd2091fa44ff60e64998363fa23cd4a8",
+      "extracted": {
+        "bvid": "BV1iu4y1E7cP",
+        "title": "【洛天依x乐正绫】负重一万斤长大",
+        "owner": "离真_lizhen",
+        "pubdate": "2023-10-27",
+        "view": 5823
+      }
+    },
+    {
+      "entity": "music:fuzhouyi-luotianyi-ver",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Yx411t7qY",
+      "checked_at": "2026-12-04T09:27:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "62c73df28ca9a65765ff43ed8f5b700f8464fc047ca9dc05fb1042f48bf9b8af",
+      "extracted": {
+        "bvid": "BV1Yx411t7qY",
+        "title": "【洛天依原创曲】2017·JUSF周存生日贺· 焚梦成诗",
+        "owner": "不安定_bAd",
+        "pubdate": "2017-08-31",
+        "view": 37463
+      }
+    },
+    {
+      "entity": "music:gaibian-if-u-want",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1X4411r76x",
+      "checked_at": "2026-12-04T09:27:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "8f2534c7ca7d65863a76b873850e00715e02121e305a19528b792285206b5af7",
+      "extracted": {
+        "bvid": "BV1X4411r76x",
+        "title": "【原创曲】洛天依「改变 If U Want...」",
+        "owner": "T2o",
+        "pubdate": "2019-08-24",
+        "view": 27098
+      }
+    },
+    {
+      "entity": "music:gaibian-if-u-want",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/252109?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:27:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "751285087f88493978958e017d247251041c44bd6bbfa005d333a0eaf9d722d8",
+      "extracted": {
+        "id": 252109,
+        "name": "改变 If U Want...",
+        "publishDate": "2019-08-24T00:00:00Z",
+        "artists": [
+          "T2o",
+          "洛天依",
+          "王霁宇"
+        ]
+      }
+    },
+    {
+      "entity": "music:gaipaolela",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bw4m1S78Q",
+      "checked_at": "2026-12-04T09:27:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "7fa250e195b0fffad11b58a7694093d99d5d2039a9c9297677c6e229b007862e",
+      "extracted": {
+        "bvid": "BV1Bw4m1S78Q",
+        "title": "【洛天依原创】该跑了啦！！",
+        "owner": "涉米麓",
+        "pubdate": "2024-05-28",
+        "view": 138919
+      }
+    },
+    {
+      "entity": "music:gaipaolela",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/638021?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:27:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "b6ac37419bb53ad1ff2990196effd4d79ce5c92162fbb557f133aa1af3ffca5e",
+      "extracted": {
+        "id": 638021,
+        "name": "该跑了啦！！",
+        "publishDate": "2024-05-28T00:00:00Z",
+        "artists": [
+          "涉米麓",
+          "洛天依AI",
+          "1のrii"
+        ]
+      }
+    },
+    {
+      "entity": "music:gairuhe",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uG2JY8E5o",
+      "checked_at": "2026-12-04T09:27:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "6f96e4cef256b0f31098d0c489da6dea7fa78c6ca1c92df490c70793914c7826",
+      "extracted": {
+        "bvid": "BV1uG2JY8E5o",
+        "title": "洛天依原创《该如何》｜该如何才能忘记你",
+        "owner": "热心市民烟某",
+        "pubdate": "2024-10-08",
+        "view": 3998
+      }
+    },
+    {
+      "entity": "music:gairuhe",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/759544?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:27:54+08:00",
+      "http_status": 200,
+      "raw_sha256": "39e0e6951d386ac09946eae500160438513c3efa343132a3ef28bb48c042dc56",
+      "extracted": {
+        "id": 759544,
+        "name": "该如何",
+        "publishDate": "2024-10-08T00:00:00Z",
+        "artists": [
+          "洛天依AI",
+          "热心市民烟某"
+        ]
+      }
+    },
+    {
+      "entity": "music:gangtiezhinan",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ub411S7Gm",
+      "checked_at": "2026-12-04T09:27:55+08:00",
+      "http_status": 200,
+      "raw_sha256": "a6f004fa43b60d18437562b2d2e8b8b291e3a563fc047da61858d1078674bcf2",
+      "extracted": {
+        "bvid": "BV1ub411S7Gm",
+        "title": "【洛天依】钢铁直男【VOCALOID COVER】",
+        "owner": "URUUT",
+        "pubdate": "2019-02-10",
+        "view": 9695
+      }
+    },
+    {
+      "entity": "music:gantouch",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Uu4y1Z72V",
+      "checked_at": "2026-12-04T09:27:55+08:00",
+      "http_status": 200,
+      "raw_sha256": "56a4de06b0af660fba0a40258bddd8d482b4b98f685b182774e45775efd6b4c0",
+      "extracted": {
+        "bvid": "BV1Uu4y1Z72V",
+        "title": "【洛天依·心华原创曲】感TOUCH【感系列收官作】【JINX什仲】【PV付】",
+        "owner": "JINX什仲_十重孤独",
+        "pubdate": "2023-06-08",
+        "view": 9505
+      }
+    },
+    {
+      "entity": "music:gantouch",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/1053053?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:07+08:00",
+      "http_status": 200,
+      "raw_sha256": "c7fdaa6735b8a18d72f50b8978bb2fb48665cc711051a84754c05509fcdbafab",
+      "extracted": {
+        "id": 1053053,
+        "name": "感TOUCH",
+        "publishDate": "2023-06-08T00:00:00Z",
+        "artists": [
+          "JINX金克丝_只钟情野良",
+          "洛天依",
+          "心華",
+          "MacMo_",
+          "kyn0rz",
+          "王曦临",
+          "冰魄魂P"
+        ]
+      }
+    },
+    {
+      "entity": "music:ganxie",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV17x411c7WC",
+      "checked_at": "2026-12-04T09:28:08+08:00",
+      "http_status": 200,
+      "raw_sha256": "6f9f89e621ad1e4630f45f67ddb70cc9c0bb3b9ca009121ef9970254d18572ef",
+      "extracted": {
+        "bvid": "BV17x411c7WC",
+        "title": "【洛天依原创】感谢【GhostFinal】【咏吟轩】",
+        "owner": "GhostFinal",
+        "pubdate": "2013-03-08",
+        "view": 77705
+      }
+    },
+    {
+      "entity": "music:ganxie",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/49799?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:12+08:00",
+      "http_status": 200,
+      "raw_sha256": "e081367b68843fb1d7d24c47ae4f4cbe9919031da7e13d4c16ab9fa597c8ce40",
+      "extracted": {
+        "id": 49799,
+        "name": "感谢",
+        "publishDate": "2013-03-07T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "GhostFinal",
+          "Merlin",
+          "耶Aya叁"
+        ]
+      }
+    },
+    {
+      "entity": "music:ganxingxiniyikechengqishijie",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L5411h7cc",
+      "checked_at": "2026-12-04T09:28:13+08:00",
+      "http_status": 200,
+      "raw_sha256": "4244920d3dfdca042807195e6c3bedb849e9c4efd631b5fa256cdbc6511c2ab5",
+      "extracted": {
+        "bvid": "BV1L5411h7cc",
+        "title": "【洛天依原创公益曲】《感性细腻亦可撑起世界》【运佳BlackberryP|原创PV付】",
+        "owner": "运佳BlackberryP",
+        "pubdate": "2020-08-22",
+        "view": 82294
+      }
+    },
+    {
+      "entity": "music:geiniyigemaomaoquan-featluotianyi-album-ver",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18N4y1F717",
+      "checked_at": "2026-12-04T09:28:14+08:00",
+      "http_status": 200,
+      "raw_sha256": "45898e35616b3e971e77462de86febecbd1473fde55a1efecf83a73b4e159270",
+      "extracted": {
+        "bvid": "BV18N4y1F717",
+        "title": "【洛天依原创】给你一个猫猫拳 | QGRay",
+        "owner": "奇怪雷子QGRay",
+        "pubdate": "2022-08-19",
+        "view": 59548
+      }
+    },
+    {
+      "entity": "music:geiniyigemaomaoquan-featluotianyi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18N4y1F717",
+      "checked_at": "2026-12-04T09:28:14+08:00",
+      "http_status": 200,
+      "raw_sha256": "45898e35616b3e971e77462de86febecbd1473fde55a1efecf83a73b4e159270",
+      "extracted": {
+        "bvid": "BV18N4y1F717",
+        "title": "【洛天依原创】给你一个猫猫拳 | QGRay",
+        "owner": "奇怪雷子QGRay",
+        "pubdate": "2022-08-19",
+        "view": 59548
+      }
+    },
+    {
+      "entity": "music:geiwodemao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV13U4y1d7VQ",
+      "checked_at": "2026-12-04T09:28:15+08:00",
+      "http_status": 200,
+      "raw_sha256": "10ebcc4c7b7eb1a3020eca0f9de51f0f1d64d8fdb3f4f4579e4ffd242dd13f31",
+      "extracted": {
+        "bvid": "BV13U4y1d7VQ",
+        "title": "【洛天依原创曲】给我的猫",
+        "owner": "WOVOP",
+        "pubdate": "2022-03-20",
+        "view": 30136
+      }
+    },
+    {
+      "entity": "music:geiwodemao",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/857110?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:23+08:00",
+      "http_status": 200,
+      "raw_sha256": "6d0b8c5b747c32488e3613ec219fc291c092ce02454c3f91b86592ed6a491839",
+      "extracted": {
+        "id": 857110,
+        "name": "给我的猫",
+        "publishDate": "2022-03-20T00:00:00Z",
+        "artists": [
+          "WOVOP",
+          "洛天依",
+          "A影羌",
+          "六花花",
+          "星愿瓶素材店"
+        ]
+      }
+    },
+    {
+      "entity": "music:gezi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bt411z799",
+      "checked_at": "2026-12-04T09:28:23+08:00",
+      "http_status": 200,
+      "raw_sha256": "5a5c4ac8ee21eccfbaf08902a2487ca7d8afcd34cfd33514aa725ba653ac06c3",
+      "extracted": {
+        "bvid": "BV1Bt411z799",
+        "title": "洛天依，言和原创《鸽子》",
+        "owner": "ilem",
+        "pubdate": "2018-12-29",
+        "view": 2721248
+      }
+    },
+    {
+      "entity": "music:gezi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/221190?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "9f8ddaf7cbc25aa4b69ca259a77f961bf53c882827c0cc9c90789950e9c03c4e",
+      "extracted": {
+        "id": 221190,
+        "name": "鸽子",
+        "publishDate": "2018-12-29T00:00:00Z",
+        "artists": [
+          "ilem",
+          "洛天依",
+          "言和"
+        ]
+      }
+    },
+    {
+      "entity": "music:gongkairiji",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fA411b7p4",
+      "checked_at": "2026-12-04T09:28:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "343613d3140c1762e7e10e056103c9c7c038316ecd6d2816bd8d6b14e488da25",
+      "extracted": {
+        "bvid": "BV1fA411b7p4",
+        "title": "【洛天依原创】公开日记【PV付/萌系电音/R&B】",
+        "owner": "DeRos刘师宇",
+        "pubdate": "2020-05-01",
+        "view": 4234
+      }
+    },
+    {
+      "entity": "music:gongkairiji",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/722949?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "257a964010d34c0e33659c4a5a09dc3c96355a2d50a0bf0f0c122f86880e367c",
+      "extracted": {
+        "id": 722949,
+        "name": "公开日记",
+        "publishDate": "2020-05-01T00:00:00Z",
+        "artists": [
+          "DeRos刘师宇",
+          "洛天依",
+          "布团猫咪"
+        ]
+      }
+    },
+    {
+      "entity": "music:gongyuansuzhongdu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MrJNzbEmP",
+      "checked_at": "2026-12-04T09:28:33+08:00",
+      "http_status": 200,
+      "raw_sha256": "2299477a54a028ba2a3b175a8df51b2cf987fe2b564273f403020f1dd09a9ca7",
+      "extracted": {
+        "bvid": "BV1MrJNzbEmP",
+        "title": "汞元素中毒！！！然后开始摇滚！！！！ 「洛天依/独立摇滚」",
+        "owner": "花水r_Official",
+        "pubdate": "2025-05-17",
+        "view": 52190
+      }
+    },
+    {
+      "entity": "music:gongyuansuzhongdu",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/856145?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "32264a3f0052990eaf34d05e01d5927c809d2af1809cda999e7029cde449509e",
+      "extracted": {
+        "id": 856145,
+        "name": "汞元素中毒",
+        "publishDate": "2025-05-17T00:00:00Z",
+        "artists": [
+          "花水r",
+          "洛天依AI (X Studio)"
+        ]
+      }
+    },
+    {
+      "entity": "music:good-byegood-night",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ms411Y7Nz",
+      "checked_at": "2026-12-04T09:28:38+08:00",
+      "http_status": 200,
+      "raw_sha256": "aa5b679bf85864d7889356e2290fa0572094e6bc80554a98f22aef97867ef938",
+      "extracted": {
+        "bvid": "BV1Ms411Y7Nz",
+        "title": "【洛天依原创】Good Bye&Good Night-feat.洛天依【Utae】",
+        "owner": "UtaeP",
+        "pubdate": "2017-01-02",
+        "view": 47206
+      }
+    },
+    {
+      "entity": "music:gouyu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hx411N7RU",
+      "checked_at": "2026-12-04T09:28:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "ef9288834b79feb52efd1085ab35fb27674bc7c4013338485166b7123fc18333",
+      "extracted": {
+        "bvid": "BV1hx411N7RU",
+        "title": "【洛天依原创】雊鹆【PoKeR】【剧情向PV付】【咏吟轩《第二页》收录曲】",
+        "owner": "PoKeR_扑克",
+        "pubdate": "2014-07-24",
+        "view": 238183
+      }
+    },
+    {
+      "entity": "music:gouzhiqishiakabeilaver",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ab411M7AG",
+      "checked_at": "2026-12-04T09:28:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "05a4dff7b924a110e102718acba202dc0645cefe81dce02707a058014655b834",
+      "extracted": {
+        "bvid": "BV1Ab411M7AG",
+        "title": "【乐正绫】勾指起誓（阿卡贝拉ver.）【HB to 乐正绫】",
+        "owner": "星葵",
+        "pubdate": "2019-04-12",
+        "view": 9284
+      }
+    },
+    {
+      "entity": "music:guaiguaimiaomiaowang",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Yx411T7zQ",
+      "checked_at": "2026-12-04T09:28:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "e20e924e0263bc0b1f6a6811be6ba2e726eb489575aa7ce6c728bd957330fe3a",
+      "extracted": {
+        "bvid": "BV1Yx411T7zQ",
+        "title": "【洛天依X言和卖萌啦】乖乖喵喵汪~",
+        "owner": "没有龟壳的乌龟",
+        "pubdate": "2014-06-26",
+        "view": 79556
+      }
+    },
+    {
+      "entity": "music:guaiguaimiaomiaowang",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/112023?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:28:50+08:00",
+      "http_status": 200,
+      "raw_sha256": "4559e57341885ddb470f08d757fc86e9152ee82cff011dc84a441cfa5cc0ca9d",
+      "extracted": {
+        "id": 112023,
+        "name": "乖乖喵喵汪~",
+        "publishDate": "2014-06-26T00:00:00Z",
+        "artists": [
+          "乌龟",
+          "洛天依",
+          "言和",
+          "床子",
+          "西凉若若",
+          "墨兰花语",
+          "麒麟"
+        ]
+      }
+    },
+    {
+      "entity": "music:gouyu",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/59977?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:29:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "d9bbe68d81e03f477d7ac73acd5ae3856ced08fd33aaaea0908533fa281b70ad",
+      "extracted": {
+        "id": 59977,
+        "name": "雊鹆",
+        "publishDate": "2014-07-12T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "PoKeR",
+          "杏花包子",
+          "轻切线",
+          "耶Aya叁"
+        ]
+      }
+    },
+    {
+      "entity": "music:gongming-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=558358042",
+      "checked_at": "2026-12-04T09:33:13+08:00",
+      "http_status": 200,
+      "raw_sha256": "cf1b1ccfde7f9cb0f234a7427a5fe4bdb9765f2a79ebcf7110ae16e9d5d43b2d",
+      "extracted": {
+        "bvid": "BV1Ke4y1C7h8",
+        "aid": "558358042",
+        "title": "【洛天依十周年原创曲】《共鸣》ı||ııı||ı|ııı||ı| 4'∞”【PV付】",
+        "owner": "PoKeR_扑克",
+        "pubdate": "2022-10-01",
+        "view": 127146
+      }
+    },
+    {
+      "entity": "music:gaokaojieshuzhihou",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=11195390",
+      "checked_at": "2026-12-04T09:33:14+08:00",
+      "http_status": 200,
+      "raw_sha256": "12ec85fe1519c55bf9af0230dfad409f791fe650861977878657a7e91acc0fd1",
+      "extracted": {
+        "bvid": "BV12x411a7WX",
+        "aid": "11195390",
+        "title": "【洛天依原创曲】高考结束之后【表情包pv付】【PoKeR】",
+        "owner": "PoKeR_扑克",
+        "pubdate": "2017-06-09",
+        "view": 210073
+      }
+    },
+    {
+      "entity": "music:geju-2",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/149772?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:19+08:00",
+      "http_status": 200,
+      "raw_sha256": "e6b9f67af071fd9c7b02139aaafcfbb20a47e4a623b331f3322c40d20d19d239",
+      "extracted": {
+        "id": 149772,
+        "name": "歌剧",
+        "publishDate": "2017-02-24T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "王朝",
+          "Kreisee",
+          "李超"
+        ]
+      }
+    },
+    {
+      "entity": "music:gongming-2",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/472961?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:23+08:00",
+      "http_status": 200,
+      "raw_sha256": "8582924fde6c011c22c6d276c0b381644d824301c3c8dcf252e30dcc9d5866f1",
+      "extracted": {
+        "id": 472961,
+        "name": "共鸣",
+        "publishDate": "2022-09-30T00:00:00Z",
+        "artists": [
+          "PoKeR",
+          "洛天依",
+          "洛天依AI",
+          "K_Lacid",
+          "溯回",
+          "Mcircle浮空茜",
+          "没有毛"
+        ]
+      }
+    },
+    {
+      "entity": "music:gaokaojieshuzhihou",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/159176?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "7995f02495cba8cf07e9d8fca8699774a024d45d22d1b0bdcea31939ce663c2b",
+      "extracted": {
+        "id": 159176,
+        "name": "高考结束之后",
+        "publishDate": "2017-06-09T00:00:00Z",
+        "artists": [
+          "洛天依",
+          "PoKeR"
+        ]
+      }
+    },
+    {
+      "entity": "music:gouzhiqishiakabeilaver",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/232847?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:33+08:00",
+      "http_status": 200,
+      "raw_sha256": "c665e33cab241403130f42c16e203eaab2e2c666baf40edb07e5c87740704e77",
+      "extracted": {
+        "id": 232847,
+        "name": "勾指起誓",
+        "publishDate": "2019-04-12T00:00:00Z",
+        "artists": [
+          "乐正绫",
+          "星葵",
+          "言和",
+          "星尘",
+          "心華",
+          "洛天依",
+          "墨清弦",
+          "徵羽摩柯",
+          "乐正龙牙 (Unknown)"
+        ]
+      }
+    },
+    {
+      "entity": "music:good-byegood-night",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/145656?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "66a42eb9d9f41d9368481ca96a757d870ff7aa0a118be7b663333787506d4871",
+      "extracted": {
+        "id": 145656,
+        "name": "Good Bye & Good Night",
+        "publishDate": "2017-01-02T00:00:00Z",
+        "artists": [
+          "Utae",
+          "洛天依",
+          "冰山",
+          "我词穷了",
+          "400",
+          "Hachysu"
+        ]
+      }
+    },
+    {
+      "entity": "music:ganxingxiniyikechengqishijie",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/293044?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:40+08:00",
+      "http_status": 200,
+      "raw_sha256": "790d2b0043c66c8b8efc2192284ba9aec20195e1591fbf72d53f69b3b0551be1",
+      "extracted": {
+        "id": 293044,
+        "name": "感性细腻亦可撑起世界",
+        "publishDate": "2020-08-22T00:00:00Z",
+        "artists": [
+          "运佳BlackberryP",
+          "洛天依",
+          "哈士奇",
+          "琉璃猫映像",
+          "suya",
+          "A.M.R"
+        ]
+      }
+    },
+    {
+      "entity": "music:gangtiezhinan",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/227149?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:44+08:00",
+      "http_status": 200,
+      "raw_sha256": "11610a3b76cf362b91bef0994c870588489f75206c10a01ab1707df1877a17a6",
+      "extracted": {
+        "id": 227149,
+        "name": "钢铁直男",
+        "publishDate": "2019-02-09T00:00:00Z",
+        "artists": [
+          "晴空之海",
+          "洛天依",
+          "徵羽摩柯",
+          "BearP"
+        ]
+      }
+    },
+    {
+      "entity": "music:geiniyigemaomaoquan-featluotianyi",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/585155?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:49+08:00",
+      "http_status": 200,
+      "raw_sha256": "236d050c220cc0d79851ae20d65d82a4babac2ee34fcda616483e216459606d6",
+      "extracted": {
+        "id": 585155,
+        "name": "给你一个猫猫拳",
+        "publishDate": "2022-08-19T00:00:00Z",
+        "artists": [
+          "QGRay",
+          "洛天依"
+        ]
+      }
+    },
+    {
+      "entity": "music:geiniyigemaomaoquan-featluotianyi-album-ver",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/585155?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:33:51+08:00",
+      "http_status": 200,
+      "raw_sha256": "236d050c220cc0d79851ae20d65d82a4babac2ee34fcda616483e216459606d6",
+      "extracted": {
+        "id": 585155,
+        "name": "给你一个猫猫拳",
+        "publishDate": "2022-08-19T00:00:00Z",
+        "artists": [
+          "QGRay",
+          "洛天依"
+        ]
+      }
+    },
+    {
+      "entity": "music:gangshangkaihua-featluotianyi-yanhe",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TB4y1M7Z4",
+      "checked_at": "2026-12-04T09:35:10+08:00",
+      "http_status": 200,
+      "raw_sha256": "89c61aa94d68a10851a22bf61c3af0a98d0b3dae9640abda8d44abfa56f1eedd",
+      "extracted": {
+        "bvid": "BV1TB4y1M7Z4",
+        "title": "洛天依言和《 杠 上 开 花 》气不气气不气气不气哟～↗↑【真实童话Act.4】(原创曲/PV付)",
+        "owner": "iKz_茶壶",
+        "pubdate": "2021-06-11",
+        "view": 1071135
+      }
+    },
+    {
+      "entity": "music:ganwunv",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fs41117k9",
+      "checked_at": "2026-12-04T09:35:10+08:00",
+      "http_status": 200,
+      "raw_sha256": "a3c58416bc4733d3ba86749c3ac220c862750c40215ed873a045ce9b53725f95",
+      "extracted": {
+        "bvid": "BV1fs41117k9",
+        "title": "【首發】幹物女(WeiWei) - 洛天依 Feat. 乐正绫",
+        "owner": "Z新豪",
+        "pubdate": "2015-09-25",
+        "view": 3219621
+      }
+    },
+    {
+      "entity": "music:gangshangkaihua-featluotianyi-yanhe",
+      "kind": "vocadb_song",
+      "url": "https://vocadb.net/api/songs/338671?fields=Artists,Names,PVs",
+      "checked_at": "2026-12-04T09:36:08+08:00",
+      "http_status": 200,
+      "raw_sha256": "1a292251ab934659752c4de083f412c5ec293e50feae046f99eaf0922474ad38",
+      "extracted": {
+        "id": 338671,
+        "name": "杠上开花",
+        "publishDate": "2021-06-11T00:00:00Z",
+        "artists": [
+          "iKz",
+          "言和",
+          "偶尤大肥羊",
+          "洛天依",
+          "Creuzer",
+          "绛舞乱丸",
+          "AYWC八毛"
+        ]
+      }
+    }
+  ]
+}
