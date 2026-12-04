@@ -14,6 +14,7 @@
 | 引擎 | vocaloid |
 | 风格 | 流行 |
 | 标签 | 独唱, VOCALOID |
+| 核验状态 | 未检索到只会写芭乐的滑片P《无聊剧情freestyle》可确认记录（网易云同名曲属戬希Haleksius）；暂保留待核 |
 
 ### 歌曲背景
 
@@ -40,6 +41,10 @@
 ### 歌曲背景
 
 - （未找到相关信息）
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、实时网易云音乐公开接口、2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［实时 VocaDB 受 Cloudflare 反爬限制未尝试绕过］及公开网页检索）：网易云同名单曲《无聊剧情freestyle（feat.永夜Minus）》登记歌手为戬希Haleksius，与表内 P主 `zhihuixiebaledehuapianp`（只会写芭乐的滑片P）不符；未检索到该P主对应的 B站投稿或本地 VocaDB 快照条目，故不作误归并升格；原导入搜索链接原样保留。待核实字段：P主归属、视频ID、演唱。
 
 ### 来源
 
