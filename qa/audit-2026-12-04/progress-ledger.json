@@ -3,9 +3,9 @@
   "baseline_date": "2026-11-29",
   "baseline_commit": "f9a5a185",
   "totals": {
-    "batches_landed": 56,
-    "files_verified_or_checked": 4263,
-    "source_entries_logged": 2836
+    "batches_landed": 57,
+    "files_verified_or_checked": 4348,
+    "source_entries_logged": 2860
   },
   "landed_batches": [
     {
@@ -1524,6 +1524,23 @@
       "artifacts": {
         "batch_log": "qa/audit-2026-12-04/batches/music-r6-2-Batch_040.json",
         "source_log": "qa/audit-2026-12-04/sources/music-r6-2-Batch_040.json"
+      }
+    },
+    {
+      "batch_id": "Batch_044",
+      "worker": "music-r6-2",
+      "verifier": "verifier-music",
+      "worker_commit": "51fbec913cdfd572469f2f39743c48f8ad81e5b7",
+      "merge_commit": "3d11d4e7f1b0bd805bbb50d381dbd8f942896099",
+      "files_checked": 85,
+      "entities_processed": 49,
+      "verified_or_updated": 23,
+      "retained_unresolved": 26,
+      "source_entries": 24,
+      "notes": "49 non-M0 entities (1 skipped M0: music:qianlipozhen; 12 already_upgraded_refreshed, 5 verified_upgraded_existing_bv, 5 verified_newly_resolved, 1 vocadb_only, 26 unresolved) across 85 copy files.",
+      "artifacts": {
+        "batch_log": "qa/audit-2026-12-04/batches/music-r6-2-Batch_044.json",
+        "source_log": "qa/audit-2026-12-04/sources/music-r6-2-Batch_044.json"
       }
     }
   ]
