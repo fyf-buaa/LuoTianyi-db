@@ -21,18 +21,15 @@
 | 视频ID |  |
 | 播放量 |  |
 
-### 演唱者
-- **luo-tian-yi (洛天依)**: 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
-- **yan-he**（言和）：Vsinger旗下女性虚拟歌手，官方角色介绍称其具有略带中性的声线。
-
-### 创作团队
-- **P主/作者**: Regretful Love - VOCALOID创作者，擅长翻唱/翻调制作。
-
 ### 歌曲背景
+
 《热爱105℃的你（洛天依、言和）》是由Regretful Love使用洛天依和言和制作的VOCALOID中文翻唱版本，原曲为阿肆演唱的流行歌曲《热爱105℃的你》。该版本由洛天依和言和以合唱形式演绎，在bilibili平台发布。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、网易云音乐公开接口、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［实时 VocaDB 接口受 Cloudflare 反爬限制，严格遵守规范未尝试绕过］）：检索实时网易云音乐接口、2026-11-29 本地 VocaDB 快照（仅见巫兔菌 S/945559、猫山王豆浆/洛卡sus S/852262、Deppy Gomes S/380745 等其他作者翻调版）及公开网页检索，暂未发现 Regretful Love 名下洛天依、言和版具体视频或单曲记录。 原导入占位链接保持原状（不新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
-- [言和官方角色/账号资料](https://vsinger.com/vsinger)
-- [言和官方角色/账号资料](https://vsinger.com/api/vsinger)
-- [言和官方角色/账号资料](https://api.bilibili.com/x/web-interface/card?mid=406948276)
+
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
+- [历史导入角色参考链接，未作本曲版本证据](https://vsinger.com/vsinger)

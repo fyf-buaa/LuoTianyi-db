@@ -20,15 +20,16 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
-
-### 演唱者
-- **luo-tian-yi (洛天依)**: 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
-
-### 创作团队
-- **P主/作者**: 某FFF的V家粉（FFF君） - VOCALOID创作者，活跃于B站社区。
+| 核验状态 | 存在演唱者归属冲突线索（网易云音乐同题翻调登记歌手为鏡音レン）；暂保留待核 |
 
 ### 歌曲背景
+
 《Radioactive（Acoustic）》是由moufffdevjiafenfffjun创作、洛天依演唱的VOCALOID中文翻唱作品，原曲为Imagine Dragons的《Radioactive》的不插电（Acoustic）版本。该作品以VOCALOID引擎制作，由洛天依以其独特的声线进行演绎。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、网易云音乐公开接口、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［实时 VocaDB 接口受 Cloudflare 反爬限制，严格遵守规范未尝试绕过］）：经查网易云音乐单曲接口（id=1478124891，所属专辑《翻调合集（一）》id=95150063，上架日期 2020-09-10），FFF君《Radioactive（Acoustic）》登记歌手为“FFF君、鏡音レン”（非洛天依），暂未检索到 FFF君名下可确认的洛天依版同题投稿，故不作误归并升格。 原导入占位链接保持原状（不新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、演唱声库冲突核实、STAFF署名。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
