@@ -31,5 +31,9 @@
 ### 歌曲背景
 暂无资料。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、Bilibili Audio API、公开网页检索）：检索到 Bilibili 音频稿件 [au1168218](https://www.bilibili.com/audio/au1168218)（标题《超光速引擎》，UP主“Z新豪”），暂未检索到可确认的 B站 BV 视频号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [other](https://www.bilibili.com/)
