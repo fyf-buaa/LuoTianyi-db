@@ -25,6 +25,10 @@
 
 《木桥小谣》是由yugulubaijiyu创作由洛天依演唱的VOCALOID翻唱版本。《木桥小谣》原为音阙诗听创作的古风歌曲，由王梓钰原唱，本版本为洛天依的VOCALOID翻调版本。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：暂未检索到可确认与本条题名、创作者及演唱版本一致的 B站具体 BV 号或 VocaDB 对应条目，原导入来源线索按未核实状态原样保留（未新增任何未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

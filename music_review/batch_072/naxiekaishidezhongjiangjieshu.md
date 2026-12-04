@@ -32,5 +32,9 @@
 
 该曲作为VOCALOID中文原创作品投稿至bilibili平台，是洛天依独唱系列作品之一。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：公开网页检索仅见已失效的 B站音频歌单线索（am91659 返回 HTTP 404），2026-11-29 本地 VocaDB 快照及 B站视频接口均未查得可确认的《那些开始的，终将结束》有效 BV 号与完整投稿元数据。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

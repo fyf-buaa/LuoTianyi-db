@@ -31,5 +31,9 @@
 ### 歌曲背景
 《那个女孩》是由kamiyadawangzhanghaozhuxiao创作、洛天依与乐正绫合唱的VOCALOID中文原创歌曲，采用双人合唱形式呈现。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口与创作者公开投稿检索、2026-11-29 本地 VocaDB 快照索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip` 及公开网页检索；实时 VocaDB API 请求超时受限，严格遵守反爬准则未尝试绕过）：创作者账号（卡米亚大王，原 UID 10065388）已注销，公开检索与 2026-11-29 本地 VocaDB 快照均未查得可确认与本洛天依、乐正绫合唱版对应的 B站具体 BV 号或归档元数据。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
