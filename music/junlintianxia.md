@@ -20,6 +20,9 @@
 | 调教 | 王朝 |
 | 视频ID |  |
 | 播放量 |  |
+| VocaDB | https://vocadb.net/S/102059 |
+| VocaDB登记发行日期 | 2015-10-01 |
+| 核验状态 | VocaDB 条目已核对；关联 B站原投稿当前不可见，视频ID与B站投稿日期待进一步核实 |
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
@@ -33,6 +36,11 @@
 ### 歌曲背景
 《君临天下》是由王朝创作、洛天依演唱的VOCALOID中文原创曲，是中文VOCALOID社区中广为人知的经典国风作品。歌曲以磅礴大气的古风旋律，配合洛天依清澈的声线，展现了霸气的君王气概。原视频在bilibili有多个翻唱版本，是中文VOCALOID古风曲的代表作之一。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：Bilibili 接口、本地 VocaDB 索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：已确认本地 VocaDB 索引对应条目 [S/102059](https://vocadb.net/S/102059)（王朝 feat. 洛天依，VocaDB 登记发行日期：2015-10-01），但其关联原投稿 `av2982417` 接口返回稿件不可见（另有非本人补档投稿），暂不写入正式视频ID。待核实字段：视频ID、B站投稿日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [VocaDB 作品记录](https://vocadb.net/S/102059)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

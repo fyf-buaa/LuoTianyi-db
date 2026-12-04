@@ -30,5 +30,9 @@
 ### 歌曲背景
 《桔色礼服——致敬消防战士》是由lvyegesongzhe创作、洛天依演唱的VOCALOID中文原创歌曲，以消防战士为主题，致敬逆行英雄。歌曲采用燃系风格，以激昂的旋律表达对消防员英勇奉献精神的赞美。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：Bilibili 搜索接口、本地 VocaDB 索引 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
