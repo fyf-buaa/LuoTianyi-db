@@ -31,5 +31,9 @@
 ### 歌曲背景
 《END》是由花绮凛奈Rinna使用乐正绫V3与洛天依V4萌声库制作的VOCALOID合唱翻唱作品，翻唱自Kevinz的原曲。作品以乐正绫与洛天依的对唱为特色。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB 本地索引 `music-vocadb-catalog.zip`、VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号，原导入来源线索保持不变（不新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili搜索](https://search.bilibili.com/all?keyword=乐正绫%20END%20Cover%20Kevinz%20洛天依)

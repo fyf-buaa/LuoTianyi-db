@@ -35,6 +35,10 @@
 
 《来路有间小花屋》以北山薇一贯的温馨治愈风格创作，旋律柔美细腻，以小花屋为意象寄托对友人的美好祝福。视频在bilibili累计播放量超过6300次。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB 本地索引 `music-vocadb-catalog.zip`、VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号，原导入来源线索保持不变（不新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

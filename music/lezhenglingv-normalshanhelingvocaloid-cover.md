@@ -30,5 +30,9 @@
 ### 歌曲背景
 《山河令》是由AtonyP使用乐正绫V5 Normal声库制作的VOCALOID中文翻唱作品，翻唱自网络热门古风歌曲。AtonyP在B站投稿了多首乐正绫V5系列的翻唱作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB 本地索引 `music-vocadb-catalog.zip`、VocaDB Song API 及公开网页检索）：暂未检索到可确认的 B站具体 BV 号，原导入来源线索保持不变（不新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 - [bilibili搜索](https://search.bilibili.com/all?keyword=乐正绫%20山河令%20VOCALOID%20COVER)
