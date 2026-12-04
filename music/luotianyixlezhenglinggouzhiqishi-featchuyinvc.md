@@ -25,6 +25,10 @@
 
 《【洛天依x乐正绫】勾指起誓 feat.初音V4C》是由crchunran创作由洛天依、乐正绫演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili API、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到 Cr_纯然（UID 17520596）名下《【洛天依x乐正绫】勾指起誓 feat.初音V4C》的可确认 B站具体 BV 号或 VocaDB 对应条目。原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)
