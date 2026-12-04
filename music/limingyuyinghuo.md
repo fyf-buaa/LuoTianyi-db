@@ -25,6 +25,10 @@
 
 《黎明与萤火》是由lfrslingshuang创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili API、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：已核查到同 UP 主 LFrs_凌霜（UID 408021291）的本家自唱稿件 BV1v43eekEsf（《当我用中文唱了「夜明けと蛍」》，2024-06-29，简介提及已完成中文填词），但洛天依演唱版本的具体 B站 BV 号及 VocaDB 条目尚未检索确认（另已排除非同一作者的心华版 VocaDB S/277087）。原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)

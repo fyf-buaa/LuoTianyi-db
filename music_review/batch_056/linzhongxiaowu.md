@@ -35,6 +35,10 @@
 
 《林中小屋》是由裕剑流创作、洛天依演唱的VOCALOID中文原创曲，于2023年12月6日投稿至bilibili。歌曲以林中小屋为主题，营造了一种静谧而神秘的氛围，旋律以流行风格呈现。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili API、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：公开检索显示《林中小屋》为裕剑流（UID 146339）悬疑/专辑系列曲目，但暂未确认其 B站具体投稿 BV 号及 VocaDB 对应条目。原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期核实、播放量、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

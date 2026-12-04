@@ -30,6 +30,10 @@
 ### 歌曲背景
 《淋雨一直走》是由yugulubaijiyu创作、洛天依演唱的VOCALOID中文原创歌曲。歌曲以流行风格为主，目前具体发行日期及播放数据暂缺。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili API、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到魚咕噜（摆寄魚，UID 123133）名下《淋雨一直走》的可确认 B站具体 BV 号或 VocaDB 条目（已排除 FFF君 S/181882、瑞安 S/381249/S/381253、鬼面P BV1SWy3YwEqT、Kaleidoscope39 BV11X4y1o7Mo 等非同一作者翻调版本）。原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

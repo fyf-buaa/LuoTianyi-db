@@ -34,6 +34,10 @@
 ### 歌曲背景
 《流光》是由tmzhusangsang创作、洛天依演唱的VOCALOID中文原创曲。歌曲以"流光"为主题，旋律优美治愈。目前暂未在bilibili检索到对应的投稿页面。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili API、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB API 返回 HTTP 403 Cloudflare 质询）：暂未检索到 TM丶桑桑（UID 8398788）名下《流光》的可确认 B站具体 BV 号或 VocaDB 条目（已排除昔诺 BV1ps411r7Gk、桑葚上的猴子 BV1wS4y197jf、洛天依官方演唱会曲 BV1AWGVztE8W 等非同一作者同名作品）。原导入来源线索保持不变（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
