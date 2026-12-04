@@ -30,6 +30,11 @@
 ### 歌曲背景
 《归去来兮（洛天依）》是由Regretful Love使用洛天依翻唱的《归去来兮》VOCALOID翻唱版本。原曲由花粥创作并演唱，是一首广为流传的古风歌曲。Regretful Love使用洛天依的声线重新演绎了这首作品。
 
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、Bilibili API、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)

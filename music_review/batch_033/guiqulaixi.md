@@ -30,6 +30,11 @@
 ### 歌曲背景
 《归去来兮》是由bizhijingzhanghaozhuxiao创作、洛天依演唱的VOCALOID中文原创曲，以流行风格为主。歌名"归去来兮"取自陶渊明《归去来兮辞》，表达归隐与返璞归真的情感主题，是一首具有古典文学底蕴的作品。
 
+
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：VocaDB Song API 及本地索引、Bilibili API、公开网页检索）：暂未检索到可确认的 B站具体 BV 号或 VocaDB 对应条目，原导入 `https://www.bilibili.com/` 占位链接保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
 - [bilibili](https://www.bilibili.com/)
