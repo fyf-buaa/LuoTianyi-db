@@ -9,17 +9,18 @@
 | 曲名 | 曙光 |
 | P主 | creator:zhihuixiebaledehuapianp |
 | 演唱 | core:luo-tian-yi |
+| 发行日期 |  |
+| 首发平台 | bilibili |
+| 引擎 | vocaloid |
+| 风格 | 治愈 |
+| 标签 | 独唱, VOCALOID |
 | 作词 |  |
 | 作曲 |  |
 | 编曲 |  |
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
-| 发行日期 |  |
-| 首发平台 | bilibili |
-| 引擎 | vocaloid |
-| 风格 | 治愈 |
-| 标签 | 独唱, VOCALOID |
+| 核验状态 | 未检索到滑片P名下《曙光》可确认投稿、网易云或VocaDB记录；核心字段待核实 |
 
 ### 歌曲背景
 
@@ -42,6 +43,10 @@
 
 （暂未从bilibili来源获取到详细信息）
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、网易云音乐公开接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［因实时 `vocadb.net` 受 Cloudflare 403 反爬限制，严格遵守反爬准则未尝试绕过］）：经查创作者只会写芭乐的滑片P（Slider_滑片P，B站 UID 454277925，网易云 artist=96964317，VocaDB Ar/141340）公开专辑与合集、实时 Bilibili 接口及 2026-11-29 本地 VocaDB 快照，均未发现其名下洛天依曲目《曙光》；本地快照中同名曲 S/122754（覆域/乐正绫）、S/133498（First_Drop/星尘）、S/196067（陌然的盆盆&海格P）均属其他创作者，原导入主页占位链接保持不变。 待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名、演唱声库版本。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)
