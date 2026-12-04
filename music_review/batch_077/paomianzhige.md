@@ -20,6 +20,9 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| VocaDB | https://vocadb.net/S/497124 |
+| VocaDB登记发行日期 | 2022-06-11 |
+| 核验状态 | 本地 VocaDB 快照条目已核对；关联 B站原投稿当前不可见（code=62012），视频ID待进一步核实 |
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
@@ -30,6 +33,11 @@
 ### 歌曲背景
 《泡面之歌!》是由xinzangniudan创作、洛天依演唱的VOCALOID中文原创曲。歌曲以泡面为主题，旋律轻快活泼，充满生活气息，展现了洛天依可爱俏皮的一面。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、公开网页检索、2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip`）：已确认本地 VocaDB 快照对应条目 [S/497124](https://vocadb.net/S/497124)（《泡面之歌!!》，心脏扭蛋 feat. 洛天依，VocaDB 登记发行日期：2022-06-11），但其登记的原投稿 `av554883102` 经实时 Bilibili 接口查询返回稿件仅UP主自己可见（`code=62012`），暂不写入正式视频ID。待核实字段：可公开访问的视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [VocaDB 作品记录（2026-11-29 本地快照）](https://vocadb.net/S/497124)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

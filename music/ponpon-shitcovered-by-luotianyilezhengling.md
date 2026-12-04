@@ -20,6 +20,7 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 未检索到可交叉确认的B站具体投稿或VocaDB条目；核心字段待核实 |
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
@@ -31,6 +32,9 @@
 ### 歌曲背景
 《PonPon Shit(Covered by 洛天依&乐正绫)》是由xiaoou调校、洛天依与乐正绫演唱的VOCALOID翻唱作品。原曲《PON PON SHIT》出自游戏《赛博朋克2077》，是一首广为流传的网络热门歌曲。该VOCALOID翻唱版本以ACG风格呈现，投稿至bilibili平台。
 
-### 来源
+### 来源核查记录（2026-12-04）
 
-- [bilibili](https://www.bilibili.com/)
+- 2026-12-04 核查（范围：2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip` 及公开网页检索）：核查创作者小欧Ω（UID 2156649）相关记录及公开检索线索，暂未检索到《PonPon Shit(Covered by 洛天依&乐正绫)》对应的可确认 B站具体 BV 号或 VocaDB 记录，原导入来源线索保持不变。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
+### 来源
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)

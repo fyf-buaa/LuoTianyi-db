@@ -20,6 +20,7 @@
 | 调教 |  |
 | 视频ID | BV1EuwVewE8W |
 | 播放量 | 463 |
+| 核验状态 | 所引投稿创作者为饭多多meal（多多），与表内P主引用（魚咕噜）存在归属冲突，待核实 |
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
@@ -38,6 +39,9 @@
 
 - 所引 [BV1EuwVewE8W](https://www.bilibili.com/video/BV1EuwVewE8W/) 的实际视频标题为“【洛天依】陪你坐在炉火旁看照片。(Demo)”，投稿者“饭多多meal”，投稿日期 2025-01-16。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
-### 来源
+### 来源核查记录（2026-12-04）
 
-- [bilibili](https://www.bilibili.com/video/BV1EuwVewE8W/)
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip` 及公开网页检索）：实时核验所引 [BV1EuwVewE8W](https://www.bilibili.com/video/BV1EuwVewE8W/)（标题“【洛天依】陪你坐在炉火旁看照片。(Demo)”，UP主：饭多多meal［UID 344034540］，投稿日期 2025-01-16，实时播放量 471；简介“词曲：多多 / 演唱：洛天依 / 画师：稐稐”）；但原表 `P主` 字段记为 `creator:yugulubaijiyu`（魚咕噜（摆寄魚），UID 123133，疑因历史 slug 迁移碰撞所致），存在创作者身份归属冲突，暂不直接升级或覆写创作者引用。待核实字段：P主创作者归属、STAFF细分署名及演唱声库版本。
+
+### 来源
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/video/BV1EuwVewE8W/)

@@ -20,6 +20,7 @@
 | 调教 | 魔法汐 |
 | 视频ID | BV1Y4411q7B2 |
 | 播放量 | 8631 |
+| 核验状态 | 所引投稿UP主为某年月日原创音乐团队（词曲：庸脂/面包，调教：魔法汐），与表内P主引用及近名条目待厘清 |
 
 ### 演唱者
 - **luo-tian-yi** (中文名: 洛天依): 中国首个中文VOCALOID虚拟歌手，由上海禾念于2012年推出，使用VOCALOID4引擎，以天然呆、温柔可爱的声线著称，是Vsinger旗下最具代表性的虚拟歌姬。
@@ -40,6 +41,9 @@
 
 - 所引 [BV1Y4411q7B2](https://www.bilibili.com/video/BV1Y4411q7B2/) 的实际视频标题为“【洛天依原创/治愈向】陪你等一个春天（PV付）”，投稿者“某年月日原创音乐团队”，投稿日期 2019-08-30。本记录仅确认视频元数据，尚不能确认与本曲、演唱版本或最早发行日期的对应关系。
 
-### 来源
+### 来源核查记录（2026-12-04）
 
-- [bilibili](https://www.bilibili.com/video/BV1Y4411q7B2/)
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip` 及公开网页检索）：实时核验所引 [BV1Y4411q7B2](https://www.bilibili.com/video/BV1Y4411q7B2/)（标题“【洛天依原创/治愈向】陪你等一个春天（PV付）”，UP主：某年月日原创音乐团队［UID 351395722］，投稿日期 2019-08-30，实时播放量 8787；简介“策划：清莳 / 作曲/编曲：面包 / 作词：庸脂 / 调教/后期：魔法汐”，合作栏调校亦列“清欢Clear”）；因原表 `P主` 记为 `creator:baitangzhengyilingmofaxizhengyiling`（白糖の正义铃&魔法汐の正义铃，UID 180668218）而非出品团队 `creator:mounianyueri`，且与库内近名条目 `music:peiniyigechuntian`（《陪你一个春天》，`creator:mounianyueri`）存在潜在去重边界，暂保留未升级状态。待核实字段：P主归属、近名条目去重关系及演唱声库版本。
+
+### 来源
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/video/BV1Y4411q7B2/)

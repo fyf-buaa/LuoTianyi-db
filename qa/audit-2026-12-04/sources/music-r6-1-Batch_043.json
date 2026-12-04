@@ -1,0 +1,652 @@
+{
+  "worker": "music-r6-1",
+  "batch": "Batch_043",
+  "generated_at": "2026-12-04T15:41:31+08:00",
+  "http_200_count": 36,
+  "vocadb_live_note": "VocaDB cross-checked via 2026-11-29 local snapshot music-vocadb-catalog.zip (anti-bot rule respected; local snapshot not counted as live HTTP 200 fetches).",
+  "sources": [
+    {
+      "entity": "music:orchid-white",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1js41117T4",
+      "checked_at": "2026-12-04T14:05:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "a855b7518aa3d711f4867751a127e1d2923ee9f4fb979ecfebbeced0015eaa75",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1js41117T4",
+        "aid": 5466507,
+        "title": "【洛天依原创】orchid white【rinu】",
+        "owner": "rinu",
+        "owner_mid": 29292892,
+        "pubdate": "2016-07-24",
+        "view": 19699
+      }
+    },
+    {
+      "entity": "music:our-age",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16W411v7gN",
+      "checked_at": "2026-12-04T14:05:24+08:00",
+      "http_status": 200,
+      "raw_sha256": "366a1a3aa5d64c7e93a3630d37140a5e14cf37b58ad594f6a56c3dadef466ef2",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV16W411v7gN",
+        "aid": 18459998,
+        "title": "【洛天依原创】Our Age【VERSE音乐社】",
+        "owner": "迁梦狸",
+        "owner_mid": 10248182,
+        "pubdate": "2018-01-19",
+        "view": 22445
+      }
+    },
+    {
+      "entity": "music:ouxiangmenggongchang",
+      "kind": "bilibili_view_version_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xs411S7KM",
+      "checked_at": "2026-12-04T14:05:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "85f327298d46b1f31843c3c1feeacc46f85ea4d50dc9a7b6590e898fdba40332",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1xs411S7KM",
+        "aid": 2608947,
+        "title": "【乐正绫原创】偶像梦工厂【裕剑流】女子组合ABB48成员乐正绫SOLO单曲",
+        "owner": "裕剑流P",
+        "owner_mid": 146339,
+        "pubdate": "2015-07-22",
+        "view": 47654
+      }
+    },
+    {
+      "entity": "music:panduanxing",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FM2KBNEjc",
+      "checked_at": "2026-12-04T14:05:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "ed185e2f65e6e3b0652b2815f89c1a2e97861cf7b8e3cd15e65087d9dc984da6",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1FM2KBNEjc",
+        "aid": 115505058811058,
+        "title": "【洛天依原创】判断型",
+        "owner": "米梅林",
+        "owner_mid": 3494350111640313,
+        "pubdate": "2025-11-07",
+        "view": 248621
+      }
+    },
+    {
+      "entity": "music:paomianzhige",
+      "kind": "bilibili_view_unavailable_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=554883102",
+      "checked_at": "2026-12-04T14:05:37+08:00",
+      "http_status": 200,
+      "raw_sha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "extracted": {
+        "code": 62012,
+        "message": "62012",
+        "queried_aid": 554883102
+      }
+    },
+    {
+      "entity": "music:peinidengyigechuntianluotianyi",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y4411q7B2",
+      "checked_at": "2026-12-04T14:05:27+08:00",
+      "http_status": 200,
+      "raw_sha256": "16d3cd6f25fc08530e74b3f41d2aa4ca13ab6c8aae29a8aa164ba3ce0f1eff87",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Y4411q7B2",
+        "aid": 65915796,
+        "title": "【洛天依原创/治愈向】陪你等一个春天（PV付）",
+        "owner": "某年月日原创音乐团队",
+        "owner_mid": 351395722,
+        "pubdate": "2019-08-30",
+        "view": 8787
+      }
+    },
+    {
+      "entity": "music:peinizuozailuhuopangkanzhaopian",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EuwVewE8W",
+      "checked_at": "2026-12-04T14:05:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "5de3d38e9073d2ffb8ab92f23b44869549d894ac427ea874f29a7911dd93003a",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1EuwVewE8W",
+        "aid": 113837940409322,
+        "title": "【洛天依】陪你坐在炉火旁看照片。(Demo)",
+        "owner": "饭多多meal",
+        "owner_mid": 344034540,
+        "pubdate": "2025-01-16",
+        "view": 471
+      }
+    },
+    {
+      "entity": "music:perfect-ending",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RU4y1B7Xg",
+      "checked_at": "2026-12-04T14:05:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "c5533416dd2ae2641d997bbbb35499b137c706e228a2b17bdb9be9f00f2fdb09",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1RU4y1B7Xg",
+        "aid": 687659519,
+        "title": "【青溯ver./原创曲】Perfect Ending【Kevinz/小墨/派/Anchect】",
+        "owner": "-Kevinz-",
+        "owner_mid": 3334365,
+        "pubdate": "2022-09-01",
+        "view": 19318
+      }
+    },
+    {
+      "entity": "music:piaoliangmianduialiangliangmujian-remix",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Px411u7HS",
+      "checked_at": "2026-12-04T14:05:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "9e2b38eee2ee71afece60245a401f1a513574d4fccd0fc60dd3f660866cb7264",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Px411u7HS",
+        "aid": 15681697,
+        "title": "【洛天依】漂亮面对【阿良良木健REMIX】",
+        "owner": "阿良良木健",
+        "owner_mid": 112428,
+        "pubdate": "2017-10-24",
+        "view": 87609
+      }
+    },
+    {
+      "entity": "music:piaolingjiu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1puJzzEEqR",
+      "checked_at": "2026-12-04T14:05:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "91f6ad03bf80b75ae0a37e914e8e884d2fa7ffcec44ffd7f984b4509768bcb07",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1puJzzEEqR",
+        "aid": 114544747745166,
+        "title": "【洛天依原创】飘零久…",
+        "owner": "sea_snow",
+        "owner_mid": 1829969437,
+        "pubdate": "2025-05-21",
+        "view": 136060
+      }
+    },
+    {
+      "entity": "music:piaoliuxinghe",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P5411H7VD",
+      "checked_at": "2026-12-04T14:05:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "9d5d5a50348cf5e749536b8fdfbad5a96a41e2e9a560dd56f9fe4dcb1237b2a8",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1P5411H7VD",
+        "aid": 458686464,
+        "title": "【洛天依乐正绫原创】漂流星核【PV付】",
+        "owner": "APT飞果",
+        "owner_mid": 290812221,
+        "pubdate": "2021-01-16",
+        "view": 82593
+      }
+    },
+    {
+      "entity": "music:ping-pan-zheng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ab4y1x7jG",
+      "checked_at": "2026-12-04T14:05:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "f7d2c943ad9bf1d23afb9ecc85ada25c6d11211ea4ca0d64bdaca82bd4511bd8",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1ab4y1x7jG",
+        "aid": 636917451,
+        "title": "【洛天依V5原创曲】《评 判 症》",
+        "owner": "运佳BlackberryP",
+        "owner_mid": 5009841,
+        "pubdate": "2022-03-05",
+        "view": 71659
+      }
+    },
+    {
+      "entity": "music:pinganyetongyao",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YJ411W7c9",
+      "checked_at": "2026-12-04T14:05:27+08:00",
+      "http_status": 200,
+      "raw_sha256": "29520fd1b26e1a90ffbadba831689ec803292d9fa999fd03570610b439ab1a7a",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1YJ411W7c9",
+        "aid": 80626541,
+        "title": "《未命名的故事书》Ep.01：平安夜童谣【洛天依/诗岸原创】",
+        "owner": "清风疾行没有q",
+        "owner_mid": 23087252,
+        "pubdate": "2019-12-25",
+        "view": 5891
+      }
+    },
+    {
+      "entity": "music:pinganyexunluchutaowuyu",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Lv411t7Cr",
+      "checked_at": "2026-12-04T14:05:35+08:00",
+      "http_status": 200,
+      "raw_sha256": "04924bb50aee0050e22bd92a63cafff0757189fc1627e9366ee4d0901ae86bb2",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Lv411t7Cr",
+        "aid": 245828347,
+        "title": "【洛天依原创曲】平安夜驯鹿出逃物语【原创PV付】",
+        "owner": "帷幕VMusic",
+        "owner_mid": 503946578,
+        "pubdate": "2020-12-25",
+        "view": 5478
+      }
+    },
+    {
+      "entity": "music:pingjiangwuchaace-studio-ai",
+      "kind": "bilibili_view_version_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gL4y1A7xd",
+      "checked_at": "2026-12-04T14:05:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "e86b8ada7c7b44337bea0bd75aab354259fb7f46e88ce2739192c2865fc520c6",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1gL4y1A7xd",
+        "aid": 855585739,
+        "title": "【洛天依乐正绫原创曲】《平江午茶》再来清茶一杯~【砖厂浪人/原创PV付】「依梦·洛拾_企划5.0」",
+        "owner": "青天纤云-TsingClouds",
+        "owner_mid": 85722894,
+        "pubdate": "2022-07-04",
+        "view": 90133
+      }
+    },
+    {
+      "entity": "music:pingjiangwuchaace-studio-ai",
+      "kind": "bilibili_view_version_check",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pG4y1c7sL",
+      "checked_at": "2026-12-04T14:05:47+08:00",
+      "http_status": 200,
+      "raw_sha256": "40af7eddde3771ad670757387b3168397f8ba481c47f849ea7a17064793fdba5",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1pG4y1c7sL",
+        "aid": 820276228,
+        "title": "【洛天依AI乐正绫AI原创曲】《平江午茶》再来清茶一杯！【2023AI.ver】【砖厂浪人/原创PV付】",
+        "owner": "砖厂浪人",
+        "owner_mid": 2664345,
+        "pubdate": "2023-01-14",
+        "view": 30202
+      }
+    },
+    {
+      "entity": "music:pingsheng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV14k2RYdEKB",
+      "checked_at": "2026-12-04T14:05:24+08:00",
+      "http_status": 200,
+      "raw_sha256": "9eefc1d18ce6eb149b018515af9c2ece604f117b8a8f07f0cc1f58194bb1bf09",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV14k2RYdEKB",
+        "aid": 113310750016594,
+        "title": "【洛天依XS原创】平生| “我一生愁苦只为那安乐的心”",
+        "owner": "言爷",
+        "owner_mid": 359806,
+        "pubdate": "2024-10-15",
+        "view": 3649
+      }
+    },
+    {
+      "entity": "music:pingxing",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pp4y1S7F9",
+      "checked_at": "2026-12-04T14:05:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "17727c82a4b048910b799af5b89c112f0fe59cf988f4586e6999fe18373cdadf",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Pp4y1S7F9",
+        "aid": 968725471,
+        "title": "【洛天依原创】平行【PV附】【GJ code】",
+        "owner": "孤寂code",
+        "owner_mid": 2375383,
+        "pubdate": "2020-07-03",
+        "view": 31439
+      }
+    },
+    {
+      "entity": "music:pingxingxian",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jh411h7fP",
+      "checked_at": "2026-12-04T14:05:28+08:00",
+      "http_status": 200,
+      "raw_sha256": "21212eef45ce3b4011649594dbb6f402cac116f1f3e24afe9876a15bf42876ba",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1jh411h7fP",
+        "aid": 206429285,
+        "title": "【洛天依原创】平行线",
+        "owner": "入间来Irumarai",
+        "owner_mid": 24029881,
+        "pubdate": "2021-07-03",
+        "view": 236906
+      }
+    },
+    {
+      "entity": "music:pingyimeng",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XxzKBTEgy",
+      "checked_at": "2026-12-04T14:05:27+08:00",
+      "http_status": 200,
+      "raw_sha256": "453587fd0627c5c5ab7a3393f7d920e1783fd18894c524586a994468e3d2480b",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1XxzKBTEgy",
+        "aid": 115943145539800,
+        "title": "【洛天依原创/俏皮古风】凭一梦（半木生出品）",
+        "owner": "著小生zoki",
+        "owner_mid": 173583326,
+        "pubdate": "2026-01-23",
+        "view": 24091
+      }
+    },
+    {
+      "entity": "music:pingyongzhedezibai",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yyySYwE3f",
+      "checked_at": "2026-12-04T14:05:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "c95ebfcb739f4ebaea3f6aa6dfb88d565c90e283f283a7d5b31fd4c609078847",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1yyySYwE3f",
+        "aid": 113368614573656,
+        "title": "【洛天依原创】平庸者的自白",
+        "owner": "昨日的青空酱",
+        "owner_mid": 352831167,
+        "pubdate": "2024-10-26",
+        "view": 230906
+      }
+    },
+    {
+      "entity": "music:pipaxing",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ub41187Mx",
+      "checked_at": "2026-12-04T14:09:03+08:00",
+      "http_status": 200,
+      "raw_sha256": "560c38dd66683b94b23517ba7d74f1457805013e7e6821299a7028282257c8ac",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ub41187Mx",
+        "aid": 44729366,
+        "title": "【洛天依】琵琶行",
+        "owner": "幽梦缭绕",
+        "owner_mid": 2789146,
+        "pubdate": "2019-02-26",
+        "view": 738
+      }
+    },
+    {
+      "entity": "music:piyingxi",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Wg4y167HH",
+      "checked_at": "2026-12-04T14:05:26+08:00",
+      "http_status": 200,
+      "raw_sha256": "ad1bc82b39d8fcbf275cc2b44a33a2803575dc75e9eec38919dd94945c7ed161",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Wg4y167HH",
+        "aid": 838056432,
+        "title": "【首發】《皮影戏》- 洛天依 Feat. 乐正龙牙",
+        "owner": "Z新豪",
+        "owner_mid": 2720641,
+        "pubdate": "2020-05-02",
+        "view": 545492
+      }
+    },
+    {
+      "entity": "music:planet-nova",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kx411T7kC",
+      "checked_at": "2026-12-04T14:05:25+08:00",
+      "http_status": 200,
+      "raw_sha256": "348c0061064351da094ce8b804f3879ab1838cb506ea556a0cb5f4b0b4ec3e1c",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Kx411T7kC",
+        "aid": 1139247,
+        "title": "【洛天依原创】PLANET NOVA【咏吟轩《第一步》收录曲】",
+        "owner": "跳蝻T-Nymph",
+        "owner_mid": 379803,
+        "pubdate": "2014-05-22",
+        "view": 113610
+      }
+    },
+    {
+      "entity": "music:platonic-love",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV19K4y147pr",
+      "checked_at": "2026-12-04T14:05:48+08:00",
+      "http_status": 200,
+      "raw_sha256": "26462c7e6b0c1fdf39c628a9de418e5c898b6149bb5f4356e51559961141c2aa",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV19K4y147pr",
+        "aid": 883181215,
+        "title": "520♥【SynthV诗岸原创曲】【PV付】柏拉图式爱情»♡♥➷➹«【新星社】",
+        "owner": "乌鸦Producer",
+        "owner_mid": 10042989,
+        "pubdate": "2020-05-20",
+        "view": 3697
+      }
+    },
+    {
+      "entity": "music:po-yun-lai",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1va411u7da",
+      "checked_at": "2026-12-04T14:05:34+08:00",
+      "http_status": 200,
+      "raw_sha256": "7a9fbce06e5a73a24c1aa34fcec137ef7ab55020fb6cca26922854053c7dc5ff",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1va411u7da",
+        "aid": 217901216,
+        "title": "【AI洛天依】破云来【ACE STUDIO COVER】【忘川风华录】",
+        "owner": "又鸟妈妈",
+        "owner_mid": 8803924,
+        "pubdate": "2022-09-12",
+        "view": 1700
+      }
+    },
+    {
+      "entity": "music:po-yun-lai",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zU4y1m7ej",
+      "checked_at": "2026-12-04T14:05:43+08:00",
+      "http_status": 200,
+      "raw_sha256": "e0ffd480755e091c88c0f97117c3bfb9e01b940a8422291e1f48088470d266a7",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1zU4y1m7ej",
+        "aid": 684121017,
+        "title": "【忘川风华录·王阳明】破云来【赤羽原创】“天地本与我为一，知行此中意。”",
+        "owner": "忘川风华录",
+        "owner_mid": 326258472,
+        "pubdate": "2022-05-13",
+        "view": 4083556
+      }
+    },
+    {
+      "entity": "music:pomolijiang-nanbeiaibancover",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MbkCBrERL",
+      "checked_at": "2026-12-04T14:05:32+08:00",
+      "http_status": 200,
+      "raw_sha256": "51b868b52cfff98b96a911dd16f1927fd8a84a7594bd3e8947bacd4e335d7b15",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1MbkCBrERL",
+        "aid": 115532204413162,
+        "title": "【洛天依乐正绫】泼墨漓江【ACE COVER】",
+        "owner": "魂儿哒P",
+        "owner_mid": 1742513652,
+        "pubdate": "2025-11-12",
+        "view": 1980
+      }
+    },
+    {
+      "entity": "music:pomolijiang-nanbeiaibancover",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1334y1Y7Pq",
+      "checked_at": "2026-12-04T14:05:45+08:00",
+      "http_status": 200,
+      "raw_sha256": "11db29510200aa29ca5666a469406853fa64967af4c64db9873e4e12c1d878e5",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1334y1Y7Pq",
+        "aid": 811296115,
+        "title": "【洛天依AI】泼墨漓江【ACE Studio Cover】",
+        "owner": "白糖の正义铃",
+        "owner_mid": 180668218,
+        "pubdate": "2022-05-07",
+        "view": 126231
+      }
+    },
+    {
+      "entity": "music:poponadianchanghezhang-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wb411m7LL",
+      "checked_at": "2026-12-04T14:05:29+08:00",
+      "http_status": 200,
+      "raw_sha256": "6a05c66f079e5ed28452701bd63bc9fc1a1511f13ddba4779b7f9dc0a9616890",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1wb411m7LL",
+        "aid": 43735926,
+        "title": "【洛天依乐正绫】婆婆纳甸长河长3.0【原创曲PV付】",
+        "owner": "純白",
+        "owner_mid": 123372,
+        "pubdate": "2019-02-16",
+        "view": 199550
+      }
+    },
+    {
+      "entity": "music:posuiboliping",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Tt4y1u7m9",
+      "checked_at": "2026-12-04T14:09:02+08:00",
+      "http_status": 200,
+      "raw_sha256": "5efe534bcee91d59b715c46d4e9ac7550b35353eaadef820970412bdb02d9e5b",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Tt4y1u7m9",
+        "aid": 986782415,
+        "title": "【洛天依原创】只属于一个人的告别",
+        "owner": "rainy_roC",
+        "owner_mid": 629974777,
+        "pubdate": "2022-10-23",
+        "view": 6505
+      }
+    },
+    {
+      "entity": "music:poxiao-2",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SJJ6z8Enh",
+      "checked_at": "2026-12-04T14:05:31+08:00",
+      "http_status": 200,
+      "raw_sha256": "bdf0a3fec921c96d69c55afc8ecef921487cf52f36e0017bd03cf00a8c284fa2",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1SJJ6z8Enh",
+        "aid": 114546056364517,
+        "title": "洛天依原创歌曲【破晓】",
+        "owner": "破晓1980",
+        "owner_mid": 227621420,
+        "pubdate": "2025-05-21",
+        "view": 69732
+      }
+    },
+    {
+      "entity": "music:poxiaojiangzhi-2",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ks411y7pQ",
+      "checked_at": "2026-12-04T14:05:39+08:00",
+      "http_status": 200,
+      "raw_sha256": "8fb75373f4a8a85485802f4eb0f2a915a37d1121d9d49a8d5b54fa8a223476ae",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Ks411y7pQ",
+        "aid": 5760997,
+        "title": "【天依 Dark & Adult（笑）】破晓将至【时之歌Project】",
+        "owner": "MonoKiwi",
+        "owner_mid": 2088428,
+        "pubdate": "2016-08-11",
+        "view": 34378
+      }
+    },
+    {
+      "entity": "music:poxiaojiangzhi-2",
+      "kind": "bilibili_view_candidate_conflict",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV14Q4y1v7fL",
+      "checked_at": "2026-12-04T14:05:43+08:00",
+      "http_status": 200,
+      "raw_sha256": "2562f1cf3e2d04a4e736ed265a1afed89ccd380dde5e6276969888366178de24",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV14Q4y1v7fL",
+        "aid": 719323306,
+        "title": "【洛天依V5Nature】破晓将至2.0【VOCALOID COVER】【时之歌Project】",
+        "owner": "紫荆7x",
+        "owner_mid": 30976371,
+        "pubdate": "2021-11-23",
+        "view": 18203
+      }
+    },
+    {
+      "entity": "music:ppap",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1os411t7JA",
+      "checked_at": "2026-12-04T14:09:04+08:00",
+      "http_status": 200,
+      "raw_sha256": "19864bafab114a1f23149593f6f1f3a4fbbe2ee84d65894089f1dac6f7d7cfe6",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1os411t7JA",
+        "aid": 6473502,
+        "title": " 【洛天依喜感毒Remix】PPAP - 233333333 Mix",
+        "owner": "iKz_茶壶",
+        "owner_mid": 25681,
+        "pubdate": "2016-09-30",
+        "view": 48958
+      }
+    },
+    {
+      "entity": "music:pugongying-2",
+      "kind": "bilibili_view",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Xz421q76y",
+      "checked_at": "2026-12-04T14:05:27+08:00",
+      "http_status": 200,
+      "raw_sha256": "66591b591464f791c1880a7d10f8683d6d2b807da233300ab73121b7e11534ae",
+      "extracted": {
+        "code": 0,
+        "bvid": "BV1Xz421q76y",
+        "aid": 1356177174,
+        "title": "【洛天依原创】蒲公英",
+        "owner": "米梅林",
+        "owner_mid": 3494350111640313,
+        "pubdate": "2024-07-14",
+        "view": 25500
+      }
+    }
+  ]
+}

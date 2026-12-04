@@ -20,11 +20,15 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 同名洛天依投稿创作者非神兔小P；未检出神兔小P名下匹配投稿或VocaDB记录，待核实 |
 
 ### 歌曲背景
 
 《破晓》是由shentuxiaop创作由洛天依演唱的vocaloid风格音乐作品。
 
-### 来源
+### 来源核查记录（2026-12-04）
 
-- [other](https://www.bilibili.com/)
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、2026-11-29 本地 VocaDB 快照 `music-vocadb-catalog.zip` 及公开网页检索）：本地 VocaDB 快照中同名洛天依原创曲 `S/856134`（`BV1SJJ6z8Enh`，UP主：破晓1980，2025-05-21）及星尘Infinity曲目 `S/471386`（`BV1zU4y1v76c`）经实时接口核验均与原表 `P主` 神兔小P（UID 25558101）无关；暂未检出神兔小P名下《破晓》的可确认 BV 号或 VocaDB 记录。待核实字段：视频ID、B站投稿日期、发行日期、STAFF署名及演唱声库版本。
+
+### 来源
+- [other（原导入未核实链接）](https://www.bilibili.com/)
