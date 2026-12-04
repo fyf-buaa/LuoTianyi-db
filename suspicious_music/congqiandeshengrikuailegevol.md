@@ -1,15 +1,13 @@
 # music:congqiandeshengrikuailegevol
 ## 从前的生日快乐歌Vol.3
 
-> 核验状态（2026-11-29）：本条已完成结构审查，尚未完成作品身份与全部事实核验。以下表格及原有正文为历史收录信息，不能视为已确认事实；未检索到匹配不代表作品不存在。
-
 ### 基本信息
 | 字段 | 值 |
 |------|----|
 | 曲名 | 从前的生日快乐歌Vol.3 |
 | P主 | creator:lyrikp |
 | 演唱 | core:luo-tian-yi |
-| 发行日期 |  |
+| 发行日期 | 2018-12-30 |
 | 首发平台 | bilibili |
 | 引擎 | vocaloid |
 | 风格 | 流行 |
@@ -21,15 +19,43 @@
 | 混音 |  |
 | 视频ID |  |
 | 播放量 |  |
-
-### 演唱者
-- **core:luo-tian-yi** (洛天依): 洛天依是全球首位中文VOCALOID虚拟歌手，2012年7月12日于CCG EXPO正式出道，由上海禾念信息科技有限公司（现B站旗下Vsinger品牌）运营。角色设定为来自异世界瓦纳海姆的15岁少女，拥有通过歌声传递情感的共鸣能力。
-
-### 创作团队
-- **P主/作者**: Lyrik_p (lyrikp) - 以歌词创作为核心，作品偏抒情与说唱，文字表达细腻。
+| VocaDB | https://vocadb.net/S/260011 |
+| VocaDB登记发行日期 | 2018-12-30 |
+| 核验状态 | 作品与 VocaDB 条目对应关系已核对；原关联B站投稿当前不可访问或已失效；演唱全阵容与主辅分工未逐项确认；其他字段见核验说明 |
 
 ### 歌曲背景
-《从前的生日快乐歌Vol.3》是由Lyrik_p创作、洛天依演唱的流行风格VOCALOID歌曲，是"从前的生日快乐歌"系列的第三部作品。暂无更多详细背景资料。
+
+本条对应 VocaDB 收录的《从前的生日快乐歌Vol.3》（https://vocadb.net/S/260011）。VocaDB 登记发行日期为 2018-12-30；原关联B站投稿当前已不可访问或已失效。
+
+### 核验说明
+
+核验截止日期：2026-12-04。作品与 VocaDB 条目的对应关系以题名、创作者交叉核对，匹配级别：高；原关联 B站视频投稿当前返回不可访问或已删除状态（code -404 / 62002），暂无可用实时播放量数据。表内未单独引证字段仍保留原始收录值，待逐项核实。
+
+### 原投稿署名与版本信息（来源限定）
+
+以下信息据 [VocaDB 作品记录](https://vocadb.net/S/260011)记录，仅表示数据库登记的署名信息：
+
+- VocaDB 登记署名：梨可_p（Producer, Animator / Animator, Arranger, Composer, Lyricist, VoiceManipulator）
+- VocaDB 登记署名：洛天依（Vocalist / Default）
+- VocaDB 登记署名：tt（Illustrator / Illustrator）
+
+### 原导入线索（未逐项核实）
+
+以下逐段保留本库原导入资料，仅供检索与追溯；未逐项核实，可能混有其他演唱版本、错误日期、错误链接、歌词转录或主观解读。它们不属于上述指定投稿已核对的事实。
+
+> 原段落：创作团队
+>
+> - **P主/作者**: Lyrik_p (lyrikp) - 以歌词创作为核心，作品偏抒情与说唱，文字表达细腻。
+
+> 原段落：歌曲背景
+>
+> 《从前的生日快乐歌Vol.3》是由Lyrik_p创作、洛天依演唱的流行风格VOCALOID歌曲，是"从前的生日快乐歌"系列的第三部作品。暂无更多详细背景资料。
+
+> 原段落：来源
+>
+> - [other](https://www.bilibili.com/)
 
 ### 来源
-- [other](https://www.bilibili.com/)
+
+- [VocaDB 作品记录](https://vocadb.net/S/260011)
+- [VocaDB 元数据](https://vocadb.net/api/songs/260011?fields=Artists,Names,PVs,WebLinks)
