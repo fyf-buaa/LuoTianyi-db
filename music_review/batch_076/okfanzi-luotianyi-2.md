@@ -20,9 +20,14 @@
 | 调教 |  |
 | 视频ID |  |
 | 播放量 |  |
+| 核验状态 | 带有“翻自 洛天依”后缀的派生/重复草稿，未定位到独立翻调版投稿；暂保留待核 |
 
 ### 歌曲背景
 《OK（翻自 洛天依）》是由qincaizhuroudahuntun创作由洛天依演唱的vocaloid风格音乐作品。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili `view` 接口、网易云音乐公开接口、公开网页检索 `search_web` 及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`［因实时 VocaDB 接口超时/受限，严格遵守反爬规范未尝试绕过］）：芹菜猪肉大馄饨名下洛天依原创原曲《O.K.》对应 B站 `BV1DJ411F7o3`（2019-10-07）及本地 VocaDB 快照 [S/256342](https://vocadb.net/S/256342)，但本条与 `music:okfanzi-luotianyi` 标题均带“（翻自 洛天依）”翻唱后缀，暂未检索到可与原曲区分确认的独立翻调音源，不直接混同归入原曲。 原导入来源线索保持不变（不新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名及演唱声库版本。
+
 ### 来源
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
