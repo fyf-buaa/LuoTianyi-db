@@ -31,9 +31,13 @@
 ### 歌曲背景
 《起风了（洛天依V5、言和V5）》是由Regretful Love调教的洛天依V5和言和V5双人合唱翻唱版本。歌曲翻自买辣椒也用券演唱的中文歌曲《起风了》，使用VOCALOID5声库展现了洛天依与言和两种声线的默契配合。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：暂未检索到 Regretful Love（`creator:regretful-love`）名下《起风了（洛天依V5、言和V5）》的可确认 B站具体 BV 号或 VocaDB 对应条目（本地 VocaDB 快照中的《起风了》翻调记录均为其他创作者独唱版本）。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [other](https://www.bilibili.com/)
+- [other（原导入未核实链接）](https://www.bilibili.com/)
 - [言和官方角色/账号资料](https://vsinger.com/vsinger)
 - [言和官方角色/账号资料](https://vsinger.com/api/vsinger)
 - [言和官方角色/账号资料](https://api.bilibili.com/x/web-interface/card?mid=406948276)

@@ -30,6 +30,10 @@
 ### 歌曲背景
 《亲爱的那不是爱情》是由kamiyadawangzhanghaozhuxiao创作、洛天依演唱的VOCALOID风格翻唱作品，原曲为张韶涵演唱的经典华语流行歌曲《亲爱的那不是爱情》。洛天依AI版本于2022年12月2日在bilibili投稿，累计播放量超过5.5万次。
 
+### 来源核查记录（2026-12-04）
+
+- 2026-12-04 核查（范围：实时 Bilibili 接口、公开网页检索及 2026-11-29 本地 VocaDB 快照 `qa/audit-2026-11-29/music-vocadb-catalog.zip`；实时 VocaDB 接口受限未直接抓源）：暂未检索到 卡米亚大王（账号注销10065388）（`creator:kamiyadawangzhanghaozhuxiao`） 名下《亲爱的那不是爱情》的可确认 B站具体 BV 号或 VocaDB 对应条目。原导入来源线索按未核实状态保留（未新增未验证的 B站主页链接）。待核实字段：视频ID、B站投稿日期、发行日期、播放量、STAFF署名及演唱声库版本。
+
 ### 来源
 
-- [bilibili](https://www.bilibili.com/)
+- [bilibili（原导入未核实链接）](https://www.bilibili.com/)
