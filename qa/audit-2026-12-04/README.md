@@ -75,5 +75,6 @@
 | `Batch_045` | `music-r6-3` | 84（50 实体） | 28 实体 | 22 实体 | 29 | `9cf7dd6de114626035ae556715d77815b8c78730` | `c20aad88038db8af20f3f82ed26170e5c3748f30` | 50 项非 M0 实体（跳过 0 项 M0；14 刷新、10 升级现有BV、3 新核实、1 VocaDB单源、22 未决保留，跨 84 份副本） |
 | `Batch_042` | `music-r6-4` | 99（50 实体） | 36 实体 | 14 实体 | 61 | `85e692e5c7bbbb1d2aff04ab8f9e53eabd012d80` | `6af8a73fccf126a335dd3de80c2ab77e49cb54ee` | 50 项非 M0 实体（跳过 0 项 M0；11 刷新、9 B站+VocaDB快照、7 B站单源、1 VocaDB+网易云、8 网易云单源、14 未决保留，跨 99 份副本） |
 | `Batch_043` | `music-r6-1` | 84（50 实体） | 21 实体 | 29 实体 | 36 | `b50cb7fe0812d4eed37ad7c4d36679dbd8e4ee10` | `171d0a4de575a8c78751f593a025c8f85d41af24` | 50 项非 M0 实体（跳过 0 项 M0；13 刷新、2 B站+VocaDB快照、4 B站单源、2 VocaDB单源、29 未决保留，跨 84 份副本） |
+| `Batch_046` | `music-r6-2` | 73（49 实体） | 35 实体 | 14 实体 | 35 | `5cc096b63411d4588361dd69485d441f740bd939` | `13c9c8dace05d5d21ec091eade0c71fa7aa6bd0e` | 49 项非 M0 实体（跳过 1 项 M0；17 刷新、15 升级现有BV、2 新核实、1 VocaDB单源、14 未决保留，跨 73 份副本） |
 
 详见 [`progress-ledger.json`](progress-ledger.json)。
