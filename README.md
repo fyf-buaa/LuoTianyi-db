@@ -53,7 +53,7 @@
 
 ## 审查状态与证据边界
 
-2026-11-29 审查已有逐文件作者覆盖记录，但大量事实仍待核实。公开状态从 [`todo.md`](todo.md) 与 [`CLOSURE_CHECKPOINT.md`](CLOSURE_CHECKPOINT.md) 进入；分组证据见 [`qa/audit-2026-11-29/`](qa/audit-2026-11-29/)。
+2026-11-29 审查已有逐文件作者覆盖记录，但大量事实仍待核实。公开状态从 [`todo.md`](todo.md) 与 [`CLOSURE_CHECKPOINT.md`](CLOSURE_CHECKPOINT.md) 进入；分组证据见 [`qa/audit-2026-11-29/`](qa/audit-2026-11-29/)，2026-12-04~05 阶段 **102 批**接续联网核实与独立复核台账见 [`qa/audit-2026-12-04/README.md`](qa/audit-2026-12-04/README.md)。
 
 专辑/创作者641份已完成限范围独立验收；其中239份身份未获外部确认、32份为单库候选、31份存在日期/轨数/版本冲突，不能称为641份事实全部验证通过。音乐12058份最终独验为有条件通过（明确事实覆盖限制），开放确认P1/P2为0，仍保留101个演唱冲突实体和10079份完整身份/版本/全阵容等未决；实体184份已限范围PASS，154份191条未决保留。详见`qa/audit-2026-11-29/acceptance-music-final-report.md`与`acceptance-entities-final-independent-report.md`。公共工具及总报告仍待独立复验；阶段脚本、自检0错误或API可访问均不等于事实核验完成。
 
