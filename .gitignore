@@ -1,7 +1,40 @@
-# OpenCode run continuation data
+# OpenCode & AI agent local continuation / worktree data
 .omo/
+.gemini/
+.agent/
+.agents/
+.claude/
+.codex/
+.cursor/
+.worktrees/
 
-# Local Python/test caches are not knowledge-base content.
+# Local Python virtual environments & runtime/test caches are not knowledge-base content.
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+.venv/
+venv/
+ENV/
+
+# Local editor, IDE, and OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment secrets & temporary scratch files
+.env
+.env.*
+*.tmp
+*.bak
